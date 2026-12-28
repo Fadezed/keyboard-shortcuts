@@ -1,0 +1,1017 @@
+{
+  "id": "logitech-k380",
+  "brand": "罗技",
+  "brandEn": "Logitech",
+  "name": "罗技 K380",
+  "nameEn": "Logitech K380",
+  "aliases": [
+    "K380",
+    "Logitech K380",
+    "K380 Multi-Device"
+  ],
+  "layout": "75",
+  "keys": 79,
+  "knob": false,
+  "rows": [
+    [
+      [
+        "Esc",
+        1,
+        "Escape"
+      ],
+      [
+        "F1",
+        1,
+        "F1"
+      ],
+      [
+        "F2",
+        1,
+        "F2"
+      ],
+      [
+        "F3",
+        1,
+        "F3"
+      ],
+      [
+        "F4",
+        1,
+        "F4"
+      ],
+      [
+        "F5",
+        1,
+        "F5"
+      ],
+      [
+        "F6",
+        1,
+        "F6"
+      ],
+      [
+        "F7",
+        1,
+        "F7"
+      ],
+      [
+        "F8",
+        1,
+        "F8"
+      ],
+      [
+        "F9",
+        1,
+        "F9"
+      ],
+      [
+        "F10",
+        1,
+        "F10"
+      ],
+      [
+        "F11",
+        1,
+        "F11"
+      ],
+      [
+        "F12",
+        1,
+        "F12"
+      ],
+      [
+        "Ins",
+        1,
+        "AudioVolumeUp"
+      ],
+      [
+        "Del",
+        1,
+        "Delete"
+      ]
+    ],
+    [
+      [
+        "`",
+        1,
+        "Backquote"
+      ],
+      [
+        "1",
+        1,
+        "Digit1"
+      ],
+      [
+        "2",
+        1,
+        "Digit2"
+      ],
+      [
+        "3",
+        1,
+        "Digit3"
+      ],
+      [
+        "4",
+        1,
+        "Digit4"
+      ],
+      [
+        "5",
+        1,
+        "Digit5"
+      ],
+      [
+        "6",
+        1,
+        "Digit6"
+      ],
+      [
+        "7",
+        1,
+        "Digit7"
+      ],
+      [
+        "8",
+        1,
+        "Digit8"
+      ],
+      [
+        "9",
+        1,
+        "Digit9"
+      ],
+      [
+        "0",
+        1,
+        "Digit0"
+      ],
+      [
+        "-",
+        1,
+        "Minus"
+      ],
+      [
+        "=",
+        1,
+        "Equal"
+      ],
+      [
+        "Backspace",
+        2,
+        "Backspace"
+      ]
+    ],
+    [
+      [
+        "Tab",
+        1.5,
+        "Tab"
+      ],
+      [
+        "Q",
+        1,
+        "KeyQ"
+      ],
+      [
+        "W",
+        1,
+        "KeyW"
+      ],
+      [
+        "E",
+        1,
+        "KeyE"
+      ],
+      [
+        "R",
+        1,
+        "KeyR"
+      ],
+      [
+        "T",
+        1,
+        "KeyT"
+      ],
+      [
+        "Y",
+        1,
+        "KeyY"
+      ],
+      [
+        "U",
+        1,
+        "KeyU"
+      ],
+      [
+        "I",
+        1,
+        "KeyI"
+      ],
+      [
+        "O",
+        1,
+        "KeyO"
+      ],
+      [
+        "P",
+        1,
+        "KeyP"
+      ],
+      [
+        "[",
+        1,
+        "BracketLeft"
+      ],
+      [
+        "]",
+        1,
+        "BracketRight"
+      ],
+      [
+        "\\",
+        1.5,
+        "Backslash"
+      ]
+    ],
+    [
+      [
+        "Caps Lock",
+        1.75,
+        "CapsLock"
+      ],
+      [
+        "A",
+        1,
+        "KeyA"
+      ],
+      [
+        "S",
+        1,
+        "KeyS"
+      ],
+      [
+        "D",
+        1,
+        "KeyD"
+      ],
+      [
+        "F",
+        1,
+        "KeyF"
+      ],
+      [
+        "G",
+        1,
+        "KeyG"
+      ],
+      [
+        "H",
+        1,
+        "KeyH"
+      ],
+      [
+        "J",
+        1,
+        "KeyJ"
+      ],
+      [
+        "K",
+        1,
+        "KeyK"
+      ],
+      [
+        "L",
+        1,
+        "KeyL"
+      ],
+      [
+        ";",
+        1,
+        "Semicolon"
+      ],
+      [
+        "'",
+        1,
+        "Quote"
+      ],
+      [
+        "Enter",
+        2.25,
+        "Enter"
+      ]
+    ],
+    [
+      [
+        "Shift",
+        2.25,
+        "ShiftLeft"
+      ],
+      [
+        "Z",
+        1,
+        "KeyZ"
+      ],
+      [
+        "X",
+        1,
+        "KeyX"
+      ],
+      [
+        "C",
+        1,
+        "KeyC"
+      ],
+      [
+        "V",
+        1,
+        "KeyV"
+      ],
+      [
+        "B",
+        1,
+        "KeyB"
+      ],
+      [
+        "N",
+        1,
+        "KeyN"
+      ],
+      [
+        "M",
+        1,
+        "KeyM"
+      ],
+      [
+        ",",
+        1,
+        "Comma"
+      ],
+      [
+        ".",
+        1,
+        "Period"
+      ],
+      [
+        "/",
+        1,
+        "Slash"
+      ],
+      [
+        "Shift",
+        2.75,
+        "ShiftRight"
+      ]
+    ],
+    [
+      [
+        "Ctrl",
+        1,
+        "ControlLeft"
+      ],
+      [
+        "Fn",
+        1,
+        "Fn"
+      ],
+      [
+        "start|opt",
+        1.25,
+        "MetaLeft"
+      ],
+      [
+        "alt|cmd",
+        1.25,
+        "AltLeft"
+      ],
+      [
+        "Space",
+        5.25,
+        "Space"
+      ],
+      [
+        "alt|cmd",
+        1.25,
+        "AltRight"
+      ],
+      [
+        "ctrl|opt",
+        1,
+        "ControlRight"
+      ],
+      [
+        "◄",
+        1,
+        "ArrowLeft"
+      ],
+      [
+        "▲",
+        0.5,
+        "ArrowUp"
+      ],
+      [
+        "▼",
+        0.5,
+        "ArrowDown"
+      ],
+      [
+        "►",
+        1,
+        "ArrowRight"
+      ]
+    ]
+  ],
+  "usb": [
+    {
+      "vid": 1133,
+      "pid": null,
+      "productName": null,
+      "via": "2.4g",
+      "brand": true,
+      "shared": true,
+      "source": "046D is Logitech's own vendor id; the receiver does not say which keyboard is behind it"
+    }
+  ],
+  "modes": [
+    {
+      "id": "win",
+      "label": "Windows"
+    },
+    {
+      "id": "mac",
+      "label": "macOS"
+    },
+    {
+      "id": "ios",
+      "label": "iPad/iPhone"
+    }
+  ],
+  "variants": "本文件是初代 K380 多设备版（多系统键帽）。K380s（Pebble Keys 2 K380s）和 K380 for Mac（多了亮度键）是另外的型号，快捷键不能混用。",
+  "combos": [
+    {
+      "k": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "fn": false,
+      "hold": 0,
+      "g": "link",
+      "t": "切换蓝牙设备",
+      "tEn": "Switch device",
+      "modes": [
+        "win",
+        "mac",
+        "ios"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual",
+      "each": true
+    },
+    {
+      "k": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "fn": false,
+      "hold": 3,
+      "g": "link",
+      "t": "进入蓝牙配对",
+      "tEn": "Pair this channel",
+      "modes": [
+        "win",
+        "mac",
+        "ios"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual",
+      "each": true
+    },
+    {
+      "k": [
+        "KeyI"
+      ],
+      "fn": true,
+      "hold": 3,
+      "g": "sys",
+      "t": "切到苹果系统布局",
+      "tEn": "Mac / iOS layout",
+      "modes": [
+        "win",
+        "mac",
+        "ios"
+      ],
+      "danger": false,
+      "src": [
+        1
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "KeyP"
+      ],
+      "fn": true,
+      "hold": 3,
+      "g": "sys",
+      "t": "切到Windows布局",
+      "tEn": "Windows layout",
+      "modes": [
+        "win",
+        "mac",
+        "ios"
+      ],
+      "danger": false,
+      "src": [
+        1
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "F4"
+      ],
+      "fn": false,
+      "hold": 0,
+      "g": "other",
+      "t": "主页(打开浏览器)",
+      "tEn": "Home / browser",
+      "modes": [
+        "win"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "F4"
+      ],
+      "fn": false,
+      "hold": 0,
+      "g": "other",
+      "t": "回主屏幕",
+      "tEn": "Home screen",
+      "modes": [
+        "ios"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "F5"
+      ],
+      "fn": false,
+      "hold": 0,
+      "g": "other",
+      "t": "切换应用",
+      "tEn": "App switcher",
+      "modes": [
+        "win"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "F5"
+      ],
+      "fn": false,
+      "hold": 0,
+      "g": "other",
+      "t": "回主屏幕",
+      "tEn": "Home screen",
+      "modes": [
+        "ios"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "F6"
+      ],
+      "fn": false,
+      "hold": 0,
+      "g": "other",
+      "t": "右键菜单",
+      "tEn": "Context menu",
+      "modes": [
+        "win"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "F7"
+      ],
+      "fn": false,
+      "hold": 0,
+      "g": "other",
+      "t": "后退",
+      "tEn": "Back",
+      "modes": [
+        "win",
+        "mac",
+        "ios"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "F8"
+      ],
+      "fn": false,
+      "hold": 0,
+      "g": "media",
+      "t": "上一曲",
+      "tEn": "Previous track",
+      "modes": [
+        "win",
+        "mac",
+        "ios"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "F9"
+      ],
+      "fn": false,
+      "hold": 0,
+      "g": "media",
+      "t": "播放/暂停",
+      "tEn": "Play / pause",
+      "modes": [
+        "win",
+        "mac",
+        "ios"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "F10"
+      ],
+      "fn": false,
+      "hold": 0,
+      "g": "media",
+      "t": "下一曲",
+      "tEn": "Next track",
+      "modes": [
+        "win",
+        "mac",
+        "ios"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "F11"
+      ],
+      "fn": false,
+      "hold": 0,
+      "g": "media",
+      "t": "静音",
+      "tEn": "Mute",
+      "modes": [
+        "win",
+        "mac",
+        "ios"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "F12"
+      ],
+      "fn": false,
+      "hold": 0,
+      "g": "media",
+      "t": "音量减",
+      "tEn": "Volume down",
+      "modes": [
+        "win",
+        "mac",
+        "ios"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "AudioVolumeUp"
+      ],
+      "fn": false,
+      "hold": 0,
+      "g": "media",
+      "t": "音量加",
+      "tEn": "Volume up",
+      "modes": [
+        "win",
+        "mac",
+        "ios"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "Tab"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "screen",
+      "t": "截屏整个屏幕",
+      "tEn": "Print screen",
+      "modes": [
+        "win"
+      ],
+      "danger": false,
+      "src": [
+        1
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "Tab"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "sys",
+      "t": "锁屏(需装软件)",
+      "tEn": "Lock screen (software)",
+      "modes": [
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        1
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "Tab"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "screen",
+      "t": "屏幕截图",
+      "tEn": "Screen capture",
+      "modes": [
+        "ios"
+      ],
+      "danger": false,
+      "src": [
+        1
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "KeyX"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "other",
+      "t": "剪切",
+      "tEn": "Cut",
+      "modes": [
+        "win",
+        "mac",
+        "ios"
+      ],
+      "danger": false,
+      "src": [
+        1
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "KeyC"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "other",
+      "t": "复制",
+      "tEn": "Copy",
+      "modes": [
+        "win",
+        "mac",
+        "ios"
+      ],
+      "danger": false,
+      "src": [
+        1
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "KeyV"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "other",
+      "t": "粘贴",
+      "tEn": "Paste",
+      "modes": [
+        "win",
+        "mac",
+        "ios"
+      ],
+      "danger": false,
+      "src": [
+        1
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "ArrowLeft"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "other",
+      "t": "行首(Home)",
+      "tEn": "Home",
+      "modes": [
+        "win"
+      ],
+      "danger": false,
+      "src": [
+        1
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "ArrowLeft"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "other",
+      "t": "选中前一个词",
+      "tEn": "Select previous word",
+      "modes": [
+        "mac",
+        "ios"
+      ],
+      "danger": false,
+      "src": [
+        1
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "ArrowRight"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "other",
+      "t": "行尾(End)",
+      "tEn": "End",
+      "modes": [
+        "win"
+      ],
+      "danger": false,
+      "src": [
+        1
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "ArrowRight"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "other",
+      "t": "选中后一个词",
+      "tEn": "Select next word",
+      "modes": [
+        "mac",
+        "ios"
+      ],
+      "danger": false,
+      "src": [
+        1
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "ArrowUp"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "other",
+      "t": "上翻页",
+      "tEn": "Page up",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        1
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "ArrowDown"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "other",
+      "t": "下翻页",
+      "tEn": "Page down",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        1
+      ],
+      "sure": "manual"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://support.logi.com/hc/en-us/articles/360024158554",
+      "kind": "official-page",
+      "note": "K380 入门页：各系统 F 键功能表、Easy-Switch、系统切换"
+    },
+    {
+      "url": "https://support.logi.com/hc/en-us/articles/360023184954",
+      "kind": "official-page",
+      "note": "K380 快捷键与媒体键：Fn 组合表和图示（旧版）"
+    }
+  ],
+  "conflicts": [
+    "macOS 下 F4/F5：新版官方表（360024158554）是 F4=调度中心、F5=启动台；旧版官方页（360023184954）相反（Home 键=启动台，切换应用键=调度中心）"
+  ],
+  "unknown": [
+    "按住 Fn 再按 F4–F12 是否直接输出 F4–F12，官方页只说装 Options+ 后可改成 F 键，没明写",
+    "有没有 Fn+Esc 锁定，没查到",
+    "macOS 下调度中心、启动台、Fn+Tab 锁屏等部分功能标了星号，需要装罗技软件",
+    "Mac 下 Fn+↑/↓ 装软件后可能是调亮度",
+    "电量查看组合没查到",
+    "没有可靠出处的 VID/PID"
+  ]
+}

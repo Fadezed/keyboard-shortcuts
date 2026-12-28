@@ -1,0 +1,109 @@
+// Drives the built site in headless Chromium: every way a keyboard can be identified, the app view, and the layout on each screen.
+import { mkdirSync } from 'node:fs';
+import { launch } from './browser.mjs';
+import { serve } from './serve.mjs';
+// PART=1/3 runs every third job, so parts can run side by side.
+const [PART, PARTS] = (process.env.PART || '1/1').split('/').map(Number);
+const PORT = 4180 + PART - 1, U = `http://localhost:${PORT}`, SHOTS = process.env.SHOTS || '/tmp/kbs-shots'; mkdirSync(SHOTS, { recursive:true });
+const mock=(o)=>`(()=>{const o=${JSON.stringify(o)};const R=6,C=15,z=()=>Array.from({length:R},()=>Array(C).fill(0));
+const B=[[41,...Array.from({length:12},(_,i)=>58+i),76,0],[53,30,31,32,33,34,35,36,37,38,39,45,46,42,74],[43,20,26,8,21,23,28,24,12,18,19,47,48,49,75],[57,4,22,7,9,10,11,13,14,15,51,52,0,40,78],[225,0,29,27,6,25,5,17,16,54,55,56,0,229,82],[224,227,226,0,0,0,44,0,0,230,'MO','X',80,81,79]];
+const old=o.proto<=10, MO=n=>(old?0x5100:0x5220)|n, rgb=i=>(old?0x5CC2:0x7820)+i;
+const L=[1,3].flatMap(n=>{const a=B.map(r=>r.map(k=>k==='MO'?MO(n):k==='X'?MO(n):k));const f=z().map(r=>r.map(()=>1));
+[0xBE,0xBD,0xC1,0xC2,rgb(8),rgb(7),0xAC,0xAE,0xAB,0xA8,0xAA,0xA9].forEach((k,i)=>f[0][i+1]=k);f[2][0]=rgb(0);f[2][1]=rgb(1);f[2][2]=rgb(7);f[3][1]=rgb(2);f[3][2]=rgb(8);if(!old){f[1][1]=0x7793;f[1][2]=0x7794;f[4][7]=0x7013;f[4][2]=0x7E03;f[2][5]=0x0800|22|0x0200}return[a,f]});
+window.sent=[];class D extends EventTarget{opened=false;vendorId=o.vid;productId=o.pid||1;productName=o.name;collections=o.via?[{usagePage:1,usage:6},{usagePage:0xFF60,usage:0x61}]:[{usagePage:1,usage:6}];
+async open(){this.opened=true}async close(){this.opened=false}async sendReport(id,u){sent.push(u[0]);if(o.mute)return;const r=new Uint8Array(u);if(u[0]===1){r[1]=0;r[2]=o.proto}if(u[0]===17)r[1]=4;if(u[0]===4&&!(o.blank&&u[1])){const k=(L[u[1]]?.[u[2]]?.[u[3]])||0;r[4]=k>>8;r[5]=k&255}
+setTimeout(()=>{const e=new Event('inputreport');e.data=new DataView(r.buffer);this.dispatchEvent(e)},1)}}
+const d=new D();const h=new EventTarget();const two=o.second&&Object.assign(new D(),{productName:o.second,vendorId:2});h.getDevices=async()=>o.known?[d,...(two?[two]:[])]:[];h.requestDevice=async()=>o.cancel?[]:[d];Object.defineProperty(navigator,'hid',{value:h,configurable:true})})()`;
+
+const wait = ms => new Promise(r => setTimeout(r, ms));
+const server = await serve(PORT), b = await launch(false);
+const kill = setTimeout(() => { console.log('✗ timeout'); b.close(); process.exit(1); }, 100000);
+let bad = 0; const check = (name, ok, more = '') => { if (!ok) bad++; console.log(ok ? '✓' : '✗', name, ok ? '' : more); };
+const state = `JSON.stringify({path:location.pathname,view:!document.getElementById('view').hidden,h1:document.getElementById('ask')?.textContent,name:document.getElementById('name').textContent,cards:document.querySelectorAll('[data-model]:not([hidden])').length,rows:document.querySelectorAll('.row').length,all:!!document.getElementById('all')&&!document.getElementById('all').hidden,cmds:window.sent?[...new Set(sent)]:[]})`;
+const find = async (o, path = '/zh/keyboard-shortcuts/') => {
+  const p = await b.page(); await p.size(1440, 900); await p.s('Page.addScriptToEvaluateOnNewDocument', { source:mock(o) }); await p.go(U + path);
+  if (!o.known) await p.ev('document.getElementById("go").click()', true);
+  let s; for (let i = 0; i < 120; i++) { await wait(100); s = JSON.parse(await p.ev(state)); if (!/^(正在|Reading)/.test(s.h1 || '') || s.view) break; } await wait(300); s = JSON.parse(await p.ev(state));
+  const errs = p.errs.filter(x => !(o.mute && /timeout 1/.test(x) || o.blank && /empty/.test(x))); check('no page errors: ' + (o.label || o.name), !errs.length, errs.join()); return [p, s];
+};
+const jobs = [
+  async () => { const [p, s] = await find({ vid:0x3434, name:'Keychron K2 Pro', via:1, proto:12 }); check('VIA 12: keymap read, only read commands', s.view && s.rows > 20 && s.cmds.every(c => [1, 4, 17].includes(c)), JSON.stringify(s)); await p.shot(`${SHOTS}/via.png`); },
+  async () => { const [, s] = await find({ vid:0x3434, name:'Old Board', via:1, proto:10 }); check('VIA 10: old numbers read', s.view && s.rows === 17, JSON.stringify(s)); },
+  async () => { const [, s] = await find({ vid:0x3434, name:'Keychron K2 Pro', via:1, proto:12, label:'en via' }, '/keyboard-shortcuts/'); check('English VIA', s.view && s.rows > 20, JSON.stringify(s)); },
+  async () => { const [p, s] = await find({ vid:0x3434, name:'Mute Board', via:1, mute:1, proto:12 }); check('VIA silent: says so, offers the search', !s.view && /没有回应/.test(s.h1) && s.cards > 0, JSON.stringify(s)); await p.shot(`${SHOTS}/mute.png`); },
+  async () => { const [p, s] = await find({ vid:9999, name:'USB Keyboard' }); check('unknown: search shown', !s.view && /没认出/.test(s.h1) && s.cards > 0, JSON.stringify(s)); await p.shot(`${SHOTS}/unknown.png`); },
+  async () => { const [p, s] = await find({ vid:0x3854, pid:0x301, name:'MG-Dongle' }); check('MelGeek receiver: two boards to pick from', !s.view && s.cards === 2, JSON.stringify(s));
+    await p.ev(`document.querySelector('[data-model="melgeek-o2"]').click()`); await wait(700); check('picked model is remembered', await p.ev(`location.pathname.endsWith('/melgeek-o2/')&&localStorage.getItem('kb:14420:769:MG-Dongle')==='"melgeek-o2"'`)); },
+  async () => { const [, s] = await find({ vid:0x3854, pid:0x301, name:'MelGeek O2 BT1', label:'by name' }); check('named over Bluetooth: straight to the model', s.path.endsWith('/melgeek-o2/') && s.rows > 20, JSON.stringify(s)); },
+  async () => { const [, s] = await find({ vid:1, name:'MCHOSE X75 V2' }); check('a newer version is not taken for the old one', !s.view && /还没有 MCHOSE X75 V2/.test(s.h1) && s.cards === 1, JSON.stringify(s)); },
+  async () => { const [, s] = await find({ vid:1, name:'AULA-F87 Pro 5.0' }); check('a name two boards share is asked about', !s.view && /是这把吗/.test(s.h1) && s.cards === 1, JSON.stringify(s)); },
+  async () => { const [, s] = await find({ vid:1, name:'x', cancel:1 }); check('cancelled: offers every device', s.all && !s.view, JSON.stringify(s)); },
+  async () => { const p = await b.page(); await p.size(1440, 900); await p.go(U + '/zh/keyboard-shortcuts/melgeek-o2/');
+    const before = await p.ev('document.querySelectorAll(".row").length');
+    await p.ev(`document.querySelector('[data-src=vscode]').click()`); await wait(150);
+    const r = JSON.parse(await p.ev(`JSON.stringify({hash:location.hash,rows:document.querySelectorAll('.row').length,held:document.querySelectorAll('.key.hold').length,on:document.querySelectorAll('.key.on').length})`));
+    check('app view', r.hash === '#vscode' && r.rows > 20 && r.held > 0 && r.on > 5, JSON.stringify(r)); await p.shot(`${SHOTS}/vscode.png`);
+    await p.ev(`document.body.dispatchEvent(new KeyboardEvent('keydown',{bubbles:true,cancelable:true,code:'ShiftLeft',key:'Shift',shiftKey:true,metaKey:true}))`); await wait(100); await p.shot(`${SHOTS}/vscode-shift.png`);
+    check('holding real modifiers changes the board', await p.ev(`[...document.querySelectorAll('.key.hold')].some(k=>k.dataset.k==='ShiftLeft')`));
+    await p.ev(`dispatchEvent(new Event('blur'))`); check('letting go restores it', !(await p.ev(`[...document.querySelectorAll('.key.hold')].some(k=>k.dataset.k==='ShiftLeft')`)));
+    await p.ev(`document.querySelector('[data-src=kb]').click()`); await wait(100); check('back to the keyboard', await p.ev(`document.querySelectorAll('.row').length`) >= before - 13 && await p.ev('!location.hash'));
+    await p.ev(`document.body.dispatchEvent(new KeyboardEvent('keydown',{bubbles:true,cancelable:true,code:'KeyZ',key:'z'}))`); await wait(100); check('pressing Z names it', /开关/.test(await p.ev('document.getElementById("say").textContent'))); await p.shot(`${SHOTS}/press.png`);
+    check('no page errors: model page', !p.errs.length, p.errs.join()); },
+  async () => { const [, s] = await find({ vid:1, name:'Keychron K8 Pro', via:1, mute:1, proto:12, label:'mute but known' }); check('VIA silent but known by name: its own page', s.path.endsWith('/keychron-k8-pro/') && s.rows > 10, JSON.stringify(s)); },
+  async () => { const p = await b.page(); await p.size(1440, 700); await p.go(U + '/zh/keyboard-shortcuts/aula-f87/');
+    const on = () => p.ev(`document.querySelectorAll('.key.on').length`), say = () => p.ev(`document.getElementById('say').textContent`), all = await on();
+    await p.ev(`document.querySelector('#filter [data-g=light]').click()`); await wait(80);
+    check('filter: only that group is lit and listed', await on() < all && await p.ev(`document.querySelectorAll('.g:not([hidden])').length`) === 1);
+    await p.ev(`document.querySelector('#filter [data-g=""]').click()`); await wait(80); check('filter: all is back', await on() === all);
+    const press = await p.ev(`(()=>{const e=new KeyboardEvent('keydown',{bubbles:true,cancelable:true,code:'ArrowDown',key:'ArrowDown'});document.body.dispatchEvent(e);return e.defaultPrevented})()`), kept = await say();
+    check('looking up an arrow does not scroll the page', press && kept.length > 3, kept);
+    await p.ev(`document.querySelector('.key.on[data-k=F5],.key.on').dispatchEvent(new MouseEvent('mouseover',{bubbles:true}))`); await wait(50); const over = await say();
+    await p.ev(`document.getElementById('board').dispatchEvent(new MouseEvent('mouseleave'))`); await wait(50); check('hovering does not lose the key you pressed', over !== kept && await say() === kept, JSON.stringify([kept, over, await say()]));
+    check('keys that want Fn are told apart', await p.ev(`(()=>{const c=q=>getComputedStyle(document.querySelector(q)).color;return c('.key.on.fn.c0 .f')!==c('.key.on.c0:not(.fn) .f')})()`));
+    check('no page errors: filter', !p.errs.length, p.errs.join()); },
+  async () => { const p = await b.page(); await p.size(390, 844, true); await p.go(U + '/zh/keyboard-shortcuts/melgeek-o2/#photoshop'); await wait(200);
+    check('phone: the chosen tab is in sight', await p.ev(`(()=>{const r=document.querySelector('#tabs [aria-pressed=true]').getBoundingClientRect();return r.left>=0&&r.right<=innerWidth})()`));
+    const n = await p.ev(`document.querySelectorAll('.key.hold').length`); await p.ev(`document.querySelector('#filter [data-m=ShiftLeft]').click()`); await wait(80);
+    check('phone: modifier buttons change the board', await p.ev(`document.querySelectorAll('.key.hold').length`) !== n);
+    await p.ev(`document.querySelectorAll('.row')[25].scrollIntoView({block:'center'})`); await p.ev(`document.querySelectorAll('.row')[25].click()`); await wait(400);
+    check('phone: the board stays in sight', await p.ev(`(()=>{const r=document.getElementById('board').getBoundingClientRect();return r.top>=-1&&r.bottom<innerHeight/2})()`)); await p.shot(`${SHOTS}/390-row.png`);
+    check('no page errors: phone', !p.errs.length, p.errs.join()); },
+  async () => { const [, s] = await find({ vid:0x3434, name:'Blank Board', via:1, blank:1, proto:12 }); check('VIA without Fn combos: search, not app shortcuts', !s.view && /没读到/.test(s.h1) && s.cards > 5, JSON.stringify(s)); },
+  async () => { const [p, s] = await find({ vid:0x1234, name:'Other Maker', via:1, proto:12 }); check('VIA of another maker: layers are not called Mac and Windows', s.view && /布局 1/.test(await p.ev(`document.getElementById('seg').textContent`)), JSON.stringify(s)); },
+  async () => { const [, s] = await find({ vid:1, name:'MCHOSE X75', known:1 }); check('a keyboard allowed before opens by itself', s.path.endsWith('/mchose-x75/'), JSON.stringify(s)); },
+  async () => { const [, s] = await find({ vid:1, name:'MCHOSE X75', known:1, second:'AULA F75', label:'two known' }); check('two keyboards allowed before: asked which', !s.view && s.cards === 2 && /哪一把/.test(s.h1), JSON.stringify(s)); },
+  async () => { const [p, s] = await find({ vid:1, name:'MCHOSE X75', known:1, label:'known, but came for an app' }, '/zh/keyboard-shortcuts/#vscode'); check('a link to an app stays there', s.view && await p.ev(`location.hash === '#vscode'`), JSON.stringify(s)); },
+  async () => { const [p, s] = await find({ vid:0x46A, pid:227, name:'Cherry Xtrfy MX 3.0s Wireless MX2A' }); const mode = () => p.ev(`document.querySelector('#seg [aria-pressed=true]').textContent`);
+    check('Cherry 3.0S Wireless opens on the wireless edition', s.path.endsWith('/cherry-mx-3-0s/') && await mode() === '无线版', JSON.stringify(s) + await mode());
+    await p.ev(`document.querySelector('[data-src=excel]').click()`); await p.ev(`document.querySelector('[data-src=kb]').click()`); check('and is still there after looking at an app', await mode() === '无线版'); },
+  async () => { const p = await b.page(); await p.size(1440, 900); await p.go(U + '/zh/keyboard-shortcuts/aula-f87/'); const hidden = () => p.ev(`!!document.querySelector('.row.hit')?.closest('[hidden]')`);
+    await p.ev(`document.querySelector('#filter [data-g=light]').click()`); await p.ev(`document.querySelector('.key[data-k=KeyZ]').click()`); await wait(50);
+    check('a key of another group: its row is shown', await p.ev(`!!document.querySelector('.row.hit')`) && !(await hidden()));
+    await p.go(U + '/zh/keyboard-shortcuts/hhkb-hybrid/'); check('HHKB starts in its factory mode', await p.ev(`document.querySelector('#seg [aria-pressed=true]').textContent`) === 'HHK' && await p.ev(`document.querySelectorAll('#seg button').length`) === 3);
+    check('HHKB: Stop is only in that mode', await p.ev(`/Stop/.test(document.getElementById('groups').textContent)`) && await p.ev(`(document.querySelector('[data-os=win]').click(),!/Stop/.test(document.getElementById('groups').textContent))`)); },
+  async () => { const p = await b.page(); await p.size(1440, 900); await p.go(U + '/zh/keyboard-shortcuts/melgeek-o2/#vscode'); await wait(100);
+    const holds = () => p.ev(`[...document.querySelectorAll('#filter [aria-pressed=true]')].map(b=>b.dataset.m).join()`), key = (type, code, more = '') => p.ev(`document.activeElement.dispatchEvent(new KeyboardEvent('${type}',{bubbles:true,cancelable:true,code:'${code}',key:'x'${more}}))`);
+    const first = await holds(); await p.ev(`document.querySelector('#filter [data-m=${first}]').focus()`);
+    await key('keydown', 'ShiftLeft', ',shiftKey:true'); check('real Shift is shown, the focus stays', await holds() === 'ShiftLeft' && await p.ev(`document.activeElement.dataset.m`) === first, await holds());
+    await p.ev(`document.querySelectorAll('.row')[1].dispatchEvent(new MouseEvent('mouseover',{bubbles:true}))`); const over = await holds(); await p.ev(`document.getElementById('groups').dispatchEvent(new MouseEvent('mouseleave'))`);
+    check('hovering while Shift is down gives Shift back', over === first && await holds() === 'ShiftLeft', JSON.stringify([over, await holds()]));
+    await key('keydown', 'Tab', ',shiftKey:true'); check('Shift+Tab only moves the focus', !(await p.ev(`document.querySelectorAll('.hit').length`)));
+    await p.ev(`dispatchEvent(new Event('blur'))`); check('leaving the window lets go', await holds() === first, await holds()); check('no page errors: modifiers', !p.errs.length, p.errs.join()); },
+  async () => { const [, s] = await find({ vid:0x3434, name:'Mute Board', via:1, mute:1, known:1, proto:12, label:'silent, by itself' }); await wait(1500); check('a silent VIA board does not take over the start page', !s.view && /看看你的键盘/.test(s.h1) && s.cards > 5, JSON.stringify(s)); },
+  // Every shortcut of every app, on the narrowest keycaps there are: picking a row draws the layer it belongs to.
+  ...['1180x820', '1440x900'].flatMap(size => ['/zh/keyboard-shortcuts/', '/keyboard-shortcuts/', '/zh/keyboard-shortcuts/hhkb-hybrid/', '/keyboard-shortcuts/keychron-k8-pro/'].map(path => async () => {
+    const p = await b.page(); await p.size(...size.split('x').map(Number)); await p.go(`${U}${path}#photoshop`); await wait(200);
+    const cut = JSON.parse(await p.ev(`(()=>{const out=new Set();const all=()=>document.querySelectorAll('.key .f').forEach(f=>{const r=f.getBoundingClientRect(),u=f.parentElement.getBoundingClientRect(),l=f.previousElementSibling.getBoundingClientRect();if(f.scrollWidth>f.clientWidth+1||r.bottom>u.bottom+1||r.top<l.bottom-2.5||l.top<u.top-1.5)out.add(f.textContent)});
+      document.querySelectorAll('#tabs button').forEach((_,t)=>{document.querySelectorAll('#tabs button')[t].click();document.querySelectorAll('#seg button').forEach((_,o)=>{document.querySelectorAll('#seg button')[o].click();all();const seen=new Set();document.querySelectorAll('.row').forEach((_,i)=>{const r=document.querySelectorAll('.row')[i],m=[...r.querySelectorAll('kbd')].slice(0,-1).map(k=>k.textContent).join();if(!seen.has(m)){seen.add(m);r.click();all()}})})});return JSON.stringify([...out])})()`));
+    check(`${size} ${path} every app layer fits its keys`, !cut.length, JSON.stringify(cut)); check(`no page errors: layers ${size}`, !p.errs.length, p.errs.join()); })),
+  ...['390x844', '820x1180', '1180x820', '1440x900', '1512x982', '1920x1080'].map(size => async () => {
+    const [w, h] = size.split('x').map(Number), p = await b.page(); await p.size(w, h, w < 900);
+    for (const [n, path] of [['hub', '/zh/keyboard-shortcuts/'], ['o2', '/zh/keyboard-shortcuts/melgeek-o2/'], ['app', '/zh/keyboard-shortcuts/melgeek-o2/#photoshop'], ['en', '/keyboard-shortcuts/melgeek-o2/'], ...(process.env.EXTRA || '').split(',').filter(Boolean).map(id => [id, `/zh/keyboard-shortcuts/${id}/`])]) {
+      await p.go('about:blank'); await p.go(U + path); const x = JSON.parse(await p.ev(`JSON.stringify({over:document.documentElement.scrollWidth-innerWidth,h:document.documentElement.scrollHeight,cut:[...document.querySelectorAll('.key .f')].filter(f=>f.offsetParent&&(f.scrollWidth>f.clientWidth+1||f.getBoundingClientRect().bottom>f.parentElement.getBoundingClientRect().bottom+1||f.getBoundingClientRect().top<f.previousElementSibling.getBoundingClientRect().bottom-2||f.previousElementSibling.getBoundingClientRect().top<f.parentElement.getBoundingClientRect().top-1)).map(f=>f.textContent).slice(0,6),spill:[...document.querySelectorAll('kbd')].filter(k=>k.offsetParent&&k.scrollWidth>k.clientWidth+1).map(k=>k.textContent).slice(0,6)})`));
+      check(`${size} ${n} fits the width (height ${x.h})`, x.over <= 0, JSON.stringify(x)); check(`${size} ${n} no text cut`, !x.cut.length && !x.spill.length, JSON.stringify([x.cut, x.spill])); await p.shot(`${SHOTS}/${w}-${n}.png`);
+    }
+    check(`no page errors: ${size}`, !p.errs.length, p.errs.join()); }),
+].filter((_, i) => i % PARTS === PART - 1);
+// Four pages at a time over all parts: quick, without loading the Mac.
+await Promise.all(Array.from({ length:Math.max(1, Math.ceil(4 / PARTS)) }).map(async () => { while (jobs.length) { const j = jobs.shift(); try { await j(); } catch (e) { check('job', false, e.stack); } } }));
+clearTimeout(kill); await b.close(); server.close(); console.log(bad ? `${bad} failed` : 'all passed'); process.exit(bad ? 1 : 0);

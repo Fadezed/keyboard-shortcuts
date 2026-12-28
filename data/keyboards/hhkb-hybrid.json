@@ -1,0 +1,1108 @@
+{
+ "id": "hhkb-hybrid",
+ "brand": "HHKB",
+ "brandEn": "HHKB",
+ "name": "HHKB Professional HYBRID",
+ "nameEn": "HHKB Professional HYBRID",
+ "aliases": [
+  "HHKB Professional HYBRID",
+  "HHKB HYBRID",
+  "HHKB Professional HYBRID Type-S",
+  "PD-KB800"
+ ],
+ "layout": "60",
+ "keys": 60,
+ "knob": false,
+ "fixed": true,
+ "rows": [
+  [
+   [
+    "Esc",
+    1,
+    "Escape"
+   ],
+   [
+    "1",
+    1,
+    "Digit1"
+   ],
+   [
+    "2",
+    1,
+    "Digit2"
+   ],
+   [
+    "3",
+    1,
+    "Digit3"
+   ],
+   [
+    "4",
+    1,
+    "Digit4"
+   ],
+   [
+    "5",
+    1,
+    "Digit5"
+   ],
+   [
+    "6",
+    1,
+    "Digit6"
+   ],
+   [
+    "7",
+    1,
+    "Digit7"
+   ],
+   [
+    "8",
+    1,
+    "Digit8"
+   ],
+   [
+    "9",
+    1,
+    "Digit9"
+   ],
+   [
+    "0",
+    1,
+    "Digit0"
+   ],
+   [
+    "-",
+    1,
+    "Minus"
+   ],
+   [
+    "=",
+    1,
+    "Equal"
+   ],
+   [
+    "\\",
+    1,
+    "Backslash"
+   ],
+   [
+    "`",
+    1,
+    "Backquote"
+   ]
+  ],
+  [
+   [
+    "Tab",
+    1.5,
+    "Tab"
+   ],
+   [
+    "Q",
+    1,
+    "KeyQ"
+   ],
+   [
+    "W",
+    1,
+    "KeyW"
+   ],
+   [
+    "E",
+    1,
+    "KeyE"
+   ],
+   [
+    "R",
+    1,
+    "KeyR"
+   ],
+   [
+    "T",
+    1,
+    "KeyT"
+   ],
+   [
+    "Y",
+    1,
+    "KeyY"
+   ],
+   [
+    "U",
+    1,
+    "KeyU"
+   ],
+   [
+    "I",
+    1,
+    "KeyI"
+   ],
+   [
+    "O",
+    1,
+    "KeyO"
+   ],
+   [
+    "P",
+    1,
+    "KeyP"
+   ],
+   [
+    "[",
+    1,
+    "BracketLeft"
+   ],
+   [
+    "]",
+    1,
+    "BracketRight"
+   ],
+   [
+    "Delete",
+    1.5,
+    "Delete"
+   ]
+  ],
+  [
+   [
+    "Control",
+    1.75,
+    "ControlLeft"
+   ],
+   [
+    "A",
+    1,
+    "KeyA"
+   ],
+   [
+    "S",
+    1,
+    "KeyS"
+   ],
+   [
+    "D",
+    1,
+    "KeyD"
+   ],
+   [
+    "F",
+    1,
+    "KeyF"
+   ],
+   [
+    "G",
+    1,
+    "KeyG"
+   ],
+   [
+    "H",
+    1,
+    "KeyH"
+   ],
+   [
+    "J",
+    1,
+    "KeyJ"
+   ],
+   [
+    "K",
+    1,
+    "KeyK"
+   ],
+   [
+    "L",
+    1,
+    "KeyL"
+   ],
+   [
+    ";",
+    1,
+    "Semicolon"
+   ],
+   [
+    "'",
+    1,
+    "Quote"
+   ],
+   [
+    "Return",
+    2.25,
+    "Enter"
+   ]
+  ],
+  [
+   [
+    "Shift",
+    2.25,
+    "ShiftLeft"
+   ],
+   [
+    "Z",
+    1,
+    "KeyZ"
+   ],
+   [
+    "X",
+    1,
+    "KeyX"
+   ],
+   [
+    "C",
+    1,
+    "KeyC"
+   ],
+   [
+    "V",
+    1,
+    "KeyV"
+   ],
+   [
+    "B",
+    1,
+    "KeyB"
+   ],
+   [
+    "N",
+    1,
+    "KeyN"
+   ],
+   [
+    "M",
+    1,
+    "KeyM"
+   ],
+   [
+    ",",
+    1,
+    "Comma"
+   ],
+   [
+    ".",
+    1,
+    "Period"
+   ],
+   [
+    "/",
+    1,
+    "Slash"
+   ],
+   [
+    "Shift",
+    1.75,
+    "ShiftRight"
+   ],
+   [
+    "Fn",
+    1,
+    "Fn"
+   ]
+  ],
+  [
+   [
+    "",
+    1.5
+   ],
+   [
+    "Alt",
+    1,
+    "AltLeft"
+   ],
+   [
+    "◇",
+    1.5,
+    "MetaLeft"
+   ],
+   [
+    "Space",
+    6,
+    "Space"
+   ],
+   [
+    "◇",
+    1.5,
+    "MetaRight"
+   ],
+   [
+    "Alt",
+    1,
+    "AltRight"
+   ],
+   [
+    "",
+    2.5
+   ]
+  ]
+ ],
+ "usb": [],
+ "modes": [
+  {
+   "id": "hhk",
+   "label": "HHK 模式(出厂默认)"
+  },
+  {
+   "id": "win",
+   "label": "Win 模式"
+  },
+  {
+   "id": "mac",
+   "label": "Mac 模式"
+  }
+ ],
+ "variants": "本文件是 Professional HYBRID 英文配列（含 Type-S、雪白、无刻版，型号 PD-KB800）。日文配列键位不同；Classic、BT、Pro2 是别的型号。DIP 开关或官方改键工具改过的以实际为准。",
+ "combos": [
+  {
+   "k": [
+    "Digit1",
+    "Digit2",
+    "Digit3",
+    "Digit4",
+    "Digit5",
+    "Digit6",
+    "Digit7",
+    "Digit8",
+    "Digit9",
+    "Digit0",
+    "Minus",
+    "Equal"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 F1–F12",
+   "tEn": "F1–F12",
+   "modes": [
+    "hhk",
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual",
+   "each": true
+  },
+  {
+   "k": [
+    "Backslash"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "插入(Insert)",
+   "tEn": "Insert",
+   "modes": [
+    "hhk",
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Backquote"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "向后删除(Del)",
+   "tEn": "Forward delete",
+   "modes": [
+    "hhk",
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Delete"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "退格",
+   "tEn": "Backspace",
+   "modes": [
+    "hhk",
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Delete"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "小键盘清除键",
+   "tEn": "Keypad Clear",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyI"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "screen",
+   "t": "截屏键",
+   "tEn": "Print Screen",
+   "modes": [
+    "hhk",
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyO"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "滚动锁定",
+   "tEn": "Scroll Lock",
+   "modes": [
+    "hhk",
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyP"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "暂停键",
+   "tEn": "Pause / Break",
+   "modes": [
+    "hhk",
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyK"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "Home",
+   "tEn": "Home",
+   "modes": [
+    "hhk",
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyL"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "上翻页",
+   "tEn": "Page Up",
+   "modes": [
+    "hhk",
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Comma"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "End",
+   "tEn": "End",
+   "modes": [
+    "hhk",
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Period"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "下翻页",
+   "tEn": "Page Down",
+   "modes": [
+    "hhk",
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "BracketLeft"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "方向上",
+   "tEn": "Arrow up",
+   "modes": [
+    "hhk",
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Slash"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "方向下",
+   "tEn": "Arrow down",
+   "modes": [
+    "hhk",
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Semicolon"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "方向左",
+   "tEn": "Arrow left",
+   "modes": [
+    "hhk",
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Quote"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "方向右",
+   "tEn": "Arrow right",
+   "modes": [
+    "hhk",
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Tab"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "大写锁定",
+   "tEn": "Caps Lock",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Enter"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "小键盘回车",
+   "tEn": "Keypad Enter",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyN"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "小键盘加号",
+   "tEn": "Keypad +",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyM"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "小键盘减号",
+   "tEn": "Keypad -",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyH"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "小键盘乘号",
+   "tEn": "Keypad *",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyJ"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "小键盘除号",
+   "tEn": "Keypad /",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyA"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "音量减",
+   "tEn": "Volume down",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyS"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "音量加",
+   "tEn": "Volume up",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyD"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "静音",
+   "tEn": "Mute",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyF"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "推出光盘",
+   "tEn": "Eject",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Escape"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "sys",
+   "t": "电源键(不能开机)",
+   "tEn": "Power (cannot boot)",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "MetaRight"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "停止键(Stop)",
+   "tEn": "Stop",
+   "modes": [
+    "hhk"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyQ"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "link",
+   "t": "进入配对待机",
+   "tEn": "Pairing standby",
+   "modes": [
+    "hhk",
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ControlLeft",
+    "Digit0"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "link",
+   "t": "切回 USB 连接",
+   "tEn": "Switch to USB",
+   "modes": [
+    "hhk",
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyX"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "link",
+   "t": "取消配对",
+   "tEn": "Cancel pairing",
+   "modes": [
+    "hhk",
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ControlLeft",
+    "KeyW"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "sys",
+   "t": "切到 Win 模式",
+   "tEn": "Switch to Win mode",
+   "modes": [
+    "hhk",
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ControlLeft",
+    "KeyM"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "sys",
+   "t": "切到 Mac 模式",
+   "tEn": "Switch to Mac mode",
+   "modes": [
+    "hhk",
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ControlLeft",
+    "Digit1"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "link",
+   "t": "切换蓝牙设备1",
+   "tEn": "Bluetooth device 1",
+   "modes": [
+    "hhk",
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ControlLeft",
+    "Digit2"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "link",
+   "t": "切换蓝牙设备2",
+   "tEn": "Bluetooth device 2",
+   "modes": [
+    "hhk",
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ControlLeft",
+    "Digit3"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "link",
+   "t": "切换蓝牙设备3",
+   "tEn": "Bluetooth device 3",
+   "modes": [
+    "hhk",
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ControlLeft",
+    "Digit4"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "link",
+   "t": "切换蓝牙设备4",
+   "tEn": "Bluetooth device 4",
+   "modes": [
+    "hhk",
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://origin.pfultd.com/downloads/hhkb/manual/P3PC-6641-05EN.pdf",
+   "kind": "official-manual",
+   "note": "PFU 官方 Professional HYBRID 英文配列使用说明（2023-06）：Fn 组合表、蓝牙、DIP 开关"
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "DIP 处于 HHK 模式时，Fn+Ctrl+W 是回到 HHK 模式（说明书原文如此）",
+  "DIP SW2 打开（Mac）或 SW3 打开时，清除全部配对要用右上角的 ` 键代替 Delete",
+  "Fn+Tab 大写锁定在部分系统下可能还要加 Shift（说明书脚注）",
+  "注册新设备：先按 Fn+Q，再按 Fn+Ctrl+1–4；删除配对：先按 Fn+Q，再按 Fn+Z+Delete（全部）或 Fn+Ctrl+Delete+数字（单个）。属于分两步的操作，数据格式表达不了顺序，删除配对没有收进 combos",
+  "HYBRID 的 USB VID/PID 没查到可靠出处"
+ ]
+}

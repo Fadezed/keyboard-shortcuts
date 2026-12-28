@@ -1,0 +1,289 @@
+{
+ "id": "windows",
+ "name": "Windows 11",
+ "nameEn": "Windows 11",
+ "sources": [
+  {
+   "url": "https://support.microsoft.com/en-us/accessibility/windows/keyboard-shortcuts-in-windows",
+   "kind": "official",
+   "note": "Microsoft「Keyboard shortcuts in Windows」页的 Windows 11 表格（文本编辑、桌面、Windows 徽标键、资源管理器、虚拟桌面）",
+   "checked": "2026-12-28"
+  }
+ ],
+ "groups": [
+  {
+   "t": "编辑与文件",
+   "tEn": "Editing and files",
+   "items": [
+    {
+     "t": "复制",
+     "tEn": "Copy",
+     "win": ["ControlLeft","KeyC"],
+     "src": [0]
+    },
+    {
+     "t": "剪切",
+     "tEn": "Cut",
+     "win": ["ControlLeft","KeyX"],
+     "src": [0]
+    },
+    {
+     "t": "粘贴",
+     "tEn": "Paste",
+     "win": ["ControlLeft","KeyV"],
+     "src": [0]
+    },
+    {
+     "t": "纯文本粘贴",
+     "tEn": "Paste as plain text",
+     "win": ["ControlLeft","ShiftLeft","KeyV"],
+     "src": [0]
+    },
+    {
+     "t": "撤销",
+     "tEn": "Undo",
+     "win": ["ControlLeft","KeyZ"],
+     "src": [0]
+    },
+    {
+     "t": "重做",
+     "tEn": "Redo",
+     "win": ["ControlLeft","KeyY"],
+     "src": [0]
+    },
+    {
+     "t": "全选",
+     "tEn": "Select all",
+     "win": ["ControlLeft","KeyA"],
+     "src": [0]
+    },
+    {
+     "t": "查找",
+     "tEn": "Find",
+     "win": ["ControlLeft","KeyF"],
+     "src": [0]
+    },
+    {
+     "t": "重命名",
+     "tEn": "Rename",
+     "win": ["F2"],
+     "src": [0]
+    },
+    {
+     "t": "新建文件夹",
+     "tEn": "New folder",
+     "win": ["ControlLeft","ShiftLeft","KeyN"],
+     "src": [0]
+    },
+    {
+     "t": "刷新",
+     "tEn": "Refresh",
+     "win": ["F5"],
+     "src": [0]
+    }
+   ]
+  },
+  {
+   "t": "窗口",
+   "tEn": "Windows",
+   "items": [
+    {
+     "t": "切换窗口",
+     "tEn": "Switch windows",
+     "win": ["AltLeft","Tab"],
+     "src": [0]
+    },
+    {
+     "t": "关闭当前窗口",
+     "tEn": "Close window",
+     "win": ["AltLeft","F4"],
+     "src": [0]
+    },
+    {
+     "t": "任务视图",
+     "tEn": "Task view",
+     "win": ["MetaLeft","Tab"],
+     "src": [0]
+    },
+    {
+     "t": "显示桌面",
+     "tEn": "Show desktop",
+     "win": ["MetaLeft","KeyD"],
+     "src": [0]
+    },
+    {
+     "t": "最大化窗口",
+     "tEn": "Maximize",
+     "win": ["MetaLeft","ArrowUp"],
+     "src": [0]
+    },
+    {
+     "t": "最小化窗口",
+     "tEn": "Minimize",
+     "win": ["MetaLeft","ArrowDown"],
+     "src": [0]
+    },
+    {
+     "t": "贴靠到左半屏",
+     "tEn": "Snap left",
+     "win": ["MetaLeft","ArrowLeft"],
+     "src": [0]
+    },
+    {
+     "t": "贴靠到右半屏",
+     "tEn": "Snap right",
+     "win": ["MetaLeft","ArrowRight"],
+     "src": [0]
+    },
+    {
+     "t": "贴靠布局",
+     "tEn": "Snap layouts",
+     "win": ["MetaLeft","KeyZ"],
+     "src": [0]
+    }
+   ]
+  },
+  {
+   "t": "系统",
+   "tEn": "System",
+   "items": [
+    {
+     "t": "锁定电脑",
+     "tEn": "Lock PC",
+     "win": ["MetaLeft","KeyL"],
+     "src": [0]
+    },
+    {
+     "t": "打开资源管理器",
+     "tEn": "File Explorer",
+     "win": ["MetaLeft","KeyE"],
+     "src": [0]
+    },
+    {
+     "t": "打开设置",
+     "tEn": "Settings",
+     "win": ["MetaLeft","KeyI"],
+     "src": [0]
+    },
+    {
+     "t": "搜索",
+     "tEn": "Search",
+     "win": ["MetaLeft","KeyS"],
+     "src": [0]
+    },
+    {
+     "t": "运行对话框",
+     "tEn": "Run",
+     "win": ["MetaLeft","KeyR"],
+     "src": [0]
+    },
+    {
+     "t": "开始按钮菜单",
+     "tEn": "Quick Link menu",
+     "win": ["MetaLeft","KeyX"],
+     "src": [0]
+    },
+    {
+     "t": "任务管理器",
+     "tEn": "Task Manager",
+     "win": ["ControlLeft","ShiftLeft","Escape"],
+     "src": [0]
+    },
+    {
+     "t": "通知和日历",
+     "tEn": "Notifications and calendar",
+     "win": ["MetaLeft","KeyN"],
+     "src": [0]
+    },
+    {
+     "t": "投屏显示模式",
+     "tEn": "Projection mode",
+     "win": ["MetaLeft","KeyP"],
+     "src": [0]
+    }
+   ]
+  },
+  {
+   "t": "截图与输入",
+   "tEn": "Capture and input",
+   "items": [
+    {
+     "t": "框选截图",
+     "tEn": "Snip area",
+     "win": ["ShiftLeft","MetaLeft","KeyS"],
+     "src": [0]
+    },
+    {
+     "t": "整屏截图并保存",
+     "tEn": "Save full screenshot",
+     "win": ["MetaLeft","PrintScreen"],
+     "src": [0]
+    },
+    {
+     "t": "截取当前窗口",
+     "tEn": "Capture active window",
+     "win": ["AltLeft","PrintScreen"],
+     "src": [0]
+    },
+    {
+     "t": "剪贴板历史",
+     "tEn": "Clipboard history",
+     "win": ["MetaLeft","KeyV"],
+     "src": [0]
+    },
+    {
+     "t": "表情面板",
+     "tEn": "Emoji panel",
+     "win": ["MetaLeft","Period"],
+     "src": [0]
+    },
+    {
+     "t": "语音输入",
+     "tEn": "Voice typing",
+     "win": ["MetaLeft","KeyH"],
+     "src": [0]
+    },
+    {
+     "t": "切换输入语言",
+     "tEn": "Switch input language",
+     "win": ["MetaLeft","Space"],
+     "src": [0]
+    }
+   ]
+  },
+  {
+   "t": "虚拟桌面",
+   "tEn": "Virtual desktops",
+   "items": [
+    {
+     "t": "新建虚拟桌面",
+     "tEn": "New desktop",
+     "win": ["ControlLeft","MetaLeft","KeyD"],
+     "src": [0]
+    },
+    {
+     "t": "切到左边桌面",
+     "tEn": "Previous desktop",
+     "win": ["ControlLeft","MetaLeft","ArrowLeft"],
+     "src": [0]
+    },
+    {
+     "t": "切到右边桌面",
+     "tEn": "Next desktop",
+     "win": ["ControlLeft","MetaLeft","ArrowRight"],
+     "src": [0]
+    },
+    {
+     "t": "关闭当前桌面",
+     "tEn": "Close desktop",
+     "win": ["ControlLeft","MetaLeft","F4"],
+     "src": [0]
+    }
+   ]
+  }
+ ],
+ "unknown": [
+  "剪贴板历史默认未开启，第一次按 Win+V 需要先打开开关。",
+  "文本编辑类快捷键在个别应用里可能不同（如纯文本粘贴）。"
+ ]
+}

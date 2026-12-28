@@ -1,0 +1,15 @@
+{
+  "name": "keyboard-shortcuts",
+  "description": "Identifies the keyboard you have plugged in and shows its Fn shortcuts on a picture of it",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node test/data.mjs",
+    "test": "sh test/all.sh",
+    "dev": "node build.mjs && node test/serve.mjs"
+  },
+  "devDependencies": { "esbuild": "^0.25.0" }
+}

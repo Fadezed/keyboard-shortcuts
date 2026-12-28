@@ -1,0 +1,343 @@
+{
+ "id": "excel",
+ "name": "Excel",
+ "nameEn": "Excel",
+ "sources": [
+  {
+   "url": "https://support.microsoft.com/en-us/accessibility/excel/keyboard-shortcuts-in-excel",
+   "kind": "official",
+   "note": "Microsoft「Keyboard shortcuts in Excel」页的 Windows 与 macOS 两个标签页",
+   "checked": "2026-12-28"
+  },
+  {
+   "url": "https://support.microsoft.com/en-us/excel/get-started/find-or-replace-text-and-numbers-on-a-worksheet",
+   "kind": "official",
+   "note": "写明按 Ctrl+F 查找、Ctrl+H 替换",
+   "checked": "2026-12-28"
+  },
+  {
+   "url": "https://support.microsoft.com/en-us/accessibility/excel/use-a-screen-reader-to-sort-or-filter-a-table-in-excel",
+   "kind": "official",
+   "note": "写明 Ctrl+Shift+L 开关筛选",
+   "checked": "2026-12-28"
+  },
+  {
+   "url": "https://support.microsoft.com/en-us/excel/get-started/print-a-worksheet-or-workbook",
+   "kind": "official",
+   "note": "写明按 Ctrl+P 打印",
+   "checked": "2026-12-28"
+  }
+ ],
+ "groups": [
+  {
+   "t": "文件与基本操作",
+   "tEn": "Files and basics",
+   "items": [
+    {
+     "t": "打开工作簿",
+     "tEn": "Open workbook",
+     "mac": ["MetaLeft","KeyO"],
+     "win": ["ControlLeft","KeyO"],
+     "src": [0]
+    },
+    {
+     "t": "保存",
+     "tEn": "Save",
+     "mac": ["MetaLeft","KeyS"],
+     "win": ["ControlLeft","KeyS"],
+     "src": [0]
+    },
+    {
+     "t": "关闭工作簿",
+     "tEn": "Close workbook",
+     "mac": ["MetaLeft","KeyW"],
+     "win": ["ControlLeft","KeyW"],
+     "src": [0]
+    },
+    {
+     "t": "打印",
+     "tEn": "Print",
+     "mac": ["MetaLeft","KeyP"],
+     "win": ["ControlLeft","KeyP"],
+     "src": [0,3]
+    },
+    {
+     "t": "复制",
+     "tEn": "Copy",
+     "mac": ["MetaLeft","KeyC"],
+     "win": ["ControlLeft","KeyC"],
+     "src": [0]
+    },
+    {
+     "t": "剪切",
+     "tEn": "Cut",
+     "mac": ["MetaLeft","KeyX"],
+     "win": ["ControlLeft","KeyX"],
+     "src": [0]
+    },
+    {
+     "t": "粘贴",
+     "tEn": "Paste",
+     "mac": ["MetaLeft","KeyV"],
+     "win": ["ControlLeft","KeyV"],
+     "src": [0]
+    },
+    {
+     "t": "选择性粘贴",
+     "tEn": "Paste Special",
+     "mac": ["ControlLeft","MetaLeft","KeyV"],
+     "win": ["ControlLeft","AltLeft","KeyV"],
+     "src": [0]
+    },
+    {
+     "t": "撤销",
+     "tEn": "Undo",
+     "mac": ["MetaLeft","KeyZ"],
+     "win": ["ControlLeft","KeyZ"],
+     "src": [0]
+    },
+    {
+     "t": "重做",
+     "tEn": "Redo",
+     "mac": ["MetaLeft","KeyY"],
+     "win": ["ControlLeft","KeyY"],
+     "src": [0]
+    },
+    {
+     "t": "查找",
+     "tEn": "Find",
+     "mac": ["ControlLeft","KeyF"],
+     "win": ["ControlLeft","KeyF"],
+     "src": [0,1]
+    },
+    {
+     "t": "查找替换",
+     "tEn": "Replace",
+     "mac": ["ControlLeft","KeyH"],
+     "win": ["ControlLeft","KeyH"],
+     "src": [0,1]
+    }
+   ]
+  },
+  {
+   "t": "移动与选择",
+   "tEn": "Move and select",
+   "items": [
+    {
+     "t": "跳到数据边缘",
+     "tEn": "Jump to data edge",
+     "mac": ["MetaLeft","ArrowRight"],
+     "win": ["ControlLeft","ArrowRight"],
+     "src": [0]
+    },
+    {
+     "t": "选到数据边缘",
+     "tEn": "Select to data edge",
+     "mac": ["ShiftLeft","MetaLeft","ArrowRight"],
+     "win": ["ControlLeft","ShiftLeft","ArrowRight"],
+     "src": [0]
+    },
+    {
+     "t": "回到表格开头",
+     "tEn": "Go to beginning",
+     "mac": ["ControlLeft","Home"],
+     "win": ["ControlLeft","Home"],
+     "src": [0]
+    },
+    {
+     "t": "跳到最后单元格",
+     "tEn": "Go to last cell",
+     "mac": ["ControlLeft","End"],
+     "win": ["ControlLeft","End"],
+     "src": [0]
+    },
+    {
+     "t": "选整列",
+     "tEn": "Select column",
+     "mac": ["ControlLeft","Space"],
+     "win": ["ControlLeft","Space"],
+     "src": [0]
+    },
+    {
+     "t": "选整行",
+     "tEn": "Select row",
+     "mac": ["ShiftLeft","Space"],
+     "win": ["ShiftLeft","Space"],
+     "src": [0]
+    },
+    {
+     "t": "全选",
+     "tEn": "Select all",
+     "mac": ["MetaLeft","KeyA"],
+     "win": ["ControlLeft","KeyA"],
+     "src": [0]
+    },
+    {
+     "t": "下一个工作表",
+     "tEn": "Next sheet",
+     "mac": ["AltLeft","ArrowRight"],
+     "win": ["ControlLeft","PageDown"],
+     "src": [0]
+    },
+    {
+     "t": "上一个工作表",
+     "tEn": "Previous sheet",
+     "mac": ["AltLeft","ArrowLeft"],
+     "win": ["ControlLeft","PageUp"],
+     "src": [0]
+    },
+    {
+     "t": "新建工作表",
+     "tEn": "New sheet",
+     "mac": ["ShiftLeft","F11"],
+     "win": ["ShiftLeft","F11"],
+     "src": [0]
+    }
+   ]
+  },
+  {
+   "t": "输入与公式",
+   "tEn": "Entry and formulas",
+   "items": [
+    {
+     "t": "编辑单元格",
+     "tEn": "Edit cell",
+     "mac": ["F2"],
+     "win": ["F2"],
+     "src": [0]
+    },
+    {
+     "t": "单元格内换行",
+     "tEn": "New line in cell",
+     "mac": ["AltLeft","Enter"],
+     "win": ["AltLeft","Enter"],
+     "src": [0]
+    },
+    {
+     "t": "批量填入所选格",
+     "tEn": "Fill selection",
+     "mac": ["MetaLeft","Enter"],
+     "win": ["ControlLeft","Enter"],
+     "src": [0]
+    },
+    {
+     "t": "向下填充",
+     "tEn": "Fill down",
+     "mac": ["MetaLeft","KeyD"],
+     "win": ["ControlLeft","KeyD"],
+     "src": [0]
+    },
+    {
+     "t": "自动求和",
+     "tEn": "AutoSum",
+     "mac": ["ShiftLeft","MetaLeft","KeyT"],
+     "win": ["AltLeft","Equal"],
+     "src": [0]
+    },
+    {
+     "t": "切换绝对引用",
+     "tEn": "Toggle absolute ref",
+     "mac": ["F4"],
+     "win": ["F4"],
+     "src": [0]
+    },
+    {
+     "t": "显示公式",
+     "tEn": "Show formulas",
+     "mac": ["ControlLeft","Backquote"],
+     "win": ["ControlLeft","Backquote"],
+     "src": [0]
+    },
+    {
+     "t": "输入当前日期",
+     "tEn": "Enter date",
+     "mac": ["ControlLeft","Semicolon"],
+     "win": ["ControlLeft","Semicolon"],
+     "src": [0]
+    }
+   ]
+  },
+  {
+   "t": "格式与表格",
+   "tEn": "Format and table",
+   "items": [
+    {
+     "t": "单元格格式",
+     "tEn": "Format Cells",
+     "mac": ["MetaLeft","Digit1"],
+     "win": ["ControlLeft","Digit1"],
+     "src": [0]
+    },
+    {
+     "t": "加粗",
+     "tEn": "Bold",
+     "mac": ["MetaLeft","KeyB"],
+     "win": ["ControlLeft","KeyB"],
+     "src": [0]
+    },
+    {
+     "t": "斜体",
+     "tEn": "Italic",
+     "mac": ["MetaLeft","KeyI"],
+     "win": ["ControlLeft","KeyI"],
+     "src": [0]
+    },
+    {
+     "t": "百分比格式",
+     "tEn": "Percent format",
+     "mac": ["ControlLeft","ShiftLeft","Digit5"],
+     "win": ["ControlLeft","ShiftLeft","Digit5"],
+     "src": [0]
+    },
+    {
+     "t": "插入单元格",
+     "tEn": "Insert cells",
+     "mac": ["ControlLeft","ShiftLeft","Equal"],
+     "win": ["ControlLeft","ShiftLeft","Equal"],
+     "src": [0]
+    },
+    {
+     "t": "删除单元格",
+     "tEn": "Delete cells",
+     "mac": ["MetaLeft","Minus"],
+     "win": ["ControlLeft","Minus"],
+     "src": [0]
+    },
+    {
+     "t": "隐藏所选行",
+     "tEn": "Hide rows",
+     "mac": ["ControlLeft","Digit9"],
+     "win": ["ControlLeft","Digit9"],
+     "src": [0]
+    },
+    {
+     "t": "开关筛选",
+     "tEn": "Toggle filter",
+     "mac": ["ShiftLeft","MetaLeft","KeyF"],
+     "win": ["ControlLeft","ShiftLeft","KeyL"],
+     "src": [0,2]
+    },
+    {
+     "t": "创建表格",
+     "tEn": "Create table",
+     "mac": ["ControlLeft","KeyT"],
+     "win": ["ControlLeft","KeyT"],
+     "src": [0]
+    },
+    {
+     "t": "插入超链接",
+     "tEn": "Insert link",
+     "mac": ["MetaLeft","KeyK"],
+     "win": ["ControlLeft","KeyK"],
+     "src": [0]
+    }
+   ]
+  }
+ ],
+ "unknown": [
+  "Mac 上功能键（F2、F4、F9 等）默认要加 Fn。",
+  "Windows 的查找、替换、筛选、打印不在总表的 Windows 标签页里，按微软的单独功能页补（见 sources）；Windows 新建工作簿没找到对应条目，未收。",
+  "微软页面 Mac 部分个别条目有笔误（如上一张工作表写成 Ctrl+PageDown），切换工作表按 Option+左右箭头记。",
+  "Mac 上跳到表首、末格在 MacBook 上需加 Fn（Ctrl+Fn+左右箭头）。"
+ ]
+}

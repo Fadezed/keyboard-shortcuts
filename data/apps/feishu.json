@@ -1,0 +1,298 @@
+{
+ "id": "feishu",
+ "name": "飞书",
+ "nameEn": "Feishu",
+ "sources": [
+  {
+   "url": "https://www.feishu.cn/hc/zh-CN/articles/894529368028",
+   "kind": "official",
+   "note": "飞书帮助中心「使用桌面端快捷键」默认快捷键列表（Windows 与 macOS 两列），版本要求 V7.27 及以上",
+   "checked": "2026-12-28"
+  }
+ ],
+ "groups": [
+  {
+   "t": "搜索与导航",
+   "tEn": "Search and navigation",
+   "items": [
+    {
+     "t": "全局搜索",
+     "tEn": "Search Feishu",
+     "mac": ["MetaLeft","KeyK"],
+     "win": ["ControlLeft","KeyK"],
+     "src": [0]
+    },
+    {
+     "t": "页内查找",
+     "tEn": "Find in page",
+     "mac": ["MetaLeft","KeyF"],
+     "win": ["ControlLeft","KeyF"],
+     "src": [0]
+    },
+    {
+     "t": "显示或隐藏飞书",
+     "tEn": "Show or hide Feishu",
+     "mac": ["ShiftLeft","MetaLeft","KeyW"],
+     "win": ["ControlLeft","ShiftLeft","KeyW"],
+     "src": [0]
+    },
+    {
+     "t": "查看快捷键",
+     "tEn": "View shortcuts",
+     "mac": ["MetaLeft","Slash"],
+     "win": ["ControlLeft","Slash"],
+     "src": [0]
+    },
+    {
+     "t": "打开设置",
+     "tEn": "Open settings",
+     "mac": ["MetaLeft","Comma"],
+     "win": ["ControlLeft","Comma"],
+     "src": [0]
+    },
+    {
+     "t": "设置个人状态",
+     "tEn": "Set status",
+     "mac": ["ShiftLeft","MetaLeft","KeyY"],
+     "win": ["ControlLeft","ShiftLeft","KeyY"],
+     "src": [0]
+    },
+    {
+     "t": "新建任务",
+     "tEn": "New task",
+     "mac": ["MetaLeft","KeyN"],
+     "win": ["ControlLeft","KeyN"],
+     "src": [0]
+    },
+    {
+     "t": "打开历史记录",
+     "tEn": "History",
+     "mac": ["MetaLeft","KeyY"],
+     "win": ["ControlLeft","KeyH"],
+     "src": [0]
+    }
+   ]
+  },
+  {
+   "t": "消息",
+   "tEn": "Messages",
+   "items": [
+    {
+     "t": "上一个消息分组",
+     "tEn": "Previous chat group",
+     "mac": ["MetaLeft","ArrowUp"],
+     "win": ["ControlLeft","ArrowUp"],
+     "src": [0]
+    },
+    {
+     "t": "下一个消息分组",
+     "tEn": "Next chat group",
+     "mac": ["MetaLeft","ArrowDown"],
+     "win": ["ControlLeft","ArrowDown"],
+     "src": [0]
+    },
+    {
+     "t": "展开或收起分组栏",
+     "tEn": "Toggle group panel",
+     "mac": ["MetaLeft","KeyG"],
+     "win": ["ControlLeft","KeyG"],
+     "src": [0]
+    },
+    {
+     "t": "上一个未读会话",
+     "tEn": "Previous unread chat",
+     "mac": ["ShiftLeft","MetaLeft","ArrowUp"],
+     "win": ["ControlLeft","ShiftLeft","ArrowUp"],
+     "src": [0]
+    },
+    {
+     "t": "下一个未读会话",
+     "tEn": "Next unread chat",
+     "mac": ["ShiftLeft","MetaLeft","ArrowDown"],
+     "win": ["ControlLeft","ShiftLeft","ArrowDown"],
+     "src": [0]
+    },
+    {
+     "t": "标记会话已完成",
+     "tEn": "Mark chat done",
+     "mac": ["MetaLeft","KeyD"],
+     "win": ["ControlLeft","KeyD"],
+     "src": [0]
+    }
+   ]
+  },
+  {
+   "t": "截图与会议",
+   "tEn": "Capture and meetings",
+   "items": [
+    {
+     "t": "截图",
+     "tEn": "Screenshot",
+     "mac": ["ShiftLeft","MetaLeft","KeyA"],
+     "win": ["ControlLeft","ShiftLeft","KeyA"],
+     "src": [0]
+    },
+    {
+     "t": "录屏",
+     "tEn": "Record screen",
+     "mac": ["AltLeft","ShiftLeft","KeyR"],
+     "win": ["AltLeft","ShiftLeft","KeyR"],
+     "src": [0]
+    },
+    {
+     "t": "开关麦克风",
+     "tEn": "Toggle mic",
+     "mac": ["ShiftLeft","MetaLeft","KeyD"],
+     "win": ["ControlLeft","ShiftLeft","KeyD"],
+     "src": [0]
+    },
+    {
+     "t": "开关摄像头",
+     "tEn": "Toggle camera",
+     "mac": ["ShiftLeft","MetaLeft","KeyV"],
+     "win": ["ControlLeft","ShiftLeft","KeyV"],
+     "src": [0]
+    },
+    {
+     "t": "会议全屏",
+     "tEn": "Meeting full screen",
+     "mac": ["ShiftLeft","MetaLeft","KeyF"],
+     "win": ["ControlLeft","ShiftLeft","KeyF"],
+     "src": [0]
+    },
+    {
+     "t": "会议窗口最小化",
+     "tEn": "Minimize meeting",
+     "mac": ["ShiftLeft","MetaLeft","KeyM"],
+     "win": ["ControlLeft","ShiftLeft","KeyM"],
+     "src": [0]
+    }
+   ]
+  },
+  {
+   "t": "标签页",
+   "tEn": "Tabs",
+   "items": [
+    {
+     "t": "回到上个标签页",
+     "tEn": "Last active tab",
+     "mac": ["ControlLeft","Backquote"],
+     "win": ["ControlLeft","Backquote"],
+     "src": [0]
+    },
+    {
+     "t": "往后切换页面",
+     "tEn": "Next in history",
+     "mac": ["ControlLeft","Tab"],
+     "win": ["ControlLeft","Tab"],
+     "src": [0]
+    },
+    {
+     "t": "往前切换页面",
+     "tEn": "Previous in history",
+     "mac": ["ControlLeft","ShiftLeft","Tab"],
+     "win": ["ControlLeft","ShiftLeft","Tab"],
+     "src": [0]
+    },
+    {
+     "t": "后退",
+     "tEn": "Back",
+     "mac": ["MetaLeft","ArrowLeft"],
+     "win": ["ControlLeft","ArrowLeft"],
+     "src": [0]
+    },
+    {
+     "t": "前进",
+     "tEn": "Forward",
+     "mac": ["MetaLeft","ArrowRight"],
+     "win": ["ControlLeft","ArrowRight"],
+     "src": [0]
+    },
+    {
+     "t": "刷新页面",
+     "tEn": "Reload",
+     "mac": ["MetaLeft","KeyR"],
+     "win": ["F5"],
+     "src": [0]
+    },
+    {
+     "t": "复制页面链接",
+     "tEn": "Copy page link",
+     "mac": ["ShiftLeft","MetaLeft","KeyC"],
+     "win": ["ControlLeft","ShiftLeft","KeyC"],
+     "src": [0]
+    },
+    {
+     "t": "关闭标签页",
+     "tEn": "Close tab",
+     "mac": ["MetaLeft","KeyW"],
+     "win": ["ControlLeft","KeyW"],
+     "src": [0]
+    },
+    {
+     "t": "恢复关闭的标签页",
+     "tEn": "Reopen closed tab",
+     "mac": ["ShiftLeft","MetaLeft","KeyT"],
+     "win": ["ControlLeft","ShiftLeft","KeyT"],
+     "src": [0]
+    },
+    {
+     "t": "切到第1个标签页",
+     "tEn": "Go to tab 1",
+     "mac": ["MetaLeft","Digit1"],
+     "win": ["ControlLeft","Digit1"],
+     "src": [0]
+    },
+    {
+     "t": "切到最后标签页",
+     "tEn": "Go to last tab",
+     "mac": ["MetaLeft","Digit9"],
+     "win": ["ControlLeft","Digit9"],
+     "src": [0]
+    }
+   ]
+  },
+  {
+   "t": "缩放与显示",
+   "tEn": "Zoom and display",
+   "items": [
+    {
+     "t": "放大界面或图片",
+     "tEn": "Zoom in",
+     "mac": ["MetaLeft","Equal"],
+     "win": ["ControlLeft","Equal"],
+     "src": [0]
+    },
+    {
+     "t": "缩小界面或图片",
+     "tEn": "Zoom out",
+     "mac": ["MetaLeft","Minus"],
+     "win": ["ControlLeft","Minus"],
+     "src": [0]
+    },
+    {
+     "t": "恢复原始大小",
+     "tEn": "Reset zoom",
+     "mac": ["MetaLeft","Digit0"],
+     "win": ["ControlLeft","Digit0"],
+     "src": [0]
+    },
+    {
+     "t": "全屏切换",
+     "tEn": "Toggle full screen",
+     "mac": ["ControlLeft","MetaLeft","KeyF"],
+     "win": ["F11"],
+     "src": [0]
+    },
+    {
+     "t": "保存图片或视频",
+     "tEn": "Save image or video",
+     "mac": ["MetaLeft","KeyS"],
+     "win": ["ControlLeft","KeyS"],
+     "src": [0]
+    }
+   ]
+  }
+ ],
+ "unknown": ["只收桌面端默认快捷键列表；文档、表格、幻灯片、邮箱、会中面板另有各自快捷键，未收。","快捷键可在「设置 > 快捷键」里改，个人实际键位可能不同。","发送消息可设为 Enter 或 Cmd/Ctrl+Enter，该页没写默认是哪个，未收。","原表另有 F1 打开帮助（Mac 为 Fn+F1），Fn 没有标准 code，未收。"]
+}

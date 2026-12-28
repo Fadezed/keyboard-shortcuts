@@ -1,0 +1,797 @@
+{
+ "id": "langtu-gk65",
+ "brand": "狼途",
+ "brandEn": "LANGTU",
+ "name": "狼途 GK65",
+ "nameEn": "LANGTU GK65",
+ "aliases": [
+  "狼途GK65",
+  "LANGTU GK65"
+ ],
+ "layout": "65",
+ "keys": 65,
+ "knob": false,
+ "rows": [
+  [
+   [
+    "`",
+    1,
+    "Backquote"
+   ],
+   [
+    "1",
+    1,
+    "Digit1"
+   ],
+   [
+    "2",
+    1,
+    "Digit2"
+   ],
+   [
+    "3",
+    1,
+    "Digit3"
+   ],
+   [
+    "4",
+    1,
+    "Digit4"
+   ],
+   [
+    "5",
+    1,
+    "Digit5"
+   ],
+   [
+    "6",
+    1,
+    "Digit6"
+   ],
+   [
+    "7",
+    1,
+    "Digit7"
+   ],
+   [
+    "8",
+    1,
+    "Digit8"
+   ],
+   [
+    "9",
+    1,
+    "Digit9"
+   ],
+   [
+    "0",
+    1,
+    "Digit0"
+   ],
+   [
+    "-",
+    1,
+    "Minus"
+   ],
+   [
+    "=",
+    1,
+    "Equal"
+   ],
+   [
+    "Backspace",
+    2,
+    "Backspace"
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  [
+   [
+    "Tab",
+    1.5,
+    "Tab"
+   ],
+   [
+    "Q",
+    1,
+    "KeyQ"
+   ],
+   [
+    "W",
+    1,
+    "KeyW"
+   ],
+   [
+    "E",
+    1,
+    "KeyE"
+   ],
+   [
+    "R",
+    1,
+    "KeyR"
+   ],
+   [
+    "T",
+    1,
+    "KeyT"
+   ],
+   [
+    "Y",
+    1,
+    "KeyY"
+   ],
+   [
+    "U",
+    1,
+    "KeyU"
+   ],
+   [
+    "I",
+    1,
+    "KeyI"
+   ],
+   [
+    "O",
+    1,
+    "KeyO"
+   ],
+   [
+    "P",
+    1,
+    "KeyP"
+   ],
+   [
+    "[",
+    1,
+    "BracketLeft"
+   ],
+   [
+    "]",
+    1,
+    "BracketRight"
+   ],
+   [
+    "\\",
+    1.5,
+    "Backslash"
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  [
+   [
+    "Caps",
+    1.75,
+    "CapsLock"
+   ],
+   [
+    "A",
+    1,
+    "KeyA"
+   ],
+   [
+    "S",
+    1,
+    "KeyS"
+   ],
+   [
+    "D",
+    1,
+    "KeyD"
+   ],
+   [
+    "F",
+    1,
+    "KeyF"
+   ],
+   [
+    "G",
+    1,
+    "KeyG"
+   ],
+   [
+    "H",
+    1,
+    "KeyH"
+   ],
+   [
+    "J",
+    1,
+    "KeyJ"
+   ],
+   [
+    "K",
+    1,
+    "KeyK"
+   ],
+   [
+    "L",
+    1,
+    "KeyL"
+   ],
+   [
+    ";",
+    1,
+    "Semicolon"
+   ],
+   [
+    "'",
+    1,
+    "Quote"
+   ],
+   [
+    "Enter",
+    2.25,
+    "Enter"
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  [
+   [
+    "Shift",
+    2.25,
+    "ShiftLeft"
+   ],
+   [
+    "Z",
+    1,
+    "KeyZ"
+   ],
+   [
+    "X",
+    1,
+    "KeyX"
+   ],
+   [
+    "C",
+    1,
+    "KeyC"
+   ],
+   [
+    "V",
+    1,
+    "KeyV"
+   ],
+   [
+    "B",
+    1,
+    "KeyB"
+   ],
+   [
+    "N",
+    1,
+    "KeyN"
+   ],
+   [
+    "M",
+    1,
+    "KeyM"
+   ],
+   [
+    ",",
+    1,
+    "Comma"
+   ],
+   [
+    ".",
+    1,
+    "Period"
+   ],
+   [
+    "/",
+    1,
+    "Slash"
+   ],
+   [
+    "Shift",
+    1.75,
+    "ShiftRight"
+   ],
+   [
+    "↑",
+    1,
+    "ArrowUp"
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  [
+   [
+    "Ctrl",
+    1,
+    "ControlLeft"
+   ],
+   [
+    "Fn",
+    1,
+    "Fn"
+   ],
+   [
+    "Win",
+    1,
+    "MetaLeft"
+   ],
+   [
+    "Alt",
+    1,
+    "AltLeft"
+   ],
+   [
+    "Space",
+    6,
+    "Space"
+   ],
+   [
+    "Alt",
+    1,
+    "AltRight"
+   ],
+   [
+    "Menu",
+    1,
+    "ContextMenu"
+   ],
+   [
+    "Ctrl",
+    1,
+    "ControlRight"
+   ],
+   [
+    "←",
+    1,
+    "ArrowLeft"
+   ],
+   [
+    "↓",
+    1,
+    "ArrowDown"
+   ],
+   [
+    "→",
+    1,
+    "ArrowRight"
+   ]
+  ]
+ ],
+ "usb": [],
+ "modes": [
+  {
+   "id": "win",
+   "label": "Windows"
+  },
+  {
+   "id": "mac",
+   "label": "Mac"
+  }
+ ],
+ "variants": "本文件是 65 键三模版 GK65（两个拨杆：蓝牙/关/2.4G、Win/iOS）。Windows/Mac 用拨杆切换，没有组合键。左上角键帽是 ~ `，没有 Esc 字样。",
+ "combos": [
+  {
+   "k": [
+    "KeyQ"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "link",
+   "t": "切到2.4G",
+   "tEn": "2.4G mode",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0,
+    2
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "KeyE"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "link",
+   "t": "切到蓝牙1",
+   "tEn": "Bluetooth 1",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0,
+    2
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "KeyR"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "link",
+   "t": "切到蓝牙2",
+   "tEn": "Bluetooth 2",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0,
+    2
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "KeyT"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "link",
+   "t": "切到蓝牙3",
+   "tEn": "Bluetooth 3",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0,
+    2
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "BracketLeft"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "切换背光灯效",
+   "tEn": "Next effect",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "ArrowUp"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "背光调亮",
+   "tEn": "Backlight brighter",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "ArrowDown"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "背光调暗",
+   "tEn": "Backlight dimmer",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "ArrowRight"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "灯效加快",
+   "tEn": "Effect faster",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "ArrowLeft"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "灯效减慢",
+   "tEn": "Effect slower",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Backspace"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "关闭背光",
+   "tEn": "Backlight off",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "one"
+  },
+  {
+   "k": [
+    "Space"
+   ],
+   "fn": true,
+   "hold": true,
+   "g": "sys",
+   "t": "查看电量",
+   "tEn": "Battery level",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "one"
+  },
+  {
+   "k": [
+    "KeyU"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "截屏键PrtSc",
+   "tEn": "Print Screen",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "one"
+  },
+  {
+   "k": [
+    "KeyI"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "ScrollLock键",
+   "tEn": "Scroll Lock",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "one"
+  },
+  {
+   "k": [
+    "KeyO"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "Pause键",
+   "tEn": "Pause",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "one"
+  },
+  {
+   "k": [
+    "KeyJ"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "Insert键",
+   "tEn": "Insert",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "one"
+  },
+  {
+   "k": [
+    "KeyL"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "PageUp键",
+   "tEn": "Page Up",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "one"
+  },
+  {
+   "k": [
+    "KeyM"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "PageDown键",
+   "tEn": "Page Down",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "one"
+  },
+  {
+   "k": [
+    "KeyK"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "Home键",
+   "tEn": "Home",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "one"
+  },
+  {
+   "k": [
+    "KeyN"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "End键",
+   "tEn": "End",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "one"
+  },
+  {
+   "k": [
+    "KeyB"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "Delete键",
+   "tEn": "Delete",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "one"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.kjjw.cc/langtu-gk65/",
+   "kind": "third-party",
+   "note": "组合键列表"
+  },
+  {
+   "url": "https://post.smzdm.com/p/apv09wlw/",
+   "kind": "review",
+   "note": "Fn+QERT 切设备、Fn+[ 切灯效、方向键调亮度速度"
+  },
+  {
+   "url": "https://furper.com/products/langtu-gk65-tri-mode-mechanical-gaming-keyboard",
+   "kind": "third-party",
+   "note": "零售商产品图：键帽印字 Q=2.4G、E/R/T=BT1-3，配列与拨杆"
+  }
+ ],
+ "conflicts": [
+  "kjjw 列了 Fn+F1 至 F12 的多媒体功能，但 GK65 是 65 键，没有 F 键，实际对应哪些键没说明",
+  "恢复出厂：kjjw 写长按 Fn+Esc，但产品图左上角键帽是 ~ `，没有 Esc 字样，无法确定按哪个键"
+ ],
+ "unknown": [
+  "没拿到官方说明书",
+  "恢复出厂的确切按键",
+  "蓝牙和 2.4G 配对是否长按、长按几秒",
+  "USB VID/PID"
+ ]
+}

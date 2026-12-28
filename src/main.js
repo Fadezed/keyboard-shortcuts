@@ -1,0 +1,235 @@
+import { T, tx, esc, boardFor, flow, board, kbCombos, kbMarks, kbList, kbSay, kbFilter, modKeys, appItems, appMarks, appList, bestHeld, itemChips, isMod, plainMod, keyName, same } from './render.js';
+import { VIA, isVia, readVia, FULL_ROWS } from './hid.js';
+import { match } from './match.js';
+import { SKINS, PLAIN } from './skins.js';
+import APPS from 'virtual:apps';
+
+const $ = id => document.getElementById(id);
+const { lang, base, page } = document.body.dataset;
+const L = (zh, en) => lang === 'en' ? en : zh;
+const isMac = /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent);
+const store = { get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
+const json = id => { const n = $(id); return n && JSON.parse(n.textContent); };
+
+/* ---------- The board ---------- */
+let kb = null, src = 'kb', os = isMac ? 'mac' : 'win', combos = [], layout = null, group = '', pin = null;
+let kbOs = '', appOsNow = os;                    // the keyboard's own switch and the apps' system are two choices
+let held = [], phys = null, peek = null;         // modifiers: picked on the page, really held down, previewed by hovering
+const app = () => APPS.find(a => a.id === src);
+// This computer's own system first, the other one last.
+const OTHER = isMac ? 'windows' : 'macos', TABS = [...APPS.filter(a => a.id === (isMac ? 'macos' : 'windows')), ...APPS.filter(a => !['macos', 'windows'].includes(a.id)), ...APPS.filter(a => a.id === OTHER)];
+const appOs = a => ['mac', 'win'].filter(o => appItems(a, o).length);
+
+const KB_ID = document.body.dataset.id, skin = SKINS[KB_ID] || PLAIN;
+const ownModes = () => kb.modes.some(m => m.id !== 'mac' && m.id !== 'win');
+function open(next) {
+  kb = next; src = 'kb';
+  const has = id => kb.modes.some(m => m.id === id), saved = ownModes() && KB_ID && store.get('mode:' + KB_ID);
+  kbOs = has(saved) ? saved : has('hhk') ? 'hhk' : has(os) ? os : kb.modes[0].id; os = kbOs;
+  $('view').hidden = false; if ($('start')) $('start').hidden = true;
+  const want = location.hash.slice(1);
+  if (APPS.some(a => a.id === want) || !kb.combos.length) return setSource(APPS.some(a => a.id === want) ? want : isMac ? 'macos' : 'windows');
+  draw();
+}
+function setSource(id) {
+  src = id; phys = peek = pin = null; group = '';
+  const a = app();
+  if (a) { const can = appOs(a); os = can.includes(appOsNow) ? appOsNow : can[0]; held = bestHeld(appItems(a, os)); }
+  else os = kbOs;
+  history.replaceState(null, '', a ? '#' + id : location.pathname + location.search);
+  draw();
+}
+function draw() {
+  const a = app();
+  const modes = a ? appOs(a).map(id => ({ id, label:id === 'mac' ? 'Mac' : 'Windows' })) : kb.modes;
+  $('seg').hidden = modes.length < 2;
+  $('seg').innerHTML = modes.map(m => `<button type="button" data-os="${esc(m.id)}" aria-pressed="${m.id === os}">${esc(lang === 'en' && m.labelEn || m.label)}</button>`).join('');
+  const list = kb.combos.length ? [{ id:'kb', name:T[lang].own }, ...TABS] : TABS;
+  $('tabs').innerHTML = list.map(s => `<button type="button" data-src="${s.id}" aria-pressed="${s.id === src}">${esc(lang === 'en' ? s.nameEn || (s.id === 'kb' ? T.en.own : s.name) : s.name)}</button>`).join('');
+  const tab = $('tabs').querySelector('[aria-pressed=true]'); if (tab) $('tabs').scrollLeft = tab.offsetLeft - ($('tabs').clientWidth - tab.offsetWidth) / 2;
+  layout = boardFor(kb, os);
+  combos = a ? appItems(a, os) : kbCombos(kb, os, layout);
+  $('groups').innerHTML = a ? appList(a, combos, layout, lang, os) : kbList(combos, layout, lang, os);
+  if ($('source')) $('source').hidden = !!a;
+  pin = null; if (!combos.some(c => c.g === group)) group = '';
+  paint(); idle();
+}
+const now = () => peek || phys || held;
+function paint() {
+  const a = app(), on = now();
+  $('board').innerHTML = board(a
+    ? { skin, layout, marks:appMarks(combos, on, lang), mods:true, held:new Set(on.flatMap(m => [m, m.replace('Left', 'Right')])) }
+    : { skin, layout, marks:kbMarks(group ? combos.filter(c => c.g === group) : combos, lang, layout.cols) });
+  // Keep the buttons that are there: one of them may have the focus.
+  const mods = a && modKeys(combos, os), there = [...$('filter').querySelectorAll('[data-m]')];
+  if (a && there.length && there.map(b => b.dataset.m + b.textContent).join() === mods.map(m => m + keyName(m, layout, lang, os)).join()) there.forEach(b => b.setAttribute('aria-pressed', on.includes(b.dataset.m)));
+  else $('filter').innerHTML = a ? mods.map(m => `<button type="button" class="mod" data-m="${m}" aria-pressed="${on.includes(m)}">${esc(keyName(m, layout, lang, os))}</button>`).join('') : kbFilter(combos, group, lang);
+  $('groups').classList.toggle('one-group', !!group);
+  $('groups').querySelectorAll('[data-g]').forEach(g => { g.hidden = !!group && g.dataset.g !== group; });
+}
+
+/* ---------- Picking a key or a row ---------- */
+function idle() {
+  document.querySelectorAll('.hit').forEach(n => n.classList.remove('hit'));
+  const a = app();
+  $('say').className = 'say idle';
+  $('say').innerHTML = a ? '' : esc(T[lang].fnHint);
+}
+function light(codes, idx, html) {
+  document.querySelectorAll('.hit').forEach(n => n.classList.remove('hit'));
+  codes.forEach(k => $('board').querySelectorAll(`[data-k="${CSS.escape(k)}"]`).forEach(n => n.classList.add('hit')));
+  idx.forEach(i => $('groups').querySelector(`[data-i="${i}"]`)?.classList.add('hit'));
+  $('say').className = 'say' + (idx.length ? '' : ' idle'); $('say').innerHTML = html;
+}
+/* Hovering previews; a click or a real key press stays until the next one, or Esc. */
+function pickRow(i, keep) {
+  const c = combos[i];
+  if (keep) pin = () => pickRow(i);
+  if (!app()) return light(c.k, [i], kbSay(c, layout, lang, os));
+  const s = c.seq[0];
+  if (keep) { held = s.mods; phys = peek = null; paint(); } else if (!same(s.mods, now())) { peek = s.mods; paint(); }
+  light(c.seq.flatMap(q => q.keys), [i], `<span class="one">${itemChips(c, layout, lang, os)}<span>${esc(tx(c, lang))}</span></span>`);
+}
+function pickKey(code, keep) {
+  if (keep) {
+    const mods = held = now(); phys = peek = null;
+    pin = () => { if (app() && !same(held, mods)) { held = mods; paint(); } pickKey(code); };
+  }
+  const none = `${esc(keyName(code, layout, lang, os))} ${T[lang].none}`;
+  if (app()) {
+    const hits = combos.map((c, i) => [c, i]).filter(([c]) => c.seq.length === 1 && c.seq[0].keys.includes(code) && same(c.seq[0].mods, now()));
+    return light([code], hits.map(h => h[1]), hits.length ? hits.map(([c]) => `<span class="one">${itemChips(c, layout, lang, os)}<span>${esc(tx(c, lang))}</span></span>`).join('') : none);
+  }
+  const hits = combos.map((c, i) => [c, i]).filter(([c]) => c.k.includes(code));
+  if (group && hits.length && !hits.some(([c]) => c.g === group)) { group = ''; paint(); }
+  light([code], hits.map(h => h[1]), hits.length ? hits.map(([c]) => kbSay(c, layout, lang, os, code)).join('') : none);
+}
+function restore() { if (peek) { peek = null; paint(); } if (pin && !phys) pin(); else idle(); }
+/* On a phone the board stays on top and the answer is the row itself. */
+const showRow = () => { if (innerWidth <= 760) $('groups').querySelector('.row.hit')?.scrollIntoView({ block:'center', behavior:'smooth' }); };
+const toggle = code => { const m = plainMod(code), was = now(); phys = peek = pin = null; held = was.includes(m) ? was.filter(x => x !== m) : [...was, m]; paint(); idle(); };
+
+if ($('view')) {
+  $('tabs').onclick = e => { const b = e.target.closest('[data-src]'); if (b) { const at = b.dataset.src; setSource(at); $('tabs').querySelector(`[data-src="${at}"]`).focus({ preventScroll:true }); } };
+  $('seg').onclick = e => { const b = e.target.closest('[data-os]'); if (b) { os = b.dataset.os; phys = peek = pin = null; if (app()) { appOsNow = os; held = bestHeld(appItems(app(), os)); } else { kbOs = os; if (KB_ID && ownModes()) store.set('mode:' + KB_ID, os); } draw(); $('seg').querySelector('[aria-pressed=true]').focus({ preventScroll:true }); } };
+  $('filter').onclick = e => {
+    const b = e.target.closest('button'); if (!b) return;
+    if (b.dataset.m) { toggle(b.dataset.m); $('filter').querySelector(`[data-m="${b.dataset.m}"]`).focus({ preventScroll:true }); return; }
+    group = group === b.dataset.g ? '' : b.dataset.g; pin = null; paint(); idle(); $('filter').querySelector(`[data-g="${group}"]`).focus({ preventScroll:true });
+  };
+  const hover = matchMedia('(hover:hover)').matches;
+  const row = e => e.target.closest('[data-i]'), key = e => e.target.closest('[data-k]');
+  $('groups').onclick = e => row(e) && pickRow(+row(e).dataset.i, true);
+  $('groups').onfocusin = e => row(e) && e.target.matches(':focus-visible') && pickRow(+row(e).dataset.i, true);
+  $('board').onclick = e => { const k = key(e); if (!k) return; if (app() && isMod(k.dataset.k)) return toggle(k.dataset.k); if (k.dataset.k !== 'Fn') { pickKey(k.dataset.k, true); showRow(); } };
+  if (hover) {
+    $('groups').onmouseover = e => row(e) && pickRow(+row(e).dataset.i);
+    $('board').onmouseover = e => { const k = key(e); if (k?.classList.contains('on')) pickKey(k.dataset.k); };
+    $('groups').onmouseleave = $('board').onmouseleave = restore;
+  }
+}
+
+/* ---------- The real keyboard ---------- */
+const keep = new Set(['KeyF', 'KeyR', 'KeyC', 'KeyV', 'KeyX', 'KeyA', 'KeyL', 'Minus', 'Equal', 'Digit0', 'Tab', 'Enter', 'Space', 'Escape']);
+const modsOf = e => [e.metaKey && 'MetaLeft', e.ctrlKey && 'ControlLeft', e.altKey && 'AltLeft', e.shiftKey && 'ShiftLeft'].filter(Boolean);
+addEventListener('keydown', e => {
+  if (!kb || $('view').hidden || e.target.matches('input')) return;
+  if (e.key === 'Escape' && (pin || group || peek) && !modsOf(e).length) { pin = peek = phys = null; group = ''; if (app()) held = bestHeld(combos); paint(); idle(); return; }
+  if (app()) {
+    const mods = modsOf(e);
+    if (isMod(e.code)) { if (!e.repeat) { phys = mods; peek = null; paint(); idle(); } return; }
+    if (e.code === 'Tab' && mods.every(m => m === 'ShiftLeft')) return;   // moving around the page
+    if (!mods.length && (['Tab', 'Enter', 'Space'].includes(e.code) || /^(Arrow|Page|Home|End)/.test(e.code))) return;
+    if (mods.length) { held = mods; phys = peek = null; paint(); } else if (!appMarks(combos, now(), lang).has(e.code)) { held = []; phys = peek = null; paint(); }
+    if (mods.length && !keep.has(e.code) && appMarks(combos, mods, lang).has(e.code)) e.preventDefault();
+    return pickKey(e.code, true);
+  }
+  if (e.repeat || e.metaKey && e.key !== 'Meta' || e.ctrlKey && e.key !== 'Control' || e.altKey && e.key !== 'Alt') return;
+  if (!layout.keys.some(k => k.code === e.code)) return;
+  if (e.code === 'Tab' || (e.target.closest('button,a') && ['Enter', 'Space'].includes(e.code))) return;
+  // Looking up Fn+↓ must not scroll the page away from the answer.
+  if (/^(Arrow|Page|Home|End|Space|Quote|Slash)/.test(e.code) && combos.some(c => c.k.includes(e.code))) e.preventDefault();
+  pickKey(e.code, true); showRow();
+});
+const letGo = () => { phys = null; if (app()) paint(); restore(); };
+addEventListener('keyup', e => { if (isMod(e.code) && phys) { const m = modsOf(e); if (m.length) { phys = m; paint(); idle(); } else letGo(); } });
+addEventListener('blur', () => { if (kb && !$('view').hidden) letGo(); });
+
+/* ---------- Finding the keyboard ---------- */
+const MODELS = json('models') || [];
+let pickFor = null;      // the connected device a picked model is remembered for
+const url = id => `${base}${id}/`;
+function ask(title, { list = true, go = true, all = false, lost = false } = {}) {
+  $('start').classList.toggle('lost', lost); $('go').lastChild.textContent = lost ? L('重新识别', 'Try again') : L('识别键盘', 'Identify my keyboard'); $('find').value = '';
+  $('start').hidden = false; $('view').hidden = true; kb = null;
+  $('ask').textContent = title; $('go').hidden = !go || !navigator.hid; $('all').hidden = !all || !navigator.hid;
+  $('find').parentNode.hidden = !list; $('models-list').hidden = !list;
+}
+function only(ids) {
+  let n = 0;
+  document.querySelectorAll('[data-model]').forEach(m => { const show = !ids || ids.includes(m.dataset.model); m.hidden = !show; n += show; });
+  $('nobody').hidden = n > 0;
+}
+async function choose(every) {
+  const vendors = [...new Set(MODELS.flatMap(m => m.usb.map(u => u.vid)).filter(Boolean))];
+  let list = [];
+  try { list = await navigator.hid.requestDevice({ filters:every ? [] : [{ usagePage:1, usage:6 }, VIA, ...vendors.map(vendorId => ({ vendorId }))] }); } catch (e) { console.warn(e); }
+  if (!list.length) { $('all').hidden = false; return; }
+  await identify(list);
+}
+// The name is part of it: two boards behind the same kind of receiver share their numbers.
+const keyOf = d => `kb:${d.vendorId}:${d.productId}:${d.productName}`;
+/* What we take a device for: what the user picked for it before, or what its name and numbers say. */
+function known(d, fresh) {
+  const m = match(d, MODELS), saved = !fresh && store.get(keyOf(d)), id = MODELS.some(x => x.id === saved) ? saved : m.id;
+  const mode = id && (MODELS.find(x => x.id === id).usb.find(u => u.vid === d.vendorId && u.pid === d.productId)?.mode || /wireless/i.test(d.productName) && 'wireless');
+  return { ...m, id, mode };
+}
+async function identify(list, quiet) {
+  const d = list[0], name = d.productName || L('这个设备', 'This device'), via = list.find(isVia);
+  let failed = '';
+  if (via) {
+    if (!quiet) ask(L('正在读取 ', 'Reading ') + name, { list:false, go:false });
+    try { open(await readVia(via, lang, isMac)); $('name').textContent = name; document.title = name; return; }
+    catch (e) { console.warn(e); failed = e.message === 'empty' ? L(`没读到 ${name} 的 Fn 组合键，搜一下型号`, `${name} has no Fn combos we can read. Search for the model`) : L(`${name} 没有回应，插上数据线再试`, `${name} did not answer. Plug in the cable and try again`); }
+  }
+  // A VIA board that stays silent (often: on Bluetooth) may still be one we know by name.
+  const { id, ids, near, mode } = known(d, !quiet && location.hash === '#pick');   // "change keyboard", then identify: start over
+  if (quiet && !id) return;
+  pickFor = keyOf(d);
+  if (id) { store.set('kb:last', { key:pickFor, id }); if (mode) store.set('mode:' + id, mode); location[quiet ? 'replace' : 'assign'](url(id)); return; }
+  only(ids.length ? ids : null);
+  if (near) ask(L(`还没有 ${name}，最接近的是`, `We do not have ${name} yet. The closest is`), { lost:true });
+  else if (ids.length) ask(ids.length > 1 ? L(`${name}，是哪一把？`, `${name}: which one is it?`) : L(`${name}，是这把吗？`, `${name}: is it this one?`), { lost:true });
+  else if (failed) ask(failed);
+  else { ask(L('没认出来，搜一下型号', 'Not one we recognise. Search for the model'), { lost:true }); $('find').focus(); }
+}
+
+if (page === 'hub') {
+  if (!navigator.hid) $('ask').textContent = L('选你的键盘', 'Pick your keyboard');
+  $('go').hidden = !navigator.hid;
+  const lost = e => { console.warn(e); only(null); ask(L('没认出来，搜一下型号', 'Not one we recognise. Search for the model'), { lost:true }); };
+  $('go').onclick = () => choose(false).catch(lost); $('all').onclick = () => choose(true).catch(lost);
+  const text = s => s.toLowerCase().replace(/[\s_·-]+/g, '');
+  $('find').oninput = () => { const q = text($('find').value); only(q ? MODELS.filter(m => m.words.some(w => text(w).includes(q))).map(m => m.id) : null); };
+  $('find').onkeydown = e => { const hits = [...document.querySelectorAll('[data-model]:not([hidden])')]; if (e.key === 'Enter' && hits.length === 1) hits[0].click(); };
+  $('models-list').onclick = e => { const m = e.target.closest('[data-model]'); if (m && pickFor) { store.set(pickFor, m.dataset.model); store.set('kb:last', { key:pickFor, id:m.dataset.model }); } };
+  $('swap').onclick = e => { e.preventDefault(); pickFor = null; only(null); ask(L('看看你的键盘有哪些快捷键', 'See every shortcut your keyboard has')); history.replaceState(null, '', '#pick'); };
+  $('generic').onclick = () => { open({ name:L('软件快捷键', 'App shortcuts'), layout:flow(FULL_ROWS), combos:[], modes:[{ id:'mac' }, { id:'win' }] }); $('name').textContent = L('软件快捷键', 'App shortcuts'); };
+  if (navigator.hid) {
+    const granted = async () => { const g = new Map(); (await navigator.hid.getDevices()).forEach(d => g.set(keyOf(d), [...(g.get(keyOf(d)) || []), d])); return [...g.values()].filter(l => l.some(isVia) || known(l[0]).id); };
+    const start = async () => {
+      if (location.hash === '#pick') {
+        // Only a change made from the page this keyboard led to is about this keyboard.
+        const last = store.get('kb:last'); if (last && document.referrer.includes(`/${last.id}/`)) pickFor = last.key; return;
+      }
+      if (location.hash) return;          // came for the apps
+      const all = await granted(), ids = all.map(l => known(l[0]).id);
+      if (all.length === 1) return identify(all[0], true);
+      if (all.length && ids.every(Boolean)) { only(ids); ask(L('看哪一把？', 'Which one?')); }
+    };
+    start().catch(console.warn);
+    navigator.hid.addEventListener('connect', async e => { if (kb || $('find').value || location.hash) return; const l = (await granted()).find(l => l.includes(e.device)); if (l) identify(l, true).catch(console.warn); });
+  }
+  if (APPS.some(a => '#' + a.id === location.hash)) $('generic').onclick();
+} else open(json('kb'));

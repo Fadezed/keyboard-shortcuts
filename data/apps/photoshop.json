@@ -1,0 +1,332 @@
+{
+ "id": "photoshop",
+ "name": "Photoshop",
+ "nameEn": "Photoshop",
+ "sources": [
+  {
+   "url": "https://helpx.adobe.com/content/dam/help/en/photoshop/using/default-keyboard-shortcuts/photoshop-keyboard-shortcuts.pdf",
+   "kind": "official",
+   "note": "Adobe 官方桌面版默认快捷键 PDF（Windows 与 macOS 两列，服务器标注 2026-12-16 更新）",
+   "checked": "2026-12-28"
+  }
+ ],
+ "groups": [
+  {
+   "t": "工具",
+   "tEn": "Tools",
+   "items": [
+    {
+     "t": "移动工具",
+     "tEn": "Move tool",
+     "mac": ["KeyV"],
+     "win": ["KeyV"],
+     "src": [0]
+    },
+    {
+     "t": "选框工具",
+     "tEn": "Marquee tool",
+     "mac": ["KeyM"],
+     "win": ["KeyM"],
+     "src": [0]
+    },
+    {
+     "t": "套索工具",
+     "tEn": "Lasso tool",
+     "mac": ["KeyL"],
+     "win": ["KeyL"],
+     "src": [0]
+    },
+    {
+     "t": "选择与魔棒",
+     "tEn": "Selection tools",
+     "mac": ["KeyW"],
+     "win": ["KeyW"],
+     "src": [0]
+    },
+    {
+     "t": "裁剪工具",
+     "tEn": "Crop tool",
+     "mac": ["KeyC"],
+     "win": ["KeyC"],
+     "src": [0]
+    },
+    {
+     "t": "吸管工具",
+     "tEn": "Eyedropper",
+     "mac": ["KeyI"],
+     "win": ["KeyI"],
+     "src": [0]
+    },
+    {
+     "t": "修复画笔",
+     "tEn": "Healing tools",
+     "mac": ["KeyJ"],
+     "win": ["KeyJ"],
+     "src": [0]
+    },
+    {
+     "t": "画笔工具",
+     "tEn": "Brush tool",
+     "mac": ["KeyB"],
+     "win": ["KeyB"],
+     "src": [0]
+    },
+    {
+     "t": "仿制图章",
+     "tEn": "Clone stamp",
+     "mac": ["KeyS"],
+     "win": ["KeyS"],
+     "src": [0]
+    },
+    {
+     "t": "橡皮擦",
+     "tEn": "Eraser",
+     "mac": ["KeyE"],
+     "win": ["KeyE"],
+     "src": [0]
+    },
+    {
+     "t": "渐变与油漆桶",
+     "tEn": "Gradient and bucket",
+     "mac": ["KeyG"],
+     "win": ["KeyG"],
+     "src": [0]
+    },
+    {
+     "t": "钢笔工具",
+     "tEn": "Pen tool",
+     "mac": ["KeyP"],
+     "win": ["KeyP"],
+     "src": [0]
+    },
+    {
+     "t": "文字工具",
+     "tEn": "Type tool",
+     "mac": ["KeyT"],
+     "win": ["KeyT"],
+     "src": [0]
+    },
+    {
+     "t": "抓手工具",
+     "tEn": "Hand tool",
+     "mac": ["KeyH"],
+     "win": ["KeyH"],
+     "src": [0]
+    },
+    {
+     "t": "缩放工具",
+     "tEn": "Zoom tool",
+     "mac": ["KeyZ"],
+     "win": ["KeyZ"],
+     "src": [0]
+    }
+   ]
+  },
+  {
+   "t": "画笔与颜色",
+   "tEn": "Brush and color",
+   "items": [
+    {
+     "t": "画笔调小",
+     "tEn": "Smaller brush",
+     "mac": ["BracketLeft"],
+     "win": ["BracketLeft"],
+     "src": [0]
+    },
+    {
+     "t": "画笔调大",
+     "tEn": "Larger brush",
+     "mac": ["BracketRight"],
+     "win": ["BracketRight"],
+     "src": [0]
+    },
+    {
+     "t": "默认前景背景色",
+     "tEn": "Default colors",
+     "mac": ["KeyD"],
+     "win": ["KeyD"],
+     "src": [0]
+    },
+    {
+     "t": "交换前景背景色",
+     "tEn": "Swap colors",
+     "mac": ["KeyX"],
+     "win": ["KeyX"],
+     "src": [0]
+    },
+    {
+     "t": "填充前景色",
+     "tEn": "Fill foreground",
+     "mac": ["AltLeft","Backspace"],
+     "win": ["AltLeft","Backspace"],
+     "src": [0]
+    },
+    {
+     "t": "填充背景色",
+     "tEn": "Fill background",
+     "mac": ["MetaLeft","Backspace"],
+     "win": ["ControlLeft","Backspace"],
+     "src": [0]
+    },
+    {
+     "t": "填充对话框",
+     "tEn": "Fill dialog",
+     "mac": ["ShiftLeft","F5"],
+     "win": ["ShiftLeft","F5"],
+     "src": [0]
+    }
+   ]
+  },
+  {
+   "t": "图层",
+   "tEn": "Layers",
+   "items": [
+    {
+     "t": "新建图层",
+     "tEn": "New layer",
+     "mac": ["ShiftLeft","MetaLeft","KeyN"],
+     "win": ["ControlLeft","ShiftLeft","KeyN"],
+     "src": [0]
+    },
+    {
+     "t": "复制到新图层",
+     "tEn": "Layer via copy",
+     "mac": ["MetaLeft","KeyJ"],
+     "win": ["ControlLeft","KeyJ"],
+     "src": [0]
+    },
+    {
+     "t": "剪切到新图层",
+     "tEn": "Layer via cut",
+     "mac": ["ShiftLeft","MetaLeft","KeyJ"],
+     "win": ["ControlLeft","ShiftLeft","KeyJ"],
+     "src": [0]
+    },
+    {
+     "t": "图层编组",
+     "tEn": "Group layers",
+     "mac": ["MetaLeft","KeyG"],
+     "win": ["ControlLeft","KeyG"],
+     "src": [0]
+    },
+    {
+     "t": "取消编组",
+     "tEn": "Ungroup layers",
+     "mac": ["ShiftLeft","MetaLeft","KeyG"],
+     "win": ["ControlLeft","ShiftLeft","KeyG"],
+     "src": [0]
+    },
+    {
+     "t": "建立剪贴蒙版",
+     "tEn": "Clipping mask",
+     "mac": ["AltLeft","MetaLeft","KeyG"],
+     "win": ["ControlLeft","AltLeft","KeyG"],
+     "src": [0]
+    },
+    {
+     "t": "合并选中图层",
+     "tEn": "Merge layers",
+     "mac": ["MetaLeft","KeyE"],
+     "win": ["ControlLeft","KeyE"],
+     "src": [0]
+    },
+    {
+     "t": "合并可见图层",
+     "tEn": "Merge visible",
+     "mac": ["ShiftLeft","MetaLeft","KeyE"],
+     "win": ["ControlLeft","ShiftLeft","KeyE"],
+     "src": [0]
+    },
+    {
+     "t": "盖印可见图层",
+     "tEn": "Stamp visible",
+     "mac": ["AltLeft","ShiftLeft","MetaLeft","KeyE"],
+     "win": ["ControlLeft","AltLeft","ShiftLeft","KeyE"],
+     "src": [0]
+    },
+    {
+     "t": "图层上移",
+     "tEn": "Move layer up",
+     "mac": ["MetaLeft","BracketRight"],
+     "win": ["ControlLeft","BracketRight"],
+     "src": [0]
+    },
+    {
+     "t": "图层下移",
+     "tEn": "Move layer down",
+     "mac": ["MetaLeft","BracketLeft"],
+     "win": ["ControlLeft","BracketLeft"],
+     "src": [0]
+    }
+   ]
+  },
+  {
+   "t": "选区与变换",
+   "tEn": "Selection and transform",
+   "items": [
+    {
+     "t": "撤销",
+     "tEn": "Undo",
+     "mac": ["MetaLeft","KeyZ"],
+     "win": ["ControlLeft","KeyZ"],
+     "src": [0]
+    },
+    {
+     "t": "自由变换",
+     "tEn": "Free transform",
+     "mac": ["MetaLeft","KeyT"],
+     "win": ["ControlLeft","KeyT"],
+     "src": [0]
+    },
+    {
+     "t": "取消选区",
+     "tEn": "Deselect",
+     "mac": ["MetaLeft","KeyD"],
+     "win": ["ControlLeft","KeyD"],
+     "src": [0]
+    },
+    {
+     "t": "反选",
+     "tEn": "Invert selection",
+     "mac": ["ShiftLeft","F7"],
+     "win": ["ShiftLeft","F7"],
+     "src": [0]
+    },
+    {
+     "t": "打开曲线",
+     "tEn": "Curves",
+     "mac": ["MetaLeft","KeyM"],
+     "win": ["ControlLeft","KeyM"],
+     "src": [0]
+    }
+   ]
+  },
+  {
+   "t": "视图",
+   "tEn": "View",
+   "items": [
+    {
+     "t": "按100%查看",
+     "tEn": "View at 100%",
+     "mac": ["MetaLeft","Digit1"],
+     "win": ["ControlLeft","Digit1"],
+     "src": [0]
+    },
+    {
+     "t": "切换屏幕模式",
+     "tEn": "Screen mode",
+     "mac": ["KeyF"],
+     "win": ["KeyF"],
+     "src": [0]
+    }
+   ]
+  }
+ ],
+ "unknown": [
+  "该 PDF 没列新建、打开、保存、画布缩放（Cmd/Ctrl 加减号、适合屏幕）、色阶、色相饱和度等菜单快捷键，未收。",
+  "PDF 里重做（Shift+Cmd/Ctrl+Z）只写在滤镜库、消失点等对话框下，主界面没写，未收。",
+  "PDF 仍含旧功能章节（如 Extract），个别条目可能落后于现版本；Adobe 现行网页版帮助页只指向软件内「编辑 > 键盘快捷键」。",
+  "Mac 上 F5/F6/F7 需要同时按 Fn。",
+  "单键工具同组多个工具时，按 Shift+同一键轮换（视偏好设置）。"
+ ]
+}

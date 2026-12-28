@@ -1,0 +1,1026 @@
+{
+  "id": "logitech-mx-keys",
+  "brand": "罗技",
+  "brandEn": "Logitech",
+  "name": "罗技 MX Keys",
+  "nameEn": "Logitech MX Keys",
+  "aliases": [
+    "MX Keys",
+    "Logitech MX Keys"
+  ],
+  "layout": "100",
+  "keys": 108,
+  "knob": false,
+  "rows": [
+    [
+      [
+        "Esc",
+        1.5,
+        "Escape"
+      ],
+      [
+        "F1",
+        1,
+        "F1"
+      ],
+      [
+        "F2",
+        1,
+        "F2"
+      ],
+      [
+        "F3",
+        1,
+        "F3"
+      ],
+      [
+        "F4",
+        1,
+        "F4"
+      ],
+      [
+        "F5",
+        1,
+        "F5"
+      ],
+      [
+        "F6",
+        1,
+        "F6"
+      ],
+      [
+        "F7",
+        1,
+        "F7"
+      ],
+      [
+        "F8",
+        1,
+        "F8"
+      ],
+      [
+        "F9",
+        1,
+        "F9"
+      ],
+      [
+        "F10",
+        1,
+        "F10"
+      ],
+      [
+        "F11",
+        1,
+        "F11"
+      ],
+      [
+        "F12",
+        1,
+        "F12"
+      ],
+      [
+        "音量+",
+        1,
+        "AudioVolumeUp"
+      ],
+      [
+        "",
+        0.5
+      ],
+      [
+        "",
+        0.25
+      ],
+      [
+        "1",
+        1,
+        "EasySwitch1"
+      ],
+      [
+        "2",
+        1,
+        "EasySwitch2"
+      ],
+      [
+        "3",
+        1,
+        "EasySwitch3"
+      ],
+      [
+        "",
+        0.25
+      ],
+      [
+        "计算器",
+        1,
+        "LaunchApp2"
+      ],
+      [
+        "截图",
+        1,
+        "PrintScreen"
+      ],
+      [
+        "菜单",
+        1,
+        "ContextMenu"
+      ],
+      [
+        "锁屏",
+        1,
+        "LockScreen"
+      ]
+    ],
+    [
+      [
+        "`",
+        1,
+        "Backquote"
+      ],
+      [
+        "1",
+        1,
+        "Digit1"
+      ],
+      [
+        "2",
+        1,
+        "Digit2"
+      ],
+      [
+        "3",
+        1,
+        "Digit3"
+      ],
+      [
+        "4",
+        1,
+        "Digit4"
+      ],
+      [
+        "5",
+        1,
+        "Digit5"
+      ],
+      [
+        "6",
+        1,
+        "Digit6"
+      ],
+      [
+        "7",
+        1,
+        "Digit7"
+      ],
+      [
+        "8",
+        1,
+        "Digit8"
+      ],
+      [
+        "9",
+        1,
+        "Digit9"
+      ],
+      [
+        "0",
+        1,
+        "Digit0"
+      ],
+      [
+        "-",
+        1,
+        "Minus"
+      ],
+      [
+        "=",
+        1,
+        "Equal"
+      ],
+      [
+        "Backspace",
+        2,
+        "Backspace"
+      ],
+      [
+        "",
+        0.25
+      ],
+      [
+        "Insert",
+        1,
+        "Insert"
+      ],
+      [
+        "Home",
+        1,
+        "Home"
+      ],
+      [
+        "PgUp",
+        1,
+        "PageUp"
+      ],
+      [
+        "",
+        0.25
+      ],
+      [
+        "Num",
+        1,
+        "NumLock"
+      ],
+      [
+        "/",
+        1,
+        "NumpadDivide"
+      ],
+      [
+        "*",
+        1,
+        "NumpadMultiply"
+      ],
+      [
+        "-",
+        1,
+        "NumpadSubtract"
+      ]
+    ],
+    [
+      [
+        "Tab",
+        1.5,
+        "Tab"
+      ],
+      [
+        "Q",
+        1,
+        "KeyQ"
+      ],
+      [
+        "W",
+        1,
+        "KeyW"
+      ],
+      [
+        "E",
+        1,
+        "KeyE"
+      ],
+      [
+        "R",
+        1,
+        "KeyR"
+      ],
+      [
+        "T",
+        1,
+        "KeyT"
+      ],
+      [
+        "Y",
+        1,
+        "KeyY"
+      ],
+      [
+        "U",
+        1,
+        "KeyU"
+      ],
+      [
+        "I",
+        1,
+        "KeyI"
+      ],
+      [
+        "O",
+        1,
+        "KeyO"
+      ],
+      [
+        "P",
+        1,
+        "KeyP"
+      ],
+      [
+        "[",
+        1,
+        "BracketLeft"
+      ],
+      [
+        "]",
+        1,
+        "BracketRight"
+      ],
+      [
+        "\\",
+        1.5,
+        "Backslash"
+      ],
+      [
+        "",
+        0.25
+      ],
+      [
+        "Delete",
+        1,
+        "Delete"
+      ],
+      [
+        "End",
+        1,
+        "End"
+      ],
+      [
+        "PgDn",
+        1,
+        "PageDown"
+      ],
+      [
+        "",
+        0.25
+      ],
+      [
+        "7",
+        1,
+        "Numpad7"
+      ],
+      [
+        "8",
+        1,
+        "Numpad8"
+      ],
+      [
+        "9",
+        1,
+        "Numpad9"
+      ],
+      [
+        "+",
+        1,
+        "NumpadAdd"
+      ]
+    ],
+    [
+      [
+        "Caps Lock",
+        1.75,
+        "CapsLock"
+      ],
+      [
+        "A",
+        1,
+        "KeyA"
+      ],
+      [
+        "S",
+        1,
+        "KeyS"
+      ],
+      [
+        "D",
+        1,
+        "KeyD"
+      ],
+      [
+        "F",
+        1,
+        "KeyF"
+      ],
+      [
+        "G",
+        1,
+        "KeyG"
+      ],
+      [
+        "H",
+        1,
+        "KeyH"
+      ],
+      [
+        "J",
+        1,
+        "KeyJ"
+      ],
+      [
+        "K",
+        1,
+        "KeyK"
+      ],
+      [
+        "L",
+        1,
+        "KeyL"
+      ],
+      [
+        ";",
+        1,
+        "Semicolon"
+      ],
+      [
+        "'",
+        1,
+        "Quote"
+      ],
+      [
+        "Enter",
+        2.25,
+        "Enter"
+      ],
+      [
+        "",
+        3.5
+      ],
+      [
+        "4",
+        1,
+        "Numpad4"
+      ],
+      [
+        "5",
+        1,
+        "Numpad5"
+      ],
+      [
+        "6",
+        1,
+        "Numpad6"
+      ],
+      [
+        "",
+        1
+      ]
+    ],
+    [
+      [
+        "Shift",
+        2.25,
+        "ShiftLeft"
+      ],
+      [
+        "Z",
+        1,
+        "KeyZ"
+      ],
+      [
+        "X",
+        1,
+        "KeyX"
+      ],
+      [
+        "C",
+        1,
+        "KeyC"
+      ],
+      [
+        "V",
+        1,
+        "KeyV"
+      ],
+      [
+        "B",
+        1,
+        "KeyB"
+      ],
+      [
+        "N",
+        1,
+        "KeyN"
+      ],
+      [
+        "M",
+        1,
+        "KeyM"
+      ],
+      [
+        ",",
+        1,
+        "Comma"
+      ],
+      [
+        ".",
+        1,
+        "Period"
+      ],
+      [
+        "/",
+        1,
+        "Slash"
+      ],
+      [
+        "Shift",
+        2.75,
+        "ShiftRight"
+      ],
+      [
+        "",
+        1.25
+      ],
+      [
+        "▲",
+        1,
+        "ArrowUp"
+      ],
+      [
+        "",
+        1.25
+      ],
+      [
+        "1",
+        1,
+        "Numpad1"
+      ],
+      [
+        "2",
+        1,
+        "Numpad2"
+      ],
+      [
+        "3",
+        1,
+        "Numpad3"
+      ],
+      [
+        "Enter",
+        1,
+        "NumpadEnter"
+      ]
+    ],
+    [
+      [
+        "Ctrl",
+        1.5,
+        "ControlLeft"
+      ],
+      [
+        "opt|start",
+        1.5,
+        "MetaLeft"
+      ],
+      [
+        "cmd|alt",
+        1.5,
+        "AltLeft"
+      ],
+      [
+        "Space",
+        6,
+        "Space"
+      ],
+      [
+        "cmd|alt",
+        1.5,
+        "AltRight"
+      ],
+      [
+        "Fn",
+        1.5,
+        "Fn"
+      ],
+      [
+        "opt|ctrl",
+        1.5,
+        "ControlRight"
+      ],
+      [
+        "",
+        0.25
+      ],
+      [
+        "◄",
+        1,
+        "ArrowLeft"
+      ],
+      [
+        "▼",
+        1,
+        "ArrowDown"
+      ],
+      [
+        "►",
+        1,
+        "ArrowRight"
+      ],
+      [
+        "",
+        0.25
+      ],
+      [
+        "0",
+        2,
+        "Numpad0"
+      ],
+      [
+        ".",
+        1,
+        "NumpadDecimal"
+      ],
+      [
+        "",
+        1
+      ]
+    ]
+  ],
+  "usb": [
+    {
+      "vid": 1133,
+      "pid": null,
+      "productName": null,
+      "via": "2.4g",
+      "brand": true,
+      "shared": true,
+      "source": "046D is Logitech's own vendor id; the receiver does not say which keyboard is behind it"
+    }
+  ],
+  "modes": [
+    {
+      "id": "win",
+      "label": "Windows"
+    },
+    {
+      "id": "mac",
+      "label": "Mac"
+    }
+  ],
+  "variants": "本文件是初代 MX Keys（全尺寸）。MX Keys S 的 F 键图标不同（F3 起有听写、表情、麦克风静音等），不能套用本文件；MX Keys Mini 是另一款；MX Keys for Mac 键帽印刷不同。",
+  "combos": [
+    {
+      "k": [
+        "F1"
+      ],
+      "fn": false,
+      "hold": 0,
+      "g": "screen",
+      "t": "屏幕调暗",
+      "tEn": "Screen dimmer",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        1,
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "F2"
+      ],
+      "fn": false,
+      "hold": 0,
+      "g": "screen",
+      "t": "屏幕调亮",
+      "tEn": "Screen brighter",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        1,
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "F6"
+      ],
+      "fn": false,
+      "hold": 0,
+      "g": "light",
+      "t": "背光调暗",
+      "tEn": "Backlight dimmer",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        1,
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "F7"
+      ],
+      "fn": false,
+      "hold": 0,
+      "g": "light",
+      "t": "背光调亮",
+      "tEn": "Backlight brighter",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        1,
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "F8"
+      ],
+      "fn": false,
+      "hold": 0,
+      "g": "media",
+      "t": "上一曲",
+      "tEn": "Previous track",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        1,
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "F9"
+      ],
+      "fn": false,
+      "hold": 0,
+      "g": "media",
+      "t": "播放/暂停",
+      "tEn": "Play / pause",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        1,
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "F10"
+      ],
+      "fn": false,
+      "hold": 0,
+      "g": "media",
+      "t": "下一曲",
+      "tEn": "Next track",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        1,
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "F11"
+      ],
+      "fn": false,
+      "hold": 0,
+      "g": "media",
+      "t": "静音",
+      "tEn": "Mute",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        1,
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "F12"
+      ],
+      "fn": false,
+      "hold": 0,
+      "g": "media",
+      "t": "音量减",
+      "tEn": "Volume down",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        1,
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "AudioVolumeUp"
+      ],
+      "fn": false,
+      "hold": 0,
+      "g": "media",
+      "t": "音量加",
+      "tEn": "Volume up",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        1,
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "EasySwitch1",
+        "EasySwitch2",
+        "EasySwitch3"
+      ],
+      "fn": false,
+      "hold": 0,
+      "g": "link",
+      "t": "切换已配对设备",
+      "tEn": "Switch device",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual",
+      "each": true
+    },
+    {
+      "k": [
+        "EasySwitch1",
+        "EasySwitch2",
+        "EasySwitch3"
+      ],
+      "fn": false,
+      "hold": 3,
+      "g": "link",
+      "t": "进入蓝牙配对",
+      "tEn": "Pair this channel",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual",
+      "each": true
+    },
+    {
+      "k": [
+        "LaunchApp2"
+      ],
+      "fn": false,
+      "hold": 0,
+      "g": "other",
+      "t": "计算器",
+      "tEn": "Calculator",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        1
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "PrintScreen"
+      ],
+      "fn": false,
+      "hold": 0,
+      "g": "screen",
+      "t": "截图",
+      "tEn": "Screenshot",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        1
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "LockScreen"
+      ],
+      "fn": false,
+      "hold": 0,
+      "g": "sys",
+      "t": "锁定电脑屏幕",
+      "tEn": "Lock screen",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        1
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "Escape"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "sys",
+      "t": "切换F键/媒体键",
+      "tEn": "Toggle F-keys/media",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        0,
+        2
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        "F11",
+        "F12"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "other",
+      "t": "临时用 F1–F12",
+      "tEn": "Use F1–F12",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        2
+      ],
+      "sure": "one",
+      "each": true
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://support.logi.com/hc/en-us/articles/360034762774",
+      "kind": "official-page",
+      "note": "MX Keys 入门页：Easy-Switch 短按切换、长按 3 秒配对；Fn+Esc 切换 F 键/媒体键；默认媒体键；背光 8 级"
+    },
+    {
+      "url": "https://cx-assets.logi.com/CC%20Graphics/MX%20Keys/Gettting%20Started/MX%20Keys%20Features.jpg",
+      "kind": "official-page",
+      "note": "官方产品图：F 键行图标和整体布局（功能按图标判读）"
+    },
+    {
+      "url": "https://www.itechguides.com/how-to-use-the-function-keys-on-a-logitech-mx-keys-keyboard/",
+      "kind": "third-party",
+      "note": "默认媒体键，按住 Fn 用 F 键，Fn+Esc 切换"
+    }
+  ],
+  "conflicts": [
+    "F3/F4/F5 的功能第三方说法不一（F4 有说操作中心、有说开始菜单、有说支持面板；F5 有说显示桌面、有说操作中心），本文件不收录"
+  ],
+  "unknown": [
+    "F3、F4、F5（以及按图标看到的右上角菜单键）在各系统下的确切功能名称没查到官方文字",
+    "F1、F2、F6–F12、音量加、计算器、截图、锁屏是按官方产品图的图标判读，不是官方文字表",
+    "没有可靠出处的 USB VID/PID（Unifying 接收器不代表型号，不写）",
+    "Num 区与导航区各键宽度按产品图估计"
+  ]
+}

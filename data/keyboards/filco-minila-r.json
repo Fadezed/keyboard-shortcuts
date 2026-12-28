@@ -1,0 +1,975 @@
+{
+ "id": "filco-minila-r",
+ "brand": "斐尔可",
+ "brandEn": "FILCO",
+ "name": "斐尔可 FILCO Minila-R Convertible",
+ "nameEn": "FILCO Majestouch MINILA-R Convertible",
+ "aliases": [
+  "MINILA-R",
+  "Minila-R Convertible",
+  "Majestouch MINILA-R"
+ ],
+ "layout": "60",
+ "keys": 63,
+ "knob": false,
+ "rows": [
+  [
+   [
+    "`",
+    1,
+    "Backquote"
+   ],
+   [
+    "1",
+    1,
+    "Digit1"
+   ],
+   [
+    "2",
+    1,
+    "Digit2"
+   ],
+   [
+    "3",
+    1,
+    "Digit3"
+   ],
+   [
+    "4",
+    1,
+    "Digit4"
+   ],
+   [
+    "5",
+    1,
+    "Digit5"
+   ],
+   [
+    "6",
+    1,
+    "Digit6"
+   ],
+   [
+    "7",
+    1,
+    "Digit7"
+   ],
+   [
+    "8",
+    1,
+    "Digit8"
+   ],
+   [
+    "9",
+    1,
+    "Digit9"
+   ],
+   [
+    "0",
+    1,
+    "Digit0"
+   ],
+   [
+    "-",
+    1,
+    "Minus"
+   ],
+   [
+    "=",
+    1,
+    "Equal"
+   ],
+   [
+    "Backspace",
+    1.75,
+    "Backspace"
+   ]
+  ],
+  [
+   [
+    "Tab",
+    1.5,
+    "Tab"
+   ],
+   [
+    "Q",
+    1,
+    "KeyQ"
+   ],
+   [
+    "W",
+    1,
+    "KeyW"
+   ],
+   [
+    "E",
+    1,
+    "KeyE"
+   ],
+   [
+    "R",
+    1,
+    "KeyR"
+   ],
+   [
+    "T",
+    1,
+    "KeyT"
+   ],
+   [
+    "Y",
+    1,
+    "KeyY"
+   ],
+   [
+    "U",
+    1,
+    "KeyU"
+   ],
+   [
+    "I",
+    1,
+    "KeyI"
+   ],
+   [
+    "O",
+    1,
+    "KeyO"
+   ],
+   [
+    "P",
+    1,
+    "KeyP"
+   ],
+   [
+    "[",
+    1,
+    "BracketLeft"
+   ],
+   [
+    "]",
+    1,
+    "BracketRight"
+   ],
+   [
+    "\\",
+    1.25,
+    "Backslash"
+   ]
+  ],
+  [
+   [
+    "Caps",
+    1.75,
+    "CapsLock"
+   ],
+   [
+    "A",
+    1,
+    "KeyA"
+   ],
+   [
+    "S",
+    1,
+    "KeyS"
+   ],
+   [
+    "D",
+    1,
+    "KeyD"
+   ],
+   [
+    "F",
+    1,
+    "KeyF"
+   ],
+   [
+    "G",
+    1,
+    "KeyG"
+   ],
+   [
+    "H",
+    1,
+    "KeyH"
+   ],
+   [
+    "J",
+    1,
+    "KeyJ"
+   ],
+   [
+    "K",
+    1,
+    "KeyK"
+   ],
+   [
+    "L",
+    1,
+    "KeyL"
+   ],
+   [
+    ";",
+    1,
+    "Semicolon"
+   ],
+   [
+    "'",
+    1,
+    "Quote"
+   ],
+   [
+    "Enter",
+    2,
+    "Enter"
+   ]
+  ],
+  [
+   [
+    "Shift",
+    2.25,
+    "ShiftLeft"
+   ],
+   [
+    "Z",
+    1,
+    "KeyZ"
+   ],
+   [
+    "X",
+    1,
+    "KeyX"
+   ],
+   [
+    "C",
+    1,
+    "KeyC"
+   ],
+   [
+    "V",
+    1,
+    "KeyV"
+   ],
+   [
+    "B",
+    1,
+    "KeyB"
+   ],
+   [
+    "N",
+    1,
+    "KeyN"
+   ],
+   [
+    "M",
+    1,
+    "KeyM"
+   ],
+   [
+    ",",
+    1,
+    "Comma"
+   ],
+   [
+    ".",
+    1,
+    "Period"
+   ],
+   [
+    "/",
+    1,
+    "Slash"
+   ],
+   [
+    "Shift",
+    2.5,
+    "ShiftRight"
+   ]
+  ],
+  [
+   [
+    "Ctrl",
+    1.75,
+    "ControlLeft"
+   ],
+   [
+    "Win",
+    1.25,
+    "MetaLeft"
+   ],
+   [
+    "Alt",
+    1.25,
+    "AltLeft"
+   ],
+   [
+    "Fn",
+    1.25,
+    "Fn"
+   ],
+   [
+    "Space",
+    2.75,
+    "Space"
+   ],
+   [
+    "Fn",
+    1.25,
+    "Fn"
+   ],
+   [
+    "Alt",
+    1.25,
+    "AltRight"
+   ],
+   [
+    "Win",
+    1.25,
+    "MetaRight"
+   ],
+   [
+    "Del",
+    1.25,
+    "Delete"
+   ],
+   [
+    "Ctrl",
+    1.5,
+    "ControlRight"
+   ]
+  ]
+ ],
+ "usb": [],
+ "variants": "本文件对应美式 63 键版（US ASCII）；另有日文 66 键版，底排按键不同。旧款 Minila / Minila Air 不适用。没有背光。蓝牙 1-4 和 USB（U）是键盘上沿的独立按钮，不用 Fn：单按切换，长按蓝牙按钮配对；这些按钮不是按键，没有列进 rows 和 combos。背面 6 个拨码开关会改变本表（默认全部 OFF）：1 交换 CapsLock 和左 Ctrl；2 交换 CapsLock 上的 Caps 和 Esc；3 美式版交换 \\ 和底排 Del；4 右下角 /、右 Alt、右 Win、Del 变成直接方向键，同时 Fn+E/S/D/F 方向失效；5 Mac 模式；6 省电。",
+ "combos": [
+  {
+   "k": [
+    "Backquote"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "Esc 键",
+   "tEn": "Esc",
+   "danger": false,
+   "src": [
+    0,
+    1,
+    2
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "CapsLock"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "Esc 键",
+   "tEn": "Esc",
+   "danger": false,
+   "src": [
+    1,
+    2,
+    5
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Digit1"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "F1 键",
+   "tEn": "F1",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Digit2"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "F2 键",
+   "tEn": "F2",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Digit3"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "F3 键",
+   "tEn": "F3",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Digit4"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "F4 键",
+   "tEn": "F4",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Digit5"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "F5 键",
+   "tEn": "F5",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Digit6"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "F6 键",
+   "tEn": "F6",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Digit7"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "F7 键",
+   "tEn": "F7",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Digit8"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "F8 键",
+   "tEn": "F8",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Digit9"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "F9 键",
+   "tEn": "F9",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Digit0"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "F10 键",
+   "tEn": "F10",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Minus"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "F11 键",
+   "tEn": "F11",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Equal"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "F12 键",
+   "tEn": "F12",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "KeyT"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "静音开关",
+   "tEn": "Mute",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "KeyY"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "音量减小",
+   "tEn": "Volume down",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "KeyU"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "音量增大",
+   "tEn": "Volume up",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "KeyI"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "截屏键",
+   "tEn": "Print Screen",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "KeyO"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "Scroll Lock 键",
+   "tEn": "Scroll Lock",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "KeyP"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "Pause 键",
+   "tEn": "Pause / Break",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Backslash"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "Delete 键",
+   "tEn": "Delete",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "KeyE"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "方向键 上",
+   "tEn": "Arrow up",
+   "danger": false,
+   "src": [
+    1,
+    2,
+    4
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "KeyS"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "方向键 左",
+   "tEn": "Arrow left",
+   "danger": false,
+   "src": [
+    1,
+    2,
+    4
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "KeyD"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "方向键 下",
+   "tEn": "Arrow down",
+   "danger": false,
+   "src": [
+    1,
+    2,
+    4
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "KeyF"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "方向键 右",
+   "tEn": "Arrow right",
+   "danger": false,
+   "src": [
+    1,
+    2,
+    4
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "KeyJ"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "Insert 键",
+   "tEn": "Insert",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "KeyK"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "Home 键",
+   "tEn": "Home",
+   "danger": false,
+   "src": [
+    0,
+    1,
+    4
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "KeyL"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "Page Up 键",
+   "tEn": "Page Up",
+   "danger": false,
+   "src": [
+    0,
+    1,
+    3
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Semicolon"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "退格键",
+   "tEn": "Backspace",
+   "danger": false,
+   "src": [
+    0,
+    1,
+    4
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "KeyM"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "Delete 键",
+   "tEn": "Delete",
+   "danger": false,
+   "src": [
+    1,
+    2,
+    4
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Comma"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "End 键",
+   "tEn": "End",
+   "danger": false,
+   "src": [
+    0,
+    1,
+    4
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Period"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "Page Down 键",
+   "tEn": "Page Down",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Slash"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "方向键 上",
+   "tEn": "Arrow up",
+   "danger": false,
+   "src": [
+    0,
+    1,
+    2
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "AltRight"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "方向键 左",
+   "tEn": "Arrow left",
+   "danger": false,
+   "src": [
+    1,
+    2
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "MetaRight"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "方向键 下",
+   "tEn": "Arrow down",
+   "danger": false,
+   "src": [
+    1,
+    2
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Delete"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "方向键 右",
+   "tEn": "Arrow right",
+   "danger": false,
+   "src": [
+    1,
+    2
+   ],
+   "sure": "two"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://unpluggedcoder.me/images/FILCO-MINILA-R-Convertible.jpg",
+   "kind": "scan",
+   "note": "美式版实物照片，键帽前侧印字"
+  },
+  {
+   "url": "https://stackskb.com/store/filco-majestouch-minila-r-matte-black/",
+   "kind": "third-party",
+   "note": "代理商页的美式版产品图（含前侧印字、Fn 位置）；同系列其他颜色页的图 image02-1、背面贴纸 image14 也看过"
+  },
+  {
+   "url": "https://pc.watch.impress.co.jp/docs/column/hothot/1269405.html",
+   "kind": "review",
+   "note": "PC Watch 评测：Esc、方向键、M=Delete、蓝牙按钮、拨码开关"
+  },
+  {
+   "url": "https://masayamatome.com/filco-majestouch-minila-r-convertible",
+   "kind": "review",
+   "note": "拨码开关表、蓝牙按钮长按 2 秒配对、Fn+L"
+  },
+  {
+   "url": "https://kapilog.jp/review-filco-majestouch-mini-la-r-keyboard/",
+   "kind": "review",
+   "note": "ESDF 方向、M、;、K、,"
+  },
+  {
+   "url": "https://stackskb.com/wp-content/uploads/2022/01/image14.jpg",
+   "kind": "scan",
+   "note": "背面贴纸上的拨码开关说明（日文版列完整）"
+  }
+ ],
+ "conflicts": [
+  "拨码开关编号：PC Watch 正文里右下方向键那几项的编号前后不一致；背面贴纸和 masayamatome 一致（4 = 右下角直接方向键），本文件按后者。"
+ ],
+ "unknown": [
+  "官方说明书没读到（diatec.co.jp 域名解析失败，archive.org 本机连不上），所以没有一条标 manual",
+  "T/Y/U 的含义是按键帽前侧的喇叭图标认的（×、一道声波、两道声波），没有文字来源",
+  "背面贴纸美式版第 3 项被遮住，只有评测为据",
+  "USB VID/PID"
+ ]
+}

@@ -1,0 +1,54 @@
+<div align="center">
+  <h1>Keyboard Shortcuts</h1>
+  <p><b>Identifies the keyboard you have plugged in and shows its Fn shortcuts on a picture of it.</b></p>
+  <p><a href="https://www.fadezed.com/keyboard-shortcuts/">Open it</a> · <a href="#add-a-keyboard">Add a keyboard</a> · <a href="README.zh-CN.md">中文</a></p>
+  <a href="https://www.fadezed.com/keyboard-shortcuts/"><img src="assets/og-en.png" width="760" alt="A keyboard drawn on the page, with its backlight and Bluetooth shortcuts marked on the keys"></a>
+</div>
+
+Which keys change the backlight? How do you pair a second device? Click once and the page tells you, for the keyboard in front of you. 30 models so far, plus the shortcuts of macOS, Windows, Feishu, VS Code, Photoshop and Excel. In English and Chinese.
+
+## What it can identify
+
+- Identifying needs Chrome, Edge or another browser with WebHID, on a computer. The browser asks you which device to share. In any other browser, search for the model.
+- A model is recognised by its USB ids or its name. Many 2.4 GHz receivers do not say which keyboard is behind them; then you pick the model yourself.
+- A keyboard that supports [VIA](https://www.caniusevia.com/) is not limited to the list: its own key map is read and drawn.
+
+## What it does with your keyboard
+
+It only reads. For VIA keyboards it sends three read commands and refuses to send any other (`src/hid.js`). Nothing about your keyboard leaves the page.
+
+## Run it
+
+```
+git clone https://github.com/Fadezed/keyboard-shortcuts && cd keyboard-shortcuts
+npm install
+npm run dev
+```
+
+Node 22 or later. `npm run check` checks the data and needs no browser. `npm test` runs everything; it looks for Playwright's Chromium on a Mac, or set `CHROME` to a Chromium of your own.
+
+## Add a keyboard
+
+1. Write `data/keyboards/<id>.json`, in the shape of [`data/SCHEMA.md`](data/SCHEMA.md). Every shortcut names its source: the manual, the maker's page, or two reviews that agree.
+2. Give it a look in `src/skins.js`: the colours of the case and the keycaps, as on the real thing.
+3. Add the id to `order` in `data/list.json`, and leave `index` as it is.
+4. Run `npm run check && npm run dev`, then open a pull request.
+
+Not up to writing it? Open an issue with the model and a link to its manual.
+
+I look after this in my spare time, so an answer may take a while or not come at all.
+
+## Where things are
+
+| | |
+|---|---|
+| `data/` | The keyboards and the apps |
+| `src/render.js` | Draws the board and the lists, in the build and in the browser |
+| `src/match.js` | Decides which model a device is |
+| `src/hid.js` | Reads the key map of a VIA keyboard |
+| `src/skins.js` | What each keyboard looks like |
+| `build.mjs` | Writes the site to `dist/` |
+
+## License
+
+[MIT](LICENSE). The font in `src/` is a subset of Manrope, under the [SIL Open Font License](src/manrope-OFL.txt). Product names belong to their makers, who have nothing to do with this project.

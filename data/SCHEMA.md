@@ -1,0 +1,33 @@
+# The shape of data/keyboards/<id>.json
+
+One UTF-8 JSON file per model. `t` is the Chinese text and `tEn` the English one; both are needed. If you cannot write the Chinese, put the English in both and say so in the pull request. Notes may be in either language.
+
+```json
+{
+  "id": "aula-f75",
+  "brand": "狼蛛", "brandEn": "AULA",
+  "name": "狼蛛 F75", "nameEn": "AULA F75",
+  "aliases": ["Aula F75", "EPOMAKER x AULA F75"],
+  "layout": "75", "keys": 80, "knob": true,
+  "rows": [[["Esc",1,"Escape"],["",0.5],["F1",1,"F1"]]],
+  "usb": [{"vid": null, "pid": null, "productName": null, "via": "usb|bt|2.4g", "source": "url"}],
+  "modes": [{"id": "win", "label": "Windows"}, {"id": "mac", "label": "Mac"}],
+  "variants": "versions that are easy to mix up, and which one this file is",
+  "combos": [
+    {"k": ["ArrowUp"], "fn": true, "hold": 0, "g": "light", "t": "背光调亮", "tEn": "Backlight brighter",
+     "modes": ["win","mac"], "danger": false, "src": [0], "sure": "manual"}
+  ],
+  "sources": [{"url": "https://…", "kind": "official-manual|official-page|scan|review|third-party", "note": "what it shows"}],
+  "conflicts": ["where sources disagree: write down both"],
+  "unknown": ["what could not be found"]
+}
+```
+
+- `rows`: each row from left to right, `[print on the keycap, width (1u = 1), KeyboardEvent.code]`. A gap is `["", width]`, without a code. Leave out what the board does not have; knobs do not go in the rows. The code of the Fn key is `Fn`.
+- `k`: the keys to press besides Fn, as KeyboardEvent.code. For keys used one at a time (such as 1/2/3) list them all and add `"each": true`. Keys pressed together have no `each`.
+- `fn: false`: pressed without Fn. `hold` is how many seconds to hold, 0 for a press; `true` when the manual only says "hold".
+- `fixed: true`: a board whose Alt and Win/Cmd do not change places with the system (such as the HHKB).
+- `g`: light (backlight) | side (side lights, light bars, logo) | link (Bluetooth, 2.4 GHz, pairing, wired) | sys (Win/Mac switch, Win lock, factory reset, battery, F-row mode) | screen | media | other.
+- `sure`: `manual` the official manual or page says so; `two` two independent third parties agree; `one` a single third party. What sources disagree on goes in `conflicts`, not in `combos`.
+- Factory reset and clearing a pairing get `danger: true`.
+- `t` and `tEn` are short and in your own words, not copied from the source.

@@ -1,0 +1,33 @@
+# 键盘数据格式：data/keyboards/<id>.json
+
+一个型号一个文件，UTF-8 JSON。
+
+```json
+{
+  "id": "aula-f75",
+  "brand": "狼蛛", "brandEn": "AULA",
+  "name": "狼蛛 F75", "nameEn": "AULA F75",
+  "aliases": ["Aula F75", "EPOMAKER x AULA F75"],
+  "layout": "75", "keys": 80, "knob": true,
+  "rows": [[["Esc",1,"Escape"],["",0.5],["F1",1,"F1"]]],
+  "usb": [{"vid": null, "pid": null, "productName": null, "via": "usb|bt|2.4g", "source": "url"}],
+  "modes": [{"id": "win", "label": "Windows"}, {"id": "mac", "label": "Mac"}],
+  "variants": "容易混淆的版本，以及本文件对应哪一版",
+  "combos": [
+    {"k": ["ArrowUp"], "fn": true, "hold": 0, "g": "light", "t": "背光调亮", "tEn": "Backlight brighter",
+     "modes": ["win","mac"], "danger": false, "src": [0], "sure": "manual"}
+  ],
+  "sources": [{"url": "https://…", "kind": "official-manual|official-page|scan|review|third-party", "note": "看到了什么"}],
+  "conflicts": ["不同来源说法不一样的地方，两边都写"],
+  "unknown": ["没查到的"]
+}
+```
+
+- `rows`：每行从左到右 `[键帽文字, 宽度(1u=1), KeyboardEvent.code]`；空隙写 `["", 宽度]`（没有 code）。方向键区、旋钮不进 rows 里编造；Fn 键的 code 写 `Fn`。
+- `k`：Fn 之外要按的键，用 KeyboardEvent.code；几个键轮着用（如 1/2/3）就写多个，并加 `"each": true`。同时按的多键不加 each。
+- `fn: false` 表示不用按 Fn。`hold` 是长按秒数，0 为单击，说明书只写“长按”没写秒数就写 true。
+- `fixed: true`：换系统时 Alt 和 Win/Cmd 不对调位置的键盘（如 HHKB）。
+- `g`：light 背光｜side 侧灯、灯条、氛围灯、logo 灯｜link 蓝牙、2.4G、配对、有线｜sys Win/Mac 切换、锁 Win、恢复出厂、电量、F 键模式｜screen 屏幕｜media 声音播放｜other 其他。
+- `sure`：`manual` 官方说明书或官方页写明；`two` 两个互相独立的第三方来源一致；`one` 只有一个第三方来源；说法冲突的不放进 combos，写进 conflicts。
+- 恢复出厂、清除配对标 `danger: true`。
+- `t` 用自己的话写成 12 字以内的大白话，不照抄来源原句。
