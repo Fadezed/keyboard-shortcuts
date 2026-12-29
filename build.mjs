@@ -153,7 +153,7 @@ ${view({ lang, h:'', hidden:true })}
   for (const k of lang === 'zh' ? models : models.map(inEnglish).map(k => ({ ...k, combos:k.combos.map(c => own(lang, c)), modes:k.modes.map(m => m.labelEn ? { ...m, labelEn:say(lang, m.label, m.labelEn) } : m) }))) {
     const name = nameOf(k, lang), { modes } = k, os = (modes.find(m => m.id === 'win' && modes[0].id !== 'hhk') || modes[0]).id;
     const layout = flow(k.rows), shown = boardFor({ ...k, layout }, os), combos = kbCombos(k, os, shown);
-    const topics = Object.entries(TOPICS).filter(([g]) => k.combos.some(c => g === 'os' ? /^切.*(Mac|Win)/.test(c.t) : g === 'reset' ? /^恢复/.test(c.t) : c.g === g)).map(([, t]) => say(lang, ...t));
+    const topics = Object.entries(TOPICS).filter(([g]) => k.combos.some(c => g === 'os' ? /^切.*(Mac|Win)/.test(c.t) : g === 'reset' ? c.g !== 'light' && /^恢复/.test(c.t) : c.g === g)).map(([, t]) => say(lang, ...t));
     const official = k.sources.find(s => s.kind === 'official-manual') || k.sources.find(s => s.kind === 'official-page');
     const source = official ? `<p id="source"><a class="txt" href="${esc(official.url)}" rel="noopener" target="_blank">${official.kind === 'official-manual' ? say(lang, '官方说明书', 'Official manual') : say(lang, '官方说明', 'Official guide')}</a></p>` : '';
     const path = `${PATH[lang]}${k.id}/`, indexed = lang === 'zh' && index.includes(k.id);
