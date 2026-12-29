@@ -11,7 +11,7 @@ const CAPS = [[/^切到 2\.4G 接收器$/, '2.4G'], [/^默认\/自定义键位�
   [/^(?:切到|切换到|切) ?2\.4G$/, '2.4G'], [/^切到蓝牙 ?(\d)$/, '蓝牙 $1'], [/^开关自动休眠$/, '自动休眠'], [/^F5\/F6切为F键$/, 'F5/F6'], [/^上翻页$/, 'PgUp'], [/^下翻页$/, 'PgDn'], [/^(?:进入)?蓝牙配对$/, '配对'], [/^2\.4G ?配对$/, '2.4G'], [/^切到有线(?:模式)?$/, '有线'], [/^切换蓝牙设备(\d)$/, '蓝牙 $1'],
   [/^恢复(出厂|默认)(设置)?$/, '恢复出厂'], [/^(切换|换)(背光)?灯效$/, '换灯效'], [/^(切换|换)(背光|灯光|灯效)颜色.*$/, '换颜色'], [/^循环灯条(..)$/, '灯条$1'], [/^屏幕亮度(..)$/, '屏幕$1'], [/^键盘背光(..)$/, '背光$1'],
   [/^打开(资源|文件)管理器?$/, '文件夹'], [/^打开我的电脑$/, '我的电脑'], [/^切换F键\/媒体键$/, 'F 键锁定'], [/^切到Windows布局$/, 'Win'], [/^切到苹果系统布局$/, 'Mac'], [/^换底部灯条灯效$/, '底灯灯效'], [/^开关底部灯条$/, '底灯开关'], [/^灯[带条](切|改显)电量.*$/, '显示电量'],
-  [/^(ScrollLock键|滚动锁定|Scroll Lock)$/, 'Scroll'], [/^(截屏键(PrtSc)?|输出截屏键)$/, '截屏'], [/^(Pause键|暂停键(Pause)?|输出 Pause)$/, 'Pause'], [/^(锁定\/解锁|锁定或解锁|锁定) ?Win ?键?$/, '锁 Win'], [/^播放[/或]?暂停$/, '播放暂停'], [/^(切换|开关)?全键无冲(切换)?$/, '全键无冲'], [/^切换 ?(Win ?\/ ?Mac|Mac ?\/ ?Win)(（有线版）)?$/, '切系统'], [/^开关([上下]排灯)（HE）$/, '$1'], [/^锁定电脑屏幕$/, '锁屏'], [/^切换已配对设备$/, '切设备'], [/^(插入键Insert|Insert键|插入\(Insert\))$/, 'Insert'], [/^向后删除\(Del\)$/, 'Del'], [/^小键盘([加减乘除])号$/, (m, x) => '小键盘 ' + { 加:'+', 减:'−', 乘:'×', 除:'÷' }[x]], [/^小键盘(..)$/, '小键盘 $1']];
+  [/^(ScrollLock键|滚动锁定|Scroll Lock)$/, 'Scroll'], [/^(截屏键(PrtSc)?|输出截屏键)$/, '截屏'], [/^(Pause键|暂停键(Pause)?|输出 Pause)$/, 'Pause'], [/^(锁定\/解锁|锁定或解锁|锁定) ?Win ?键?$/, '锁 Win'], [/^播放[/或]?暂停$/, '播放暂停'], [/^(切换|开关)?全键无冲(切换)?$/, '全键无冲'], [/^切换 ?(Win ?\/ ?Mac|Mac ?\/ ?Win)(（有线版）)?$/, '切系统'], [/^切换办公\/游戏模式$/, '切模式'], [/^开关([上下]排灯)（HE）$/, '$1'], [/^锁定电脑屏幕$/, '锁屏'], [/^切换已配对设备$/, '切设备'], [/^(插入键Insert|Insert键|插入\(Insert\))$/, 'Insert'], [/^向后删除\(Del\)$/, 'Del'], [/^小键盘([加减乘除])号$/, (m, x) => '小键盘 ' + { 加:'+', 减:'−', 乘:'×', 除:'÷' }[x]], [/^小键盘(..)$/, '小键盘 $1']];
 const capWord = t => { for (const [re, to] of CAPS) if (re.test(t)) return t.replace(re, to); };
 // Same for English: a line on a keycap holds about eight letters.
 const CAPS_EN = [[/^Onboard profile (\d ?[–-] ?\d)$/, 'Profile $1'], [/^Start ?\/ ?stop recording$/, 'Record'], [/^Spotlight$/, 'Search'], [/^Notification Center$/, 'Alerts'], [/^Key illumination effect$/, 'Key light'], [/^My Computer \/ all apps$/, 'Files'], [/^Breathing (cyan)$/, 'Breathe $1'], [/^Breathing$/, 'Breathe'], [/^Onboard profile (\d)$/, 'Profile $1'],
@@ -27,9 +27,9 @@ const capWordEn = t => { for (const [re, to] of CAPS_EN) if (re.test(t)) { t = t
 // What a light key asks of a keyboard that takes it from a page (src/lights.js). "All lights" is more than the page can reach.
 const ACTS = [[/全部/, null], [/开关|开\/关/, 'toggle'], [/上一个/, 'prev'], [/颜色/, 'colour'], [/调亮/, 'val+'], [/调暗/, 'val-'], [/加速|加快|变快/, 'speed+'], [/减速|减慢|变慢/, 'speed-'], [/色[调相]增/, 'hue+'], [/色[调相]减/, 'hue-'], [/饱和度增|更饱和/, 'sat+'], [/饱和度[减降]|更淡/, 'sat-'], [/灯效/, 'next']];
 export const actOf = t => (ACTS.find(([re]) => re.test(t)) || [])[1];
-const EDITIONS = { wired:['有线版', 'Wired'], wireless:['无线版', 'Wireless'], hhk:['HHK', 'HHK'] };
+const EDITIONS = { wired:['有线版', 'Wired'], wireless:['无线版', 'Wireless'], hhk:['HHK', 'HHK'], office:['办公模式', 'Office'], game:['游戏模式', 'Game'] };
 export function tidy(k) {
-  // Cherry sells one name in two editions with different keys, HHKB leaves the factory in a mode of its own: those get their own place in the switch.
+  // Cherry sells one name in two editions with different keys, HHKB leaves the factory in a mode of its own, a knob changes what some AULA keys do: those get their own place in the switch.
   const own = (k.modes || []).filter(m => EDITIONS[m.id]).map(m => m.id), twoWay = k.modes?.length ? null : k.combos.some(c => /^切.*Mac.*Win|^切.*Win.*Mac/.test(c.t)), has = OS.filter(o => twoWay ?? k.modes?.some(m => m.id === o)), ids = own.length || has.length ? [...own, ...has] : ['win'];
   let combos = k.combos.map(({ src, ...c }) => ({ ...c, modes:c.modes?.length ? ids.filter(o => c.modes.includes(o)) : ids })).filter(c => c.modes.length);
   if (k.lights) combos = combos.map(c => c.g === 'light' && actOf(c.t) ? { ...c, act:actOf(c.t) } : c);

@@ -316,7 +316,8 @@ async function identify(list, mine) {
   if (near) ask(L('还没有 {name}，最接近的是', 'We do not have {name} yet. The closest is', name), { lost:true });
   else if (ids.length) ask(ids.length > 1 ? L('{name}，是哪一把？', '{name}: which one is it?', name) : L('{name}，是这把吗？', '{name}: is it this one?', name), { lost:true });
   else if (failed) ask(failed);
-  else { ask(L('没认出来，搜一下型号', 'Not one we recognise. Search for the model'), { lost:true }); $('find').focus(); }
+  // A receiver only ever gives its own name; on the cable the keyboard gives the model's.
+  else { ask(/receiver|dongle|接收器|2\.4 ?g/i.test(name) ? L('这是无线接收器，插上数据线再识别', 'That is a wireless receiver. Plug in the cable and try again') : L('没认出 {name}，搜一下型号', '{name} is new to us. Search for the model', name), { lost:true }); $('find').focus(); }
 }
 
 if (page === 'hub') {
