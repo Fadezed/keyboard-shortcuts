@@ -55,12 +55,12 @@ const FONT = hashed('manrope', 'woff2', readFileSync('src/manrope-latin.woff2'))
 const css = await build({ entryPoints:['src/style.css'], minify:true, write:false });
 // The first look at the home page fits the window: the width sets how many keyboards stand in a row, the height how many rows there are. The rest is one press away.
 // [narrowest window, in a row, height the page needs with one row, height of each further row, the same two in a low window]: test/fit.mjs measures them.
-const FIT = [[0, 2, 685, 141], [390, 2, 655, 132], [561, 3, 620, 141], [761, 3, 845, 162, 743, 134], [881, 4, 845, 181, 743, 153], [1001, 5, 752, 181, 650, 153], [1101, 5, 743, 181, 637, 153], [1400, 5, 706, 181, 592, 153], ...[6, 7, 8, 9, 10, 11, 12].map(n => [n * 256 + 104, n, 706, 181, 592, 153])];
+const FIT = [[0, 2, 645, 141], [390, 2, 611, 132], [561, 3, 571, 141], [761, 3, 798, 162, 704, 134], [881, 4, 798, 181, 704, 153], [1001, 5, 705, 181, 611, 153], [1101, 5, 696, 181, 598, 153], [1400, 5, 659, 181, 553, 153], ...[6, 7, 8, 9, 10, 11, 12].map(n => [n * 256 + 104, n, 659, 181, 553, 153])];
 // A window lower than this is a low one. Chosen so that a taller window never shows fewer.
-const LOW = w => w < 761 ? 0 : w < 881 ? 1007 : w < 1001 ? 1026 : w < 1400 ? 933 : 898;
+const LOW = w => w < 761 ? 0 : w < 881 ? 960 : w < 1001 ? 979 : w < 1400 ? 886 : 859;
 const fit = FIT.map(([w, n, one, more, lowOne, lowMore], i) => {
   const rows = (media, r) => `@media${media}{.few>:nth-child(-n+${n * r}){display:flex}}`, tall = r => one + more * (r - 1), low = r => lowOne + lowMore * (r - 1);
-  return `@media(min-width:${w}px)${FIT[i + 1] ? ` and (max-width:${FIT[i + 1][0] - .02}px)` : ''}{.models{grid-template-columns:repeat(${n},minmax(0,1fr))}${n > 5 ? `main,.top,.foot>div{max-width:${n * 256 + 64}px}` : ''}.few>:nth-child(n+${n + 1}){display:none}`
+  return `@media(min-width:${w}px)${FIT[i + 1] ? ` and (max-width:${FIT[i + 1][0] - .02}px)` : ''}{.models{grid-template-columns:repeat(${n},minmax(0,1fr))}${n > 5 ? `main,.top{max-width:${n * 256 + 64}px}` : ''}.few>:nth-child(n+${n + 1}){display:none}`
     + [2, 3, 4, 5, 6].map(r => rows(`(min-height:${Math.max(LOW(w), tall(r))}px)`, r) + (low(r) < LOW(w) ? rows(`(min-height:${low(r)}px) and (max-height:${LOW(w) - .02}px)`, r) : '')).join('') + '}';
 }).join('');
 const JS = Object.fromEntries(Object.entries(js).map(([l, text]) => [l, hashed('app-' + l, 'js', text)])), cssText = css.outputFiles[0].text.replace('./manrope-latin.woff2', FONT), CSS = hashed('app', 'css', cssText);
@@ -70,8 +70,8 @@ const nameOf = (k, lang) => lang === 'zh' ? k.name : k.nameEn;
 const words = k => { const w = [k.name, k.nameEn, ...(k.aliases || [])], bare = (k.usb || []).some(u => u.maybe) ? '' : k.nameEn.replace(k.brandEn + ' ', ''); return [...new Set([...w, ...(bare.length > 3 && /\d| /.test(bare) && !w.some(x => x.toLowerCase() === bare.toLowerCase()) ? [bare] : [])])]; };
 
 // Who makes this and where to write. The comments keep Cloudflare from putting its own script around the address.
-const REPO = 'https://github.com/Fadezed/keyboard-shortcuts', ME = [['GitHub', 'https://github.com/Fadezed', solid('github')], ['X', 'https://x.com/FadeZed', solid('x')], ['Email', 'mailto:zed@fadezed.com', icon('mail')]];
-const foot = lang => `<footer class="foot"><div><a class="word" href="${PATH[lang]}">fnkeys</a><nav class="deck" aria-label="${say(lang, '联系方式', 'Contact')}"><!--email_off-->${ME.map(([name, url, mark]) => `<a class="cap" href="${url}" rel="me noopener"><span>${mark}${name === 'Email' ? say(lang, '邮箱', name) : name}</span></a>`).join('')}<!--/email_off--></nav></div></footer>`;
+const ME = [['GitHub', 'https://github.com/Fadezed', solid('github')], ['X', 'https://x.com/FadeZed', solid('x')], ['Email', 'mailto:zed@fadezed.com', icon('mail')]];
+const foot = lang => `<footer class="top foot"><a href="${PATH[lang]}">fnkeys</a><nav aria-label="${say(lang, '联系方式', 'Contact')}"><!--email_off-->${ME.map(([name, url, mark]) => `<a href="${url}"${url.startsWith('http') ? ' target="_blank"' : ''} rel="me noopener">${mark}${name === 'Email' ? say(lang, '邮箱', name) : name}</a>`).join('')}<!--/email_off--></nav></footer>`;
 
 function shell({ lang, at = '', title, description, body, page, indexed = true, ld, id }) {
   const skin = SKINS[id] || PLAIN, url = SITE + PATH[lang] + at;
@@ -91,7 +91,7 @@ ${indexed === 'both' ? `<link rel="alternate" hreflang="en" href="${SITE}${PATH.
 ${ld ? `<script type="application/ld+json">${data(ld)}</script>` : ''}
 </head>
 <body data-lang="${lang}" data-page="${page}" data-base="${PATH[lang]}"${id ? ` data-id="${id}"` : ''} style="${pageVars(skin)}">
-<header class="top"><a href="${PATH[lang]}">fnkeys</a><a class="repo" href="${REPO}" rel="noopener" aria-label="GitHub">${solid('github')}GitHub</a><details class="lang"><summary>${icon('globe')}${LANGS[lang][1]}</summary><div>${Object.entries(LANGS).map(([l, [code, name]]) => `<a href="${PATH[l]}${at}" hreflang="${code}" lang="${code}" data-lang="${l}"${l === lang ? ' aria-current="true"' : ''}>${name}</a>`).join('')}</div></details><script>document.querySelector('.lang').onclick = e => { const l = e.target.dataset.lang; if (l) document.cookie = 'fnlang=' + l + ';path=/;max-age=31536000;samesite=lax;secure'; }</script></header>
+<header class="top"><a href="${PATH[lang]}">fnkeys</a><details class="lang"><summary>${icon('globe')}${LANGS[lang][1]}</summary><div>${Object.entries(LANGS).map(([l, [code, name]]) => `<a href="${PATH[l]}${at}" hreflang="${code}" lang="${code}" data-lang="${l}"${l === lang ? ' aria-current="true"' : ''}>${name}</a>`).join('')}</div></details><script>document.querySelector('.lang').onclick = e => { const l = e.target.dataset.lang; if (l) document.cookie = 'fnlang=' + l + ';path=/;max-age=31536000;samesite=lax;secure'; }</script></header>
 ${body}
 ${foot(lang)}
 ${page === 'none' ? '' : `<script src="${JS[lang]}" defer></script>
@@ -127,7 +127,7 @@ for (const lang of ['zh', 'en', 'ja', 'ko']) {
   const small = (k, i) => { const svg = mini(k.id, flow(k.rows)); return i < 11 ? svg : `<img src="${hashed('m/' + k.id, 'svg', svg)}" ${/width="\d+" height="\d+"/.exec(svg)[0]} alt="" loading="lazy">`; };
   const cardList = [...top.map(id => models.find(k => k.id === id)), ...models.filter(k => !top.includes(k.id))].map((k, i) => `<a class="model" href="${PATH[lang]}${k.id}/" data-model="${k.id}" data-brand="${esc(k.brandEn)}" data-type="${typeOf(k)}"${k.lights ? ' data-lit="1"' : ''}><span>${small(k, i)}</span><b>${esc(nameOf(k, lang)).replace(/\S+-\S+/g, '<span>$&</span>')}</b></a>`);
   // Boards people put together themselves: nothing to look up, the page reads them.
-  const own67 = `<button class="model" id="diy" type="button" hidden><span>${mini('diy', DIY(FULL_ROWS))}</span><b>${say(lang, '自己组装的键盘', 'Custom-built')} <span>VIA / Vial</span></b></button>`;
+  const built = `<button class="cap own" id="diy" type="button" hidden><span>${mini('diy', DIY(FULL_ROWS))}<b>${say(lang, '自己组装的键盘', 'Custom-built')}</b></span></button>`;
   const chip = (by, id, text, rest) => `<button type="button"${rest ? ' class="rest"' : ''} data-by="${by}" data-id="${esc(id)}" aria-pressed="false">${esc(text)}</button>`;
   // The brands of the popular models first, then by how many models there are.
   const count = b => models.filter(k => k.brandEn === b).length, first = [...new Set(top.map(id => models.find(k => k.id === id).brandEn))], known = k => first.indexOf(k.brandEn) + 1 || 99, brands = [...new Map(models.map(k => [k.brandEn, k])).values()].sort((a, b) => known(a) - known(b) || count(b.brandEn) - count(a.brandEn));
@@ -138,11 +138,11 @@ for (const lang of ['zh', 'en', 'ja', 'ko']) {
   const description = say(lang, '点一下，认出接在电脑上的键盘，在键盘图上看它的 Fn 组合键：背光、灯条、蓝牙配对、Mac 和 Windows 切换。收录 {n} 款键盘，也能查微信、钉钉、飞书、VS Code、Excel 的快捷键。', 'Click once to identify the keyboard you have plugged in and see its Fn shortcuts on a picture of it: backlight, Bluetooth pairing, Mac and Windows. {n} models.').replace('{n}', n);
   const body = `<main>
 <section id="start"><h1 id="ask" aria-live="polite">${h1}</h1>
-<div class="acts"><div class="deck"><button class="cap go" id="go" type="button" hidden><span>${icon('keyboard')}<b>${say(lang, '识别键盘', 'Identify my keyboard')}</b></span></button><label class="find">${icon('search')}<input id="find" type="search" autocomplete="off" spellcheck="false" placeholder="${say(lang, '搜型号', 'Search for a model')}" aria-label="${say(lang, '搜型号', 'Search for a model')}"></label><button class="cap" id="generic" type="button"><span>${say(lang, '软件快捷键', 'App shortcuts')}</span></button><button class="cap" id="all" type="button" hidden><span>${say(lang, '没看到我的键盘，列出全部设备', 'Not in the list? Show every device')}</span></button></div></div>
+<div class="acts"><div class="deck"><button class="cap go" id="go" type="button" hidden><span>${icon('keyboard')}<b>${say(lang, '识别键盘', 'Identify my keyboard')}</b></span></button>${built}<label class="find">${icon('search')}<input id="find" type="search" autocomplete="off" spellcheck="false" placeholder="${say(lang, '搜型号', 'Search for a model')}" aria-label="${say(lang, '搜型号', 'Search for a model')}"></label><button class="cap" id="generic" type="button"><span>${say(lang, '软件快捷键', 'App shortcuts')}</span></button><button class="cap" id="all" type="button" hidden><span>${say(lang, '没看到我的键盘，列出全部设备', 'Not in the list? Show every device')}</span></button></div><script>if(navigator.hid)for(const i of['go','diy'])document.getElementById(i).hidden=false</script></div>
 ${picks(lang)}
 <p id="nobody" hidden>${say(lang, '还没有这个型号', 'We do not have this model yet')}</p>
 ${sift}
-<nav class="models few" id="models-list" aria-label="${say(lang, '键盘型号', 'Keyboards')}">${[...cardList, own67].join('\n')}</nav><script>if(navigator.hid){const d=document.getElementById('diy');d.hidden=false;d.parentNode.children[3].after(d)}</script></section>
+<nav class="models few" id="models-list" aria-label="${say(lang, '键盘型号', 'Keyboards')}">${cardList.join('\n')}</nav></section>
 ${view({ lang, h:'', hidden:true })}
 </main><script type="application/json" id="models">${data(idx)}</script>`;
   const ld = { '@context':'https://schema.org', '@type':'WebApplication', name:say(lang, '键盘快捷键查询', 'Keyboard Shortcut Finder'), url:SITE + PATH[lang], description, applicationCategory:'UtilitiesApplication', operatingSystem:'Any', inLanguage:LANGS[lang][0], offers:{ '@type':'Offer', price:'0', priceCurrency:'USD' }, author:{ '@type':'Person', name:'zed', url:'https://www.fadezed.com/' } };
@@ -154,7 +154,7 @@ ${view({ lang, h:'', hidden:true })}
     const layout = flow(k.rows), shown = boardFor({ ...k, layout }, os), combos = kbCombos(k, os, shown);
     const topics = Object.entries(TOPICS).filter(([g]) => k.combos.some(c => g === 'os' ? /^切.*(Mac|Win)/.test(c.t) : g === 'reset' ? /^恢复/.test(c.t) : c.g === g)).map(([, t]) => say(lang, ...t));
     const official = k.sources.find(s => s.kind === 'official-manual') || k.sources.find(s => s.kind === 'official-page');
-    const source = official ? `<p id="source"><a class="txt" href="${esc(official.url)}" rel="noopener">${official.kind === 'official-manual' ? say(lang, '官方说明书', 'Official manual') : say(lang, '官方说明', 'Official guide')}</a></p>` : '';
+    const source = official ? `<p id="source"><a class="txt" href="${esc(official.url)}" rel="noopener" target="_blank">${official.kind === 'official-manual' ? say(lang, '官方说明书', 'Official manual') : say(lang, '官方说明', 'Official guide')}</a></p>` : '';
     const path = `${PATH[lang]}${k.id}/`, indexed = lang === 'zh' && index.includes(k.id);
     const page = { name:k.name, nameEn:k.nameEn, layout, modes, combos:k.combos, fixed:k.fixed, rightWin:k.rightWin, skin:SKINS[k.id], ...(k.lights && { lights:true, usb:(k.usb || []).filter(u => u.vid).map(u => u.vid + ':' + u.pid) }) };
     out(path + 'index.html', shell({ lang, at:`${k.id}/`, page:'model', id:k.id, indexed,

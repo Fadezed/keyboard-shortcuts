@@ -252,16 +252,15 @@ let dark = 0;
 function sweep() { clearTimeout(dark); tab('kb:lit', KB_ID || 'via'); $('board').classList.add('found'); dark = setTimeout(() => $('board').classList.remove('found'), 1600); }
 function ask(title, { list = true, go = true, all = false, lost = false, picks = false } = {}) {
   $('picks').hidden = !picks;
-  $('start').classList.toggle('lost', lost); $('go')[lost ? 'before' : 'after']($('find').parentNode); $('go').querySelector('b').textContent = lost ? L('重新识别', 'Try again') : L('识别键盘', 'Identify my keyboard'); $('find').value = '';
+  $('start').classList.toggle('lost', lost); $('find').parentNode[lost ? 'after' : 'before']($('go'), $('diy')); $('go').querySelector('b').textContent = lost ? L('重新识别', 'Try again') : L('识别键盘', 'Identify my keyboard'); $('find').value = '';
   $('start').hidden = false; $('view').hidden = true; kb = null; allUp();
-  $('ask').textContent = title; $('go').hidden = !go || !navigator.hid; $('all').hidden = !all || !navigator.hid;
+  $('ask').textContent = title; $('go').hidden = $('diy').hidden = !go || !navigator.hid; $('all').hidden = !all || !navigator.hid;
   $('find').parentNode.hidden = !list; $('models-list').hidden = !list; if (!list) $('sift').hidden = true;
 }
 const sift = { type:'', brand:'', lit:'' };
 /* The cards to choose from. ids: what a search or a connected device leaves; a device's own short list is not sifted further. */
 const unsift = () => Object.keys(sift).forEach(by => sift[by] = '');
 let among = null, wide = false, hot = true;   // hot: only the best-known models, as many as the window holds (style.css), until something is picked or searched
-const OWN = /diy|via\b|vial|qmk|custom|kit|gh60|组装|自组|客制|套件|自己|自作|カスタム|キット|커스텀|조립|\b(60|65|66|67|68|75|80|87|96|98|100|104|108)\b/i;
 function only(ids, searching) { among = ids; $('sift').hidden = !!ids && !searching; if (!searching) unsift();
   // A search looks everywhere when the picked brand or type has nothing for it.
   if (ids?.length && !document.querySelector(ids.map(id => `[data-model="${id}"]${sift.type && `[data-type="${sift.type}"]`}${sift.brand && `[data-brand="${sift.brand}"]`}${sift.lit && '[data-lit="1"]'}`).join())) unsift();
@@ -276,16 +275,14 @@ function show() {
   // Only the brands with the most models at first; a type or a search leaves few enough to see them all.
   $('brands').classList.toggle('open', wide || !!sift.type || !!sift.lit || !!among);
   $('nobody').hidden = cards.some(c => !c.el.hidden);
-  // A board someone built has no model to find: offered up front, to a search for one, and when a search finds nothing.
-  $('diy').hidden = !navigator.hid || !!sift.type || !!sift.brand || !(!among || $('find').value && (OWN.test($('find').value) || !$('nobody').hidden));
 }
 /* Every keyboard reports the keyboard usage, so asking for that keeps most mice and headsets out of the browser's window. */
-async function choose(every) {
+async function choose(every, key = $('go')) {
   if ($('start').classList.contains('picking')) return;
   let list = [];
-  $('picks').hidden = false; $('start').classList.add('picking');
+  $('picks').hidden = false; $('start').classList.add('picking'); key.classList.add('asking');
   try { list = await navigator.hid.requestDevice({ filters:every ? [] : [{ usagePage:1, usage:6 }, VIA] }); } catch (e) { console.warn(e); }
-  $('picks').hidden = true; $('start').classList.remove('picking');
+  $('picks').hidden = true; $('start').classList.remove('picking'); key.classList.remove('asking');
   if (!list.length) { $('all').hidden = false; return; }
   await identify(list);
 }
@@ -322,15 +319,14 @@ async function identify(list, quiet) {
 
 if (page === 'hub') {
   if (!navigator.hid) $('ask').textContent = L('选你的键盘', 'Pick your keyboard');
-  $('go').hidden = !navigator.hid;
+  $('go').hidden = $('diy').hidden = !navigator.hid;
   if (!isMac) document.querySelector('[data-only=mac]').hidden = true;
   // After a wrong pick the sheet stays, until the next thing done on the page.
-  for (const on of ['pointerdown', 'focusin', 'keydown']) document.addEventListener(on, e => { if (!$('start').classList.contains('picking') && (on === 'keydown' ? e.key === 'Escape' : !e.target.closest('#picks,#go,#all'))) $('picks').hidden = true; });
+  for (const on of ['pointerdown', 'focusin', 'keydown']) document.addEventListener(on, e => { if (!$('start').classList.contains('picking') && (on === 'keydown' ? e.key === 'Escape' : !e.target.closest('#picks,#go,#diy,#all'))) $('picks').hidden = true; });
   const lost = e => { console.warn(e); only(null); ask(L('没认出来，搜一下型号', 'Not one we recognise. Search for the model'), { lost:true }); };
-  $('go').onclick = () => choose(false).catch(lost); $('all').onclick = () => choose(true).catch(lost);
+  $('go').onclick = $('diy').onclick = e => choose(false, e.currentTarget).catch(lost); $('all').onclick = () => choose(true).catch(lost);
   const text = s => s.toLowerCase().replace(/[\s_·-]+/g, '');
   $('find').oninput = () => { const q = text($('find').value); only(q ? MODELS.filter(m => m.words.some(w => text(w).includes(q))).map(m => m.id) : null, true); };
-  $('diy').onclick = () => $('go').click();
   $('more').onclick = () => { wide = true; show(); document.querySelector('#brands .rest:not([hidden])').focus(); };
   $('sift').onclick = e => { const b = e.target.closest('[data-by]'); if (!b) return; const { by, id } = b.dataset; if (by) sift[by] = sift[by] === id ? '' : id; else { unsift(); hot = false; $('find').value = ''; among = null; } show(); };
   $('hot').onclick = () => { unsift(); hot = true; wide = false; show(); };
