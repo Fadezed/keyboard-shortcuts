@@ -48,6 +48,12 @@ const jobs = [
     await tap('AULA'); await p.ev(`document.querySelector('#sift [data-id=""]').click()`); check('sift: all', (await left()).length === all);
     await p.ev(`(()=>{const f=document.getElementById('find');f.value='f87';f.oninput()})()`); l = await left(); check('sift: with a search', l.length && l.length < all && await p.ev(`!document.getElementById('sift').hidden`), l.join());
     check('no page errors: sift', !p.errs.length, p.errs.join()); },
+  async () => { const p = await b.page(); await p.size(1440, 900); await p.s('Page.addScriptToEvaluateOnNewDocument', { source:mock({ vid:1, name:'x', cancel:1 }) }); await p.go(U + '/zh/keyboard-shortcuts/');
+    const shown = () => p.ev(`!document.getElementById('picks').hidden`); check('which one to pick: not before asking', !await shown());
+    await p.ev('document.getElementById("go").click()', true); await wait(200); check('which one to pick: shown with the window, stays when cancelled', await shown()); await p.shot(`${SHOTS}/picks.png`);
+    await p.ev('document.getElementById("swap").click()'); check('which one to pick: gone on starting over', !await shown()); },
+  async () => { const [p, s] = await find({ vid:0x046d, name:'MX Vertical Advanced Ergonomic Mouse' }); check('a mouse: says so, asks again', !s.view && /不是键盘/.test(s.h1) && s.all && s.cards > 100 && await p.ev(`!document.getElementById('picks').hidden`), JSON.stringify(s)); },
+  async () => { const [, s] = await find({ vid:0x05ac, name:'Apple Internal Keyboard / Trackpad' }); check('the built-in keyboard: says so', !s.view && /自带/.test(s.h1), JSON.stringify(s)); },
   async () => { const [, s] = await find({ vid:1, name:'x', cancel:1 }); check('cancelled: offers every device', s.all && !s.view, JSON.stringify(s)); },
   async () => { const p = await b.page(); await p.size(1440, 900); await p.go(U + '/zh/keyboard-shortcuts/melgeek-o2/');
     const before = await p.ev('document.querySelectorAll(".row").length');

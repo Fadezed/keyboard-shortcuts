@@ -159,7 +159,8 @@ addEventListener('blur', () => { if (kb && !$('view').hidden) letGo(); });
 const MODELS = json('models') || [];
 let pickFor = null;      // the connected device a picked model is remembered for
 const url = id => `${base}${id}/`;
-function ask(title, { list = true, go = true, all = false, lost = false } = {}) {
+function ask(title, { list = true, go = true, all = false, lost = false, picks = false } = {}) {
+  $('picks').hidden = !picks;
   $('start').classList.toggle('lost', lost); $('go').lastChild.textContent = lost ? L('重新识别', 'Try again') : L('识别键盘', 'Identify my keyboard'); $('find').value = '';
   $('start').hidden = false; $('view').hidden = true; kb = null;
   $('ask').textContent = title; $('go').hidden = !go || !navigator.hid; $('all').hidden = !all || !navigator.hid;
@@ -180,10 +181,11 @@ function show() {
   $('sift').querySelectorAll('button').forEach(b => { const { by, id } = b.dataset, other = by === 'type' ? 'brand' : 'type'; b.setAttribute('aria-pressed', by ? sift[by] === id : !sift.type && !sift.brand); b.hidden = !!by && sift[by] !== id && !left.some(c => c[by] === id && fits(c, other)); });
   $('nobody').hidden = cards.some(c => !c.el.hidden);
 }
+/* Every keyboard reports the keyboard usage, so asking for that keeps most mice and headsets out of the browser's window. */
 async function choose(every) {
-  const vendors = [...new Set(MODELS.flatMap(m => m.usb.map(u => u.vid)).filter(Boolean))];
   let list = [];
-  try { list = await navigator.hid.requestDevice({ filters:every ? [] : [{ usagePage:1, usage:6 }, VIA, ...vendors.map(vendorId => ({ vendorId }))] }); } catch (e) { console.warn(e); }
+  $('picks').hidden = false;
+  try { list = await navigator.hid.requestDevice({ filters:every ? [] : [{ usagePage:1, usage:6 }, VIA] }); } catch (e) { console.warn(e); }
   if (!list.length) { $('all').hidden = false; return; }
   await identify(list);
 }
@@ -195,8 +197,11 @@ function known(d, fresh) {
   const mode = id && (MODELS.find(x => x.id === id).usb.find(u => u.vid === d.vendorId && u.pid === d.productId)?.mode || /wireless/i.test(d.productName) && 'wireless');
   return { ...m, id, mode };
 }
+/* A name that says it is something else: 'own' for the laptop's keyboard, 'other' for the rest. */
+const notIt = ({ productName:n = '' }) => /internal keyboard/i.test(n) ? 'own' : !/keyboard|键盘/i.test(n) && /\b(mouse|headset|headphones?|earbuds|webcam|camera|display|speakers?|gamepad|trackpad|touchpad)\b|鼠标|耳机/i.test(n) ? 'other' : '';
 async function identify(list, quiet) {
-  const d = list[0], name = d.productName || L('这个设备', 'This device'), via = list.find(isVia);
+  const d = list[0], name = d.productName || L('这个设备', 'This device'), via = list.find(isVia), wrong = !quiet && !via && notIt(d);
+  if (wrong) { only(null); return ask(wrong === 'own' ? L('这是电脑自带的键盘，选外接的那个', 'That is the built-in keyboard. Pick the one you plugged in') : L(`${name} 不是键盘，再选一次`, `${name} is not a keyboard. Pick again`), { all:true, picks:true }); }
   let failed = '';
   if (via) {
     if (!quiet) ask(L('正在读取 ', 'Reading ') + name, { list:false, go:false });
@@ -218,6 +223,7 @@ async function identify(list, quiet) {
 if (page === 'hub') {
   if (!navigator.hid) $('ask').textContent = L('选你的键盘', 'Pick your keyboard');
   $('go').hidden = !navigator.hid;
+  if (!isMac) document.querySelector('[data-only=mac]').hidden = true;
   const lost = e => { console.warn(e); only(null); ask(L('没认出来，搜一下型号', 'Not one we recognise. Search for the model'), { lost:true }); };
   $('go').onclick = () => choose(false).catch(lost); $('all').onclick = () => choose(true).catch(lost);
   const text = s => s.toLowerCase().replace(/[\s_·-]+/g, '');

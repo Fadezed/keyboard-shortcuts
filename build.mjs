@@ -68,6 +68,9 @@ ${source}</section>`;
 
 // What people shop by: a scissor board is sold as a membrane one.
 const TYPES = [['mechanical', '机械', 'Mechanical'], ['magnetic', '磁轴', 'Magnetic'], ['membrane', '薄膜', 'Membrane'], ['capacitive', '静电容', 'Capacitive']], typeOf = k => k.type === 'scissor' ? 'membrane' : k.type;
+// Names as the browser's own device window shows them, and what each most likely is. The page cannot see that window.
+const PICKS = [[1, '键盘', 'Your keyboard', ['NuPhy Air75 V2', 'Gaming Keyboard']], [1, '多半是键盘的接收器', 'Likely its receiver', ['2.4G Receiver', 'MG-Dongle']], [0, '笔记本自带的键盘', 'Built into the laptop', ['Apple Internal Keyboard'], 'mac'], [0, '鼠标、耳机', 'Mouse or headset', ['Gaming Mouse', 'Headset']]];
+const picks = lang => `<div id="picks" hidden><h2>${lang === 'en' ? 'Reading the names in the window' : '弹窗里的名字这样认'}</h2><ul>${PICKS.map(([yes, zh, en, names, only]) => `<li${yes ? ' class="yes"' : ''}${only ? ` data-only="${only}"` : ''}>${icon(yes ? 'check' : 'cross')}<b>${lang === 'en' ? en : zh}</b><span lang="en">${names.map(n => `<i>${esc(n)}</i>`).join('')}</span></li>`).join('')}</ul><p>${lang === 'en' ? 'Not sure? Keep the window open and unplug the keyboard or its receiver, then plug it back in. The name that goes and comes back is yours.' : '分不清？弹窗开着，把键盘线或接收器拔下再插上，消失又出现的那个就是'}</p></div>`;
 const TOPICS = { light:['背光', 'backlight'], side:['灯条', 'side lights'], link:['蓝牙', 'Bluetooth'], os:['Mac/Win 切换', 'Mac/Win switch'], reset:['恢复出厂', 'reset'], media:['音量', 'media keys'] };
 const urls = [];
 for (const lang of ['zh', 'en']) {
@@ -82,6 +85,7 @@ for (const lang of ['zh', 'en']) {
   const body = `<main>
 <section id="start"><h1 id="ask">${h1}</h1>
 <div class="acts"><button class="go" id="go" type="button" hidden>${icon('keyboard')}${lang === 'en' ? 'Identify my keyboard' : '识别键盘'}</button><label class="find">${icon('search')}<input id="find" type="search" autocomplete="off" spellcheck="false" placeholder="${lang === 'en' ? 'Search for a model' : '搜型号'}" aria-label="${lang === 'en' ? 'Search for a model' : '搜型号'}"></label><button class="alt" id="all" type="button" hidden>${lang === 'en' ? 'Not in the list? Show every device' : '没看到我的键盘，列出全部设备'}</button><button class="txt" id="generic" type="button">${lang === 'en' ? 'App shortcuts' : '只查软件快捷键'}${icon('arrow')}</button></div>
+${picks(lang)}
 <p id="nobody" hidden>${lang === 'en' ? 'We do not have this model yet' : '还没有这个型号'}</p>
 ${sift}
 <nav class="models" id="models-list" aria-label="${lang === 'en' ? 'Keyboards' : '键盘型号'}">${cards}</nav></section>

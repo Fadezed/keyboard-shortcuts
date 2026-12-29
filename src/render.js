@@ -17,7 +17,7 @@ const ICONS = {
   sys:'M4 4h16q2 0 2 2v9q0 2-2 2H4q-2 0-2-2V6q0-2 2-2M12 17v4m-4 0h8', screen:'M3 5h18v14H3zM7 12a5 5 0 0 0 10 0z',
   media:'M3 9h4l5-4v14l-5-4H3zM16 9q3 3 0 6m3-9q6 6 0 12', other:'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z',
   danger:'M12 3 2 20h20zM12 9v4m0 3v.2', globe:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M2 12h20M12 2c-6 5-6 15 0 20 6-5 6-15 0-20', swap:'M3 8h17l-4-4M21 16H4l4 4',
-  keyboard:'M4 5h16q2 0 2 2v10q0 2-2 2H4q-2 0-2-2V7q0-2 2-2M6 9h.2m3.8 0h.2m3.8 0h.2m3.8 0h.2M6 12h.2m3.8 0h.2m3.8 0h.2m3.8 0h.2M8 15h8', search:'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6', arrow:'M5 12h14m-6-6 6 6-6 6',
+  keyboard:'M4 5h16q2 0 2 2v10q0 2-2 2H4q-2 0-2-2V7q0-2 2-2M6 9h.2m3.8 0h.2m3.8 0h.2m3.8 0h.2M6 12h.2m3.8 0h.2m3.8 0h.2m3.8 0h.2M8 15h8', search:'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6', arrow:'M5 12h14m-6-6 6 6-6 6', check:'M5 12.5l4.5 4.5L19 7.5', cross:'M7 7l10 10M17 7 7 17',
 };
 export const icon = id => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ICONS[id]}"/></svg>`;
 export const T = {

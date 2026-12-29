@@ -31,6 +31,17 @@ h1,h2{margin:0}
 .alt{background:#fff;border:1px solid var(--line)}.alt:hover{border-color:var(--link)}
 /* Not recognised: the search box is what to use next. */
 .lost .go{order:1;background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}.lost .txt{order:2}.lost .find{border-color:var(--link);box-shadow:0 0 0 2px var(--link)}
+/* What the names in the browser's window mean. That window opens at the top left, so this keeps to the right of it. */
+#picks{width:min(600px,100%);margin:28px auto 8px}
+#picks h2{font-size:19px;font-weight:700;letter-spacing:-.02em}
+#picks ul{list-style:none;margin:14px 0 0;padding:0;border-top:1px solid var(--line)}
+#picks li{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:11px 0;border-bottom:1px solid var(--line);color:var(--muted)}
+#picks .yes{color:var(--ink)}#picks .yes svg{color:var(--link);stroke-width:2.5}
+#picks b{font-weight:650}
+#picks li span{display:flex;flex-wrap:wrap;gap:6px 14px;margin-left:auto}
+#picks i{font-style:normal;color:var(--muted)}
+#picks p{margin:14px 0 0;font-weight:600}
+@media(max-width:1300px) and (min-width:761px){#picks{margin-right:0}}
 .txt{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:14px;font-weight:650}
 .models{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:44px 4%;padding-top:44px}
 .sift{display:grid;gap:6px;padding-top:26px}.sift .filter{flex-wrap:wrap;justify-content:center;min-height:0}
