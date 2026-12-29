@@ -1,12 +1,15 @@
-import { T, tx, esc, boardFor, flow, board, kbCombos, kbMarks, fnKeys, kbList, kbSay, kbFilter, modKeys, appItems, appMarks, appList, bestHeld, itemChips, isMod, plainMod, keyName, same } from './render.js';
+import { T, WORDS, word, tx, esc, boardFor, flow, board, kbCombos, kbMarks, fnKeys, kbList, kbSay, kbFilter, modKeys, appItems, appMarks, appList, bestHeld, itemChips, isMod, plainMod, keyName, same } from './render.js';
 import { VIA, isVia, readVia, FULL_ROWS } from './hid.js';
 import { match } from './match.js';
 import { PLAIN } from './look.js';
 import APPS from 'virtual:apps';
+import OWN_WORDS from 'virtual:words';
 
 const $ = id => document.getElementById(id);
 const { lang, base, page } = document.body.dataset;
-const L = (zh, en) => lang === 'en' ? en : zh;
+Object.assign(WORDS, OWN_WORDS);
+const L = (zh, en, name) => (lang === 'zh' ? zh : word(en)).replace('{name}', () => name);
+addEventListener('click', e => { const d = document.querySelector('.lang[open]'); if (d && !d.contains(e.target)) d.open = false; });
 const isMac = /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent);
 const store = { get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
 const json = id => { const n = $(id); return n && JSON.parse(n.textContent); };
@@ -66,9 +69,9 @@ function draw() {
   const a = app();
   const modes = a ? appOs(a).map(id => ({ id, label:id === 'mac' ? 'Mac' : 'Windows' })) : kb.modes;
   $('seg').hidden = modes.length < 2;
-  fill($('seg'), modes.map(m => `<button type="button" data-os="${esc(m.id)}" aria-pressed="${m.id === os}">${esc(lang === 'en' && m.labelEn || m.label)}</button>`).join(''));
+  fill($('seg'), modes.map(m => `<button type="button" data-os="${esc(m.id)}" aria-pressed="${m.id === os}">${esc(lang !== 'zh' && m.labelEn || m.label)}</button>`).join(''));
   const list = kb.combos.length ? [{ id:'kb', name:T[lang].own }, ...TABS] : TABS;
-  fill($('tabs'), list.map(s => `<button type="button" data-src="${s.id}" aria-pressed="${s.id === src}">${esc(lang === 'en' ? s.nameEn || (s.id === 'kb' ? T.en.own : s.name) : s.name)}</button>`).join(''));
+  fill($('tabs'), list.map(s => `<button type="button" data-src="${s.id}" aria-pressed="${s.id === src}">${esc(lang !== 'zh' && s.nameEn || s.name)}</button>`).join(''));
   const tab = $('tabs').querySelector('[aria-pressed=true]'); if (tab) $('tabs').scrollTo({ left:tab.offsetLeft - ($('tabs').clientWidth - tab.offsetWidth) / 2, behavior:still.matches || !layout ? 'auto' : 'smooth' }); edges($('tabs'));
   layout = boardFor(kb, os);
   combos = a ? appItems(a, os) : kbCombos(kb, os, layout);
@@ -257,12 +260,12 @@ function known(d, fresh) {
 const notIt = ({ productName:n = '' }) => /internal keyboard/i.test(n) ? 'own' : !/keyboard|键盘/i.test(n) && /\b(mouse|headset|headphones?|earbuds|webcam|camera|display|speakers?|gamepad|trackpad|touchpad)\b|鼠标|耳机/i.test(n) ? 'other' : '';
 async function identify(list, quiet) {
   const d = list[0], name = d.productName || L('这个设备', 'This device'), via = list.find(isVia), wrong = !quiet && !via && notIt(d);
-  if (wrong) { only(null); return ask(wrong === 'own' ? L('这是电脑自带的键盘，选外接的那个', 'That is the built-in keyboard. Pick the one you plugged in') : L(`${name} 不是键盘，再选一次`, `${name} is not a keyboard. Pick again`), { all:true, picks:true }); }
+  if (wrong) { only(null); return ask(wrong === 'own' ? L('这是电脑自带的键盘，选外接的那个', 'That is the built-in keyboard. Pick the one you plugged in') : L('{name} 不是键盘，再选一次', '{name} is not a keyboard. Pick again', name), { all:true, picks:true }); }
   let failed = '';
   if (via) {
     if (!quiet) ask(L('正在读取 ', 'Reading ') + name, { list:false, go:false });
     try { open(await readVia(via, lang, isMac)); if (!quiet || tab('kb:lit') !== 'via') sweep(); $('name').textContent = name; document.title = name; return; }
-    catch (e) { console.warn(e); failed = e.message === 'empty' ? L(`没读到 ${name} 的 Fn 组合键，搜一下型号`, `${name} has no Fn combos we can read. Search for the model`) : L(`${name} 没有回应，插上数据线再试`, `${name} did not answer. Plug in the cable and try again`); }
+    catch (e) { console.warn(e); failed = e.message === 'empty' ? L('没读到 {name} 的 Fn 组合键，搜一下型号', '{name} has no Fn combos we can read. Search for the model', name) : L('{name} 没有回应，插上数据线再试', '{name} did not answer. Plug in the cable and try again', name); }
   }
   // A VIA board that stays silent (often: on Bluetooth) may still be one we know by name.
   const { id, ids, near, mode } = known(d, !quiet && location.hash === '#pick');   // "change keyboard", then identify: start over
@@ -270,8 +273,8 @@ async function identify(list, quiet) {
   pickFor = keyOf(d);
   if (id) { store.set('kb:last', { key:pickFor, id }); if (!quiet || tab('kb:lit') !== id) tab('kb:found', id); if (mode) store.set('mode:' + id, mode); location[quiet ? 'replace' : 'assign'](url(id)); return; }
   only(ids.length ? ids : null);
-  if (near) ask(L(`还没有 ${name}，最接近的是`, `We do not have ${name} yet. The closest is`), { lost:true });
-  else if (ids.length) ask(ids.length > 1 ? L(`${name}，是哪一把？`, `${name}: which one is it?`) : L(`${name}，是这把吗？`, `${name}: is it this one?`), { lost:true });
+  if (near) ask(L('还没有 {name}，最接近的是', 'We do not have {name} yet. The closest is', name), { lost:true });
+  else if (ids.length) ask(ids.length > 1 ? L('{name}，是哪一把？', '{name}: which one is it?', name) : L('{name}，是这把吗？', '{name}: is it this one?', name), { lost:true });
   else if (failed) ask(failed);
   else { ask(L('没认出来，搜一下型号', 'Not one we recognise. Search for the model'), { lost:true }); $('find').focus(); }
 }

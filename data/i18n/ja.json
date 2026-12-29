@@ -1,0 +1,4546 @@
+{
+"0.5 mm + rapid trigger": [
+"0.5 mm + ラピッドトリガー",
+"0.5mm RT"
+],
+"0.5 mm actuation": [
+"アクチュエーションポイント 0.5 mm",
+"0.5 mm"
+],
+"1k / 8k report rate": [
+"ポーリングレートを 1K/8K に切り替える",
+"1K 8K"
+],
+"2-zone light game": [
+"2ゾーンのライトゲーム",
+"2ゾーン ゲーム"
+],
+"2.0 mm actuation": [
+"アクチュエーションポイント 2.0 mm",
+"2.0 mm"
+],
+"2.4G": [
+"2.4G に切り替える",
+"2.4G"
+],
+"2.4G mode": [
+"2.4G モードに切り替える",
+"2.4G"
+],
+"2.4G pairing": [
+"2.4G ペアリング",
+"2.4G ペア設定"
+],
+"2.4GHz mode": [
+"2.4GHz モードに切り替える",
+"2.4GHz"
+],
+"4-zone light game": [
+"4ゾーンのライトゲーム",
+"4ゾーン ゲーム"
+],
+"6-key rollover": [
+"6キーロールオーバーに切り替える",
+"6KRO"
+],
+"Active windows": [
+"アクティブなウィンドウを切り替える",
+"窓 切替"
+],
+"Actuation point": [
+"アクチュエーションポイントを調整",
+"作動点"
+],
+"Actuation point / save": [
+"アクチュエーションポイントを調整/保存して終了",
+"作動点 設定"
+],
+"Add cursor above": [
+"カーソルを上に追加",
+"上に追加"
+],
+"Add cursor below": [
+"カーソルを下に追加",
+"下に追加"
+],
+"Add next match": [
+"次に一致する項目を選択範囲に追加",
+"次を追加"
+],
+"Adjust actuation point": [
+"アクチュエーションポイントの調整モードに入る",
+"作動点 調整"
+],
+"Adjust blue": [
+"バックライトの青を調整",
+"青調整"
+],
+"Adjust blue level": [
+"青の明るさを調整",
+"青 明るさ"
+],
+"Adjust green": [
+"バックライトの緑を調整",
+"緑調整"
+],
+"Adjust green level": [
+"緑の明るさを調整",
+"緑 明るさ"
+],
+"Adjust rapid trigger": [
+"ラピッドトリガーの調整モードに入る",
+"RT 調整"
+],
+"Adjust red": [
+"バックライトの赤を調整",
+"赤調整"
+],
+"Adjust red level": [
+"赤の明るさを調整",
+"赤 明るさ"
+],
+"Align center": [
+"中央揃え",
+"中央揃え"
+],
+"Align left": [
+"左揃え",
+"左揃え"
+],
+"Align right": [
+"右揃え",
+"右揃え"
+],
+"All keys lit": [
+"全キー点灯",
+"全点灯"
+],
+"All lighting on/off": [
+"すべてのライトのオン/オフ",
+"全ライト 切替"
+],
+"All lights off": [
+"すべてのライトを消す",
+"全消灯"
+],
+"All lights on/off": [
+"すべてのライトのオン/オフ",
+"全ライト 切替"
+],
+"Alt+F4": [
+"Alt+F4",
+"Alt+F4"
+],
+"Ambient effect faster": [
+"外周のライトエフェクトを速くする",
+"外周 速く"
+],
+"Ambient effect slower": [
+"外周のライトエフェクトを遅くする",
+"外周 遅く"
+],
+"Ambient light brighter": [
+"アンビエントライトを明るくする",
+"周囲照明 明るく"
+],
+"Ambient light color": [
+"アンビエントライトの色を変更",
+"周囲照明 色"
+],
+"Ambient light dimmer": [
+"アンビエントライトを暗くする",
+"周囲照明 暗く"
+],
+"Ambient light effect": [
+"外周のライトエフェクトを切り替える",
+"外周 効果"
+],
+"Ambient light mode": [
+"アンビエントライトのモードを切り替える",
+"周囲照明 モード"
+],
+"Ambient light on/off": [
+"アンビエントライトのオン/オフ",
+"周囲照明 切替"
+],
+"Analog WASD preset": [
+"WASD をジョイスティックとして使うプリセット",
+"WASD アナログ"
+],
+"Android mode": [
+"Android モードに切り替える",
+"Android"
+],
+"App Exposé": [
+"現在のアプリのウインドウを表示",
+"アプリ 窓一覧"
+],
+"App list": [
+"アプリ一覧",
+"アプリ 一覧"
+],
+"App settings": [
+"アプリの設定を開く",
+"アプリ 設定"
+],
+"App switcher": [
+"アプリスイッチャー",
+"アプリ 切替"
+],
+"App windows": [
+"現在のアプリのウインドウを表示",
+"アプリ 窓一覧"
+],
+"App windows (Ctrl+↓)": [
+"アプリケーションウインドウ（Ctrl+↓）",
+"アプリ ウインドウ"
+],
+"Apps / Launchpad": [
+"アプリケーション/Launchpad",
+"アプリ"
+],
+"Area screenshot": [
+"選択範囲のスクリーンショットを撮る",
+"範囲 撮影"
+],
+"Arrow down": [
+"下矢印キー",
+"↓"
+],
+"Arrow down (S)": [
+"下矢印キー（S）",
+"↓"
+],
+"Arrow keys": [
+"矢印キー",
+"矢印キー"
+],
+"Arrow left": [
+"左矢印キー",
+"←"
+],
+"Arrow left (A)": [
+"左矢印キー（A）",
+"←"
+],
+"Arrow right": [
+"右矢印キー",
+"→"
+],
+"Arrow right (D)": [
+"右矢印キー（D）",
+"→"
+],
+"Arrow up": [
+"上矢印キー",
+"↑"
+],
+"Arrow up (W)": [
+"上矢印キー（W）",
+"↑"
+],
+"Assistant": [
+"音声アシスタント",
+"音声 アシスト"
+],
+"Auto sleep off": [
+"自動スリープをオフにする",
+"自動スリープ オフ"
+],
+"Auto sleep on": [
+"自動スリープをオンにする",
+"自動スリープ オン"
+],
+"Auto sleep on/off": [
+"自動スリープのオン/オフ",
+"自動 スリープ"
+],
+"AutoSum": [
+"オートSUM",
+"オート SUM"
+],
+"Back": [
+"戻る",
+"戻る"
+],
+"Back color": [
+"背景色を切り替える",
+"背景色"
+],
+"Back to stored effect": [
+"保存済みのライトエフェクトに戻す",
+"保存済み 復帰"
+],
+"Back to stored lighting": [
+"保存済みのライトエフェクトに戻す",
+"保存済み 復帰"
+],
+"Backlight brighter": [
+"バックライトを明るくする",
+"ライト+"
+],
+"Backlight brightness": [
+"バックライトの明るさを調整",
+"明るさ"
+],
+"Backlight color": [
+"バックライトの色を切り替える",
+"ライト色"
+],
+"Backlight colour": [
+"バックライトの色を切り替える",
+"ライト色"
+],
+"Backlight darker": [
+"バックライトを暗くする",
+"ライト−"
+],
+"Backlight dimmer": [
+"バックライトを暗くする",
+"ライト−"
+],
+"Backlight down": [
+"バックライトを暗くする",
+"暗く"
+],
+"Backlight effect": [
+"バックライトのライトエフェクトを切り替える",
+"効果"
+],
+"Backlight level": [
+"バックライトの明るさを調整",
+"明るさ"
+],
+"Backlight off": [
+"すべてのバックライトを消す",
+"全消灯"
+],
+"Backlight off / power saving": [
+"バックライトのオン/オフ（省電力）",
+"バック ライト切替"
+],
+"Backlight on/off": [
+"バックライトのオン/オフ",
+"ライト 切替"
+],
+"Backlight profile": [
+"バックライトのプロファイルを選択",
+"照明設定"
+],
+"Backlight speed": [
+"バックライトの速度を切り替える",
+"照明速度"
+],
+"Backlight steady / breathe / off": [
+"バックライトの常時点灯/ブリージング/消灯",
+"点灯 明滅"
+],
+"Backlight up": [
+"バックライトを明るくする",
+"明るく"
+],
+"Backspace": [
+"Backspace キー",
+"Bksp"
+],
+"Backtick": [
+"` を入力",
+"`"
+],
+"Backtick / tilde": [
+"` / ~ を入力",
+"` /~"
+],
+"Backtick `": [
+"バッククォート ` を入力",
+"`"
+],
+"Badge light color": [
+"バッジのライトカラーを切り替える",
+"バッジ 色切替"
+],
+"Badge light effect": [
+"バッジのライトエフェクトを切り替える",
+"バッジ 効果"
+],
+"Basics": [
+"基本操作",
+"基本操作"
+],
+"Battery level": [
+"電池残量を確認",
+"電池残量"
+],
+"Battery-save on/off": [
+"省電力モードのオン/オフ",
+"省電力 切替"
+],
+"Bigger text": [
+"フォントサイズを大きくする",
+"文字拡大"
+],
+"Bluetooth 1": [
+"Bluetooth デバイス 1 に切り替える",
+"BT 1"
+],
+"Bluetooth 1-3": [
+"Bluetooth デバイス 1-3 を切り替える",
+"BT 1-3"
+],
+"Bluetooth 1–3": [
+"Bluetooth デバイス 1–3 に切り替える",
+"BT 1–3"
+],
+"Bluetooth 2": [
+"Bluetooth デバイス 2 に切り替える",
+"BT 2"
+],
+"Bluetooth 3": [
+"Bluetooth デバイス 3 に切り替える",
+"BT 3"
+],
+"Bluetooth channel 1–2": [
+"Bluetooth デバイス 1–2 に切り替える",
+"BT 1–2"
+],
+"Bluetooth device": [
+"Bluetooth デバイスを切り替える",
+"BT 切替"
+],
+"Bluetooth device 1": [
+"Bluetooth デバイス 1 に切り替える",
+"BT 1"
+],
+"Bluetooth device 1–3": [
+"Bluetooth デバイス 1–3 を切り替える",
+"BT 1–3"
+],
+"Bluetooth device 1–4": [
+"Bluetooth デバイス 1–4 を切り替える",
+"BT 1–4"
+],
+"Bluetooth device 2": [
+"Bluetooth デバイス 2 に切り替える",
+"BT 2"
+],
+"Bluetooth device 3": [
+"Bluetooth デバイス 3 に切り替える",
+"BT 3"
+],
+"Bluetooth device 4": [
+"Bluetooth デバイス 4 に切り替える",
+"BT 4"
+],
+"Bluetooth mode": [
+"Bluetooth モードに切り替える",
+"BT モード"
+],
+"Bluetooth pairing": [
+"Bluetooth ペアリング",
+"BT ペア設定"
+],
+"Body text": [
+"本文",
+"本文"
+],
+"Bold": [
+"太字",
+"太字"
+],
+"Bookmarks": [
+"お気に入り",
+"お気に 入り"
+],
+"Bottom light effect": [
+"底面ライトバーのライトエフェクトを切り替える",
+"底面 効果"
+],
+"Bottom light on/off": [
+"底面ライトバーのオン/オフ",
+"底面灯 切替"
+],
+"Breathing": [
+"ブリージング",
+"明滅"
+],
+"Breathing cyan": [
+"シアンのブリージング",
+"シアン 明滅"
+],
+"Breathing effect": [
+"ブリージングエフェクト",
+"明滅"
+],
+"Brighter": [
+"明るくする",
+"明るく"
+],
+"Brightness (5 levels)": [
+"バックライトの明るさを調整（5 段階）",
+"明るさ 5段階"
+],
+"Brightness down": [
+"バックライトを暗くする",
+"ライト−"
+],
+"Brightness up": [
+"バックライトを明るくする",
+"ライト+"
+],
+"Broadcast function": [
+"ブロードキャスト機能をオンにする",
+"配信 機能"
+],
+"Browser": [
+"ブラウザーを開く",
+"ブラウザ"
+],
+"Browser bookmarks": [
+"ブラウザーのブックマークを開く",
+"お気に 入り"
+],
+"Browser home": [
+"ブラウザーのホームページを開く",
+"ホーム"
+],
+"Brush and color": [
+"ブラシとカラー",
+"ブラシ 色"
+],
+"Brush tool": [
+"ブラシツール",
+"ブラシ"
+],
+"Bulleted list": [
+"箇条書き",
+"箇条書き"
+],
+"CHERRY key on / off": [
+"CHERRY キーの有効化/無効化",
+"CHERRY 切替"
+],
+"CHERRY key on/off": [
+"CHERRY キーの無効化/有効化",
+"CHERRY 切替"
+],
+"CHERRY software / download": [
+"CHERRY ソフトウェアまたはダウンロードページを開く",
+"アプリ DL"
+],
+"Calculator": [
+"電卓を開く",
+"電卓"
+],
+"Calculator / custom": [
+"電卓（カスタマイズ可能）",
+"電卓"
+],
+"Cancel mode": [
+"現在のモードを解除",
+"モード解除"
+],
+"Cancel pairing": [
+"ペアリングをキャンセル",
+"ペア設定 中止"
+],
+"Caps Lock": [
+"Caps Lock",
+"Caps Lock"
+],
+"Capture active window": [
+"アクティブなウィンドウのスクリーンショットを撮る",
+"ウィンドウ 撮影"
+],
+"Capture and input": [
+"スクリーンショットと入力",
+"画面撮影 入力"
+],
+"Capture and meetings": [
+"スクリーンショットと会議",
+"画面撮影 会議"
+],
+"Capture area": [
+"選択範囲のスクリーンショットを撮る",
+"範囲撮影"
+],
+"Capture screen": [
+"画面全体のスクリーンショットを撮る",
+"全画面 撮影"
+],
+"Capture toolbar": [
+"スクリーンショットと画面収録のツールバー",
+"撮影 録画"
+],
+"Change brightness": [
+"バックライトの明るさを切り替える",
+"明るさ"
+],
+"Change color": [
+"ライトの色を変更",
+"色変更"
+],
+"Change color (RGB)": [
+"ライトの色を変更（RGB）",
+"次の色"
+],
+"Change color of zone 1-5": [
+"ゾーン 1-5 の色を変更",
+"色変更 1-5"
+],
+"Change effect speed": [
+"ライトエフェクトの速度を調整",
+"効果 速度"
+],
+"Change light color": [
+"ライトの色を切り替える",
+"ライト色"
+],
+"Change saturation": [
+"色の彩度を調整",
+"彩度調整"
+],
+"Chat": [
+"チャット",
+"チャット"
+],
+"Check battery": [
+"電池残量を確認",
+"電池残量"
+],
+"Check link and profile": [
+"接続状態とプロファイルを確認",
+"接続 設定確認"
+],
+"Christmas": [
+"クリスマス",
+"クリスマス"
+],
+"ChromeOS layout": [
+"ChromeOS 配列に切り替える",
+"Chrome OS"
+],
+"Clear custom lighting": [
+"カスタムライト設定を消去",
+"照明 消去"
+],
+"Clear formatting": [
+"書式をクリア",
+"書式 クリア"
+],
+"Clear onboard settings": [
+"オンボード設定をすべて消去",
+"内蔵設定 全消去"
+],
+"Clear pairing": [
+"ペアリングを消去",
+"消去"
+],
+"Clear profile macros": [
+"現在のプロファイルのマクロを消去",
+"マクロ 消去"
+],
+"Clear recording": [
+"記録したライトエフェクトを消去",
+"記録消去"
+],
+"Clipboard history": [
+"クリップボードの履歴を開く",
+"クリップ 履歴"
+],
+"Clipping mask": [
+"クリッピングマスクを作成",
+"クリップ マスク"
+],
+"Clone stamp": [
+"コピースタンプツール",
+"コピー スタンプ"
+],
+"Close desktop": [
+"現在の仮想デスクトップを閉じる",
+"デスク 閉じる"
+],
+"Close editor": [
+"エディターを閉じる",
+"エディター 閉じる"
+],
+"Close tab": [
+"タブを閉じる",
+"タブ 閉じる"
+],
+"Close window": [
+"ウインドウを閉じる",
+"閉じる"
+],
+"Close workbook": [
+"ブックを閉じる",
+"ブック 閉じる"
+],
+"Color cycle": [
+"カラーサイクル",
+"色 循環"
+],
+"Color palette": [
+"カラーパレットから色を選択",
+"色選択"
+],
+"Color select mode": [
+"カラー選択モードに入る",
+"色選択"
+],
+"Colour cycle": [
+"カラーサイクル",
+"色循環"
+],
+"Colour wave": [
+"レインボーウェーブ（もう一度押すと方向を変更）",
+"虹 波"
+],
+"Colour wave centre out": [
+"レインボーウェーブ（中央から外側）",
+"虹 中央→外"
+],
+"Colour wave left": [
+"レインボーウェーブ（右から左）",
+"虹 ←"
+],
+"Colour wave right": [
+"レインボーウェーブ（左から右）",
+"虹 →"
+],
+"Colour wave upwards": [
+"レインボーウェーブ（下から上）",
+"虹 ↑"
+],
+"Command Palette": [
+"コマンド パレットを表示",
+"コマンド パレット"
+],
+"Computer sleep": [
+"PC をスリープ状態にする",
+"スリープ"
+],
+"Connect 2.4G": [
+"2.4G で接続",
+"2.4G 接続"
+],
+"Console": [
+"コンソールを開く",
+"コンソール"
+],
+"Context menu": [
+"コンテキストメニュー",
+"右 クリック"
+],
+"Control Center": [
+"コントロールセンター",
+"クイック 設定"
+],
+"Control panel": [
+"コントロール パネル",
+"設定 パネル"
+],
+"Copy": [
+"コピー",
+"コピー"
+],
+"Copy formatting": [
+"書式をコピー",
+"書式 コピー"
+],
+"Copy line down": [
+"行を下へコピー",
+"下へコピー"
+],
+"Copy page link": [
+"ページのリンクをコピー",
+"リンク コピー"
+],
+"Cortana": [
+"Cortana を起動",
+"Cortana"
+],
+"Create table": [
+"テーブルの作成",
+"表作成"
+],
+"Crop tool": [
+"切り抜きツール",
+"切り抜き"
+],
+"Cross": [
+"十字カーソルエフェクト",
+"十字"
+],
+"Ctrl+Alt+Del": [
+"Ctrl+Alt+Del",
+"Ctrl+Alt Del"
+],
+"Curves": [
+"トーンカーブを開く",
+"トーン カーブ"
+],
+"Custom analog profile": [
+"カスタムアナログプロファイルに切り替える",
+"カスタム"
+],
+"Custom backlight": [
+"カスタムバックライトを選択",
+"カスタム 照明"
+],
+"Custom backlight color": [
+"カスタムバックライトカラーを使用",
+"カスタム 色"
+],
+"Custom effect 1": [
+"カスタムライトエフェクト 1",
+"カスタム 1"
+],
+"Custom effect 2": [
+"カスタムライトエフェクト 2",
+"カスタム 2"
+],
+"Custom from driver": [
+"ドライバーのカスタム設定を使用",
+"カスタム"
+],
+"Custom light": [
+"カスタムライト",
+"カスタム"
+],
+"Custom light 1/2": [
+"カスタムライトエフェクト 1/2",
+"カスタム 1/2"
+],
+"Custom lighting": [
+"カスタムライト設定を使用",
+"カスタム 照明"
+],
+"Custom lighting slot": [
+"カスタムライト設定を選択",
+"照明 選択"
+],
+"Custom profile": [
+"カスタムプロファイル",
+"カスタム"
+],
+"Custom zone 1": [
+"カスタムゾーン 1 のオン/オフ",
+"ゾーン1 切替"
+],
+"Custom zone 2": [
+"カスタムゾーン 2 のオン/オフ",
+"ゾーン2 切替"
+],
+"Cut": [
+"切り取り",
+"切り取り"
+],
+"Cycle backlight brightness": [
+"バックライトの明るさを順に切り替える",
+"明るさ"
+],
+"Cycle backlight level": [
+"バックライトの明るさを順に切り替える",
+"明るさ 切替"
+],
+"Cycle brightness": [
+"明るさを順に切り替える",
+"明るさ 切替"
+],
+"Cycle connection modes": [
+"接続モードを順に切り替える",
+"接続切替"
+],
+"Cycle light zone": [
+"調整するライトゾーンを切り替える",
+"ゾーン切替"
+],
+"Cycle onboard profiles": [
+"オンボードプロファイル 1–4 を順に切り替える",
+"内蔵設定 1–4"
+],
+"Cycle profiles": [
+"プロファイルを順に切り替える",
+"設定切替"
+],
+"Cycle seven colors": [
+"7色のバックライトを順に切り替える",
+"7色"
+],
+"Cycle seven colours": [
+"バックライトの7色を順に切り替える",
+"7色切替"
+],
+"Cycle side brightness": [
+"ライトバーの明るさを順に切り替える",
+"バー 明るさ"
+],
+"Cycle side speed": [
+"ライトバーの速度を順に切り替える",
+"バー 速度"
+],
+"Cycle wired/BT/2.4G": [
+"有線/Bluetooth/2.4G 接続を順に切り替える",
+"接続切替"
+],
+"Debounce 10 ms": [
+"デバウンス時間を 10 ms に設定",
+"チャタ対策 10ms"
+],
+"Debounce 15 ms": [
+"デバウンス時間を 15 ms に設定",
+"チャタ対策 15ms"
+],
+"Debounce 25 ms": [
+"デバウンス時間を 25 ms に設定",
+"チャタ対策 25ms"
+],
+"Debounce 5 ms": [
+"デバウンス時間を 5 ms に設定",
+"チャタ対策 5ms"
+],
+"Deeper actuation": [
+"アクチュエーションポイントを深くする",
+"深く"
+],
+"Default / custom layout": [
+"標準配列/カスタム配列を切り替える",
+"標準 カスタム"
+],
+"Default colors": [
+"描画色と背景色を初期設定に戻す",
+"初期色"
+],
+"Default layer": [
+"デフォルトレイヤーに戻る",
+"標準層"
+],
+"Default lighting": [
+"既定のライトエフェクトに戻す",
+"照明 初期化"
+],
+"Default preset (1.2 mm)": [
+"標準プリセット（1.2 mm）",
+"標準 1.2mm"
+],
+"Default preset (2.0 mm)": [
+"標準プリセット（2.0 mm）",
+"標準 2.0mm"
+],
+"Default profile": [
+"デフォルトのプロファイルに戻す",
+"初期設定"
+],
+"Delete": [
+"Delete",
+"Delete"
+],
+"Delete all macros": [
+"すべてのマクロを削除",
+"マクロ 全削除"
+],
+"Delete cells": [
+"セルを削除",
+"セル削除"
+],
+"Delete current profile": [
+"現在のプロファイルを削除",
+"設定削除"
+],
+"Delete line": [
+"行を削除",
+"行削除"
+],
+"Delete previous word": [
+"前の単語を削除",
+"前の単語 削除"
+],
+"Deselect": [
+"選択を解除",
+"選択解除"
+],
+"Desktop": [
+"デスクトップに戻る",
+"デスク トップ"
+],
+"Dial: backlight": [
+"ダイヤルをバックライト調整に切り替える",
+"ダイヤル ライト"
+],
+"Dial: scroll": [
+"ダイヤルをページのスクロールに切り替える",
+"ダイヤル スクロール"
+],
+"Dial: volume": [
+"ダイヤルを音量調整に切り替える",
+"ダイヤル 音量"
+],
+"Dial: zoom": [
+"ダイヤルをズーム操作に切り替える",
+"ダイヤル ズーム"
+],
+"Dictation": [
+"音声入力",
+"音声入力"
+],
+"Dimmer": [
+"暗くする",
+"暗く"
+],
+"Display mode": [
+"ライトエフェクトのデモモード",
+"ライト デモ"
+],
+"Display: confirm": [
+"キーボードのディスプレイで決定",
+"決定"
+],
+"Display: next": [
+"キーボードのディスプレイで次のページに移動",
+"次ページ"
+],
+"Display: previous": [
+"キーボードのディスプレイで前のページに移動",
+"前ページ"
+],
+"Do Not Disturb": [
+"おやすみモードのオン/オフ",
+"おやすみ"
+],
+"Do Not Disturb, wired only": [
+"おやすみモード（有線接続時のみ）",
+"おやすみ"
+],
+"Do not disturb": [
+"おやすみモード",
+"おやすみ"
+],
+"Docs: editing": [
+"ドキュメント：編集",
+"編集"
+],
+"Docs: paragraph": [
+"ドキュメント：段落",
+"段落"
+],
+"Docs: text": [
+"ドキュメント：文字",
+"文字"
+],
+"Dot light down": [
+"ドットマトリクスライトを暗くする",
+"ドット 暗く"
+],
+"Dot light effect": [
+"ドットマトリクスのライトエフェクトを切り替える",
+"ドット 効果"
+],
+"Dot light faster": [
+"ドットマトリクスライトのエフェクトを速くする",
+"ドット 速く"
+],
+"Dot light on/off": [
+"ドットマトリクスライトのオン/オフ",
+"ドット 切替"
+],
+"Dot light slower": [
+"ドットマトリクスライトのエフェクトを遅くする",
+"ドット 遅く"
+],
+"Dot light up": [
+"ドットマトリクスライトを明るくする",
+"ドット 明るく"
+],
+"Dot-matrix effect": [
+"ドットマトリクスのライトエフェクトを切り替える",
+"ドット 効果"
+],
+"Down arrow": [
+"下矢印キー",
+"↓"
+],
+"Edit cell": [
+"セルを編集",
+"セル編集"
+],
+"Edit row lights": [
+"行ごとにライトをカスタマイズ",
+"行別設定"
+],
+"Edit single-key lights": [
+"キーごとにライトをカスタマイズ",
+"キー別 設定"
+],
+"Editing": [
+"編集",
+"編集"
+],
+"Editing and files": [
+"編集とファイル",
+"編集 ファイル"
+],
+"Effect color": [
+"ライトエフェクトの色を選択",
+"色選択"
+],
+"Effect direction": [
+"ライトエフェクトの方向を切り替える",
+"効果 方向"
+],
+"Effect faster": [
+"ライトエフェクトを速くする",
+"速度+"
+],
+"Effect runs left": [
+"ライトエフェクトを左に流す",
+"ライト←"
+],
+"Effect runs right": [
+"ライトエフェクトを右に流す",
+"ライト→"
+],
+"Effect slower": [
+"ライトエフェクトを遅くする",
+"速度−"
+],
+"Effect speed": [
+"ライトエフェクトの速度を切り替える",
+"効果 速度"
+],
+"Effect speed (5 levels)": [
+"ライトエフェクトの速度を調整（5 段階）",
+"速度 5段階"
+],
+"Effects, group 1": [
+"ライトエフェクトを切り替える（グループ 1）",
+"効果 1"
+],
+"Effects, group 2": [
+"ライトエフェクトを切り替える（グループ 2）",
+"効果 2"
+],
+"Effects, group 3": [
+"ライトエフェクトを切り替える（グループ 3）",
+"効果 3"
+],
+"Effects, group 4": [
+"ライトエフェクトを切り替える（グループ 4）",
+"効果 4"
+],
+"Effects, group 5": [
+"ライトエフェクトを切り替える（グループ 5）",
+"効果 5"
+],
+"Effects, group 6": [
+"ライトエフェクトを切り替える（グループ 6）",
+"効果 6"
+],
+"Eject": [
+"ディスクを取り出す",
+"取り出す"
+],
+"Email": [
+"メールを開く",
+"メール"
+],
+"Emoji": [
+"絵文字パネル",
+"絵文字"
+],
+"Emoji & symbols": [
+"絵文字と記号",
+"絵文字 記号"
+],
+"Emoji and symbols": [
+"絵文字と記号",
+"絵文字 記号"
+],
+"Emoji panel": [
+"絵文字パネルを開く",
+"絵文字"
+],
+"Emoji picker": [
+"絵文字パネル",
+"絵文字"
+],
+"Empty Trash": [
+"ゴミ箱を空にする",
+"ゴミ箱 空にする"
+],
+"End": [
+"End キーを入力",
+"End"
+],
+"Enter date": [
+"現在の日付を入力",
+"今日の日付"
+],
+"Entry and formulas": [
+"入力と数式",
+"入力と数式"
+],
+"Erase RGB setting": [
+"RGB カラー設定を消去",
+"RGB 消去"
+],
+"Eraser": [
+"消しゴムツール",
+"消しゴム"
+],
+"Esc": [
+"Esc キー",
+"Esc"
+],
+"Esports profile": [
+"eスポーツ用プロファイル",
+"eスポーツ"
+],
+"Explorer": [
+"エクスプローラーを開く",
+"ファイル"
+],
+"Eyedropper": [
+"スポイトツール",
+"スポイト"
+],
+"F13": [
+"F13",
+"F13"
+],
+"F1–F12": [
+"F1–F12",
+"F1–F12"
+],
+"F5 & F6 as F-keys": [
+"F5/F6 をファンクションキーに切り替える",
+"F5/F6"
+],
+"FKC hotkey": [
+"カスタムホットキー（FKC）のオン/オフ",
+"FKC 切替"
+],
+"FPS rapid-trigger preset": [
+"FPS 用ラピッドトリガープリセット",
+"FPS RT"
+],
+"Factory reset": [
+"工場出荷時に戻す",
+"初期化"
+],
+"Fast forward": [
+"早送り",
+"早送り"
+],
+"Fast-forward": [
+"次の曲/早送り",
+"次の曲 早送り"
+],
+"Faster": [
+"ライトエフェクトを速くする",
+"速く"
+],
+"Faster effect": [
+"ライトエフェクトを速くする",
+"速度+"
+],
+"Faster lighting effect": [
+"ライトエフェクトを速くする",
+"効果 速く"
+],
+"File Explorer": [
+"エクスプローラーを開く",
+"ファイル"
+],
+"File explorer": [
+"エクスプローラーを開く",
+"ファイル"
+],
+"Files and basics": [
+"ファイルと基本操作",
+"基本操作"
+],
+"Fill background": [
+"背景色で塗りつぶす",
+"背景色 塗りつぶし"
+],
+"Fill dialog": [
+"塗りつぶしダイアログを開く",
+"塗りつぶし"
+],
+"Fill down": [
+"下方向へコピー",
+"下へコピー"
+],
+"Fill foreground": [
+"描画色で塗りつぶす",
+"描画色 塗りつぶし"
+],
+"Fill selection": [
+"選択範囲に一括入力",
+"一括入力"
+],
+"Find": [
+"検索",
+"検索"
+],
+"Find and replace": [
+"検索と置換",
+"検索と置換"
+],
+"Find in page": [
+"ページ内を検索",
+"ページ内 検索"
+],
+"Finder": [
+"Finder を開く",
+"Finder"
+],
+"Finish macro recording": [
+"マクロの記録を終了",
+"記録 終了"
+],
+"Fire effect": [
+"炎のライトエフェクト",
+"炎"
+],
+"Fixed backlight effect": [
+"固定ライトエフェクトを選択",
+"固定 効果"
+],
+"Fixed colour": [
+"常時点灯（もう一度押すと色を変更）",
+"常時点灯"
+],
+"Flowing light": [
+"流れる光のエフェクト",
+"流れ"
+],
+"Fn lock": [
+"Fn ロックのオン/オフ",
+"Fn ロック"
+],
+"Fn lock on/off": [
+"Fn ロックのオン/オフ",
+"Fn ロック"
+],
+"Focus the Dock": [
+"フォーカスを Dock に移動",
+"Dock"
+],
+"Focus the menu bar": [
+"フォーカスをメニューバーに移動",
+"メニュー バー"
+],
+"Force 2.4G pairing": [
+"2.4G の強制ペアリング",
+"強制 ペア設定"
+],
+"Force quit": [
+"アプリを強制終了",
+"強制終了"
+],
+"Format Cells": [
+"セルの書式設定",
+"セル書式"
+],
+"Format and table": [
+"書式とテーブル",
+"書式 表"
+],
+"Format document": [
+"ドキュメントのフォーマット",
+"整形"
+],
+"Forward": [
+"進む",
+"進む"
+],
+"Forward delete": [
+"カーソルの右側の文字を削除",
+"前方削除"
+],
+"Free transform": [
+"自由変形",
+"自由変形"
+],
+"Free-roam lighting": [
+"フリーローム照明",
+"自由 照明"
+],
+"Front color": [
+"前景色を切り替える",
+"前景色"
+],
+"Front light bar effect": [
+"前面ライトバーのライトエフェクトを切り替える",
+"前面 効果"
+],
+"Front light brightness": [
+"前面ライトの明るさを調整",
+"前面 明るさ"
+],
+"Front light effect": [
+"前面ライトのエフェクトを切り替える",
+"前面 効果"
+],
+"Full color": [
+"フルカラーに切り替える",
+"フル カラー"
+],
+"Full screenshot": [
+"画面全体のスクリーンショットを撮る",
+"全画面 撮影"
+],
+"Full-board effects": [
+"キーボード全体のライトエフェクト",
+"全体 効果"
+],
+"Game Mode on/off": [
+"ゲームモードのオン/オフ",
+"ゲーム 切替"
+],
+"Game light preset": [
+"ゲーム用プリセットライトエフェクト",
+"ゲーム灯"
+],
+"Game light zones": [
+"ゲーム用ライトのエリアを切り替える",
+"ゲーム 照明"
+],
+"Game lighting 1-3": [
+"ゲーム用ライトモード 1-3",
+"ゲーム灯 1-3"
+],
+"Game lighting 1–3": [
+"ゲーム用ライト 1–3",
+"ゲーム灯 1–3"
+],
+"Game lighting 1–8": [
+"ゲーム用ライト 1–8",
+"ゲーム 1–8"
+],
+"Game lighting preset": [
+"ゲーム用ライトモード",
+"ゲーム 照明"
+],
+"Game mode": [
+"ゲームモードを切り替える",
+"ゲーム モード"
+],
+"Game mode (Win lock)": [
+"ゲームモードのオン/オフ（Win ロック）",
+"ゲーム 切替"
+],
+"Game screenshot": [
+"ゲームのスクリーンショットを撮る",
+"ゲーム 撮影"
+],
+"Gaming mode": [
+"ゲーミングモードのオン/オフ",
+"ゲーム 切替"
+],
+"Gaming mode (Win lock)": [
+"ゲームモードで Win キーをロック",
+"Win ロック"
+],
+"Gaming mode on/off": [
+"ゲームモードのオン/オフ",
+"ゲーム 切替"
+],
+"Gaming profile": [
+"ゲーム用プロファイル",
+"ゲーム"
+],
+"General": [
+"基本操作",
+"基本操作"
+],
+"Gesture pad sensitivity": [
+"ジェスチャーバーの感度",
+"バー感度"
+],
+"Get info": [
+"情報を見る",
+"情報を見る"
+],
+"Go back": [
+"前の位置に戻る",
+"戻る"
+],
+"Go to beginning": [
+"ワークシートの先頭に移動",
+"先頭へ"
+],
+"Go to definition": [
+"定義へ移動",
+"定義へ"
+],
+"Go to folder": [
+"フォルダへ移動",
+"フォルダ 移動"
+],
+"Go to last cell": [
+"最後のセルに移動",
+"最終セル"
+],
+"Go to last tab": [
+"最後のタブに移動",
+"最後のタブ"
+],
+"Go to line": [
+"指定行へ移動",
+"行へ移動"
+],
+"Go to symbol": [
+"ファイル内のシンボルへ移動",
+"シンボル 移動"
+],
+"Go to tab 1": [
+"1 番目のタブに移動",
+"タブ 1"
+],
+"Gradient": [
+"グラデーション",
+"グラデ"
+],
+"Gradient and bucket": [
+"グラデーションツールと塗りつぶしツール",
+"グラデ 塗りつぶし"
+],
+"Group layers": [
+"レイヤーをグループ化",
+"グループ化"
+],
+"Hand tool": [
+"手のひらツール",
+"手のひら"
+],
+"Heading 1": [
+"見出し 1",
+"見出し 1"
+],
+"Heading 2": [
+"見出し 2",
+"見出し 2"
+],
+"Heading 3": [
+"見出し 3",
+"見出し 3"
+],
+"Healing tools": [
+"修復ブラシツール",
+"修復ブラシ"
+],
+"Hide app": [
+"現在のアプリを隠す",
+"隠す"
+],
+"Hide rows": [
+"選択した行を非表示にする",
+"行非表示"
+],
+"High-sensitivity preset": [
+"高感度プリセット",
+"高感度"
+],
+"History": [
+"履歴を開く",
+"履歴"
+],
+"Hold for FN2": [
+"押している間だけ FN2 レイヤーに切り替える",
+"押す間 FN2"
+],
+"Hold game mode on": [
+"ゲームモードのスイッチをロック",
+"ゲーム 固定"
+],
+"Hold to dictate outside WeChat": [
+"WeChat 以外で長押しして音声入力",
+"長押し 音声入力"
+],
+"Hold while plugging in: factory reset": [
+"キーを押したままケーブルを接続して工場出荷時の状態に戻す",
+"初期化"
+],
+"Home": [
+"Home キーを入力",
+"Home"
+],
+"Home / browser": [
+"ホームページを開く（ブラウザーを起動）",
+"ホーム"
+],
+"Home page": [
+"ホームページを開く",
+"ホーム"
+],
+"Home screen": [
+"ホーム画面に戻る",
+"ホーム"
+],
+"Hue down": [
+"色相を下げる",
+"色相-"
+],
+"Hue up": [
+"色相を上げる",
+"色相+"
+],
+"Indicator bar colour": [
+"インジケーターバーの色を切り替える",
+"バー 色"
+],
+"Indicator bar mode": [
+"インジケーターバーのモードを切り替える",
+"バー モード"
+],
+"Indicator brighter": [
+"インジケーターを明るくする",
+"表示灯+"
+],
+"Indicator color": [
+"インジケーターの色を変更",
+"表示灯 色"
+],
+"Indicator dimmer": [
+"インジケーターを暗くする",
+"表示灯−"
+],
+"Indicator faster": [
+"インジケーターのライトエフェクトを速くする",
+"表示灯 速く"
+],
+"Indicator light effect": [
+"インジケーターのライトエフェクトを切り替える",
+"表示灯 効果"
+],
+"Indicator lights on/off": [
+"インジケーターのオン/オフ",
+"表示灯 切替"
+],
+"Indicator mode": [
+"インジケーターのモードを切り替える",
+"表示灯 モード"
+],
+"Indicator slower": [
+"インジケーターのライトエフェクトを遅くする",
+"表示灯 遅く"
+],
+"Insert": [
+"Insert キーを入力",
+"Insert"
+],
+"Insert cells": [
+"セルを挿入",
+"セル挿入"
+],
+"Insert line above": [
+"行を上に挿入",
+"上に挿入"
+],
+"Insert line below": [
+"行を下に挿入",
+"下に挿入"
+],
+"Insert link": [
+"リンクを挿入",
+"リンク 挿入"
+],
+"Invert selection": [
+"選択範囲を反転",
+"選択反転"
+],
+"Italic": [
+"斜体",
+"斜体"
+],
+"Jump to data edge": [
+"データ範囲の端に移動",
+"データ端"
+],
+"Keep battery shown": [
+"電池残量を常に表示",
+"電池残量 常時表示"
+],
+"Key illumination effect": [
+"キーのライトエフェクトを切り替える",
+"キー照明"
+],
+"Key layer 1–3": [
+"キーレイヤー 1–3 を切り替える",
+"レイヤー 1–3"
+],
+"Key lock": [
+"キーロックのオン/オフ",
+"キー ロック"
+],
+"Key speed": [
+"キーの応答速度",
+"応答 速度"
+],
+"Keyboard light down": [
+"キーボードのバックライトを暗くする",
+"キー照明−"
+],
+"Keyboard light up": [
+"キーボードのバックライトを明るくする",
+"キー照明+"
+],
+"Keyboard shortcuts": [
+"キーボード ショートカットを開く",
+"キー設定"
+],
+"Keypad *": [
+"テンキーの *",
+"テンキー *"
+],
+"Keypad +": [
+"テンキーの +",
+"テンキー +"
+],
+"Keypad -": [
+"テンキーの -",
+"テンキー -"
+],
+"Keypad /": [
+"テンキーの /",
+"テンキー /"
+],
+"Keypad Clear": [
+"テンキーの Clear キー",
+"Clear"
+],
+"Keypad Enter": [
+"テンキーの Enter",
+"テンキー Enter"
+],
+"Knight": [
+"流れるライト",
+"流れる光"
+],
+"Knob light on/off": [
+"ノブのライトのオン/オフ",
+"ノブ照明 切替"
+],
+"LED lights on/off": [
+"LED ライトのオン/オフ",
+"LED 切替"
+],
+"Larger brush": [
+"ブラシサイズを大きくする",
+"ブラシ 大"
+],
+"Lasso tool": [
+"なげなわツール",
+"なげなわ"
+],
+"Last active tab": [
+"直前に使用したタブに戻る",
+"直前のタブ"
+],
+"Latency 16 ms": [
+"遅延時間を 16 ms に設定",
+"遅延 16ms"
+],
+"Latency 2 ms": [
+"遅延時間を 2 ms に設定",
+"遅延 2ms"
+],
+"Latency 8 ms": [
+"遅延時間を 8 ms に設定",
+"遅延 8ms"
+],
+"Launch CHERRY software": [
+"CHERRY ソフトウェアを起動",
+"アプリ"
+],
+"Launchpad": [
+"Launchpad を開く",
+"アプリ"
+],
+"Layer 1–3": [
+"レイヤー 1–3 に切り替える",
+"レイヤー 1–3"
+],
+"Layer down": [
+"次のキーレイヤー",
+"次の レイヤー"
+],
+"Layer up": [
+"前のキーレイヤー",
+"前の レイヤー"
+],
+"Layer via copy": [
+"選択範囲をコピーしたレイヤーを作成",
+"コピー レイヤー"
+],
+"Layer via cut": [
+"選択範囲をカットしたレイヤーを作成",
+"カット レイヤー"
+],
+"Layers": [
+"レイヤー",
+"レイヤー"
+],
+"Left arrow": [
+"左矢印キー",
+"←"
+],
+"Left click": [
+"左クリック",
+"左 クリック"
+],
+"Less saturated": [
+"彩度を下げる",
+"彩度-"
+],
+"Less saturation": [
+"バックライトの彩度を下げる",
+"彩度-"
+],
+"Light bar brighter": [
+"ライトバーを明るくする",
+"バー 明るさ+"
+],
+"Light bar brightness": [
+"ライトバーの明るさを切り替える",
+"バー 明るさ"
+],
+"Light bar color": [
+"ライトバーの色を変更",
+"バー 色"
+],
+"Light bar colour": [
+"ライトバーの色を切り替える",
+"バー 色"
+],
+"Light bar dimmer": [
+"ライトバーを暗くする",
+"バー 明るさ−"
+],
+"Light bar effect": [
+"ライトバーのライトエフェクトを切り替える",
+"バー 効果"
+],
+"Light bar faster": [
+"ライトバーの動きを速くする",
+"バー 速度+"
+],
+"Light bar slower": [
+"ライトバーの動きを遅くする",
+"バー 速度−"
+],
+"Light bar speed": [
+"ライトバーの速度を切り替える",
+"バー 速度"
+],
+"Light bar to power mode": [
+"ライトバーを電池残量表示に切り替える",
+"電池残量"
+],
+"Light box mode": [
+"ライトボックスのモードを切り替える",
+"ボックス モード"
+],
+"Light box on/off": [
+"ライトボックスのオン/オフ",
+"照明ボックス 切替"
+],
+"Light brighter": [
+"ライトを明るくする",
+"ライト+"
+],
+"Light color (RGB)": [
+"バックライトの色を変更（RGB モデル）",
+"RGB 色"
+],
+"Light dimmer": [
+"ライトを暗くする",
+"ライト−"
+],
+"Light effect 4": [
+"ライトエフェクト 4",
+"効果 4"
+],
+"Light effect 5": [
+"ライトエフェクト 5",
+"効果 5"
+],
+"Light strip brighter": [
+"ライトバーを明るくする",
+"バー 明るく"
+],
+"Light strip color": [
+"ライトストリップの色を切り替える",
+"テープ 色"
+],
+"Light strip dimmer": [
+"ライトバーを暗くする",
+"バー 暗く"
+],
+"Light strip effect": [
+"ライトストリップのライトエフェクトを切り替える",
+"テープ 効果"
+],
+"Light strip faster": [
+"ライトバーのエフェクトを速くする",
+"バー 速く"
+],
+"Light strip slower": [
+"ライトバーのエフェクトを遅くする",
+"バー 遅く"
+],
+"Lightbox brightness": [
+"ライトボックスの明るさを順に切り替える",
+"ボックス 明るさ"
+],
+"Lightbox color": [
+"ライトボックスの色を切り替える",
+"ボックス 色"
+],
+"Lightbox effect": [
+"ライトボックスのライトエフェクトを切り替える",
+"ボックス 効果"
+],
+"Lightbox speed": [
+"ライトボックスの速度を順に切り替える",
+"ボックス 速度"
+],
+"Lighter actuation": [
+"アクチュエーションポイントを浅くする",
+"浅く"
+],
+"Lighting demo": [
+"ライトのデモ",
+"照明デモ"
+],
+"Lighting mode": [
+"ライトのモードを切り替える",
+"ライト モード"
+],
+"Lighting off": [
+"バックライトをオフにする",
+"ライト オフ"
+],
+"Lighting pattern": [
+"バックライトのライトエフェクトを切り替える",
+"効果"
+],
+"Lights / power saving": [
+"ライトのオン/オフ・省電力モード",
+"ライト 省電力"
+],
+"Lights and screen off": [
+"ライトと小型画面をオフにして節電",
+"消灯 画面オフ"
+],
+"Lights on / off (saves power)": [
+"ライトのオン/オフ（省電力）",
+"ライト 切替"
+],
+"Lights on/off": [
+"ライトのオン/オフ",
+"ライト 切替"
+],
+"Line end": [
+"行末に移動",
+"行末"
+],
+"Line start": [
+"行頭に移動",
+"行頭"
+],
+"Load custom lighting": [
+"カスタムライト設定を読み込む",
+"照明 読込"
+],
+"Load last-used profile": [
+"前回使用したプロファイルを読み込む",
+"前回設定"
+],
+"Lock / unlock Fn": [
+"Fn キーのロック/解除",
+"Fn ロック"
+],
+"Lock / unlock Win key": [
+"Win キーのロック/解除",
+"Win ロック"
+],
+"Lock F1–F12": [
+"Fn なしで F1–F12 を入力できるように固定",
+"F1–F12 固定"
+],
+"Lock PC": [
+"PC の画面をロック",
+"画面 ロック"
+],
+"Lock WeChat": [
+"WeChat をロック",
+"WeChat ロック"
+],
+"Lock Win": [
+"Win キーをロック",
+"Win ロック"
+],
+"Lock Win & Menu": [
+"Win キーとメニューキーをロック",
+"Win/ Menu"
+],
+"Lock Win + Menu": [
+"Win キーとメニューキーのロック/解除",
+"Win/ Menu"
+],
+"Lock Win key": [
+"Win キーをロック",
+"Win ロック"
+],
+"Lock Windows key": [
+"Win キーをロック",
+"Win ロック"
+],
+"Lock Windows keys": [
+"Win キーのロック/解除",
+"Win ロック"
+],
+"Lock function keys": [
+"F キー/メディアキーを切り替える",
+"Fキー 切替"
+],
+"Lock keyboard": [
+"キーボードをロック/解除",
+"キー ロック"
+],
+"Lock light effect": [
+"ライトエフェクトをロック/解除",
+"効果 ロック"
+],
+"Lock screen": [
+"画面をロック",
+"画面 ロック"
+],
+"Lock screen (software)": [
+"画面をロック（ソフトウェアのインストールが必要）",
+"画面 ロック"
+],
+"Lock the PC": [
+"PC をロック",
+"PC ロック"
+],
+"Lock touch bar": [
+"タッチバーをロック",
+"タッチバー ロック"
+],
+"Lock/unlock Win key": [
+"Win キーのロック/解除",
+"Win ロック"
+],
+"Lock/unlock keyboard": [
+"キーボードのロック/解除",
+"キー ロック"
+],
+"Lock/unlock slider bar": [
+"タッチバーをロック/解除",
+"タッチバー ロック"
+],
+"Logo light brighter": [
+"ロゴライトを明るくする",
+"ロゴ 明るく"
+],
+"Logo light color": [
+"ロゴライトの色を変更",
+"ロゴ 色"
+],
+"Logo light colour": [
+"ロゴライトの色を切り替える",
+"ロゴ 色"
+],
+"Logo light dimmer": [
+"ロゴライトを暗くする",
+"ロゴ 暗く"
+],
+"Logo light down": [
+"ロゴライトを暗くする",
+"ロゴ 暗く"
+],
+"Logo light effect": [
+"ロゴのライトエフェクトを切り替える",
+"ロゴ 効果"
+],
+"Logo light faster": [
+"ロゴライトのエフェクトを速くする",
+"ロゴ 速く"
+],
+"Logo light slower": [
+"ロゴライトのエフェクトを遅くする",
+"ロゴ 遅く"
+],
+"Logo light speed": [
+"ロゴライトの速度を切り替える",
+"ロゴ 速度"
+],
+"Logo light up": [
+"ロゴライトを明るくする",
+"ロゴ 明るく"
+],
+"Long battery life mode": [
+"電池長持ちモード",
+"長時間"
+],
+"Longer light trail": [
+"ライトエフェクトの残光を長くする",
+"残光 長く"
+],
+"Low latency mode": [
+"低遅延モード",
+"低遅延"
+],
+"Low-power mode": [
+"低消費電力モード",
+"省電力"
+],
+"Lower LEDs on/off (HE)": [
+"下段の LED のオン/オフ（HE）",
+"下段LED 切替"
+],
+"Lower actuation point": [
+"アクチュエーションポイントの設定値を下げる",
+"AP-"
+],
+"Lowest / standard latency": [
+"最低遅延/標準遅延の切り替え",
+"遅延切替"
+],
+"Mac / iOS layout": [
+"Mac/iOS 配列に切り替える",
+"Mac"
+],
+"Mac layout": [
+"Mac 配列に切り替える",
+"Mac"
+],
+"Mac mode": [
+"Mac モードに切り替える",
+"Mac"
+],
+"Macro 1–6": [
+"マクロ 1–6",
+"マクロ 1–6"
+],
+"Macro mode on/off": [
+"マクロプログラミングモードのオン/オフ",
+"マクロ 切替"
+],
+"Macro profile 1–4": [
+"マクロプロファイル 1–4 を切り替える",
+"マクロ 設定1–4"
+],
+"Magic Fn (wireless)": [
+"Magic Fn をオンにする（ワイヤレス接続時）",
+"Magic Fn"
+],
+"Magnetic profile 1": [
+"磁気スイッチ用プロファイル 1 に切り替える",
+"磁気設定 1"
+],
+"Magnetic profile 2": [
+"磁気スイッチ用プロファイル 2 に切り替える",
+"磁気設定 2"
+],
+"Magnetic profile 3": [
+"磁気スイッチ用プロファイル 3 に切り替える",
+"磁気設定 3"
+],
+"Mail": [
+"メールを開く",
+"メール"
+],
+"Mark chat done": [
+"チャットを完了としてマーク",
+"チャット 完了"
+],
+"Marquee": [
+"マーキーエフェクト",
+"マーキー"
+],
+"Marquee tool": [
+"選択範囲ツール",
+"選択範囲"
+],
+"Maximize": [
+"ウィンドウを最大化",
+"最大化"
+],
+"Maximize window": [
+"ウィンドウを最大化",
+"最大化"
+],
+"Media": [
+"メディア プレーヤーを開く",
+"メディア"
+],
+"Media player": [
+"メディア プレーヤーを開く",
+"再生 アプリ"
+],
+"Meeting full screen": [
+"会議を全画面表示",
+"全画面"
+],
+"Menu": [
+"メニューキー",
+"メニュー"
+],
+"Menu key": [
+"メニューキー",
+"メニュー"
+],
+"Merge layers": [
+"選択したレイヤーを結合",
+"選択 結合"
+],
+"Merge visible": [
+"表示レイヤーを結合",
+"表示 結合"
+],
+"Messages": [
+"メッセージ",
+"メッセージ"
+],
+"Meteor shower": [
+"流星群",
+"流星群"
+],
+"Mic on/off": [
+"マイクのオン/オフ",
+"マイク 切替"
+],
+"Mic recording on/off": [
+"マイクの録音を開始/停止",
+"マイク 録音"
+],
+"Minesweeper": [
+"マインスイーパー",
+"マイン スイーパー"
+],
+"Minimise the window": [
+"現在のウィンドウを最小化",
+"最小化"
+],
+"Minimize": [
+"ウィンドウを最小化",
+"最小化"
+],
+"Minimize meeting": [
+"会議ウィンドウを最小化",
+"会議 最小化"
+],
+"Minimize window": [
+"ウインドウを最小化",
+"最小化"
+],
+"Mission Control": [
+"Mission Control",
+"Mission Control"
+],
+"Mission Control (Ctrl+↑)": [
+"Mission Control（Ctrl+↑）",
+"Mission Control"
+],
+"Monitor brighter": [
+"PC の画面を明るくする",
+"画面 明るく"
+],
+"Monitor dimmer": [
+"PC の画面を暗くする",
+"画面 暗く"
+],
+"More saturated": [
+"彩度を上げる",
+"彩度+"
+],
+"More saturation": [
+"バックライトの彩度を上げる",
+"彩度+"
+],
+"Mouse down": [
+"マウスポインターを下に移動",
+"マウス↓"
+],
+"Mouse left": [
+"マウスポインターを左に移動",
+"マウス←"
+],
+"Mouse left click": [
+"マウスの左クリック",
+"左 クリック"
+],
+"Mouse mode": [
+"マウスモードのオン/オフ",
+"マウス 切替"
+],
+"Mouse right": [
+"マウスポインターを右に移動",
+"マウス→"
+],
+"Mouse right click": [
+"マウスの右クリック",
+"右 クリック"
+],
+"Mouse up": [
+"マウスポインターを上に移動",
+"マウス↑"
+],
+"Move and select": [
+"移動と選択",
+"移動と選択"
+],
+"Move copied files": [
+"コピーしたファイルを移動",
+"ファイル 移動"
+],
+"Move layer down": [
+"レイヤーを背面へ移動",
+"レイヤー ↓"
+],
+"Move layer up": [
+"レイヤーを前面へ移動",
+"レイヤー ↑"
+],
+"Move line down": [
+"行を下へ移動",
+"行を下へ"
+],
+"Move line up": [
+"行を上へ移動",
+"行を上へ"
+],
+"Move the Fn key": [
+"Fn キーの位置を変更",
+"Fn 移動"
+],
+"Move the Pn key": [
+"Pn キーの位置を変更",
+"Pn 移動"
+],
+"Move the mouse pointer": [
+"マウスポインターを上/左/下/右に移動",
+"マウス 移動"
+],
+"Move to Trash": [
+"ゴミ箱に入れる",
+"ゴミ箱へ"
+],
+"Move tool": [
+"移動ツール",
+"移動"
+],
+"Multi-cursor and search": [
+"マルチカーソルと検索",
+"複数カーソル 検索"
+],
+"Multi-screen": [
+"複数のディスプレイを切り替える",
+"画面切替"
+],
+"Multi-screen display": [
+"マルチディスプレイ表示",
+"複数画面"
+],
+"Multi-screen view": [
+"マルチディスプレイ表示",
+"複数画面"
+],
+"Multiple displays": [
+"マルチディスプレイ表示",
+"複数画面"
+],
+"Music": [
+"ミュージックを開く",
+"音楽"
+],
+"Music app": [
+"ミュージックアプリを開く",
+"音楽"
+],
+"Mute": [
+"ミュート",
+"消音"
+],
+"Mute microphone": [
+"マイクをミュート",
+"マイク ミュート"
+],
+"My Computer": [
+"マイ コンピューターを開く",
+"マイPC"
+],
+"My Computer / all apps": [
+"マイ コンピューター/すべてのアプリ",
+"PC 全アプリ"
+],
+"My computer": [
+"マイ コンピューター",
+"マイPC"
+],
+"N-key / 6-key rollover": [
+"Nキーロールオーバー/6キーロールオーバーの切り替え",
+"NKRO 6KRO"
+],
+"N-key rollover": [
+"Nキーロールオーバーに切り替える",
+"NKRO"
+],
+"NKRO / 6KRO": [
+"Nキーロールオーバー/6キーロールオーバーを切り替える",
+"NKRO 6KRO"
+],
+"Navigation": [
+"コード ナビゲーション",
+"コード 移動"
+],
+"New Finder window": [
+"新規 Finder ウインドウを開く",
+"新規 Finder"
+],
+"New desktop": [
+"新しい仮想デスクトップを作成",
+"新規 デスク"
+],
+"New file": [
+"新しいファイルを作成",
+"新規 ファイル"
+],
+"New folder": [
+"新規フォルダを作成",
+"新規 フォルダ"
+],
+"New layer": [
+"新規レイヤーを作成",
+"新規 レイヤー"
+],
+"New line": [
+"改行",
+"改行"
+],
+"New line in cell": [
+"セル内で改行",
+"セル内改行"
+],
+"New sheet": [
+"新しいワークシートを挿入",
+"新規 シート"
+],
+"New task": [
+"タスクを作成",
+"新規タスク"
+],
+"Next / fast forward": [
+"次の曲/早送り",
+"次の曲 早送り"
+],
+"Next Bluetooth device": [
+"次の Bluetooth デバイスに切り替える",
+"次のBT"
+],
+"Next backlight color": [
+"次のバックライトカラーに切り替える",
+"次の色"
+],
+"Next backlight effect": [
+"バックライトを次のライトエフェクトに切り替える",
+"次の 効果"
+],
+"Next chat group": [
+"次のメッセージグループに移動",
+"次の グループ"
+],
+"Next color": [
+"次のライト色",
+"次の色"
+],
+"Next colour": [
+"次のバックライト色",
+"次の色"
+],
+"Next connection": [
+"次の接続方法に切り替える",
+"次の接続"
+],
+"Next desktop": [
+"右の仮想デスクトップに切り替える",
+"右のデスク"
+],
+"Next effect": [
+"次のライトエフェクトに切り替える",
+"次の 効果"
+],
+"Next error": [
+"次のエラーへ移動",
+"次のエラー"
+],
+"Next in history": [
+"履歴を進む",
+"進む"
+],
+"Next light effect": [
+"次のライトエフェクト",
+"次の 効果"
+],
+"Next lighting effect": [
+"次のライトエフェクト",
+"次の 効果"
+],
+"Next logo effect": [
+"次のロゴのライトエフェクトに切り替える",
+"ロゴ 次の効果"
+],
+"Next mini-screen image": [
+"小型画面の画像を切り替える",
+"次の画像"
+],
+"Next preset color": [
+"次のプリセットカラーに切り替える",
+"次の色"
+],
+"Next preset picture": [
+"小型ディスプレイを次の画像に切り替える",
+"次の画像"
+],
+"Next profile": [
+"次のプロファイルに切り替える",
+"次の設定"
+],
+"Next sheet": [
+"次のワークシートに移動",
+"次のシート"
+],
+"Next solid color": [
+"次の単色ライトに切り替える",
+"次の単色"
+],
+"Next track": [
+"次の曲",
+"次の曲"
+],
+"Next unread chat": [
+"次の未読チャットに移動",
+"次の未読"
+],
+"Notification Center": [
+"通知センター",
+"通知"
+],
+"Notifications and calendar": [
+"通知センターとカレンダーを開く",
+"通知"
+],
+"Num Lock light on/off": [
+"Num Lock ランプのオン/オフ",
+"NumLock ランプ"
+],
+"Number row as F keys": [
+"数字キーの列全体をファンクションキーに切り替える",
+"数字列 Fキー"
+],
+"Numbered list": [
+"番号付きリスト",
+"番号付き"
+],
+"Numpad standard/AI mode": [
+"テンキーの標準モード/AI モードを切り替える",
+"標準 AI"
+],
+"Off": [
+"オフ",
+"オフ"
+],
+"Office profile": [
+"オフィス用プロファイル",
+"オフィス"
+],
+"On": [
+"オン",
+"オン"
+],
+"On / off": [
+"オン/オフ",
+"オン オフ"
+],
+"Onboard profile 1": [
+"オンボードプロファイル 1 に切り替える",
+"設定 1"
+],
+"Onboard profile 1–3": [
+"オンボードプロファイル 1–3 を切り替える",
+"設定 1–3"
+],
+"Onboard profile 2": [
+"オンボードプロファイル 2 に切り替える",
+"設定 2"
+],
+"Onboard profile 3": [
+"オンボードプロファイル 3 に切り替える",
+"設定 3"
+],
+"Onboard profile 4": [
+"オンボードプロファイル 4 に切り替える",
+"設定 4"
+],
+"Onboard profiles": [
+"オンボードプロファイルを切り替える",
+"内蔵設定 切替"
+],
+"Open AI assistant": [
+"システムの AI アシスタントを開く",
+"AI 起動"
+],
+"Open CHERRY software": [
+"CHERRY ソフトウェアを開く",
+"CHERRY アプリ"
+],
+"Open DING": [
+"DING を開く",
+"DING"
+],
+"Open File Explorer": [
+"PC を開く",
+"PC"
+],
+"Open Game Bar": [
+"Xbox Game Bar を開く",
+"ゲーム バー"
+],
+"Open MSI Afterburner": [
+"MSI Afterburner を開く",
+"MSI"
+],
+"Open My PC": [
+"「PC」を開く",
+"PC"
+],
+"Open Swarm II": [
+"Swarm II を開く",
+"Swarm II"
+],
+"Open apps": [
+"開いているアプリを表示",
+"アプリ 一覧"
+],
+"Open browser": [
+"ブラウザーを開く",
+"ブラウザ"
+],
+"Open driver website": [
+"ドライバーの Web サイトを開く",
+"ドライバ"
+],
+"Open settings": [
+"設定を開く",
+"設定"
+],
+"Open software download page": [
+"ソフトウェアのダウンロードページを開く",
+"アプリ DL"
+],
+"Open web browser": [
+"Web ブラウザーを開く",
+"Web"
+],
+"Open web driver": [
+"Web ドライバーを開く",
+"Web 設定"
+],
+"Open web/desktop driver": [
+"Web 版/デスクトップ版ドライバーを開く",
+"ドライバ"
+],
+"Open workbook": [
+"ブックを開く",
+"ブック 開く"
+],
+"PC sleep": [
+"PC をスリープ状態にする",
+"スリープ"
+],
+"Page Down": [
+"次のページへ移動",
+"PgDn"
+],
+"Page Up": [
+"前のページへ移動",
+"PgUp"
+],
+"Page down": [
+"次のページへ移動",
+"PgDn"
+],
+"Page up": [
+"前のページへ移動",
+"PgUp"
+],
+"Pair (clears channel)": [
+"既存のペアリングを消去して Bluetooth ペアリングを開始",
+"消去 ペア設定"
+],
+"Pair 2.4G": [
+"2.4G ペアリング",
+"2.4G ペア設定"
+],
+"Pair 2.4G receiver": [
+"2.4G レシーバーをペアリング",
+"2.4G ペア設定"
+],
+"Pair Bluetooth": [
+"Bluetooth ペアリング",
+"BT ペア設定"
+],
+"Pair Bluetooth 1": [
+"Bluetooth デバイス 1 とペアリング",
+"BT1 ペア設定"
+],
+"Pair Bluetooth 2": [
+"Bluetooth デバイス 2 とペアリング",
+"BT2 ペア設定"
+],
+"Pair Bluetooth 3": [
+"Bluetooth デバイス 3 とペアリング",
+"BT3 ペア設定"
+],
+"Pair a new device": [
+"新しいデバイスをペアリング",
+"ペア設定"
+],
+"Pair the receiver": [
+"2.4G レシーバーとペアリング",
+"受信機 ペア設定"
+],
+"Pair this channel": [
+"現在のチャンネルで Bluetooth ペアリングを開始",
+"BT ペア設定"
+],
+"Pairing standby": [
+"ペアリング待機状態にする",
+"ペア設定 待機"
+],
+"Parent folder": [
+"上の階層のフォルダに移動",
+"上の階層"
+],
+"Paste": [
+"貼り付け",
+"貼り付け"
+],
+"Paste Special": [
+"形式を選択して貼り付け",
+"形式選択 貼り付け"
+],
+"Paste as plain text": [
+"プレーンテキストとして貼り付け",
+"書式なし 貼り付け"
+],
+"Paste formatting": [
+"書式を貼り付け",
+"書式 貼り付け"
+],
+"Pause": [
+"Pause キーを入力",
+"Pause"
+],
+"Pause / Break": [
+"Pause/Break",
+"Pause"
+],
+"Pause/Break": [
+"Pause キー",
+"Pause"
+],
+"Pen tool": [
+"ペンツール",
+"ペン"
+],
+"Per-key lighting setup": [
+"キーごとにライトの色を設定",
+"キー別 色設定"
+],
+"Percent format": [
+"パーセント表示形式",
+"%表示"
+],
+"PgDn": [
+"PgDn",
+"PgDn"
+],
+"PgUp": [
+"PgUp",
+"PgUp"
+],
+"Pick a lighting effect": [
+"10種類のライトエフェクトから選択",
+"効果 選択"
+],
+"Pick backlight color": [
+"バックライトの色選択モードに入る",
+"色選択"
+],
+"Pick colour": [
+"バックライトの色を選択",
+"色選択"
+],
+"Pick connection automatically": [
+"接続方法を自動選択",
+"自動接続"
+],
+"Pick macro slot": [
+"マクロを記録するキーを選択",
+"記録先 選択"
+],
+"Pick which lights to adjust": [
+"調整するライトのグループを切り替える",
+"照明 選択"
+],
+"Plain F keys": [
+"標準のファンクションキー",
+"標準 Fキー"
+],
+"Play / pause": [
+"再生/一時停止",
+"再生 停止"
+],
+"Play / stop": [
+"再生/停止",
+"再生 停止"
+],
+"Play/Pause": [
+"再生/一時停止",
+"再生 停止"
+],
+"Play/pause": [
+"再生/一時停止",
+"再生 停止"
+],
+"PlayStation mode on/off": [
+"PlayStation モードのオン/オフ",
+"PS 切替"
+],
+"Pointer a bit faster": [
+"ポインターを少し速くする",
+"微調整 +"
+],
+"Pointer a bit slower": [
+"ポインターを少し遅くする",
+"微調整 −"
+],
+"Pointer faster": [
+"マウスポインターを速くする",
+"マウス 速度+"
+],
+"Pointer slower": [
+"マウスポインターを遅くする",
+"マウス 速度−"
+],
+"Pointer speed 1–4": [
+"ポインターの速度 1–4",
+"速度 1–4"
+],
+"Power": [
+"電源キー",
+"電源"
+],
+"Power (cannot boot)": [
+"電源キー（起動不可）",
+"電源"
+],
+"Power on / off": [
+"電源のオン/オフ",
+"電源 切替"
+],
+"Present": [
+"プレゼンテーションモード",
+"プレゼン"
+],
+"Preset colors": [
+"プリセットの単色を切り替える",
+"単色切替"
+],
+"Preset effects": [
+"プリセットのライトエフェクトを切り替える",
+"効果"
+],
+"Previous / rewind": [
+"前の曲/早戻し",
+"前の曲 早戻し"
+],
+"Previous Bluetooth device": [
+"前の Bluetooth デバイスに切り替える",
+"前のBT"
+],
+"Previous backlight effect": [
+"前のライトエフェクトに切り替える",
+"前の 効果"
+],
+"Previous chat group": [
+"前のメッセージグループに移動",
+"前の グループ"
+],
+"Previous color": [
+"前のライト色",
+"前の色"
+],
+"Previous colour": [
+"前のバックライト色",
+"前の色"
+],
+"Previous connection": [
+"前の接続方法に切り替える",
+"前の接続"
+],
+"Previous desktop": [
+"左の仮想デスクトップに切り替える",
+"左のデスク"
+],
+"Previous effect": [
+"前のライトエフェクト",
+"前の 効果"
+],
+"Previous in history": [
+"履歴を戻る",
+"戻る"
+],
+"Previous light effect": [
+"前のライトエフェクト",
+"前の 効果"
+],
+"Previous lighting effect": [
+"前のライトエフェクト",
+"前の 効果"
+],
+"Previous logo effect": [
+"前のロゴのライトエフェクトに切り替える",
+"ロゴ 前の効果"
+],
+"Previous sheet": [
+"前のワークシートに移動",
+"前のシート"
+],
+"Previous track": [
+"前の曲",
+"前の曲"
+],
+"Previous unread chat": [
+"前の未読チャットに移動",
+"前の未読"
+],
+"Print": [
+"印刷",
+"印刷"
+],
+"Print Screen": [
+"PrtSc キーを入力",
+"PrtSc"
+],
+"Print screen": [
+"スクリーンショットを撮る",
+"画面撮影"
+],
+"Profile 1": [
+"プロファイル 1",
+"設定 1"
+],
+"Profile 2": [
+"プロファイル 2",
+"設定 2"
+],
+"Profile 3": [
+"プロファイル 3 に切り替える",
+"設定 3"
+],
+"Profile 4": [
+"プロファイル 4 に切り替える",
+"設定 4"
+],
+"Profile down": [
+"次のプロファイル",
+"次の設定"
+],
+"Profile switching": [
+"プロファイルの切り替え待機",
+"設定切替 待機"
+],
+"Profile up": [
+"前のプロファイル",
+"前の設定"
+],
+"Profiles 1–4": [
+"プロファイル 1–4 を切り替える",
+"設定 1–4"
+],
+"Projection mode": [
+"映写モードを選択",
+"映写"
+],
+"PrtSc": [
+"PrtSc",
+"PrtSc"
+],
+"QWERTY / Dvorak / Colemak": [
+"QWERTY / Dvorak / Colemak 配列を順に切り替える",
+"配列切替"
+],
+"Quick Link menu": [
+"クイック リンク メニューを開く",
+"クイック リンク"
+],
+"Quick Look": [
+"クイックルック",
+"クイック ルック"
+],
+"Quick Note": [
+"クイックメモ",
+"メモ"
+],
+"Quick Open": [
+"クイック オープンでファイルを開く",
+"クイック オープン"
+],
+"Quick access": [
+"クイックアクセス",
+"クイック アクセス"
+],
+"Quick fix": [
+"クイック フィックス",
+"クイック 修正"
+],
+"Quick tapping mode": [
+"急停止モードのオン/オフ",
+"急停止"
+],
+"Quit WeChat (hold)": [
+"WeChat を終了（長押し）",
+"長押し 終了"
+],
+"Quit app": [
+"アプリを終了",
+"アプリ 終了"
+],
+"Racing preset": [
+"レース用プリセット",
+"レース"
+],
+"Radiate effect": [
+"放射状のライトエフェクト",
+"放射"
+],
+"Rainbow": [
+"レインボー",
+"レインボー"
+],
+"Rainbow centre out": [
+"レインボー（中央から外側）",
+"虹 中央→外"
+],
+"Rainbow left": [
+"レインボー（左方向）",
+"虹 ←"
+],
+"Rainbow right": [
+"レインボー（右方向）",
+"虹 →"
+],
+"Rainbow up": [
+"レインボー（上方向）",
+"虹 ↑"
+],
+"Raise actuation point": [
+"アクチュエーションポイントの設定値を上げる",
+"AP+"
+],
+"Rapid Trigger adjust": [
+"ラピッドトリガー（RT）を調整",
+"RT 調整"
+],
+"Rapid Trigger on/off": [
+"ラピッドトリガーのオン/オフ",
+"RT 切替"
+],
+"Rapid trigger on/off": [
+"ラピッドトリガーのオン/オフ",
+"RT 切替"
+],
+"Re-pair 2.4 GHz": [
+"2.4 GHz で再ペアリング",
+"再ペア 設定"
+],
+"Re-pair 2.4G": [
+"2.4G で再ペアリング",
+"再ペア 設定"
+],
+"Re-pair Bluetooth": [
+"Bluetooth デバイスを再ペアリング",
+"再ペア 設定"
+],
+"Re-pair Bluetooth 1": [
+"Bluetooth デバイス 1 を再ペアリング",
+"BT1 再ペア"
+],
+"Re-pair Bluetooth 1-3": [
+"Bluetooth チャンネル 1–3 の既存のペアリング情報を上書きして再ペアリング",
+"上書き ペア設定"
+],
+"Re-pair Bluetooth 2": [
+"Bluetooth デバイス 2 を再ペアリング",
+"BT2 再ペア"
+],
+"Re-pair Bluetooth 3": [
+"Bluetooth デバイス 3 を再ペアリング",
+"BT3 再ペア"
+],
+"Re-pair Bluetooth channel 1–8": [
+"Bluetooth チャンネル 1–8 で再ペアリング",
+"再ペア 1–8"
+],
+"Reactive effect": [
+"キー入力に反応するライトエフェクト",
+"キー反応"
+],
+"Reactive effects": [
+"キー入力に反応するライトエフェクト",
+"キー反応"
+],
+"Rear side light brighter": [
+"背面ライトを明るくする",
+"背面 明るく"
+],
+"Rear side light dimmer": [
+"背面ライトを暗くする",
+"背面 暗く"
+],
+"Rear side light effect": [
+"背面のライトエフェクトを切り替える",
+"背面 効果"
+],
+"Record / save lighting": [
+"カスタムライトの記録/保存",
+"ライト 記録保存"
+],
+"Record backlight": [
+"バックライトの記録開始/保存",
+"照明記録 保存"
+],
+"Record backlight, save": [
+"バックライトの記録開始/保存して終了",
+"記録 保存"
+],
+"Record custom": [
+"カスタムライトの記録/保存",
+"ライト 記録保存"
+],
+"Record custom lighting": [
+"カスタムライトを記録",
+"ライト 記録"
+],
+"Record game lighting": [
+"ゲーム用ライトの記録/保存",
+"ゲーム灯 記録"
+],
+"Record key lighting": [
+"キーのライト設定を記録",
+"キー照明 記録"
+],
+"Record last 30 s": [
+"直前の30秒を録画",
+"直前 30秒"
+],
+"Record last 30 seconds": [
+"直前の 30 秒を録画",
+"直前 30秒"
+],
+"Record light zones": [
+"カスタムライトゾーンを記録",
+"ゾーン 記録"
+],
+"Record lighting": [
+"ライト設定を記録/保存",
+"記録 保存"
+],
+"Record lighting, save": [
+"ライトの記録/保存",
+"ライト 記録保存"
+],
+"Record macro": [
+"マクロ記録を開始",
+"マクロ 記録"
+],
+"Record screen": [
+"画面を録画",
+"画面録画"
+],
+"Record zone 1": [
+"カスタムゾーン 1 を記録",
+"ゾーン1 記録"
+],
+"Record zone 1–3": [
+"ライトエリア 1–3 を記録",
+"記録 1–3"
+],
+"Record zone 2": [
+"カスタムゾーン 2 を記録",
+"ゾーン2 記録"
+],
+"Redo": [
+"やり直し",
+"やり直し"
+],
+"Refresh": [
+"更新",
+"更新"
+],
+"Reload": [
+"ページを再読み込み",
+"再読み込み"
+],
+"Rename": [
+"名前の変更",
+"名前変更"
+],
+"Rename symbol": [
+"シンボルの名前を変更",
+"名前変更"
+],
+"Reopen closed editor": [
+"閉じたエディターを再度開く",
+"エディター 復元"
+],
+"Reopen closed tab": [
+"閉じたタブを再度開く",
+"タブ 復元"
+],
+"Replace": [
+"検索と置換",
+"置換"
+],
+"Replace in files": [
+"複数のファイルを対象に置換",
+"全体 置換"
+],
+"Reset current layer": [
+"現在のレイヤーの設定をすべて消去",
+"レイヤー 消去"
+],
+"Reset lighting": [
+"ライトエフェクトを工場出荷時に戻す",
+"照明 初期化"
+],
+"Reset lighting to default": [
+"ライトエフェクトをデフォルトに戻す",
+"ライト 初期化"
+],
+"Reset to default": [
+"既定の設定に戻す",
+"初期化"
+],
+"Reset to default effect": [
+"デフォルトのライトエフェクトに戻す",
+"標準 効果"
+],
+"Reset zoom": [
+"元のサイズに戻す",
+"原寸"
+],
+"Restart keyboard": [
+"キーボードを再起動",
+"再起動"
+],
+"Restore defaults": [
+"設定をデフォルトに戻す",
+"初期化"
+],
+"Restore profile": [
+"プロファイル設定を元に戻す",
+"設定 復元"
+],
+"Rewind": [
+"前の曲/早戻し",
+"前の曲 早戻し"
+],
+"Right Ctrl as Menu": [
+"右 Ctrl をメニューキーに変更",
+"右Ctrl メニュー"
+],
+"Right Ctrl ⇄ Menu": [
+"右 Ctrl をメニューキーに切り替える",
+"右Ctrl メニュー"
+],
+"Right arrow": [
+"右矢印キー",
+"→"
+],
+"Right click": [
+"右クリック",
+"右 クリック"
+],
+"Ring light brighter": [
+"リングライトを明るくする",
+"リング 明るく"
+],
+"Ring light color": [
+"リングライトの色を変更",
+"リング 色"
+],
+"Ring light dimmer": [
+"リングライトを暗くする",
+"リング 暗く"
+],
+"Ring light mode": [
+"リングライトのモードを切り替える",
+"リング モード"
+],
+"Ring light speed": [
+"リングライトの速度を調整",
+"リング 速度"
+],
+"Ripple": [
+"キー入力時の波紋",
+"波紋"
+],
+"Ripple effect": [
+"波紋のライトエフェクト",
+"波紋"
+],
+"Rotate effect left": [
+"ライトエフェクトを左回りにする",
+"左回転"
+],
+"Rotate effect right": [
+"ライトエフェクトを右回りにする",
+"右回転"
+],
+"Run": [
+"「ファイル名を指定して実行」を開く",
+"実行"
+],
+"SOCD on/off": [
+"SOCD（急停止）のオン/オフ",
+"SOCD 切替"
+],
+"Saturation down": [
+"彩度を下げる",
+"彩度-"
+],
+"Saturation up": [
+"彩度を上げる",
+"彩度+"
+],
+"Save": [
+"保存",
+"保存"
+],
+"Save clock setting": [
+"時刻設定を保存",
+"時刻 保存"
+],
+"Save custom lighting": [
+"カスタムライト設定を保存",
+"照明 保存"
+],
+"Save full screenshot": [
+"画面全体のスクリーンショットを保存",
+"全画面 保存"
+],
+"Save image or video": [
+"画像または動画を保存",
+"メディア 保存"
+],
+"ScrLk": [
+"ScrLk",
+"ScrLk"
+],
+"Screen animation": [
+"画面のアニメーションを再生/戻る",
+"動画 戻る"
+],
+"Screen brighter": [
+"画面を明るくする",
+"画面+"
+],
+"Screen dimmer": [
+"画面を暗くする",
+"画面−"
+],
+"Screen mode": [
+"スクリーンモードを切り替える",
+"画面切替"
+],
+"Screen on/off": [
+"画面のオン/オフ",
+"画面 切替"
+],
+"Screen shows animation": [
+"小型ディスプレイにアニメーションを表示",
+"GIF 表示"
+],
+"Screen shows time": [
+"小型ディスプレイに時刻を表示",
+"時刻表示"
+],
+"Screen shows typing": [
+"小型ディスプレイにキー入力を表示",
+"入力表示"
+],
+"Screenshot": [
+"スクリーンショットを撮る",
+"画面撮影"
+],
+"Screenshot and window": [
+"スクリーンショットとウィンドウ",
+"画面撮影 ウィンドウ"
+],
+"Screenshot tools": [
+"スクリーンショットと画面収録のツールを開く",
+"撮影 収録"
+],
+"Scroll Lock": [
+"Scroll Lock",
+"Scroll Lock"
+],
+"Scroll down": [
+"下にスクロール",
+"スクロール ↓"
+],
+"Scroll up": [
+"上にスクロール",
+"スクロール ↑"
+],
+"Search": [
+"検索を開く",
+"検索"
+],
+"Search / hold Siri": [
+"検索/長押しで Siri を起動",
+"検索 Siri"
+],
+"Search Feishu": [
+"Feishu 全体を検索",
+"全体検索"
+],
+"Search and navigation": [
+"検索とナビゲーション",
+"検索 移動"
+],
+"Search in files": [
+"複数のファイルを対象に検索",
+"全体 検索"
+],
+"Select all": [
+"すべて選択",
+"全選択"
+],
+"Select all matches": [
+"一致するすべての項目を選択",
+"全一致 選択"
+],
+"Select column": [
+"列全体を選択",
+"列選択"
+],
+"Select next word": [
+"次の単語を選択",
+"単語選択 →"
+],
+"Select previous word": [
+"前の単語を選択",
+"単語選択 ←"
+],
+"Select row": [
+"行全体を選択",
+"行選択"
+],
+"Select to data edge": [
+"データ範囲の端まで選択",
+"端まで 選択"
+],
+"Selection and transform": [
+"選択範囲と変形",
+"選択 変形"
+],
+"Selection tools": [
+"選択ツールと自動選択ツール",
+"選択 自動選択"
+],
+"Send message": [
+"メッセージを送信",
+"送信"
+],
+"Set status": [
+"自分のステータスを設定",
+"状態設定"
+],
+"Settings": [
+"設定を開く",
+"設定"
+],
+"Shallower actuation": [
+"アクチュエーションポイントを浅くする",
+"浅く"
+],
+"Shorter light trail": [
+"ライトエフェクトの残光を短くする",
+"残光 短く"
+],
+"Show / hide Dock": [
+"Dock の表示/非表示",
+"Dock 切替"
+],
+"Show all windows": [
+"すべてのウインドウを表示",
+"全窓 一覧"
+],
+"Show apps": [
+"アプリケーションを表示",
+"アプリ 一覧"
+],
+"Show battery level": [
+"電池残量を表示",
+"電池残量"
+],
+"Show charging status": [
+"充電状態を表示",
+"充電状態"
+],
+"Show current profile": [
+"現在のプロファイルを表示",
+"現在の設定"
+],
+"Show custom lights 1": [
+"カスタムライト 1 を表示",
+"カスタム 1"
+],
+"Show custom lights 2": [
+"カスタムライト 2 を表示",
+"カスタム 2"
+],
+"Show desktop": [
+"デスクトップを表示",
+"デスク トップ"
+],
+"Show formulas": [
+"数式を表示",
+"数式表示"
+],
+"Show or hide Feishu": [
+"Feishu を表示/非表示",
+"表示 非表示"
+],
+"Show or hide WeChat": [
+"WeChat を表示/非表示",
+"表示 非表示"
+],
+"Show references": [
+"参照を表示",
+"参照"
+],
+"Show/hide desktop": [
+"デスクトップを表示/非表示",
+"デスク トップ"
+],
+"Side light bar": [
+"サイドライトを切り替える",
+"サイド 照明"
+],
+"Side light bar on/off": [
+"サイドライトバーのオン/オフ",
+"側面バー 切替"
+],
+"Side light brighter": [
+"サイドライトを明るくする",
+"側面 明るく"
+],
+"Side light brightness": [
+"サイドライトの明るさを切り替える",
+"サイド 明るさ"
+],
+"Side light color": [
+"サイドライトの色を切り替える",
+"サイド 色"
+],
+"Side light colour": [
+"サイドライトの色を切り替える",
+"サイド 色"
+],
+"Side light dimmer": [
+"サイドライトを暗くする",
+"側面 暗く"
+],
+"Side light down": [
+"サイドライトを暗くする",
+"サイド 暗く"
+],
+"Side light effect": [
+"サイドライトのライトエフェクトを切り替える",
+"サイド 効果"
+],
+"Side light faster": [
+"サイドライトのエフェクトを速くする",
+"サイド 速く"
+],
+"Side light mode": [
+"サイドライトの常時点灯/ブリージング/消灯",
+"サイド モード"
+],
+"Side light on/off": [
+"サイドライトのオン/オフ",
+"サイド 切替"
+],
+"Side light slower": [
+"サイドライトのエフェクトを遅くする",
+"サイド 遅く"
+],
+"Side light speed": [
+"サイドライトの速度を切り替える",
+"サイド 速度"
+],
+"Side light up": [
+"サイドライトを明るくする",
+"サイド 明るく"
+],
+"Side light zones": [
+"サイドライトの組み合わせを切り替える",
+"サイド 組合せ"
+],
+"Side touch bar on/off": [
+"サイドタッチバーのオン/オフ",
+"側面タッチ 切替"
+],
+"Signature effect 1": [
+"オリジナルライトエフェクト 1",
+"効果 1"
+],
+"Signature effect 2": [
+"オリジナルライトエフェクト 2",
+"効果 2"
+],
+"Single color": [
+"バックライトの単色を切り替える",
+"単色切替"
+],
+"Single key": [
+"押したキーだけ光るエフェクト",
+"1キー 発光"
+],
+"Single meteor": [
+"流星（1つ）",
+"流星"
+],
+"Siri": [
+"Siri を起動",
+"Siri"
+],
+"Sleep": [
+"PC をスリープ状態にする",
+"スリープ"
+],
+"Slower": [
+"ライトエフェクトを遅くする",
+"遅く"
+],
+"Slower effect": [
+"ライトエフェクトを遅くする",
+"速度−"
+],
+"Slower lighting effect": [
+"ライトエフェクトを遅くする",
+"効果 遅く"
+],
+"Smaller brush": [
+"ブラシサイズを小さくする",
+"ブラシ 小"
+],
+"Smaller text": [
+"フォントサイズを小さくする",
+"文字縮小"
+],
+"Snake": [
+"スネーク",
+"スネーク"
+],
+"Snap layouts": [
+"スナップ レイアウトを開く",
+"スナップ 配置"
+],
+"Snap left": [
+"ウィンドウを画面の左半分にスナップ",
+"左に配置"
+],
+"Snap right": [
+"ウィンドウを画面の右半分にスナップ",
+"右に配置"
+],
+"Snapshot": [
+"スクリーンショットを撮る",
+"画面撮影"
+],
+"Snip area": [
+"画面の一部を切り取る",
+"範囲撮影"
+],
+"Snipping Tool": [
+"Snipping Tool",
+"Snipping Tool"
+],
+"Snipping tool": [
+"Snipping Tool を開く",
+"Snipping Tool"
+],
+"Solid": [
+"常時点灯",
+"常時点灯"
+],
+"Solid cyan": [
+"シアンの常時点灯",
+"シアン 常時点灯"
+],
+"Spectrum cycling": [
+"スペクトラムサイクル",
+"虹色循環"
+],
+"Speed Tap on/off": [
+"Speed Tap のオン/オフ",
+"Speed Tap"
+],
+"Split editor": [
+"エディターを分割",
+"分割"
+],
+"Spotlight": [
+"Spotlight 検索",
+"検索"
+],
+"Spotlight search": [
+"Spotlight 検索",
+"検索"
+],
+"Stamp visible": [
+"表示レイヤーをスタンプ",
+"表示 スタンプ"
+],
+"Standard function key": [
+"標準のファンクションキーとして使用",
+"標準 Fキー"
+],
+"Starlight effect": [
+"星明かりのライトエフェクト",
+"星明かり"
+],
+"Stars": [
+"星空エフェクト",
+"星空"
+],
+"Start / stop dictation": [
+"音声入力の開始/停止",
+"音声入力 切替"
+],
+"Start / stop macro record": [
+"マクロの記録を開始/停止",
+"マクロ 記録"
+],
+"Start / stop recording": [
+"画面録画の開始/停止",
+"録画"
+],
+"Start debugging": [
+"デバッグを開始/続行",
+"デバッグ"
+],
+"Start macro recording": [
+"マクロ記録を開始",
+"マクロ 記録"
+],
+"Start menu": [
+"スタート メニュー",
+"スタート"
+],
+"Start/stop macro record": [
+"マクロ記録の開始/終了",
+"マクロ"
+],
+"Start/stop recording": [
+"画面録画を開始/停止",
+"録画"
+],
+"Static effect": [
+"常時点灯のライトエフェクト",
+"常時点灯"
+],
+"Stealth key": [
+"ウィンドウを隠してミュート",
+"非表示 消音"
+],
+"Stop": [
+"再生を停止",
+"停止"
+],
+"Stop loading": [
+"ページの読み込みを停止",
+"読込停止"
+],
+"Strikethrough": [
+"取り消し線",
+"取消線"
+],
+"Strip battery mode": [
+"ライトストリップを電池残量表示に切り替える",
+"電池残量"
+],
+"Strip brighter": [
+"テープライトを明るくする",
+"テープ 明るく"
+],
+"Strip dimmer": [
+"テープライトを暗くする",
+"テープ 暗く"
+],
+"Strip shows battery": [
+"ライトバーに電池残量を表示",
+"電池残量"
+],
+"Swap Alt and Win": [
+"Alt キーと Win キーを入れ替える",
+"Alt/Win 入替"
+],
+"Swap Ctrl / Caps Lock": [
+"Ctrl と Caps Lock を入れ替える",
+"Ctrl Caps"
+],
+"Swap WASD and arrows": [
+"WASD と矢印キーを入れ替える",
+"WASD 矢印"
+],
+"Swap WASD/arrows": [
+"WASD と矢印キーを入れ替える",
+"WASD 矢印キー"
+],
+"Swap colors": [
+"描画色と背景色を入れ替える",
+"色入替"
+],
+"Swap modifiers": [
+"キー入れ替えモードに切り替える",
+"キー交換"
+],
+"Swap number row and F keys": [
+"数字キー列と F キー列を入れ替える",
+"数字 Fキー"
+],
+"Swap primary/secondary keys": [
+"主機能と副機能を入れ替える",
+"主副 入替"
+],
+"Swap right Ctrl/Alt": [
+"右 Ctrl と右 Alt を入れ替える",
+"Ctrl Alt"
+],
+"Swirl": [
+"渦巻き",
+"渦巻き"
+],
+"Switch BT device": [
+"Bluetooth デバイスを切り替える",
+"BT 切替"
+],
+"Switch Bluetooth 1-3": [
+"Bluetooth デバイス 1-3 を切り替える",
+"BT 1-3"
+],
+"Switch Bluetooth 1–3": [
+"Bluetooth デバイス 1–3 を切り替える",
+"BT 1–3"
+],
+"Switch Bluetooth channel": [
+"Bluetooth デバイスを切り替える",
+"BT 切替"
+],
+"Switch Bluetooth device": [
+"Bluetooth デバイスを切り替える",
+"BT 切替"
+],
+"Switch Bluetooth device 1–8": [
+"Bluetooth デバイス 1–8 を切り替える",
+"BT 1–8"
+],
+"Switch Bluetooth host": [
+"Bluetooth デバイスを切り替える",
+"BT 切替"
+],
+"Switch Mac / Win": [
+"Mac/Win を切り替える",
+"OS"
+],
+"Switch Mac / Windows": [
+"Mac/Win を切り替える",
+"Mac Win"
+],
+"Switch Win / Mac": [
+"Win/Mac を切り替える",
+"OS 切替"
+],
+"Switch Win / Mac (wired)": [
+"Win/Mac を切り替える（有線モデル）",
+"OS 切替"
+],
+"Switch Win/Mac": [
+"Win/Mac の切り替え",
+"OS切替"
+],
+"Switch Windows / Mac": [
+"Windows/Mac を切り替える",
+"Windows Mac"
+],
+"Switch Windows/Mac": [
+"Windows/Mac を切り替える",
+"OS"
+],
+"Switch app windows": [
+"同じアプリのウインドウを切り替える",
+"ウインドウ 切替"
+],
+"Switch apps": [
+"アプリを切り替える",
+"アプリ 切替"
+],
+"Switch connection": [
+"接続方法を切り替える",
+"接続切替"
+],
+"Switch device": [
+"Bluetooth デバイスを切り替える",
+"BT 切替"
+],
+"Switch display": [
+"外部ディスプレイを切り替える",
+"外部画面"
+],
+"Switch displays / windows": [
+"複数のディスプレイを切り替える",
+"画面切替"
+],
+"Switch input language": [
+"入力言語を切り替える",
+"言語切替"
+],
+"Switch input method": [
+"入力方式を切り替える",
+"入力切替"
+],
+"Switch language": [
+"入力言語を切り替える",
+"入力言語"
+],
+"Switch light color": [
+"バックライトの色を切り替える",
+"ライト色"
+],
+"Switch lighting effect": [
+"ライトエフェクトを切り替える",
+"効果"
+],
+"Switch performance mode": [
+"パフォーマンスモードを切り替える",
+"性能 切替"
+],
+"Switch profile": [
+"プロファイルを切り替える",
+"Profile"
+],
+"Switch profile 1–2": [
+"プロファイル 1–2 を切り替える",
+"Profile 1–2"
+],
+"Switch profile 1–3": [
+"プロファイル 1–3 を切り替える",
+"Profile 1–3"
+],
+"Switch profile 1–4": [
+"プロファイル 1–4 を切り替える",
+"Profile 1–4"
+],
+"Switch profile 1–5": [
+"プロファイル 1–5 を切り替える",
+"設定 1–5"
+],
+"Switch screen": [
+"表示画面を切り替える",
+"画面切替"
+],
+"Switch tasks": [
+"タスクを切り替える",
+"タスク 切替"
+],
+"Switch to 2.4 GHz": [
+"2.4 GHz 接続に切り替える",
+"2.4 G"
+],
+"Switch to 2.4G": [
+"2.4G 接続に切り替える",
+"2.4G"
+],
+"Switch to Bluetooth": [
+"Bluetooth 接続に切り替える",
+"BT"
+],
+"Switch to Mac mode": [
+"Mac モードに切り替える",
+"Mac"
+],
+"Switch to USB": [
+"USB 有線接続に切り替える",
+"USB"
+],
+"Switch to Win mode": [
+"Win モードに切り替える",
+"Win"
+],
+"Switch to wired": [
+"有線接続に切り替える",
+"有線"
+],
+"Switch window": [
+"ウィンドウを切り替える",
+"窓 切替"
+],
+"Switch windows": [
+"ウィンドウを切り替える",
+"窓 切替"
+],
+"Switch zone": [
+"記録したライトエリアを切り替える",
+"エリア 切替"
+],
+"System": [
+"システム",
+"システム"
+],
+"System and screenshots": [
+"システムとスクリーンショット",
+"システム 画面撮影"
+],
+"System settings": [
+"システム設定を開く",
+"システム 設定"
+],
+"Tabs": [
+"タブ",
+"タブ"
+],
+"Task Manager": [
+"タスク マネージャー",
+"タスク 管理"
+],
+"Task View": [
+"タスク ビュー",
+"タスク ビュー"
+],
+"Task list": [
+"タスクリスト",
+"タスク リスト"
+],
+"Task view": [
+"タスク ビュー",
+"タスク ビュー"
+],
+"Test": [
+"テスト",
+"テスト"
+],
+"Text editing": [
+"テキスト編集",
+"文字編集"
+],
+"The other of Ctrl/Alt": [
+"右 Ctrl/右 Alt のもう一方のキー",
+"右Ctrl 右Alt"
+],
+"This PC": [
+"PC を開く",
+"PC"
+],
+"Three gaming light layouts": [
+"3種類のゲーム用ライト設定",
+"ゲーム灯 3種類"
+],
+"Tilde": [
+"~ を入力",
+"~"
+],
+"Tilde key": [
+"~ を入力",
+"~"
+],
+"Tilde ~": [
+"チルダ ~ を入力",
+"~"
+],
+"Toggle 6KRO/NKRO": [
+"6 キーロールオーバー/全キーロールオーバーを切り替える",
+"6KRO NKRO"
+],
+"Toggle F-keys/hotkeys": [
+"F キー/ホットキーを切り替える",
+"Fキー 切替"
+],
+"Toggle F-keys/media": [
+"F キー/メディアキーを切り替える",
+"Fキー 切替"
+],
+"Toggle F-row function": [
+"F キー列の機能を切り替える",
+"Fキー 機能切替"
+],
+"Toggle F1–F12 layer": [
+"F1–F12 のキーレイヤーを切り替える",
+"F1–F12 レイヤー"
+],
+"Toggle Fn lock": [
+"Fn ロックのオン/オフ",
+"Fn ロック"
+],
+"Toggle Mac mode": [
+"Mac モードのオン/オフ",
+"Mac 切替"
+],
+"Toggle Mac/PC mode": [
+"Mac/PC モードを切り替える",
+"Mac PC"
+],
+"Toggle N-key rollover": [
+"N キーロールオーバーを切り替える",
+"NKRO"
+],
+"Toggle NKRO": [
+"全キーロールオーバーのオン/オフ",
+"NKRO"
+],
+"Toggle NKRO/6KRO": [
+"全キーロールオーバー/6 キーロールオーバーを切り替える",
+"NKRO 6KRO"
+],
+"Toggle PC wireless": [
+"PC のワイヤレス機能のオン/オフ",
+"PC 無線切替"
+],
+"Toggle absolute ref": [
+"絶対参照と相対参照を切り替える",
+"参照切替"
+],
+"Toggle arrow keys": [
+"矢印キーレイヤーのオン/オフ",
+"矢印キー"
+],
+"Toggle auto sleep": [
+"自動スリープのオン/オフ",
+"自動 スリープ"
+],
+"Toggle backlight": [
+"バックライトのオン/オフ",
+"ライト 切替"
+],
+"Toggle block comment": [
+"ブロック コメントの切り替え",
+"ブロック コメント"
+],
+"Toggle breakpoint": [
+"ブレークポイントの切り替え",
+"ブレーク ポイント"
+],
+"Toggle camera": [
+"カメラのオン/オフ",
+"カメラ 切替"
+],
+"Toggle filter": [
+"フィルターのオン/オフ",
+"フィルター 切替"
+],
+"Toggle full screen": [
+"全画面表示を切り替える",
+"全画面 切替"
+],
+"Toggle game mode": [
+"ゲームモードのオン/オフ",
+"ゲーム 切替"
+],
+"Toggle group panel": [
+"グループパネルを展開/折りたたみ",
+"グループ 開閉"
+],
+"Toggle line comment": [
+"行コメントの切り替え",
+"行コメント"
+],
+"Toggle mic": [
+"マイクのオン/オフ",
+"マイク 切替"
+],
+"Toggle second Fn layer": [
+"Fn の第2レイヤーを切り替える",
+"Fn 第2層"
+],
+"Toggle side light": [
+"サイドライトを切り替える",
+"サイド 照明"
+],
+"Toggle sidebar": [
+"サイド バーの表示を切り替える",
+"サイドバー 切替"
+],
+"Toggle sleep mode": [
+"スリープモードのオン/オフ",
+"スリープ 切替"
+],
+"Toggle terminal": [
+"ターミナルの表示を切り替える",
+"ターミナル 切替"
+],
+"Toggle word wrap": [
+"右端での折り返しの切り替え",
+"折り返し"
+],
+"Tools": [
+"ツール",
+"ツール"
+],
+"Tri-mode: 2.4G": [
+"2.4G に切り替える（3 モード対応モデル）",
+"2.4G"
+],
+"Tri-mode: Bluetooth 1": [
+"Bluetooth デバイス 1（3 モード対応モデル）",
+"BT 1"
+],
+"Tri-mode: Bluetooth 2": [
+"Bluetooth デバイス 2（3 モード対応モデル）",
+"BT 2"
+],
+"Tri-mode: Bluetooth 3": [
+"Bluetooth デバイス 3（3 モード対応モデル）",
+"BT 3"
+],
+"Tri-mode: battery": [
+"電池残量を確認（3 モード対応モデル）",
+"電池残量"
+],
+"Tri-mode: pair 2.4G": [
+"2.4G でペアリング（3 モード対応モデル）",
+"2.4G ペア設定"
+],
+"Tri-mode: pair BT 1": [
+"Bluetooth デバイス 1 をペアリング（3 モード対応モデル）",
+"BT1 ペア設定"
+],
+"Tri-mode: pair BT 2": [
+"Bluetooth デバイス 2 をペアリング（3 モード対応モデル）",
+"BT2 ペア設定"
+],
+"Tri-mode: pair BT 3": [
+"Bluetooth デバイス 3 をペアリング（3 モード対応モデル）",
+"BT3 ペア設定"
+],
+"Twinkle": [
+"点滅",
+"点滅"
+],
+"Type F12": [
+"F12 を入力",
+"F12"
+],
+"Type F1–F10": [
+"F1–F10 を入力",
+"F1–F10"
+],
+"Type `": [
+"` を入力",
+"`"
+],
+"Type ` / ~": [
+"` / ~ を入力",
+"` /~"
+],
+"Type ` ~": [
+"` ~ を入力",
+"` ~"
+],
+"Type tool": [
+"文字ツール",
+"文字"
+],
+"Type ~": [
+"~ を入力",
+"~"
+],
+"Ultra-low latency": [
+"超低遅延モード",
+"超低遅延"
+],
+"Ultra-low latency mode": [
+"低遅延モード",
+"低遅延"
+],
+"Ultra-low latency on/off": [
+"超低遅延モードのオン/オフ",
+"超低遅延 切替"
+],
+"Underline": [
+"下線",
+"下線"
+],
+"Undo": [
+"元に戻す",
+"元に戻す"
+],
+"Ungroup layers": [
+"レイヤーのグループを解除",
+"グループ 解除"
+],
+"Unlock Win": [
+"Win キーのロックを解除",
+"Win 解除"
+],
+"Unpair (Bluetooth model)": [
+"Bluetooth のペアリングを解除（Bluetooth モデル）",
+"BT 解除"
+],
+"Unswap Alt and Win": [
+"Alt キーと Win キーを元に戻す",
+"Alt/Win 復元"
+],
+"Up arrow": [
+"上矢印キー",
+"↑"
+],
+"Upper / lower lights": [
+"上部/下部のライトを切り替える",
+"上下 切替"
+],
+"Upper LEDs on/off (HE)": [
+"上段の LED のオン/オフ（HE）",
+"上段LED 切替"
+],
+"Use 2.4 GHz": [
+"2.4 GHz 接続を使用",
+"2.4 GHz"
+],
+"Use Bluetooth": [
+"Bluetooth 接続に切り替える",
+"BT"
+],
+"Use cable": [
+"有線接続を使用",
+"有線"
+],
+"Use the 2.4G receiver": [
+"2.4G レシーバーに接続",
+"2.4G 接続"
+],
+"Use the cable": [
+"有線接続に切り替える",
+"有線"
+],
+"Use the receiver": [
+"2.4G レシーバー接続に切り替える",
+"2.4G 受信機"
+],
+"User lighting 1–3": [
+"カスタムライト設定 1–3 を切り替える",
+"照明 1–3"
+],
+"Video on / off": [
+"カメラのオン/オフ",
+"カメラ 切替"
+],
+"View": [
+"表示",
+"表示"
+],
+"View and debug": [
+"表示とデバッグ",
+"表示 デバッグ"
+],
+"View at 100%": [
+"100% で表示",
+"100%"
+],
+"View shortcuts": [
+"キーボードショートカットを表示",
+"キー一覧"
+],
+"Virtual desktops": [
+"仮想デスクトップ",
+"仮想 デスク"
+],
+"Voice assistant": [
+"音声アシスタント",
+"音声 アシスト"
+],
+"Voice typing": [
+"音声入力",
+"音声入力"
+],
+"Volume down": [
+"音量を下げる",
+"音量-"
+],
+"Volume up": [
+"音量を上げる",
+"音量+"
+],
+"Wake": [
+"スリープを解除",
+"復帰"
+],
+"Water drop": [
+"水滴エフェクト",
+"水滴"
+],
+"Wave": [
+"ウェーブエフェクト",
+"波"
+],
+"Wave effect": [
+"ウェーブのライトエフェクト",
+"ウェーブ"
+],
+"Web browser": [
+"Web ブラウザーを開く",
+"ブラウザ"
+],
+"Wheel effect": [
+"ホイールのライトエフェクト",
+"ホイール"
+],
+"Wheel mode": [
+"ホイールの機能を切り替える",
+"ホイール"
+],
+"Wheel: volume or light": [
+"ホイールの操作対象を音量/ライトに切り替える",
+"音量 照明"
+],
+"While pairing: cancel and erase": [
+"ペアリング中に押して中止し、ペアリングを消去",
+"中止 消去"
+],
+"White light": [
+"白色ライトに切り替える",
+"白色"
+],
+"Widgets": [
+"ウィジェットを開く",
+"Widget"
+],
+"Win key lock": [
+"Win キーをロック",
+"Win ロック"
+],
+"Win lock": [
+"Win キーをロック/解除",
+"Win ロック"
+],
+"Windows": [
+"ウィンドウ",
+"ウィンドウ"
+],
+"Windows / Mac switch": [
+"Win/Mac を切り替える",
+"Win Mac"
+],
+"Windows / macOS": [
+"Windows/macOS を切り替える",
+"Win Mac"
+],
+"Windows Search": [
+"Windows 検索",
+"検索"
+],
+"Windows and apps": [
+"ウインドウとアプリ",
+"ウインドウ アプリ"
+],
+"Windows layout": [
+"Windows 配列に切り替える",
+"Win"
+],
+"Windows mode": [
+"Windows モードに切り替える",
+"Win"
+],
+"Windows search": [
+"Windows 検索",
+"検索"
+],
+"Wired USB mode": [
+"USB 有線接続に切り替える",
+"USB 有線"
+],
+"Wired mode": [
+"有線接続に切り替える",
+"有線"
+],
+"Wired mode (cable in)": [
+"有線モードに切り替える（先にケーブルを接続）",
+"有線"
+],
+"Word left": [
+"単語単位で左に移動",
+"単語 左へ"
+],
+"Word right": [
+"単語単位で右に移動",
+"単語 右へ"
+],
+"Zoom and display": [
+"ズームと表示",
+"ズーム 表示"
+],
+"Zoom in": [
+"画面または画像を拡大",
+"拡大"
+],
+"Zoom out": [
+"画面または画像を縮小",
+"縮小"
+],
+"Zoom tool": [
+"ズームツール",
+"ズーム"
+],
+"` / ~": [
+"` / ~ を入力",
+"` /~"
+],
+"` key": [
+"` キーを入力",
+"`"
+],
+"` ~": [
+"` / ~ を入力",
+"` /~"
+],
+"iOS layout": [
+"iPad/iPhone 用の iOS 配列に切り替える",
+"iOS 配列"
+],
+"iOS mode": [
+"iOS モードに切り替える",
+"iOS"
+],
+"macOS layout": [
+"macOS 配列に切り替える",
+"macOS 配列"
+],
+"macOS mode": [
+"macOS モードに切り替える",
+"Mac"
+],
+"~ / ` key": [
+"~ / ` を入力",
+"~ /`"
+]
+}

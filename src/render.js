@@ -2,14 +2,18 @@
 import { PLAIN, capOf, caseVars } from './look.js';
 export const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
 
+/* The page's own words in a language that is neither Chinese nor English, by their English. The browser gets them with its script. */
+export const WORDS = {};
+export const word = s => WORDS[s] || s.replace(/^(.+?) (\d+)$/, (m, a, n) => WORDS[a] ? `${WORDS[a]} ${n}` : m);
+
 export const GROUPS = {
-  light:  { zh:'背光', en:'Backlight', short:'背光', shortEn:'Backlight' },
-  side:   { zh:'灯条和侧灯', en:'Side lights', short:'灯条', shortEn:'Side lights' },
-  link:   { zh:'蓝牙和连接', en:'Connection', short:'蓝牙', shortEn:'Connection' },
-  sys:    { zh:'系统', en:'System' },
-  screen: { zh:'屏幕', en:'Screen' },
-  media:  { zh:'声音和播放', en:'Sound', short:'声音', shortEn:'Sound' },
-  other:  { zh:'其他', en:'Other' },
+  light:  { zh:'背光', en:'Backlight', ja:'バックライト', ko:'백라이트' },
+  side:   { zh:'灯条和侧灯', en:'Side lights', short:'灯条', ja:'サイドライト', ko:'측면 조명' },
+  link:   { zh:'蓝牙和连接', en:'Connection', short:'蓝牙', ja:'接続', ko:'연결' },
+  sys:    { zh:'系统', en:'System', ja:'システム', ko:'시스템' },
+  screen: { zh:'屏幕', en:'Screen', ja:'画面', ko:'화면' },
+  media:  { zh:'声音和播放', en:'Sound', short:'声音', ja:'サウンド', ko:'소리' },
+  other:  { zh:'其他', en:'Other', ja:'その他', ko:'기타' },
 };
 const ICONS = {
   light:'M16 12a4 4 0 1 1-8 0 4 4 0 1 1 8 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5',
@@ -23,8 +27,12 @@ export const icon = id => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="
 export const T = {
   zh: { fnHint:'按单键，查 Fn 组合', all:'全部', none:'没有快捷功能', hold:'长按', pair:'长按配对', sec:' 秒', space:'空格', check:'待核实', own:'键盘', danger:'' },
   en: { fnHint:'Press one key to see its Fn combo', all:'All', none:'has no shortcut', hold:'hold', pair:'hold: pair', sec:' s', space:'Space', check:'unconfirmed', own:'Keyboard', danger:'' },
+  ja: { fnHint:'キーを押すと Fn の組み合わせを表示', all:'すべて', none:'ショートカットなし', hold:'長押', press:'長押し', pair:'長押 ペア設定', sec:' 秒', space:'スペース', check:'未確認', own:'キーボード', danger:'' },
+  ko: { fnHint:'키를 누르면 Fn 조합이 표시됩니다', all:'전체', none:'단축키 없음', hold:'길게', pair:'길게 페어링', sec:'초', space:'스페이스', check:'미확인', own:'키보드', danger:'' },
 };
-export const tx = (o, lang) => lang === 'en' ? o.tEn || o.t : o.t;
+/* tEn holds the words of whatever language the page is in, unless that is Chinese. */
+export const tx = (o, lang) => lang === 'zh' ? o.t : o.tEn || o.t;
+const shortName = (g, lang) => lang === 'zh' && g.short || g[lang];
 
 /* rows: [label, width, code]; an entry without a code is a gap */
 export function flow(rows) {
@@ -78,7 +86,7 @@ export function keyName(code, layout, lang = 'zh', os = 'win', own = false) {
   if (code === 'Backspace') return os === 'mac' ? '⌫' : 'Backspace';
   return NAMES[code] || cap || code.replace(/^(Key|Digit|Numpad)/, '');
 }
-export const sideName = (code, lang) => /Right$/.test(code) && !/Arrow|Bracket/.test(code) ? (lang === 'en' ? 'Right ' : '右 ') : '';
+export const sideName = (code, lang) => /Right$/.test(code) && !/Arrow|Bracket/.test(code) ? ({ en:'Right ', ko:'오른쪽 ' }[lang] || '右 ') : '';
 
 /* "1–3" for a run of digits or F keys, "A / B" for the rest */
 function eachName(codes, ...rest) {
@@ -121,12 +129,12 @@ export function kbMarks(combos, lang, cols = 0, os = 'win') {
   const modsIn = c => c.k.length > 1 && !c.each ? c.k.filter(isMod) : [];
   const rank = c => (modsIn(c).length || c.alt ? 8 : 0) + (c.danger ? 4 : 0) + (c.hold ? 2 : 0) + (c.k.length > 1 && !c.each ? 1 : 0);
   // Keys that share a line in the list say their own part on the keycap: "Profile 1–5" is 1 on the first, W A S D are ↑ ← ↓ →.
-  const own = (t, c, i) => !c.each ? t : /^(方向键|Arrow keys|Arrows)$/.test(t) && /^(KeyW,KeyA,KeyS,KeyD|KeyI,KeyJ,KeyK,KeyL)$/.test(c.k.join()) ? '↑←↓→'[i] : t.replace(/(\d) ?[-–\/] ?(\d)$/, (m, a, b) => b - a + 1 === c.k.length ? +a + i : m);
-  const word = (c, i) => own(full(c, i), c, i), full = (c, i) => c.frow ? `F${i + 1}` : lang === 'en' ? (c.num ? `BT ${i + 1}` : c.sEn || tx(c, lang)) : (cols > 20 && c.hold && /^恢复出厂/.test(c.s || c.t) ? '重置' : c.s || c.t) + (c.num ? ` ${i + 1}` : '');
+  const own = (t, c, i) => !c.each ? t : (c.s || c.t) === '方向键' && /^(KeyW,KeyA,KeyS,KeyD|KeyI,KeyJ,KeyK,KeyL)$/.test(c.k.join()) ? '↑←↓→'[i] : t.replace(/(\d) ?[-–\/] ?(\d)$/, (m, a, b) => b - a + 1 === c.k.length ? +a + i : m);
+  const word = (c, i) => own(full(c, i), c, i), full = (c, i) => c.frow ? `F${i + 1}` : lang !== 'zh' ? (c.num ? `BT ${i + 1}` : c.sEn || tx(c, lang)) : (cols > 20 && (c.hold || c.k.length > 1) && /^恢复出厂/.test(c.s || c.t) ? '重置' : c.s || c.t) + (c.num ? ` ${i + 1}` : '');
   [...seen].sort((a, b) => rank(a) - rank(b)).forEach(c => c.k.forEach((k, i) => {
     const extra = modsIn(c); if (marks.has(k) || extra.includes(k)) return;
     const pair = lang === 'zh' && cols <= 20 && !c.hold && seen.find(o => o.hold && o.k.length === 1 + (o.each ? o.k.length - 1 : 0) && o.k.includes(k) && (o.fn === false) === (c.fn === false) && !o.alt === !c.alt && /配对/.test(o.t));
-    const text = c.alt ? [c.via.replace(/^Fn \+ /, '') + (c.hold || pair ? ' + ' : ' +') + (c.hold ? T[lang].hold : ''), word(c, i), ...(pair ? [T[lang].pair] : [])].map(s => s.trim()) : pair ? [word(c, i), /^清除/.test(pair.t) ? '长按清除' : T[lang].pair] : extra.length ? [extra.map(m => m.startsWith('Control') ? 'Ctrl' : m.startsWith('Shift') ? 'Shift' : keyName(m, null, lang, os)).join(' ') + (c.hold && extra.length > 1 ? '' : ' +') + (c.hold && extra.length < 2 && cols <= 20 ? ' ' + T[lang].hold : ''), word(c, i)] : c.hold && !/^(长按|hold)/i.test(word(c, i)) ? [T[lang].hold, word(c, i)] : [word(c, i)];
+    const text = c.alt ? [c.via.replace(/^Fn \+ /, '') + (c.hold || pair ? ' + ' : ' +') + (c.hold ? T[lang].hold : ''), word(c, i), ...(pair ? [T[lang].pair] : [])].map(s => s.trim()) : pair ? [word(c, i), /^清除/.test(pair.t) ? '长按清除' : T[lang].pair] : extra.length ? [extra.map(m => m.startsWith('Control') ? 'Ctrl' : m.startsWith('Shift') ? 'Shift' : keyName(m, null, lang, os)).join(' ') + (c.hold && extra.length > 1 ? '' : ' +') + (c.hold && extra.length < 2 && cols <= 20 ? ' ' + T[lang].hold : ''), word(c, i)] : c.hold && !/^(长按|hold|長押|길게)/i.test(word(c, i)) ? [T[lang].hold, word(c, i)] : [word(c, i)];
     // On a full-size board four characters do not fit on a line: break in the middle, not after the third.
     if (cols > 20 && text.length === 1 && /^[\u4e00-\u9fff]{4}$/.test(text[0])) text.splice(0, 1, text[0].slice(0, 2), text[0].slice(2));
     marks.set(k, { text, fn:c.fn !== false && !second(c) });
@@ -136,13 +144,13 @@ export function kbMarks(combos, lang, cols = 0, os = 'win') {
 /* What people look for first comes first: on/off, brighter, dimmer, then the looks. */
 const order = c => c.g !== 'light' && c.g !== 'side' ? 0 : [/速度|快|慢/, /开关|开\/关|关闭/, /调亮|亮度/, /调暗/, /灯效|模式/, /色/].reduce((r, re, i) => r ?? (re.test(c.t) ? [5, 0, 1, 2, 3, 4][i] : null), null) ?? 6;
 export const kbGroups = combos => Object.keys(GROUPS).filter(g => combos.some(c => c.g === g));
-export const kbFilter = (combos, now, lang) => { const gs = kbGroups(combos); return gs.length < 2 ? '' : [`<button type="button" data-g="" aria-pressed="${!now}">${T[lang].all}</button>`, ...gs.map(g => `<button type="button" data-g="${g}" aria-pressed="${g === now}">${icon(g)}${lang === 'en' ? GROUPS[g].shortEn || GROUPS[g].en : GROUPS[g].short || GROUPS[g].zh}</button>`)].join(''); };
+export const kbFilter = (combos, now, lang) => { const gs = kbGroups(combos); return gs.length < 2 ? '' : [`<button type="button" data-g="" aria-pressed="${!now}">${T[lang].all}</button>`, ...gs.map(g => `<button type="button" data-g="${g}" aria-pressed="${g === now}">${icon(g)}${shortName(GROUPS[g], lang)}</button>`)].join(''); };
 /* Keys on the left, words on the right; when the keys take more than that, the words go above them. */
 const row = (i, keys, words, cls = '') => {
   const width = keys.split('</kbd>').slice(0, -1).reduce((n, k) => n + 20 + [...k.replace(/<[^>]*>/g, '')].reduce((w, c) => w + (/[\u2e80-\uffff]/.test(c) ? 13 : 7.6), 0), 0);
   return `<button type="button" class="row${width > 170 ? ' many' : ''}${cls}" data-i="${i}"><span class="k">${keys}</span><span class="t">${words}</span></button>`;
 };
-const holdText = (c, lang) => c.hold ? T[lang].hold + (c.hold === true ? '' : ' ' + c.hold + T[lang].sec) : '';
+const holdText = (c, lang) => c.hold ? (T[lang].press || T[lang].hold) + (c.hold === true ? '' : ' ' + c.hold + T[lang].sec) : '';
 export function kbList(combos, layout, lang, os) {
   return Object.entries(GROUPS).map(([g, info]) => {
     const rows = combos.map((c, i) => [c, i]).filter(([c]) => c.g === g).sort((a, b) => order(a[0]) - order(b[0]));
@@ -154,7 +162,7 @@ export function kbList(combos, layout, lang, os) {
   }).join('');
 }
 export function kbSay(c, layout, lang, os, code) {
-  const g = GROUPS[c.g], t = tx(c, lang), name = lang === 'en' ? g.shortEn || g.en : g.short || g.zh;
+  const g = GROUPS[c.g], t = tx(c, lang), name = shortName(g, lang);
   const about = ['light', 'side'].includes(c.g) && !(lang === 'en' ? /light/i.test(t) : t.includes(name)) ? name : '';
   return `<span class="one">${icon(c.danger ? 'danger' : c.g)}${about ? `<small>${about}</small>` : ''}${chips(c, layout, lang, os, code)}<span>${esc([holdText(c, lang), t].filter(Boolean).join(lang === 'en' ? ': ' : ' '))}</span></span>`;
 }
@@ -175,7 +183,7 @@ export function appItems(app, os) {
 export const same = (a, b) => a.length === b.length && a.every(x => b.includes(x));
 export function appMarks(items, held, lang) {
   const marks = new Map();
-  items.forEach(it => { const s = it.seq[0]; if (it.seq.length === 1 && s.keys.length && same(s.mods, held)) s.keys.forEach(k => marks.has(k) || marks.set(k, { text:lang === 'en' && it.sEn || tx(it, lang), fn:true })); });
+  items.forEach(it => { const s = it.seq[0]; if (it.seq.length === 1 && s.keys.length && same(s.mods, held)) s.keys.forEach(k => marks.has(k) || marks.set(k, { text:lang !== 'zh' && it.sEn || tx(it, lang), fn:true })); });
   return marks;
 }
 /* Open on the modifiers that light up the most keys. */

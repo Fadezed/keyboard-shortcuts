@@ -1,0 +1,75 @@
+{
+  "id": "thunderobot-k80",
+  "brand": "雷神",
+  "brandEn": "Thunderobot",
+  "name": "雷神 K80",
+  "nameEn": "Thunderobot K80",
+  "aliases": [
+    "K80",
+    "雷神K80",
+    "天启 K80"
+  ],
+  "type": "mechanical",
+  "layout": "100",
+  "keys": 104,
+  "knob": true,
+  "rows": [
+    [["Esc",1,"Escape"],["",1],["F1",1,"F1"],["F2",1,"F2"],["F3",1,"F3"],["F4",1,"F4"],["",0.5],["F5",1,"F5"],["F6",1,"F6"],["F7",1,"F7"],["F8",1,"F8"],["",0.5],["F9",1,"F9"],["F10",1,"F10"],["F11",1,"F11"],["F12",1,"F12"],["",0.25],["PrtSc",1,"PrintScreen"],["ScrLk",1,"ScrollLock"],["Pause",1,"Pause"],["",0.25],["",4]],
+    [["`",1,"Backquote"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["",0.25],["Ins",1,"Insert"],["Home",1,"Home"],["PgUp",1,"PageUp"],["",0.25],["Num",1,"NumLock"],["/",1,"NumpadDivide"],["*",1,"NumpadMultiply"],["-",1,"NumpadSubtract"]],
+    [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["",0.25],["Del",1,"Delete"],["End",1,"End"],["PgDn",1,"PageDown"],["",0.25],["7",1,"Numpad7"],["8",1,"Numpad8"],["9",1,"Numpad9"],["+",1,"NumpadAdd"]],
+    [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["",3.25],["",0.25],["4",1,"Numpad4"],["5",1,"Numpad5"],["6",1,"Numpad6"],["",1]],
+    [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",2.75,"ShiftRight"],["",1.25],["↑",1,"ArrowUp"],["",1],["",0.25],["1",1,"Numpad1"],["2",1,"Numpad2"],["3",1,"Numpad3"],["Enter",1,"NumpadEnter"]],
+    [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1.25,"AltRight"],["Fn",1.25,"Fn"],["Menu",1.25,"ContextMenu"],["Ctrl",1.25,"ControlRight"],["",0.25],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"],["",0.25],["0",2,"Numpad0"],[".",1,"NumpadDecimal"],["",1]]
+  ],
+  "usb": [],
+  "modes": [{"id":"win","label":"Windows"}],
+  "variants": "本文件是有线 104 键的天启 K80，单色背光。K85 是彩色背光版，组合键不一样。左上角有一个 N↔6 按键，切 6 键和全键无冲，默认全键。右上角四个独立按键是上一曲、播放/暂停、下一曲、静音，旁边的红色滚轮调音量。",
+  "combos": [
+    {"k":["ScrollLock"],"fn":false,"hold":0,"g":"light","t":"切换游戏区域灯光","tEn":"Game light zones","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ScrollLock"],"fn":true,"hold":0,"g":"other","t":"滚动锁定","tEn":"Scroll Lock","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["Backquote"],"fn":true,"hold":0,"g":"light","t":"开关呼吸灯","tEn":"Breathing","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["Digit1"],"fn":true,"hold":0,"g":"light","t":"波浪灯效","tEn":"Wave","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["Digit2"],"fn":true,"hold":0,"g":"light","t":"流光灯效","tEn":"Flowing light","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["Digit3"],"fn":true,"hold":0,"g":"light","t":"单点灯效","tEn":"Single key","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["Digit4"],"fn":true,"hold":0,"g":"light","t":"指点江山灯效","tEn":"Light effect 4","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["Digit5"],"fn":true,"hold":0,"g":"light","t":"天女散花灯效","tEn":"Light effect 5","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["Digit6"],"fn":true,"hold":0,"g":"light","t":"单点流星","tEn":"Single meteor","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["Digit7"],"fn":true,"hold":0,"g":"light","t":"流星雨","tEn":"Meteor shower","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["Digit8"],"fn":true,"hold":0,"g":"light","t":"涟漪灯效","tEn":"Ripple","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["Digit9"],"fn":true,"hold":0,"g":"light","t":"按键响应速度","tEn":"Key speed","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["Digit0"],"fn":true,"hold":0,"g":"light","t":"灯光自由行","tEn":"Free-roam lighting","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["F1"],"fn":true,"hold":0,"g":"other","t":"打开浏览器主页","tEn":"Browser home","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["F2"],"fn":true,"hold":0,"g":"other","t":"打开邮箱","tEn":"Mail","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["F3"],"fn":true,"hold":0,"g":"other","t":"打开浏览器收藏","tEn":"Browser bookmarks","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["F4"],"fn":true,"hold":0,"g":"other","t":"搜索","tEn":"Search","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["F5"],"fn":true,"hold":0,"g":"other","t":"计算器","tEn":"Calculator","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["F6"],"fn":true,"hold":0,"g":"media","t":"打开播放器","tEn":"Media player","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["F7"],"fn":true,"hold":0,"g":"media","t":"停止播放","tEn":"Stop","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["F8"],"fn":true,"hold":0,"g":"other","t":"打开我的电脑","tEn":"My Computer","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["F9","F10","F11"],"fn":true,"hold":0,"g":"light","t":"录制灯区 1–3","tEn":"Record zone 1–3","modes":["win"],"danger":false,"src":[0],"sure":"manual","each":true},
+    {"k":["F12"],"fn":true,"hold":0,"g":"light","t":"切换录好的灯区","tEn":"Switch zone","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["MetaLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定Win和菜单键","tEn":"Lock Win & Menu","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ControlLeft","Escape"],"fn":true,"hold":0,"g":"sys","t":"恢复出厂设置","tEn":"Factory reset","modes":["win"],"danger":true,"src":[0],"sure":"manual"}
+  ],
+  "sources": [
+    {
+      "url": "https://driver.thunderobot.com/drivers/Peripherals/Keyboard/TRK_Manual_K80.pdf",
+      "kind": "official-manual",
+      "note": "雷神官网下载页的 K80 说明书：键位图和全部组合键"
+    },
+    {
+      "url": "https://www.thunderobot.com/shaidan_details/4746",
+      "kind": "review",
+      "note": "雷神商城的买家实拍，用来核对右下角的键和配色"
+    }
+  ],
+  "conflicts": [
+    "说明书的键位图里空格右边是 Alt、Win、Fn、Ctrl，买家实拍的键盘是 Alt、Fn、菜单、Ctrl。这里照实拍画"
+  ],
+  "unknown": [
+    "实物方向键上印了亮度加减和快慢的图标，说明书正文没写，没有收",
+    "波浪、流光、单点几种灯效再按一次会换方向或换样式",
+    "录灯区：按 Fn+F9、F10 或 F11 开始录，点亮或关掉想要的键，再按一次保存",
+    "说明书没解释“灯光自由行”是什么，也没写 Fn+9 调的是哪一种速度"
+  ]
+}

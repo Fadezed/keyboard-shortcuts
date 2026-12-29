@@ -1,0 +1,4546 @@
+{
+"0.5 mm + rapid trigger": [
+"입력 지점 0.5 mm + 래피드 트리거",
+"0.5mm RT"
+],
+"0.5 mm actuation": [
+"입력 지점 0.5 mm",
+"0.5 mm"
+],
+"1k / 8k report rate": [
+"1K / 8K 폴링레이트",
+"1K/8K"
+],
+"2-zone light game": [
+"2구역 조명 미니 게임",
+"2구역 게임"
+],
+"2.0 mm actuation": [
+"입력 지점 2.0 mm",
+"2.0 mm"
+],
+"2.4G": [
+"2.4G로 전환",
+"2.4G"
+],
+"2.4G mode": [
+"2.4G로 전환",
+"2.4G"
+],
+"2.4G pairing": [
+"2.4G 페어링",
+"2.4G 페어링"
+],
+"2.4GHz mode": [
+"2.4G 모드로 전환",
+"2.4G 모드"
+],
+"4-zone light game": [
+"4구역 조명 미니 게임",
+"4구역 게임"
+],
+"6-key rollover": [
+"6키 동시 입력으로 전환",
+"6KRO"
+],
+"Active windows": [
+"활성 창 전환",
+"창 전환"
+],
+"Actuation point": [
+"입력 지점 조절",
+"입력 깊이"
+],
+"Actuation point / save": [
+"입력 지점 조절/저장 후 종료",
+"입력점 설정"
+],
+"Add cursor above": [
+"위에 커서 추가",
+"위 커서"
+],
+"Add cursor below": [
+"아래에 커서 추가",
+"아래 커서"
+],
+"Add next match": [
+"다음 일치 항목을 선택 영역에 추가",
+"다음 추가"
+],
+"Adjust actuation point": [
+"입력 지점 조절 모드 진입",
+"입력점 조절"
+],
+"Adjust blue": [
+"백라이트 파란색 조절",
+"파랑 조절"
+],
+"Adjust blue level": [
+"파란색 밝기 조절",
+"파랑 밝기"
+],
+"Adjust green": [
+"백라이트 녹색 조절",
+"녹색 조절"
+],
+"Adjust green level": [
+"녹색 밝기 조절",
+"녹색 밝기"
+],
+"Adjust rapid trigger": [
+"래피드 트리거 조절 모드 진입",
+"RT 조절"
+],
+"Adjust red": [
+"백라이트 빨간색 조절",
+"빨강 조절"
+],
+"Adjust red level": [
+"빨간색 밝기 조절",
+"빨강 밝기"
+],
+"Align center": [
+"가운데 맞춤",
+"가운데 맞춤"
+],
+"Align left": [
+"왼쪽 맞춤",
+"왼쪽 맞춤"
+],
+"Align right": [
+"오른쪽 맞춤",
+"오른쪽 맞춤"
+],
+"All keys lit": [
+"모든 키 점등",
+"전체 점등"
+],
+"All lighting on/off": [
+"모든 조명 켜기/끄기",
+"전체 켬/끔"
+],
+"All lights off": [
+"모든 조명 끄기",
+"전체 끔"
+],
+"All lights on/off": [
+"모든 조명 켜기/끄기",
+"전체 켬/끔"
+],
+"Alt+F4": [
+"Alt+F4",
+"Alt+F4"
+],
+"Ambient effect faster": [
+"테두리 조명 효과 빠르게",
+"테두리 빠르게"
+],
+"Ambient effect slower": [
+"테두리 조명 효과 느리게",
+"테두리 느리게"
+],
+"Ambient light brighter": [
+"무드등 밝게",
+"무드등 밝게"
+],
+"Ambient light color": [
+"무드등 색상 변경",
+"무드등 색상"
+],
+"Ambient light dimmer": [
+"무드등 어둡게",
+"무드등 어둡게"
+],
+"Ambient light effect": [
+"테두리 조명 효과 전환",
+"테두리 효과"
+],
+"Ambient light mode": [
+"무드등 모드 전환",
+"무드등 모드"
+],
+"Ambient light on/off": [
+"무드등 켜기/끄기",
+"무드등 켬/끔"
+],
+"Analog WASD preset": [
+"WASD 조이스틱 프리셋",
+"WASD 스틱"
+],
+"Android mode": [
+"Android 모드로 전환",
+"Android"
+],
+"App Exposé": [
+"현재 앱의 창 보기",
+"앱 창"
+],
+"App list": [
+"앱 목록",
+"앱 목록"
+],
+"App settings": [
+"앱 설정 열기",
+"앱 설정"
+],
+"App switcher": [
+"앱 전환",
+"앱 전환"
+],
+"App windows": [
+"현재 앱의 윈도우 보기",
+"앱 윈도우"
+],
+"App windows (Ctrl+↓)": [
+"응용 프로그램 윈도우 (Ctrl+↓)",
+"앱 윈도우"
+],
+"Apps / Launchpad": [
+"응용 프로그램/Launchpad",
+"앱 목록"
+],
+"Area screenshot": [
+"영역 캡처",
+"영역 캡처"
+],
+"Arrow down": [
+"아래쪽 방향키",
+"↓"
+],
+"Arrow down (S)": [
+"아래쪽 방향키(S)",
+"아래쪽 S"
+],
+"Arrow keys": [
+"방향키",
+"방향키"
+],
+"Arrow left": [
+"왼쪽 방향키",
+"←"
+],
+"Arrow left (A)": [
+"왼쪽 방향키(A)",
+"왼쪽 A"
+],
+"Arrow right": [
+"오른쪽 방향키",
+"→"
+],
+"Arrow right (D)": [
+"오른쪽 방향키(D)",
+"오른쪽 D"
+],
+"Arrow up": [
+"위쪽 방향키",
+"↑"
+],
+"Arrow up (W)": [
+"위쪽 방향키(W)",
+"위쪽 W"
+],
+"Assistant": [
+"음성 비서",
+"음성 비서"
+],
+"Auto sleep off": [
+"자동 절전 끄기",
+"자동절전 끔"
+],
+"Auto sleep on": [
+"자동 절전 켜기",
+"자동절전 켬"
+],
+"Auto sleep on/off": [
+"자동 절전 켜기/끄기",
+"자동 절전"
+],
+"AutoSum": [
+"자동 합계",
+"자동 합계"
+],
+"Back": [
+"뒤로",
+"뒤로"
+],
+"Back color": [
+"배경색 변경",
+"배경색"
+],
+"Back to stored effect": [
+"저장된 조명 효과로 복귀",
+"저장 효과"
+],
+"Back to stored lighting": [
+"저장된 조명 효과로 복귀",
+"저장 효과"
+],
+"Backlight brighter": [
+"백라이트 밝게",
+"조명+"
+],
+"Backlight brightness": [
+"백라이트 밝기 조절",
+"조명 밝기"
+],
+"Backlight color": [
+"백라이트 색상 변경",
+"조명 색상"
+],
+"Backlight colour": [
+"백라이트 색상 변경",
+"조명 색상"
+],
+"Backlight darker": [
+"백라이트 어둡게",
+"조명−"
+],
+"Backlight dimmer": [
+"백라이트 어둡게",
+"조명−"
+],
+"Backlight down": [
+"백라이트 어둡게",
+"조명−"
+],
+"Backlight effect": [
+"백라이트 조명 효과 전환",
+"효과"
+],
+"Backlight level": [
+"백라이트 밝기 조절",
+"조명 밝기"
+],
+"Backlight off": [
+"모든 백라이트 끄기",
+"조명 끔"
+],
+"Backlight off / power saving": [
+"백라이트 켜기/끄기(절전)",
+"백라이트 켬/끔"
+],
+"Backlight on/off": [
+"백라이트 켜기/끄기",
+"조명 켬/끔"
+],
+"Backlight profile": [
+"백라이트 프로필 선택",
+"조명 프로필"
+],
+"Backlight speed": [
+"백라이트 속도 전환",
+"조명 속도"
+],
+"Backlight steady / breathe / off": [
+"백라이트 고정/숨쉬기/끄기",
+"고정 숨쉬기"
+],
+"Backlight up": [
+"백라이트 밝게",
+"조명+"
+],
+"Backspace": [
+"Backspace 키",
+"Bksp"
+],
+"Backtick": [
+"` 입력",
+"`"
+],
+"Backtick / tilde": [
+"` / ~ 입력",
+"` /~"
+],
+"Backtick `": [
+"백틱(`) 입력",
+"백틱 `"
+],
+"Badge light color": [
+"배지 조명 색상 변경",
+"배지 색상"
+],
+"Badge light effect": [
+"배지 조명 효과 변경",
+"배지 효과"
+],
+"Basics": [
+"기본 작업",
+"기본 작업"
+],
+"Battery level": [
+"배터리 잔량 확인",
+"배터리 잔량"
+],
+"Battery-save on/off": [
+"절전 모드 켜기/끄기",
+"절전 켬/끔"
+],
+"Bigger text": [
+"글꼴 크기 늘리기",
+"글자 크게"
+],
+"Bluetooth 1": [
+"블루투스 기기 1로 전환",
+"BT 1"
+],
+"Bluetooth 1-3": [
+"블루투스 기기 1-3 전환",
+"BT 1-3"
+],
+"Bluetooth 1–3": [
+"블루투스 기기 1–3로 전환",
+"BT 1–3"
+],
+"Bluetooth 2": [
+"블루투스 기기 2로 전환",
+"BT 2"
+],
+"Bluetooth 3": [
+"블루투스 기기 3로 전환",
+"BT 3"
+],
+"Bluetooth channel 1–2": [
+"블루투스 기기 1–2로 전환",
+"BT 1–2"
+],
+"Bluetooth device": [
+"블루투스 기기 전환",
+"BT 전환"
+],
+"Bluetooth device 1": [
+"블루투스 기기 1",
+"BT 1"
+],
+"Bluetooth device 1–3": [
+"블루투스 기기 1–3 전환",
+"BT 1–3"
+],
+"Bluetooth device 1–4": [
+"블루투스 기기 1–4 전환",
+"BT 1–4"
+],
+"Bluetooth device 2": [
+"블루투스 기기 2",
+"BT 2"
+],
+"Bluetooth device 3": [
+"블루투스 기기 3",
+"BT 3"
+],
+"Bluetooth device 4": [
+"블루투스 기기 4",
+"BT 4"
+],
+"Bluetooth mode": [
+"블루투스 모드로 전환",
+"BT 모드"
+],
+"Bluetooth pairing": [
+"블루투스 페어링",
+"BT 페어링"
+],
+"Body text": [
+"본문",
+"본문"
+],
+"Bold": [
+"굵게",
+"굵게"
+],
+"Bookmarks": [
+"즐겨찾기",
+"즐겨찾기"
+],
+"Bottom light effect": [
+"하단 라이트 바 조명 효과 변경",
+"하단 효과"
+],
+"Bottom light on/off": [
+"하단 라이트 바 켜기/끄기",
+"하단 켬/끔"
+],
+"Breathing": [
+"숨쉬기",
+"숨쉬기"
+],
+"Breathing cyan": [
+"청록색 숨쉬기 효과",
+"청록 숨쉬기"
+],
+"Breathing effect": [
+"숨쉬기 조명 효과",
+"숨쉬기"
+],
+"Brighter": [
+"밝게",
+"밝게"
+],
+"Brightness (5 levels)": [
+"백라이트 밝기 조절(5단계)",
+"밝기 5단계"
+],
+"Brightness down": [
+"백라이트 어둡게",
+"조명−"
+],
+"Brightness up": [
+"백라이트 밝게",
+"조명+"
+],
+"Broadcast function": [
+"브로드캐스트 기능 켜기",
+"방송 기능"
+],
+"Browser": [
+"브라우저 열기",
+"브라우저"
+],
+"Browser bookmarks": [
+"브라우저 즐겨찾기 열기",
+"즐겨찾기"
+],
+"Browser home": [
+"브라우저 홈페이지 열기",
+"홈"
+],
+"Brush and color": [
+"브러시 및 색상",
+"브러시 색상"
+],
+"Brush tool": [
+"브러시 도구",
+"브러시"
+],
+"Bulleted list": [
+"글머리 기호 목록",
+"글머리 기호"
+],
+"CHERRY key on / off": [
+"CHERRY 키 활성화/비활성화",
+"CHERRY 켬/끔"
+],
+"CHERRY key on/off": [
+"CHERRY 키 비활성화/활성화",
+"CHERRY 끔/켬"
+],
+"CHERRY software / download": [
+"CHERRY 소프트웨어 또는 다운로드 페이지 열기",
+"앱"
+],
+"Calculator": [
+"계산기 열기",
+"계산기"
+],
+"Calculator / custom": [
+"계산기(사용자 지정 가능)",
+"계산기/맞춤"
+],
+"Cancel mode": [
+"현재 모드 취소",
+"모드 취소"
+],
+"Cancel pairing": [
+"페어링 취소",
+"페어링 취소"
+],
+"Caps Lock": [
+"Caps Lock",
+"Caps Lock"
+],
+"Capture active window": [
+"활성 창 캡처",
+"창 캡처"
+],
+"Capture and input": [
+"화면 캡처 및 입력",
+"캡처 입력"
+],
+"Capture and meetings": [
+"화면 캡처 및 회의",
+"캡처 회의"
+],
+"Capture area": [
+"선택 영역 캡처",
+"영역 캡처"
+],
+"Capture screen": [
+"전체 화면 캡처",
+"전체 캡처"
+],
+"Capture toolbar": [
+"화면 캡처 및 녹화 도구",
+"캡처 녹화"
+],
+"Change brightness": [
+"백라이트 밝기 변경",
+"밝기 변경"
+],
+"Change color": [
+"조명 색상 변경",
+"색상 변경"
+],
+"Change color (RGB)": [
+"조명 색상 변경(RGB)",
+"다음 색상"
+],
+"Change color of zone 1-5": [
+"1–5구역 색상 변경",
+"구역색 1-5"
+],
+"Change effect speed": [
+"조명 효과 속도 조절",
+"효과 속도"
+],
+"Change light color": [
+"조명 색상 변경",
+"조명 색상"
+],
+"Change saturation": [
+"색상 채도 조절",
+"채도 조절"
+],
+"Chat": [
+"채팅",
+"채팅"
+],
+"Check battery": [
+"배터리 잔량 확인",
+"배터리 잔량"
+],
+"Check link and profile": [
+"연결 상태 및 프로필 확인",
+"연결 프로필"
+],
+"Christmas": [
+"크리스마스",
+"크리스마스"
+],
+"ChromeOS layout": [
+"ChromeOS 배열로 전환",
+"Chrome OS"
+],
+"Clear custom lighting": [
+"사용자 지정 조명 삭제",
+"조명 삭제"
+],
+"Clear formatting": [
+"서식 지우기",
+"서식 지우기"
+],
+"Clear onboard settings": [
+"온보드 설정 모두 삭제",
+"설정 삭제"
+],
+"Clear pairing": [
+"페어링 삭제",
+"삭제"
+],
+"Clear profile macros": [
+"현재 프로필의 매크로 삭제",
+"매크로 삭제"
+],
+"Clear recording": [
+"기록한 조명 효과 삭제",
+"기록 삭제"
+],
+"Clipboard history": [
+"클립보드 기록",
+"클립보드 기록"
+],
+"Clipping mask": [
+"클리핑 마스크 만들기",
+"클리핑 마스크"
+],
+"Clone stamp": [
+"복제 도장 도구",
+"복제 도장"
+],
+"Close desktop": [
+"현재 가상 데스크톱 닫기",
+"데스크톱 닫기"
+],
+"Close editor": [
+"편집기 닫기",
+"편집기 닫기"
+],
+"Close tab": [
+"탭 닫기",
+"탭 닫기"
+],
+"Close window": [
+"윈도우 닫기",
+"창 닫기"
+],
+"Close workbook": [
+"통합 문서 닫기",
+"문서 닫기"
+],
+"Color cycle": [
+"색상 순환 효과",
+"색상 순환"
+],
+"Color palette": [
+"색상표에서 색상 선택",
+"색상표"
+],
+"Color select mode": [
+"색상 선택 모드 진입",
+"색상 선택"
+],
+"Colour cycle": [
+"색상 순환",
+"색상 순환"
+],
+"Colour wave": [
+"무지개 웨이브(다시 누르면 방향 변경)",
+"무지개 웨이브"
+],
+"Colour wave centre out": [
+"무지개 웨이브 중앙에서 바깥쪽으로",
+"웨이브 ←→"
+],
+"Colour wave left": [
+"무지개 웨이브 오른쪽에서 왼쪽으로",
+"웨이브 ←"
+],
+"Colour wave right": [
+"무지개 웨이브 왼쪽에서 오른쪽으로",
+"웨이브 →"
+],
+"Colour wave upwards": [
+"무지개 웨이브 아래에서 위로",
+"웨이브 ↑"
+],
+"Command Palette": [
+"명령 팔레트",
+"명령 팔레트"
+],
+"Computer sleep": [
+"컴퓨터 절전 모드로 전환",
+"절전"
+],
+"Connect 2.4G": [
+"2.4G 연결",
+"2.4G 연결"
+],
+"Console": [
+"콘솔 열기",
+"콘솔"
+],
+"Context menu": [
+"바로 가기 메뉴",
+"우클릭 메뉴"
+],
+"Control Center": [
+"제어 센터",
+"제어 센터"
+],
+"Control panel": [
+"제어판",
+"제어판"
+],
+"Copy": [
+"복사",
+"복사"
+],
+"Copy formatting": [
+"서식 복사",
+"서식 복사"
+],
+"Copy line down": [
+"줄을 아래로 복사",
+"아래로 복사"
+],
+"Copy page link": [
+"페이지 링크 복사",
+"링크 복사"
+],
+"Cortana": [
+"Cortana 실행",
+"Cortana"
+],
+"Create table": [
+"표 만들기",
+"표 만들기"
+],
+"Crop tool": [
+"자르기 도구",
+"자르기"
+],
+"Cross": [
+"십자 커서 효과",
+"십자"
+],
+"Ctrl+Alt+Del": [
+"Ctrl+Alt+Del",
+"Ctrl+ Alt+Del"
+],
+"Curves": [
+"곡선 열기",
+"곡선"
+],
+"Custom analog profile": [
+"사용자 지정 아날로그 프로필로 전환",
+"맞춤 설정"
+],
+"Custom backlight": [
+"사용자 지정 백라이트 선택",
+"맞춤 조명"
+],
+"Custom backlight color": [
+"사용자 지정 백라이트 색상 적용",
+"맞춤 색상"
+],
+"Custom effect 1": [
+"사용자 지정 조명 효과 1",
+"맞춤효과 1"
+],
+"Custom effect 2": [
+"사용자 지정 조명 효과 2",
+"맞춤효과 2"
+],
+"Custom from driver": [
+"드라이버의 사용자 지정 설정 적용",
+"맞춤 설정"
+],
+"Custom light": [
+"사용자 지정 조명",
+"사용자 조명"
+],
+"Custom light 1/2": [
+"사용자 지정 조명 효과 1/2",
+"맞춤효과 1/2"
+],
+"Custom lighting": [
+"사용자 지정 조명 적용",
+"맞춤 조명"
+],
+"Custom lighting slot": [
+"사용자 지정 조명 선택",
+"맞춤 조명"
+],
+"Custom profile": [
+"사용자 지정 프로필",
+"사용자 지정"
+],
+"Custom zone 1": [
+"사용자 지정 구역 1 켜기/끄기",
+"구역1 켬/끔"
+],
+"Custom zone 2": [
+"사용자 지정 구역 2 켜기/끄기",
+"구역2 켬/끔"
+],
+"Cut": [
+"잘라내기",
+"잘라내기"
+],
+"Cycle backlight brightness": [
+"백라이트 밝기 순환 변경",
+"조명 밝기"
+],
+"Cycle backlight level": [
+"백라이트 밝기 순환 전환",
+"조명 밝기"
+],
+"Cycle brightness": [
+"밝기 순환 전환",
+"밝기 순환"
+],
+"Cycle connection modes": [
+"연결 모드 순환 전환",
+"연결 모드"
+],
+"Cycle light zone": [
+"조절할 조명 구역 전환",
+"조명 구역"
+],
+"Cycle onboard profiles": [
+"온보드 프로필 1–4 전환",
+"온보드 1–4"
+],
+"Cycle profiles": [
+"프로필 순환 전환",
+"프로필 전환"
+],
+"Cycle seven colors": [
+"7색 백라이트 전환",
+"7색"
+],
+"Cycle seven colours": [
+"백라이트 색상 7가지 순환 전환",
+"7색 전환"
+],
+"Cycle side brightness": [
+"라이트 바 밝기 순환 변경",
+"바 밝기"
+],
+"Cycle side speed": [
+"라이트 바 속도 순환 변경",
+"바 속도"
+],
+"Cycle wired/BT/2.4G": [
+"유선/블루투스/2.4G 순환 전환",
+"다음 연결"
+],
+"Debounce 10 ms": [
+"디바운스 시간 10ms로 변경",
+"디바운스 10ms"
+],
+"Debounce 15 ms": [
+"디바운스 시간 15ms로 변경",
+"디바운스 15ms"
+],
+"Debounce 25 ms": [
+"디바운스 시간 25ms로 변경",
+"디바운스 25ms"
+],
+"Debounce 5 ms": [
+"디바운스 시간 5ms로 변경",
+"디바운스 5ms"
+],
+"Deeper actuation": [
+"입력 지점 깊게",
+"깊게"
+],
+"Default / custom layout": [
+"기본/사용자 지정 키 배열 전환",
+"기본/맞춤"
+],
+"Default colors": [
+"기본 전경색 및 배경색으로 복원",
+"기본 색상"
+],
+"Default layer": [
+"기본 레이어로 복귀",
+"기본 레이어"
+],
+"Default lighting": [
+"기본 조명 효과로 복원",
+"기본 조명"
+],
+"Default preset (1.2 mm)": [
+"기본 프리셋(1.2 mm)",
+"기본 1.2mm"
+],
+"Default preset (2.0 mm)": [
+"기본 프리셋(2.0 mm)",
+"기본 2.0mm"
+],
+"Default profile": [
+"기본 프로필로 복귀",
+"기본 프로필"
+],
+"Delete": [
+"Delete",
+"Delete"
+],
+"Delete all macros": [
+"모든 매크로 삭제",
+"전체 삭제"
+],
+"Delete cells": [
+"셀 삭제",
+"셀 삭제"
+],
+"Delete current profile": [
+"현재 프로필 삭제",
+"프로필 삭제"
+],
+"Delete line": [
+"줄 삭제",
+"줄 삭제"
+],
+"Delete previous word": [
+"이전 단어 삭제",
+"앞단어 삭제"
+],
+"Deselect": [
+"선택 해제",
+"선택 해제"
+],
+"Desktop": [
+"바탕 화면으로 돌아가기",
+"바탕 화면"
+],
+"Dial: backlight": [
+"다이얼을 백라이트 조절로 전환",
+"다이얼 조명"
+],
+"Dial: scroll": [
+"다이얼을 페이지 스크롤로 전환",
+"스크롤"
+],
+"Dial: volume": [
+"다이얼을 볼륨 조절로 전환",
+"볼륨"
+],
+"Dial: zoom": [
+"다이얼을 확대/축소로 전환",
+"확대 축소"
+],
+"Dictation": [
+"받아쓰기",
+"받아쓰기"
+],
+"Dimmer": [
+"어둡게",
+"어둡게"
+],
+"Display mode": [
+"조명 효과 시연 모드",
+"효과 시연"
+],
+"Display: confirm": [
+"미니 화면에서 확인",
+"화면 확인"
+],
+"Display: next": [
+"미니 화면 다음 페이지",
+"다음 페이지"
+],
+"Display: previous": [
+"미니 화면 이전 페이지",
+"이전 페이지"
+],
+"Do Not Disturb": [
+"방해금지 모드 켜기/끄기",
+"방해금지"
+],
+"Do Not Disturb, wired only": [
+"방해 금지 모드(유선 전용)",
+"방해 금지"
+],
+"Do not disturb": [
+"방해 금지 모드",
+"방해 금지"
+],
+"Docs: editing": [
+"문서 편집",
+"문서 편집"
+],
+"Docs: paragraph": [
+"문서 단락 서식",
+"단락"
+],
+"Docs: text": [
+"문서 텍스트 서식",
+"텍스트"
+],
+"Dot light down": [
+"도트 매트릭스 조명 어둡게",
+"도트 어둡게"
+],
+"Dot light effect": [
+"도트 매트릭스 조명 효과 전환",
+"도트 효과"
+],
+"Dot light faster": [
+"도트 매트릭스 조명 빠르게",
+"도트 빠르게"
+],
+"Dot light on/off": [
+"도트 매트릭스 조명 켜기/끄기",
+"도트 켬/끔"
+],
+"Dot light slower": [
+"도트 매트릭스 조명 느리게",
+"도트 느리게"
+],
+"Dot light up": [
+"도트 매트릭스 조명 밝게",
+"도트 밝게"
+],
+"Dot-matrix effect": [
+"도트 매트릭스 조명 효과 변경",
+"도트 효과"
+],
+"Down arrow": [
+"아래쪽 방향키",
+"↓"
+],
+"Edit cell": [
+"셀 편집",
+"셀 편집"
+],
+"Edit row lights": [
+"행별 조명 설정",
+"행별 설정"
+],
+"Edit single-key lights": [
+"키별 조명 설정",
+"키별 설정"
+],
+"Editing": [
+"편집",
+"편집"
+],
+"Editing and files": [
+"편집 및 파일",
+"편집 파일"
+],
+"Effect color": [
+"조명 효과 색상 선택",
+"효과 색상"
+],
+"Effect direction": [
+"조명 효과 방향 변경",
+"효과 방향"
+],
+"Effect faster": [
+"조명 효과 빠르게",
+"효과+"
+],
+"Effect runs left": [
+"조명 효과 왼쪽으로 이동",
+"효과←"
+],
+"Effect runs right": [
+"조명 효과 오른쪽으로 이동",
+"효과→"
+],
+"Effect slower": [
+"조명 효과 느리게",
+"효과−"
+],
+"Effect speed": [
+"조명 효과 속도 변경",
+"효과 속도"
+],
+"Effect speed (5 levels)": [
+"조명 효과 속도 조절(5단계)",
+"속도 5단계"
+],
+"Effects, group 1": [
+"조명 효과 변경(그룹 1)",
+"효과 1그룹"
+],
+"Effects, group 2": [
+"조명 효과 변경(그룹 2)",
+"효과 2그룹"
+],
+"Effects, group 3": [
+"조명 효과 변경(그룹 3)",
+"효과 3그룹"
+],
+"Effects, group 4": [
+"조명 효과 변경(그룹 4)",
+"효과 4그룹"
+],
+"Effects, group 5": [
+"조명 효과 변경(그룹 5)",
+"효과 5그룹"
+],
+"Effects, group 6": [
+"조명 효과 변경(그룹 6)",
+"효과 6그룹"
+],
+"Eject": [
+"디스크 꺼내기",
+"꺼내기"
+],
+"Email": [
+"메일 열기",
+"메일"
+],
+"Emoji": [
+"이모지 패널",
+"이모지"
+],
+"Emoji & symbols": [
+"이모티콘 및 기호",
+"이모티콘 기호"
+],
+"Emoji and symbols": [
+"이모티콘 및 기호",
+"이모티콘 기호"
+],
+"Emoji panel": [
+"이모지 패널 열기",
+"이모지"
+],
+"Emoji picker": [
+"이모지 패널",
+"이모지"
+],
+"Empty Trash": [
+"휴지통 비우기",
+"휴지통 비우기"
+],
+"End": [
+"End 입력",
+"End"
+],
+"Enter date": [
+"현재 날짜 입력",
+"오늘 날짜"
+],
+"Entry and formulas": [
+"입력 및 수식",
+"입력 수식"
+],
+"Erase RGB setting": [
+"RGB 색상 설정 삭제",
+"RGB 삭제"
+],
+"Eraser": [
+"지우개 도구",
+"지우개"
+],
+"Esc": [
+"Esc 키",
+"Esc"
+],
+"Esports profile": [
+"e스포츠 프로필",
+"e스포츠"
+],
+"Explorer": [
+"파일 탐색기 열기",
+"탐색기"
+],
+"Eyedropper": [
+"스포이드 도구",
+"스포이드"
+],
+"F13": [
+"F13",
+"F13"
+],
+"F1–F12": [
+"F1–F12",
+"F1–F12"
+],
+"F5 & F6 as F-keys": [
+"F5/F6을 기능 키로 전환",
+"F5/F6"
+],
+"FKC hotkey": [
+"사용자 지정 단축키(FKC) 켜기/끄기",
+"FKC 켬/끔"
+],
+"FPS rapid-trigger preset": [
+"FPS 래피드 트리거 프리셋",
+"FPS RT"
+],
+"Factory reset": [
+"공장 초기화",
+"초기화"
+],
+"Fast forward": [
+"빨리 감기",
+"빨리 감기"
+],
+"Fast-forward": [
+"다음 트랙/빨리 감기",
+"다음 빨리감기"
+],
+"Faster": [
+"조명 효과 빠르게",
+"빠르게"
+],
+"Faster effect": [
+"조명 효과 빠르게",
+"효과+"
+],
+"Faster lighting effect": [
+"조명 효과 빠르게",
+"효과 빠르게"
+],
+"File Explorer": [
+"파일 탐색기 열기",
+"탐색기"
+],
+"File explorer": [
+"파일 탐색기 열기",
+"탐색기"
+],
+"Files and basics": [
+"파일 및 기본 작업",
+"파일 기본작업"
+],
+"Fill background": [
+"배경색으로 칠하기",
+"배경색 칠하기"
+],
+"Fill dialog": [
+"칠 대화 상자 열기",
+"칠 설정"
+],
+"Fill down": [
+"아래로 채우기",
+"아래로 채우기"
+],
+"Fill foreground": [
+"전경색으로 칠하기",
+"전경색 칠하기"
+],
+"Fill selection": [
+"선택한 셀에 한 번에 입력",
+"선택영역 채우기"
+],
+"Find": [
+"찾기",
+"찾기"
+],
+"Find and replace": [
+"찾기 및 바꾸기",
+"찾기 바꾸기"
+],
+"Find in page": [
+"페이지에서 찾기",
+"페이지 찾기"
+],
+"Finder": [
+"Finder 열기",
+"Finder"
+],
+"Finish macro recording": [
+"매크로 기록 종료",
+"기록 종료"
+],
+"Fire effect": [
+"불꽃 조명 효과",
+"불꽃"
+],
+"Fixed backlight effect": [
+"고정 조명 효과 선택",
+"고정 효과"
+],
+"Fixed colour": [
+"고정 조명(다시 누르면 색상 변경)",
+"상시 점등"
+],
+"Flowing light": [
+"흐르는 빛 효과",
+"흐름"
+],
+"Fn lock": [
+"Fn 잠금 켜기/끄기",
+"Fn 잠금"
+],
+"Fn lock on/off": [
+"Fn 잠금/해제",
+"Fn 잠금/해제"
+],
+"Focus the Dock": [
+"Dock으로 초점 이동",
+"Dock 초점"
+],
+"Focus the menu bar": [
+"메뉴 막대로 초점 이동",
+"메뉴 막대"
+],
+"Force 2.4G pairing": [
+"2.4G 강제 페어링",
+"강제 페어링"
+],
+"Force quit": [
+"앱 강제 종료",
+"강제 종료"
+],
+"Format Cells": [
+"셀 서식",
+"셀 서식"
+],
+"Format and table": [
+"서식 및 표",
+"서식 표"
+],
+"Format document": [
+"문서 서식 지정",
+"서식 지정"
+],
+"Forward": [
+"앞으로",
+"앞으로"
+],
+"Forward delete": [
+"커서 오른쪽 문자 삭제",
+"앞으로 삭제"
+],
+"Free transform": [
+"자유 변형",
+"자유 변형"
+],
+"Free-roam lighting": [
+"자유 이동 조명",
+"자유 조명"
+],
+"Front color": [
+"전경색 변경",
+"전경색"
+],
+"Front light bar effect": [
+"전면 라이트 바 조명 효과 변경",
+"전면 효과"
+],
+"Front light brightness": [
+"전면 조명 밝기 조절",
+"전면 밝기"
+],
+"Front light effect": [
+"전면 조명 효과 변경",
+"전면 효과"
+],
+"Full color": [
+"풀 컬러로 전환",
+"풀 컬러"
+],
+"Full screenshot": [
+"전체 화면 캡처",
+"전체 캡처"
+],
+"Full-board effects": [
+"키보드 전체 조명 효과",
+"전체 효과"
+],
+"Game Mode on/off": [
+"게임 모드 켜기/끄기",
+"게임 켬/끔"
+],
+"Game light preset": [
+"게임용 사전 설정 조명 효과",
+"게임 효과"
+],
+"Game light zones": [
+"게임 조명 영역 전환",
+"게임 영역"
+],
+"Game lighting 1-3": [
+"게임 조명 모드 1-3",
+"게임조명 1-3"
+],
+"Game lighting 1–3": [
+"게임 조명 1–3",
+"게임조명 1–3"
+],
+"Game lighting 1–8": [
+"게임 조명 1–8",
+"게임 1–8"
+],
+"Game lighting preset": [
+"게임용 조명 모드",
+"게임 조명"
+],
+"Game mode": [
+"게임 모드 전환",
+"게임 모드"
+],
+"Game mode (Win lock)": [
+"게임 모드 켜기/끄기(Win 키 잠금)",
+"게임 모드"
+],
+"Game screenshot": [
+"게임 스크린샷 찍기",
+"게임 캡처"
+],
+"Gaming mode": [
+"게이밍 모드 켜기/끄기",
+"게임 모드"
+],
+"Gaming mode (Win lock)": [
+"게임 모드에서 Win 키 잠금",
+"Win 잠금"
+],
+"Gaming mode on/off": [
+"게임 모드 켜기/끄기",
+"게임 켬/끔"
+],
+"Gaming profile": [
+"게임용 프로필",
+"게임용"
+],
+"General": [
+"일반",
+"일반"
+],
+"Gesture pad sensitivity": [
+"제스처 바 감도",
+"제스처 감도"
+],
+"Get info": [
+"정보 가져오기",
+"정보 보기"
+],
+"Go back": [
+"이전 위치로 돌아가기",
+"뒤로"
+],
+"Go to beginning": [
+"워크시트의 처음으로 이동",
+"처음으로"
+],
+"Go to definition": [
+"정의로 이동",
+"정의 이동"
+],
+"Go to folder": [
+"폴더로 이동",
+"폴더 이동"
+],
+"Go to last cell": [
+"마지막 셀로 이동",
+"마지막 셀"
+],
+"Go to last tab": [
+"마지막 탭으로 이동",
+"마지막 탭"
+],
+"Go to line": [
+"줄 번호로 이동",
+"줄 이동"
+],
+"Go to symbol": [
+"파일의 기호로 이동",
+"기호 이동"
+],
+"Go to tab 1": [
+"1번째 탭으로 이동",
+"탭 1"
+],
+"Gradient": [
+"그라데이션",
+"그라데이션"
+],
+"Gradient and bucket": [
+"그레이디언트 및 페인트 통 도구",
+"그라데이션 페인트"
+],
+"Group layers": [
+"레이어 그룹화",
+"그룹화"
+],
+"Hand tool": [
+"손 도구",
+"손"
+],
+"Heading 1": [
+"제목 1",
+"제목 1"
+],
+"Heading 2": [
+"제목 2",
+"제목 2"
+],
+"Heading 3": [
+"제목 3",
+"제목 3"
+],
+"Healing tools": [
+"복구 브러시 도구",
+"복구 브러시"
+],
+"Hide app": [
+"현재 앱 가리기",
+"앱 가리기"
+],
+"Hide rows": [
+"선택한 행 숨기기",
+"행 숨기기"
+],
+"High-sensitivity preset": [
+"고감도 프리셋",
+"고감도"
+],
+"History": [
+"기록 열기",
+"기록"
+],
+"Hold for FN2": [
+"누르고 있는 동안 FN2 레이어 사용",
+"누름 FN2"
+],
+"Hold game mode on": [
+"게임 모드 스위치 잠금",
+"스위치 잠금"
+],
+"Hold to dictate outside WeChat": [
+"WeChat 외부에서 길게 눌러 음성 입력",
+"길게 음성입력"
+],
+"Hold while plugging in: factory reset": [
+"키를 누른 상태에서 케이블을 연결하면 공장 초기화",
+"공장 초기화"
+],
+"Home": [
+"Home 입력",
+"Home"
+],
+"Home / browser": [
+"홈페이지 열기(브라우저 실행)",
+"홈"
+],
+"Home page": [
+"홈페이지 열기",
+"홈"
+],
+"Home screen": [
+"홈 화면으로 돌아가기",
+"홈 화면"
+],
+"Hue down": [
+"색조 감소",
+"색조−"
+],
+"Hue up": [
+"색조 증가",
+"색조+"
+],
+"Indicator bar colour": [
+"표시등 바 색상 변경",
+"표시등 색상"
+],
+"Indicator bar mode": [
+"표시등 바 모드 전환",
+"표시등 모드"
+],
+"Indicator brighter": [
+"표시등 밝게",
+"표시등+"
+],
+"Indicator color": [
+"표시등 색상 변경",
+"표시등 색상"
+],
+"Indicator dimmer": [
+"표시등 어둡게",
+"표시등−"
+],
+"Indicator faster": [
+"표시등 효과 빠르게",
+"표시등 빠르게"
+],
+"Indicator light effect": [
+"표시등 조명 효과 변경",
+"표시등 효과"
+],
+"Indicator lights on/off": [
+"표시등 켜기/끄기",
+"표시등 켬/끔"
+],
+"Indicator mode": [
+"표시등 모드 전환",
+"표시등 모드"
+],
+"Indicator slower": [
+"표시등 효과 느리게",
+"표시등 느리게"
+],
+"Insert": [
+"Insert 입력",
+"Insert"
+],
+"Insert cells": [
+"셀 삽입",
+"셀 삽입"
+],
+"Insert line above": [
+"위에 줄 삽입",
+"위 삽입"
+],
+"Insert line below": [
+"아래에 줄 삽입",
+"아래 삽입"
+],
+"Insert link": [
+"링크 삽입",
+"링크 삽입"
+],
+"Invert selection": [
+"선택 영역 반전",
+"선택 반전"
+],
+"Italic": [
+"기울임꼴",
+"기울임꼴"
+],
+"Jump to data edge": [
+"데이터 영역의 가장자리로 이동",
+"데이터 끝"
+],
+"Keep battery shown": [
+"배터리 잔량 항상 표시",
+"잔량 고정"
+],
+"Key illumination effect": [
+"키 조명 효과 전환",
+"키 조명"
+],
+"Key layer 1–3": [
+"키 레이어 1–3 전환",
+"레이어 1–3"
+],
+"Key lock": [
+"키 잠금/해제",
+"키 잠금"
+],
+"Key speed": [
+"키 응답 속도",
+"응답 속도"
+],
+"Keyboard light down": [
+"키보드 백라이트 어둡게",
+"조명−"
+],
+"Keyboard light up": [
+"키보드 백라이트 밝게",
+"조명+"
+],
+"Keyboard shortcuts": [
+"바로 가기 키 설정",
+"단축키 설정"
+],
+"Keypad *": [
+"숫자 키패드 *",
+"숫자 *"
+],
+"Keypad +": [
+"숫자 키패드 +",
+"숫자 +"
+],
+"Keypad -": [
+"숫자 키패드 -",
+"숫자 -"
+],
+"Keypad /": [
+"숫자 키패드 /",
+"숫자 /"
+],
+"Keypad Clear": [
+"숫자 키패드 Clear 키",
+"Clear"
+],
+"Keypad Enter": [
+"숫자 키패드 Enter",
+"숫자 Enter"
+],
+"Knight": [
+"흐르는 조명",
+"흐르는 조명"
+],
+"Knob light on/off": [
+"노브 조명 켜기/끄기",
+"노브 켬/끔"
+],
+"LED lights on/off": [
+"LED 조명 켜기/끄기",
+"LED 켬/끔"
+],
+"Larger brush": [
+"브러시 크기 늘리기",
+"브러시+"
+],
+"Lasso tool": [
+"올가미 도구",
+"올가미"
+],
+"Last active tab": [
+"마지막으로 사용한 탭으로 돌아가기",
+"직전 탭"
+],
+"Latency 16 ms": [
+"지연 시간 16ms로 변경",
+"지연 16ms"
+],
+"Latency 2 ms": [
+"지연 시간 2ms로 변경",
+"지연 2ms"
+],
+"Latency 8 ms": [
+"지연 시간 8ms로 변경",
+"지연 8ms"
+],
+"Launch CHERRY software": [
+"CHERRY 소프트웨어 열기",
+"앱"
+],
+"Launchpad": [
+"Launchpad 열기",
+"앱 목록"
+],
+"Layer 1–3": [
+"레이어 1–3 전환",
+"레이어 1–3"
+],
+"Layer down": [
+"다음 키 레이어",
+"다음 레이어"
+],
+"Layer up": [
+"이전 키 레이어",
+"이전 레이어"
+],
+"Layer via copy": [
+"복사한 레이어 만들기",
+"레이어 복사"
+],
+"Layer via cut": [
+"오린 레이어 만들기",
+"레이어 오리기"
+],
+"Layers": [
+"레이어",
+"레이어"
+],
+"Left arrow": [
+"왼쪽 방향키",
+"←"
+],
+"Left click": [
+"마우스 왼쪽 클릭",
+"왼쪽 클릭"
+],
+"Less saturated": [
+"색상 채도 낮추기",
+"채도-"
+],
+"Less saturation": [
+"백라이트 채도 낮추기",
+"채도-"
+],
+"Light bar brighter": [
+"라이트 바 밝게",
+"바 밝기+"
+],
+"Light bar brightness": [
+"라이트 바 밝기 변경",
+"바 밝기"
+],
+"Light bar color": [
+"라이트 바 색상 변경",
+"조명바 색상"
+],
+"Light bar colour": [
+"라이트 바 색상 변경",
+"바 색상"
+],
+"Light bar dimmer": [
+"라이트 바 어둡게",
+"바 밝기−"
+],
+"Light bar effect": [
+"라이트 바 조명 효과 전환",
+"바 효과"
+],
+"Light bar faster": [
+"라이트 바 속도 빠르게",
+"바 속도+"
+],
+"Light bar slower": [
+"라이트 바 속도 느리게",
+"바 속도−"
+],
+"Light bar speed": [
+"라이트 바 속도 변경",
+"바 속도"
+],
+"Light bar to power mode": [
+"라이트 바를 배터리 잔량 표시로 전환",
+"배터리"
+],
+"Light box mode": [
+"라이트 박스 모드 전환",
+"조명박스 모드"
+],
+"Light box on/off": [
+"라이트 박스 조명 켜기/끄기",
+"조명박스 켬/끔"
+],
+"Light brighter": [
+"조명 밝게",
+"조명+"
+],
+"Light color (RGB)": [
+"백라이트 색상 변경(RGB 모델)",
+"RGB 색상"
+],
+"Light dimmer": [
+"조명 어둡게",
+"조명−"
+],
+"Light effect 4": [
+"조명 효과 4",
+"효과 4"
+],
+"Light effect 5": [
+"조명 효과 5",
+"효과 5"
+],
+"Light strip brighter": [
+"라이트 바 밝게",
+"조명바 밝게"
+],
+"Light strip color": [
+"LED 스트립 색상 변경",
+"스트립 색상"
+],
+"Light strip dimmer": [
+"라이트 바 어둡게",
+"조명바 어둡게"
+],
+"Light strip effect": [
+"LED 스트립 조명 효과 변경",
+"스트립 효과"
+],
+"Light strip faster": [
+"라이트 바 효과 빠르게",
+"조명바 빠르게"
+],
+"Light strip slower": [
+"라이트 바 효과 느리게",
+"조명바 느리게"
+],
+"Lightbox brightness": [
+"라이트 박스 밝기 순환 변경",
+"박스 밝기"
+],
+"Lightbox color": [
+"라이트 박스 색상 변경",
+"박스 색상"
+],
+"Lightbox effect": [
+"라이트 박스 조명 효과 변경",
+"박스 효과"
+],
+"Lightbox speed": [
+"라이트 박스 속도 순환 변경",
+"박스 속도"
+],
+"Lighter actuation": [
+"입력 지점 얕게",
+"얕게"
+],
+"Lighting demo": [
+"조명 시연",
+"조명 시연"
+],
+"Lighting mode": [
+"조명 모드 전환",
+"조명 모드"
+],
+"Lighting off": [
+"백라이트 끄기",
+"조명 끔"
+],
+"Lighting pattern": [
+"백라이트 조명 효과 전환",
+"조명 효과"
+],
+"Lights / power saving": [
+"조명 켜기/끄기 및 절전 모드 전환",
+"조명 절전"
+],
+"Lights and screen off": [
+"절전을 위해 조명과 소형 화면 끄기",
+"조명·화면 끔"
+],
+"Lights on / off (saves power)": [
+"조명 켜기/끄기(절전)",
+"조명 켬/끔"
+],
+"Lights on/off": [
+"조명 켜기/끄기",
+"조명 켬/끔"
+],
+"Line end": [
+"줄의 끝으로 이동",
+"줄 끝"
+],
+"Line start": [
+"줄의 시작으로 이동",
+"줄 시작"
+],
+"Load custom lighting": [
+"사용자 지정 조명 불러오기",
+"조명 불러오기"
+],
+"Load last-used profile": [
+"마지막으로 사용한 프로필 불러오기",
+"최근 프로필"
+],
+"Lock / unlock Fn": [
+"Fn 키 잠금/해제",
+"Fn 잠금"
+],
+"Lock / unlock Win key": [
+"Win 키 잠금/해제",
+"Win 잠금"
+],
+"Lock F1–F12": [
+"F1–F12 단독 입력으로 고정",
+"F1–F12 고정"
+],
+"Lock PC": [
+"PC 화면 잠금",
+"화면 잠금"
+],
+"Lock WeChat": [
+"WeChat 잠금",
+"WeChat 잠금"
+],
+"Lock Win": [
+"Win 키 잠금",
+"Win 잠금"
+],
+"Lock Win & Menu": [
+"Win 키와 메뉴 키 잠금",
+"Win·메뉴 잠금"
+],
+"Lock Win + Menu": [
+"Win 키와 메뉴 키 잠금/해제",
+"Win/메뉴 잠금"
+],
+"Lock Win key": [
+"Win 키 잠금",
+"Win 잠금"
+],
+"Lock Windows key": [
+"Win 키 잠금",
+"Win 잠금"
+],
+"Lock Windows keys": [
+"Win 키 잠금/해제",
+"Win 잠금"
+],
+"Lock function keys": [
+"F키/미디어 키 전환",
+"F키 전환"
+],
+"Lock keyboard": [
+"키보드 잠금/해제",
+"키보드 잠금"
+],
+"Lock light effect": [
+"조명 효과 잠금/해제",
+"효과 잠금"
+],
+"Lock screen": [
+"화면 잠금",
+"화면 잠금"
+],
+"Lock screen (software)": [
+"화면 잠금(소프트웨어 설치 필요)",
+"화면 잠금"
+],
+"Lock the PC": [
+"PC 잠금",
+"PC 잠금"
+],
+"Lock touch bar": [
+"터치 바 잠금",
+"터치바 잠금"
+],
+"Lock/unlock Win key": [
+"Win 키 잠금/해제",
+"Win 잠금"
+],
+"Lock/unlock keyboard": [
+"키보드 잠금/해제",
+"키보드 잠금"
+],
+"Lock/unlock slider bar": [
+"터치 바 잠금/해제",
+"터치바 잠금"
+],
+"Logo light brighter": [
+"로고 조명 밝게",
+"로고 밝게"
+],
+"Logo light color": [
+"로고 조명 색상 변경",
+"로고 색상"
+],
+"Logo light colour": [
+"로고 조명 색상 변경",
+"로고 색상"
+],
+"Logo light dimmer": [
+"로고 조명 어둡게",
+"로고 어둡게"
+],
+"Logo light down": [
+"로고 조명 어둡게",
+"로고 어둡게"
+],
+"Logo light effect": [
+"로고 조명 효과 전환",
+"로고 효과"
+],
+"Logo light faster": [
+"로고 조명 빠르게",
+"로고 빠르게"
+],
+"Logo light slower": [
+"로고 조명 느리게",
+"로고 느리게"
+],
+"Logo light speed": [
+"로고 조명 속도 전환",
+"로고 속도"
+],
+"Logo light up": [
+"로고 조명 밝게",
+"로고 밝게"
+],
+"Long battery life mode": [
+"배터리 사용 시간 연장 모드",
+"장시간 모드"
+],
+"Longer light trail": [
+"조명 효과 잔상 길게",
+"잔상 길게"
+],
+"Low latency mode": [
+"저지연 모드",
+"저지연"
+],
+"Low-power mode": [
+"저전력 모드",
+"저전력"
+],
+"Lower LEDs on/off (HE)": [
+"하단 LED 켜기/끄기 (HE)",
+"하단 LED"
+],
+"Lower actuation point": [
+"입력 지점 값 낮추기",
+"입력점-"
+],
+"Lowest / standard latency": [
+"최저 지연/일반 지연 전환",
+"최저/일반 지연"
+],
+"Mac / iOS layout": [
+"Mac/iOS 배열로 전환",
+"Mac"
+],
+"Mac layout": [
+"Mac 배열로 전환",
+"Mac"
+],
+"Mac mode": [
+"Mac 모드로 전환",
+"Mac"
+],
+"Macro 1–6": [
+"매크로 1–6",
+"매크로 1–6"
+],
+"Macro mode on/off": [
+"매크로 프로그래밍 모드 진입/종료",
+"매크로 편집"
+],
+"Macro profile 1–4": [
+"매크로 프로필 1–4 전환",
+"프로필 1–4"
+],
+"Magic Fn (wireless)": [
+"Magic Fn 켜기(무선)",
+"Magic Fn"
+],
+"Magnetic profile 1": [
+"자석축 프로필 1로 전환",
+"자석축 1"
+],
+"Magnetic profile 2": [
+"자석축 프로필 2로 전환",
+"자석축 2"
+],
+"Magnetic profile 3": [
+"자석축 프로필 3로 전환",
+"자석축 3"
+],
+"Mail": [
+"메일 열기",
+"메일"
+],
+"Mark chat done": [
+"채팅을 완료로 표시",
+"채팅 완료"
+],
+"Marquee": [
+"마퀴 효과",
+"마퀴"
+],
+"Marquee tool": [
+"선택 윤곽 도구",
+"선택 윤곽"
+],
+"Maximize": [
+"창 최대화",
+"창 최대화"
+],
+"Maximize window": [
+"창 최대화",
+"최대화"
+],
+"Media": [
+"미디어 플레이어 열기",
+"미디어"
+],
+"Media player": [
+"미디어 플레이어 열기",
+"미디어"
+],
+"Meeting full screen": [
+"회의 전체 화면 표시",
+"전체 화면"
+],
+"Menu": [
+"메뉴 키",
+"메뉴"
+],
+"Menu key": [
+"메뉴 키",
+"메뉴"
+],
+"Merge layers": [
+"선택한 레이어 병합",
+"선택 병합"
+],
+"Merge visible": [
+"보이는 레이어 병합",
+"보이는 병합"
+],
+"Messages": [
+"메시지",
+"메시지"
+],
+"Meteor shower": [
+"유성우",
+"유성우"
+],
+"Mic on/off": [
+"마이크 켜기/끄기",
+"마이크 켬/끔"
+],
+"Mic recording on/off": [
+"마이크 녹음 시작/중지",
+"마이크 녹음"
+],
+"Minesweeper": [
+"지뢰 찾기 미니 게임",
+"지뢰 찾기"
+],
+"Minimise the window": [
+"현재 창 최소화",
+"창 최소화"
+],
+"Minimize": [
+"창 최소화",
+"창 최소화"
+],
+"Minimize meeting": [
+"회의 창 최소화",
+"회의 최소화"
+],
+"Minimize window": [
+"윈도우 최소화",
+"창 최소화"
+],
+"Mission Control": [
+"Mission Control",
+"Mission Control"
+],
+"Mission Control (Ctrl+↑)": [
+"Mission Control (Ctrl+↑)",
+"Mission Control"
+],
+"Monitor brighter": [
+"PC 화면 밝게",
+"화면 밝게"
+],
+"Monitor dimmer": [
+"PC 화면 어둡게",
+"화면 어둡게"
+],
+"More saturated": [
+"색상 채도 높이기",
+"채도+"
+],
+"More saturation": [
+"백라이트 채도 높이기",
+"채도+"
+],
+"Mouse down": [
+"마우스 포인터 아래로 이동",
+"마우스↓"
+],
+"Mouse left": [
+"마우스 포인터 왼쪽으로 이동",
+"마우스←"
+],
+"Mouse left click": [
+"마우스 왼쪽 클릭",
+"왼쪽 클릭"
+],
+"Mouse mode": [
+"마우스 모드 켜기/끄기",
+"마우스 모드"
+],
+"Mouse right": [
+"마우스 포인터 오른쪽으로 이동",
+"마우스→"
+],
+"Mouse right click": [
+"마우스 오른쪽 클릭",
+"오른쪽 클릭"
+],
+"Mouse up": [
+"마우스 포인터 위로 이동",
+"마우스↑"
+],
+"Move and select": [
+"이동 및 선택",
+"이동 선택"
+],
+"Move copied files": [
+"복사한 파일 이동",
+"파일 이동"
+],
+"Move layer down": [
+"레이어를 아래로 이동",
+"레이어 아래로"
+],
+"Move layer up": [
+"레이어를 위로 이동",
+"레이어 위로"
+],
+"Move line down": [
+"줄을 아래로 이동",
+"줄 아래로"
+],
+"Move line up": [
+"줄을 위로 이동",
+"줄 위로"
+],
+"Move the Fn key": [
+"Fn 키 위치 변경",
+"Fn 이동"
+],
+"Move the Pn key": [
+"Pn 키 위치 변경",
+"Pn 이동"
+],
+"Move the mouse pointer": [
+"마우스 포인터 위/왼쪽/아래/오른쪽으로 이동",
+"마우스 ↑←↓→"
+],
+"Move to Trash": [
+"휴지통으로 이동",
+"휴지통 이동"
+],
+"Move tool": [
+"이동 도구",
+"이동"
+],
+"Multi-cursor and search": [
+"다중 커서 및 찾기",
+"다중커서 찾기"
+],
+"Multi-screen": [
+"다중 디스플레이 전환",
+"화면 전환"
+],
+"Multi-screen display": [
+"다중 디스플레이",
+"다중 화면"
+],
+"Multi-screen view": [
+"다중 화면 표시",
+"다중 화면"
+],
+"Multiple displays": [
+"다중 디스플레이",
+"다중 화면"
+],
+"Music": [
+"음악 앱 열기",
+"음악"
+],
+"Music app": [
+"음악 앱 열기",
+"음악"
+],
+"Mute": [
+"음소거",
+"음소거"
+],
+"Mute microphone": [
+"마이크 음소거",
+"마이크 음소거"
+],
+"My Computer": [
+"내 컴퓨터 열기",
+"내 컴퓨터"
+],
+"My Computer / all apps": [
+"내 컴퓨터/모든 앱",
+"내PC 모든앱"
+],
+"My computer": [
+"내 컴퓨터",
+"내 컴퓨터"
+],
+"N-key / 6-key rollover": [
+"무한 동시 입력/6키 동시 입력 전환",
+"무한/6키"
+],
+"N-key rollover": [
+"무한 동시 입력으로 전환",
+"NKRO"
+],
+"NKRO / 6KRO": [
+"무한 동시 입력/6키 동시 입력 전환",
+"NKRO 6KRO"
+],
+"Navigation": [
+"코드 탐색",
+"코드 탐색"
+],
+"New Finder window": [
+"새 Finder 윈도우 열기",
+"새 Finder"
+],
+"New desktop": [
+"새 가상 데스크톱 만들기",
+"새 데스크톱"
+],
+"New file": [
+"새 파일 만들기",
+"새 파일"
+],
+"New folder": [
+"새 폴더 만들기",
+"새 폴더"
+],
+"New layer": [
+"새 레이어 만들기",
+"새 레이어"
+],
+"New line": [
+"줄 바꿈",
+"줄 바꿈"
+],
+"New line in cell": [
+"셀 안에서 줄 바꿈",
+"셀 줄바꿈"
+],
+"New sheet": [
+"새 워크시트 삽입",
+"새 시트"
+],
+"New task": [
+"새 작업 만들기",
+"새 작업"
+],
+"Next / fast forward": [
+"다음 트랙/빨리 감기",
+"다음 곡"
+],
+"Next Bluetooth device": [
+"다음 블루투스 기기",
+"다음 BT"
+],
+"Next backlight color": [
+"다음 백라이트 색상으로 전환",
+"다음 색상"
+],
+"Next backlight effect": [
+"다음 백라이트 조명 효과",
+"다음 효과"
+],
+"Next chat group": [
+"다음 메시지 그룹",
+"다음 그룹"
+],
+"Next color": [
+"다음 조명 색상",
+"다음 색상"
+],
+"Next colour": [
+"다음 백라이트 색상",
+"다음 색상"
+],
+"Next connection": [
+"다음 연결 방식",
+"다음 연결"
+],
+"Next desktop": [
+"오른쪽 가상 데스크톱으로 전환",
+"오른쪽 데스크톱"
+],
+"Next effect": [
+"다음 백라이트 조명 효과",
+"다음 효과"
+],
+"Next error": [
+"다음 오류로 이동",
+"다음 오류"
+],
+"Next in history": [
+"앞으로 가기",
+"앞으로"
+],
+"Next light effect": [
+"다음 조명 효과",
+"다음 효과"
+],
+"Next lighting effect": [
+"다음 조명 효과",
+"다음 효과"
+],
+"Next logo effect": [
+"다음 로고 조명 효과",
+"로고 다음효과"
+],
+"Next mini-screen image": [
+"소형 화면 이미지 변경",
+"이미지 변경"
+],
+"Next preset color": [
+"다음 사전 설정 색상",
+"다음 색상"
+],
+"Next preset picture": [
+"미니 화면의 다음 이미지로 전환",
+"다음 그림"
+],
+"Next profile": [
+"다음 프로필로 전환",
+"다음 프로필"
+],
+"Next sheet": [
+"다음 워크시트로 이동",
+"다음 시트"
+],
+"Next solid color": [
+"다음 단색 조명으로 전환",
+"다음 단색"
+],
+"Next track": [
+"다음 트랙",
+"다음 곡"
+],
+"Next unread chat": [
+"다음 읽지 않은 채팅으로 이동",
+"다음 미확인"
+],
+"Notification Center": [
+"알림 센터",
+"알림"
+],
+"Notifications and calendar": [
+"알림 및 일정 열기",
+"알림"
+],
+"Num Lock light on/off": [
+"Num Lock 표시등 켜기/끄기",
+"Num등 켬/끔"
+],
+"Number row as F keys": [
+"숫자 키 행 전체를 F 키로 전환",
+"숫자→F키"
+],
+"Numbered list": [
+"번호 매기기 목록",
+"번호 목록"
+],
+"Numpad standard/AI mode": [
+"숫자 키패드 표준/AI 모드 전환",
+"AI 모드"
+],
+"Off": [
+"끄기",
+"끔"
+],
+"Office profile": [
+"사무용 프로필",
+"사무용"
+],
+"On": [
+"켜기",
+"켬"
+],
+"On / off": [
+"켜기/끄기",
+"켬/끔"
+],
+"Onboard profile 1": [
+"온보드 프로필 1로 전환",
+"프로필 1"
+],
+"Onboard profile 1–3": [
+"온보드 프로필 1–3 전환",
+"프로필 1–3"
+],
+"Onboard profile 2": [
+"온보드 프로필 2로 전환",
+"프로필 2"
+],
+"Onboard profile 3": [
+"온보드 프로필 3으로 전환",
+"프로필 3"
+],
+"Onboard profile 4": [
+"온보드 프로필 4로 전환",
+"프로필 4"
+],
+"Onboard profiles": [
+"온보드 프로필 전환",
+"온보드 전환"
+],
+"Open AI assistant": [
+"시스템 AI 도우미 열기",
+"AI 도우미"
+],
+"Open CHERRY software": [
+"CHERRY 소프트웨어 열기",
+"CHERRY 앱"
+],
+"Open DING": [
+"DING 열기",
+"DING"
+],
+"Open File Explorer": [
+"내 PC 열기",
+"내 PC"
+],
+"Open Game Bar": [
+"Xbox Game Bar 열기",
+"게임 바"
+],
+"Open MSI Afterburner": [
+"MSI Afterburner 실행",
+"MSI 앱"
+],
+"Open My PC": [
+"내 PC 열기",
+"내 PC"
+],
+"Open Swarm II": [
+"Swarm II 열기",
+"Swarm II"
+],
+"Open apps": [
+"열려 있는 앱 보기",
+"열린 앱"
+],
+"Open browser": [
+"브라우저 열기",
+"브라우저"
+],
+"Open driver website": [
+"드라이버 웹사이트 열기",
+"드라이버 웹"
+],
+"Open settings": [
+"설정 열기",
+"설정"
+],
+"Open software download page": [
+"소프트웨어 다운로드 페이지 열기",
+"앱 다운로드"
+],
+"Open web browser": [
+"웹 브라우저 열기",
+"웹"
+],
+"Open web driver": [
+"웹 드라이버 열기",
+"웹 드라이버"
+],
+"Open web/desktop driver": [
+"웹/데스크톱 드라이버 열기",
+"드라이버"
+],
+"Open workbook": [
+"통합 문서 열기",
+"문서 열기"
+],
+"PC sleep": [
+"PC 절전 모드로 전환",
+"PC 절전"
+],
+"Page Down": [
+"한 페이지 아래로",
+"PgDn"
+],
+"Page Up": [
+"한 페이지 위로",
+"PgUp"
+],
+"Page down": [
+"한 페이지 아래로",
+"PgDn"
+],
+"Page up": [
+"한 페이지 위로",
+"PgUp"
+],
+"Pair (clears channel)": [
+"기존 페어링 삭제 후 블루투스 페어링",
+"삭제 페어링"
+],
+"Pair 2.4G": [
+"2.4G 페어링",
+"2.4G 페어링"
+],
+"Pair 2.4G receiver": [
+"2.4G 수신기 페어링",
+"2.4G 페어링"
+],
+"Pair Bluetooth": [
+"블루투스 페어링",
+"BT 페어링"
+],
+"Pair Bluetooth 1": [
+"블루투스 기기 1 페어링",
+"BT1 페어링"
+],
+"Pair Bluetooth 2": [
+"블루투스 기기 2 페어링",
+"BT2 페어링"
+],
+"Pair Bluetooth 3": [
+"블루투스 기기 3 페어링",
+"BT3 페어링"
+],
+"Pair a new device": [
+"새 기기 페어링",
+"페어링"
+],
+"Pair the receiver": [
+"2.4G 수신기 페어링",
+"수신기 페어링"
+],
+"Pair this channel": [
+"블루투스 페어링 모드 진입",
+"BT 페어링"
+],
+"Pairing standby": [
+"페어링 대기 모드 진입",
+"페어링 대기"
+],
+"Parent folder": [
+"상위 폴더로 이동",
+"상위 폴더"
+],
+"Paste": [
+"붙여넣기",
+"붙여넣기"
+],
+"Paste Special": [
+"선택하여 붙여넣기",
+"선택하여 붙여넣기"
+],
+"Paste as plain text": [
+"일반 텍스트로 붙여넣기",
+"텍스트 붙여넣기"
+],
+"Paste formatting": [
+"서식 붙여넣기",
+"서식 붙여넣기"
+],
+"Pause": [
+"Pause 입력",
+"Pause"
+],
+"Pause / Break": [
+"Pause/Break",
+"Pause"
+],
+"Pause/Break": [
+"Pause 키",
+"Pause"
+],
+"Pen tool": [
+"펜 도구",
+"펜"
+],
+"Per-key lighting setup": [
+"키별 조명 색상 설정",
+"키별 조명"
+],
+"Percent format": [
+"백분율 표시 형식",
+"백분율"
+],
+"PgDn": [
+"PgDn",
+"PgDn"
+],
+"PgUp": [
+"PgUp",
+"PgUp"
+],
+"Pick a lighting effect": [
+"조명 효과 변경(총 10종)",
+"효과 선택"
+],
+"Pick backlight color": [
+"백라이트 색상 선택 모드 진입",
+"색상 선택"
+],
+"Pick colour": [
+"백라이트 색상 선택",
+"색상 선택"
+],
+"Pick connection automatically": [
+"연결 방식 자동 선택",
+"자동 연결"
+],
+"Pick macro slot": [
+"매크로를 기록할 키 선택",
+"기록키 선택"
+],
+"Pick which lights to adjust": [
+"조절할 조명 그룹 전환",
+"조명 선택"
+],
+"Plain F keys": [
+"표준 F 키",
+"표준 F키"
+],
+"Play / pause": [
+"재생/일시정지",
+"재생 정지"
+],
+"Play / stop": [
+"재생/중지",
+"재생 중지"
+],
+"Play/Pause": [
+"재생/일시정지",
+"재생 정지"
+],
+"Play/pause": [
+"재생/일시정지",
+"재생 정지"
+],
+"PlayStation mode on/off": [
+"PlayStation 모드 켜기/끄기",
+"PS 켬/끔"
+],
+"Pointer a bit faster": [
+"포인터 속도 미세하게 높이기",
+"속도 미세+"
+],
+"Pointer a bit slower": [
+"포인터 속도 미세하게 낮추기",
+"속도 미세−"
+],
+"Pointer faster": [
+"마우스 포인터 빠르게",
+"포인터+"
+],
+"Pointer slower": [
+"마우스 포인터 느리게",
+"포인터−"
+],
+"Pointer speed 1–4": [
+"포인터 속도 1–4단계",
+"속도 1–4"
+],
+"Power": [
+"전원 키",
+"전원"
+],
+"Power (cannot boot)": [
+"전원 키(부팅 불가)",
+"전원"
+],
+"Power on / off": [
+"전원 켜기/끄기",
+"전원 켬/끔"
+],
+"Present": [
+"프레젠테이션 모드",
+"발표 모드"
+],
+"Preset colors": [
+"프리셋 단색 전환",
+"프리셋 색상"
+],
+"Preset effects": [
+"프리셋 조명 효과 전환",
+"프리셋 효과"
+],
+"Previous / rewind": [
+"이전 트랙/되감기",
+"이전 곡"
+],
+"Previous Bluetooth device": [
+"이전 블루투스 기기",
+"이전 BT"
+],
+"Previous backlight effect": [
+"이전 조명 효과",
+"이전 효과"
+],
+"Previous chat group": [
+"이전 메시지 그룹",
+"이전 그룹"
+],
+"Previous color": [
+"이전 조명 색상",
+"이전 색상"
+],
+"Previous colour": [
+"이전 백라이트 색상",
+"이전 색상"
+],
+"Previous connection": [
+"이전 연결 방식",
+"이전 연결"
+],
+"Previous desktop": [
+"왼쪽 가상 데스크톱으로 전환",
+"왼쪽 데스크톱"
+],
+"Previous effect": [
+"이전 조명 효과",
+"이전 효과"
+],
+"Previous in history": [
+"뒤로 가기",
+"뒤로"
+],
+"Previous light effect": [
+"이전 조명 효과",
+"이전 효과"
+],
+"Previous lighting effect": [
+"이전 조명 효과",
+"이전 효과"
+],
+"Previous logo effect": [
+"이전 로고 조명 효과",
+"로고 이전효과"
+],
+"Previous sheet": [
+"이전 워크시트로 이동",
+"이전 시트"
+],
+"Previous track": [
+"이전 트랙",
+"이전 곡"
+],
+"Previous unread chat": [
+"이전 읽지 않은 채팅으로 이동",
+"이전 미확인"
+],
+"Print": [
+"인쇄",
+"인쇄"
+],
+"Print Screen": [
+"PrtSc 입력",
+"PrtSc"
+],
+"Print screen": [
+"스크린샷 찍기",
+"화면 캡처"
+],
+"Profile 1": [
+"프로필 1",
+"프로필 1"
+],
+"Profile 2": [
+"프로필 2",
+"프로필 2"
+],
+"Profile 3": [
+"프로필 3으로 전환",
+"프로필 3"
+],
+"Profile 4": [
+"프로필 4로 전환",
+"프로필 4"
+],
+"Profile down": [
+"다음 프로필",
+"다음 프로필"
+],
+"Profile switching": [
+"프로필 전환 준비",
+"전환 준비"
+],
+"Profile up": [
+"이전 프로필",
+"이전 프로필"
+],
+"Profiles 1–4": [
+"프로필 1–4 전환",
+"프로필 1–4"
+],
+"Projection mode": [
+"프로젝션 모드 전환",
+"프로젝션"
+],
+"PrtSc": [
+"PrtSc",
+"PrtSc"
+],
+"QWERTY / Dvorak / Colemak": [
+"QWERTY/Dvorak/Colemak 배열 전환",
+"배열 전환"
+],
+"Quick Link menu": [
+"빠른 링크 메뉴 열기",
+"빠른 메뉴"
+],
+"Quick Look": [
+"훑어보기",
+"훑어보기"
+],
+"Quick Note": [
+"빠른 메모",
+"빠른 메모"
+],
+"Quick Open": [
+"파일 빠르게 열기",
+"빠른 열기"
+],
+"Quick access": [
+"빠른 액세스",
+"빠른 액세스"
+],
+"Quick fix": [
+"빠른 수정",
+"빠른 수정"
+],
+"Quick tapping mode": [
+"급정지 모드 켜기/끄기",
+"급정지"
+],
+"Quit WeChat (hold)": [
+"WeChat 종료(길게 누르기)",
+"길게 종료"
+],
+"Quit app": [
+"앱 종료",
+"앱 종료"
+],
+"Racing preset": [
+"레이싱 프리셋",
+"레이싱"
+],
+"Radiate effect": [
+"방사형 조명 효과",
+"방사형"
+],
+"Rainbow": [
+"무지개",
+"무지개"
+],
+"Rainbow centre out": [
+"무지개 효과 중앙에서 바깥쪽으로",
+"무지개 ←→"
+],
+"Rainbow left": [
+"무지개 효과 왼쪽으로",
+"무지개 ←"
+],
+"Rainbow right": [
+"무지개 효과 오른쪽으로",
+"무지개 →"
+],
+"Rainbow up": [
+"무지개 효과 위쪽으로",
+"무지개 ↑"
+],
+"Raise actuation point": [
+"입력 지점 값 높이기",
+"입력점+"
+],
+"Rapid Trigger adjust": [
+"래피드 트리거(RT) 조절",
+"RT 조절"
+],
+"Rapid Trigger on/off": [
+"래피드 트리거 켜기/끄기",
+"RT 켬/끔"
+],
+"Rapid trigger on/off": [
+"래피드 트리거 켜기/끄기",
+"RT 켬/끔"
+],
+"Re-pair 2.4 GHz": [
+"2.4 GHz 다시 페어링",
+"2.4G 재페어링"
+],
+"Re-pair 2.4G": [
+"2.4G 다시 페어링",
+"2.4G 재페어링"
+],
+"Re-pair Bluetooth": [
+"블루투스 다시 페어링",
+"BT 재페어링"
+],
+"Re-pair Bluetooth 1": [
+"블루투스 기기 1 다시 페어링",
+"BT1 재페어링"
+],
+"Re-pair Bluetooth 1-3": [
+"블루투스 채널 1–3의 기존 페어링을 지우고 다시 페어링",
+"삭제 재페어링"
+],
+"Re-pair Bluetooth 2": [
+"블루투스 기기 2 다시 페어링",
+"BT2 재페어링"
+],
+"Re-pair Bluetooth 3": [
+"블루투스 기기 3 다시 페어링",
+"BT3 재페어링"
+],
+"Re-pair Bluetooth channel 1–8": [
+"블루투스 다시 페어링(채널 1–8)",
+"재페어링 1–8"
+],
+"Reactive effect": [
+"키 입력 반응 조명 효과",
+"키 반응"
+],
+"Reactive effects": [
+"키 입력 반응형 조명 효과",
+"반응형 효과"
+],
+"Rear side light brighter": [
+"후면 조명 밝게",
+"후면 밝게"
+],
+"Rear side light dimmer": [
+"후면 조명 어둡게",
+"후면 어둡게"
+],
+"Rear side light effect": [
+"후면 조명 효과 변경",
+"후면 효과"
+],
+"Record / save lighting": [
+"사용자 지정 조명 기록/저장",
+"조명 기록/저장"
+],
+"Record backlight": [
+"백라이트 기록 시작/저장",
+"조명 기록"
+],
+"Record backlight, save": [
+"백라이트 기록 시작/저장 후 종료",
+"기록 저장"
+],
+"Record custom": [
+"사용자 지정 조명 기록/저장",
+"조명 기록/저장"
+],
+"Record custom lighting": [
+"사용자 지정 조명 기록",
+"조명 기록"
+],
+"Record game lighting": [
+"게임 조명 기록/저장",
+"게임조명 기록"
+],
+"Record key lighting": [
+"키별 조명 기록",
+"키조명 기록"
+],
+"Record last 30 s": [
+"지난 30초 녹화",
+"30초 녹화"
+],
+"Record last 30 seconds": [
+"최근 30초 녹화",
+"30초 녹화"
+],
+"Record light zones": [
+"사용자 지정 조명 구역 기록",
+"구역 기록"
+],
+"Record lighting": [
+"조명 기록/저장",
+"조명 기록"
+],
+"Record lighting, save": [
+"조명 기록/저장",
+"조명 기록/저장"
+],
+"Record macro": [
+"매크로 기록 시작",
+"매크로 기록"
+],
+"Record screen": [
+"화면 녹화",
+"화면 녹화"
+],
+"Record zone 1": [
+"사용자 지정 구역 1 기록",
+"구역1 기록"
+],
+"Record zone 1–3": [
+"조명 영역 1–3 기록",
+"기록 1–3"
+],
+"Record zone 2": [
+"사용자 지정 구역 2 기록",
+"구역2 기록"
+],
+"Redo": [
+"다시 실행",
+"다시 실행"
+],
+"Refresh": [
+"새로 고침",
+"새로 고침"
+],
+"Reload": [
+"페이지 새로 고침",
+"새로 고침"
+],
+"Rename": [
+"이름 바꾸기",
+"이름 변경"
+],
+"Rename symbol": [
+"기호 이름 바꾸기",
+"기호명 변경"
+],
+"Reopen closed editor": [
+"닫은 편집기 다시 열기",
+"다시 열기"
+],
+"Reopen closed tab": [
+"닫은 탭 다시 열기",
+"탭 복원"
+],
+"Replace": [
+"찾기 및 바꾸기",
+"바꾸기"
+],
+"Replace in files": [
+"파일에서 바꾸기",
+"파일 바꾸기"
+],
+"Reset current layer": [
+"현재 레이어 설정 모두 삭제",
+"레이어 삭제"
+],
+"Reset lighting": [
+"조명 효과 공장 초기화",
+"조명 초기화"
+],
+"Reset lighting to default": [
+"조명 효과를 기본값으로 복원",
+"기본 효과"
+],
+"Reset to default": [
+"기본 설정으로 재설정",
+"재설정"
+],
+"Reset to default effect": [
+"기본 조명 효과로 복귀",
+"기본 효과"
+],
+"Reset zoom": [
+"원래 크기로 복원",
+"원래 크기"
+],
+"Restart keyboard": [
+"키보드 다시 시작",
+"재시작"
+],
+"Restore defaults": [
+"기본 설정으로 복원",
+"기본값 복원"
+],
+"Restore profile": [
+"프로필 설정 복원",
+"설정 복원"
+],
+"Rewind": [
+"이전 트랙/되감기",
+"이전 되감기"
+],
+"Right Ctrl as Menu": [
+"오른쪽 Ctrl 키를 메뉴 키로 변경",
+"Ctrl→메뉴"
+],
+"Right Ctrl ⇄ Menu": [
+"오른쪽 Ctrl과 메뉴 키 맞바꾸기",
+"Ctrl⇄메뉴"
+],
+"Right arrow": [
+"오른쪽 방향키",
+"→"
+],
+"Right click": [
+"마우스 오른쪽 클릭",
+"오른쪽 클릭"
+],
+"Ring light brighter": [
+"링 조명 밝게",
+"링 밝게"
+],
+"Ring light color": [
+"링 조명 색상 변경",
+"링 색상"
+],
+"Ring light dimmer": [
+"링 조명 어둡게",
+"링 어둡게"
+],
+"Ring light mode": [
+"링 조명 모드 전환",
+"링 모드"
+],
+"Ring light speed": [
+"링 조명 속도 조절",
+"링 속도"
+],
+"Ripple": [
+"키 입력 물결 효과",
+"키 물결"
+],
+"Ripple effect": [
+"물결 조명 효과",
+"물결"
+],
+"Rotate effect left": [
+"조명 효과 왼쪽으로 회전",
+"왼쪽 회전"
+],
+"Rotate effect right": [
+"조명 효과 오른쪽으로 회전",
+"오른쪽 회전"
+],
+"Run": [
+"실행 대화 상자 열기",
+"실행"
+],
+"SOCD on/off": [
+"급정지(SOCD) 켜기/끄기",
+"SOCD 켬/끔"
+],
+"Saturation down": [
+"채도 감소",
+"채도−"
+],
+"Saturation up": [
+"채도 증가",
+"채도+"
+],
+"Save": [
+"저장",
+"저장"
+],
+"Save clock setting": [
+"시간 설정 저장",
+"시간 저장"
+],
+"Save custom lighting": [
+"사용자 지정 조명 저장",
+"조명 저장"
+],
+"Save full screenshot": [
+"전체 화면 캡처 및 저장",
+"화면 저장"
+],
+"Save image or video": [
+"이미지 또는 동영상 저장",
+"미디어 저장"
+],
+"ScrLk": [
+"ScrLk",
+"ScrLk"
+],
+"Screen animation": [
+"화면 애니메이션 재생/돌아가기",
+"재생 복귀"
+],
+"Screen brighter": [
+"화면 밝게",
+"화면+"
+],
+"Screen dimmer": [
+"화면 어둡게",
+"화면−"
+],
+"Screen mode": [
+"화면 모드 전환",
+"화면 모드"
+],
+"Screen on/off": [
+"화면 켜기/끄기",
+"화면 켬/끔"
+],
+"Screen shows animation": [
+"미니 화면에 애니메이션 표시",
+"화면 GIF"
+],
+"Screen shows time": [
+"미니 화면에 시간 표시",
+"시간 표시"
+],
+"Screen shows typing": [
+"미니 화면에 키 입력 표시",
+"입력 표시"
+],
+"Screenshot": [
+"스크린샷 찍기",
+"화면 캡처"
+],
+"Screenshot and window": [
+"화면 캡처 및 창",
+"캡처 창"
+],
+"Screenshot tools": [
+"스크린샷 및 화면 기록 도구",
+"화면 도구"
+],
+"Scroll Lock": [
+"Scroll Lock",
+"Scroll Lock"
+],
+"Scroll down": [
+"마우스 휠 아래로 스크롤",
+"휠↓"
+],
+"Scroll up": [
+"마우스 휠 위로 스크롤",
+"휠↑"
+],
+"Search": [
+"검색 열기",
+"검색"
+],
+"Search / hold Siri": [
+"검색/길게 눌러 Siri 실행",
+"검색 Siri"
+],
+"Search Feishu": [
+"Feishu 전체 검색",
+"전체 검색"
+],
+"Search and navigation": [
+"검색 및 탐색",
+"검색 탐색"
+],
+"Search in files": [
+"파일에서 찾기",
+"파일 검색"
+],
+"Select all": [
+"모두 선택",
+"모두 선택"
+],
+"Select all matches": [
+"일치하는 항목 모두 선택",
+"일치항목 선택"
+],
+"Select column": [
+"열 전체 선택",
+"열 선택"
+],
+"Select next word": [
+"다음 단어 선택",
+"단어선택 →"
+],
+"Select previous word": [
+"이전 단어 선택",
+"단어선택 ←"
+],
+"Select row": [
+"행 전체 선택",
+"행 선택"
+],
+"Select to data edge": [
+"데이터 영역의 가장자리까지 선택",
+"끝까지 선택"
+],
+"Selection and transform": [
+"선택 영역 및 변형",
+"선택 변형"
+],
+"Selection tools": [
+"선택 및 자동 선택 도구",
+"선택 도구"
+],
+"Send message": [
+"메시지 보내기",
+"전송"
+],
+"Set status": [
+"개인 상태 설정",
+"상태 설정"
+],
+"Settings": [
+"설정 열기",
+"설정"
+],
+"Shallower actuation": [
+"입력 지점 얕게",
+"얕게"
+],
+"Shorter light trail": [
+"조명 효과 잔상 짧게",
+"잔상 짧게"
+],
+"Show / hide Dock": [
+"Dock 보기/가리기",
+"Dock 켬/끔"
+],
+"Show all windows": [
+"모든 윈도우 보기",
+"모든 창"
+],
+"Show apps": [
+"응용 프로그램 보기",
+"앱 보기"
+],
+"Show battery level": [
+"배터리 잔량 확인",
+"배터리"
+],
+"Show charging status": [
+"충전 상태 확인",
+"충전 상태"
+],
+"Show current profile": [
+"현재 프로필 표시",
+"프로필 표시"
+],
+"Show custom lights 1": [
+"사용자 지정 조명 1 표시",
+"맞춤조명 1"
+],
+"Show custom lights 2": [
+"사용자 지정 조명 2 표시",
+"맞춤조명 2"
+],
+"Show desktop": [
+"데스크탑 보기",
+"데스크탑"
+],
+"Show formulas": [
+"수식 표시",
+"수식 표시"
+],
+"Show or hide Feishu": [
+"Feishu 표시/숨기기",
+"표시/숨김"
+],
+"Show or hide WeChat": [
+"WeChat 표시/숨기기",
+"표시/숨김"
+],
+"Show references": [
+"참조 보기",
+"참조"
+],
+"Show/hide desktop": [
+"바탕 화면 표시/숨기기",
+"바탕 화면"
+],
+"Side light bar": [
+"측면 조명 전환",
+"측면 조명"
+],
+"Side light bar on/off": [
+"측면 라이트 바 켜기/끄기",
+"측면바 켬/끔"
+],
+"Side light brighter": [
+"측면 조명 밝게",
+"측면 밝게"
+],
+"Side light brightness": [
+"측면 조명 밝기 변경",
+"측면 밝기"
+],
+"Side light color": [
+"측면 조명 색상 변경",
+"측면 색상"
+],
+"Side light colour": [
+"측면 조명 색상 변경",
+"측면 색상"
+],
+"Side light dimmer": [
+"측면 조명 어둡게",
+"측면 어둡게"
+],
+"Side light down": [
+"측면 조명 어둡게",
+"측면 어둡게"
+],
+"Side light effect": [
+"측면 조명 효과 변경",
+"측면 효과"
+],
+"Side light faster": [
+"측면 조명 빠르게",
+"측면 빠르게"
+],
+"Side light mode": [
+"측면 조명 고정/숨쉬기/끄기",
+"측면 모드"
+],
+"Side light on/off": [
+"측면 조명 켜기/끄기",
+"측면 켬/끔"
+],
+"Side light slower": [
+"측면 조명 느리게",
+"측면 느리게"
+],
+"Side light speed": [
+"측면 조명 속도 변경",
+"측면 속도"
+],
+"Side light up": [
+"측면 조명 밝게",
+"측면 밝게"
+],
+"Side light zones": [
+"측면 조명 영역 조합 전환",
+"측면 영역"
+],
+"Side touch bar on/off": [
+"측면 터치 바 켜기/끄기",
+"터치바 켬/끔"
+],
+"Signature effect 1": [
+"시그니처 조명 효과 1",
+"효과 1"
+],
+"Signature effect 2": [
+"시그니처 조명 효과 2",
+"효과 2"
+],
+"Single color": [
+"백라이트 단색 전환",
+"단색 전환"
+],
+"Single key": [
+"누른 키만 켜지는 효과",
+"단일 키"
+],
+"Single meteor": [
+"단일 유성",
+"유성"
+],
+"Siri": [
+"Siri 호출",
+"Siri"
+],
+"Sleep": [
+"PC 절전 모드로 전환",
+"절전"
+],
+"Slower": [
+"조명 효과 느리게",
+"느리게"
+],
+"Slower effect": [
+"조명 효과 느리게",
+"효과−"
+],
+"Slower lighting effect": [
+"조명 효과 느리게",
+"효과 느리게"
+],
+"Smaller brush": [
+"브러시 크기 줄이기",
+"브러시-"
+],
+"Smaller text": [
+"글꼴 크기 줄이기",
+"글자 작게"
+],
+"Snake": [
+"스네이크",
+"스네이크"
+],
+"Snap layouts": [
+"끌기 레이아웃",
+"끌기 레이아웃"
+],
+"Snap left": [
+"화면 왼쪽 절반에 창 맞추기",
+"왼쪽 맞춤"
+],
+"Snap right": [
+"화면 오른쪽 절반에 창 맞추기",
+"오른쪽 맞춤"
+],
+"Snapshot": [
+"화면 캡처",
+"캡처"
+],
+"Snip area": [
+"선택 영역 캡처",
+"영역 캡처"
+],
+"Snipping Tool": [
+"캡처 도구",
+"캡처 도구"
+],
+"Snipping tool": [
+"캡처 도구 열기",
+"캡처 도구"
+],
+"Solid": [
+"항상 켜짐",
+"항상 켜짐"
+],
+"Solid cyan": [
+"청록색 고정 조명",
+"청록 고정"
+],
+"Spectrum cycling": [
+"스펙트럼 순환",
+"무지개"
+],
+"Speed Tap on/off": [
+"Speed Tap 켜기/끄기",
+"Speed Tap"
+],
+"Split editor": [
+"편집기 분할",
+"편집기 분할"
+],
+"Spotlight": [
+"Spotlight 검색",
+"검색"
+],
+"Spotlight search": [
+"Spotlight 검색",
+"검색"
+],
+"Stamp visible": [
+"보이는 레이어의 병합 사본 만들기",
+"병합 사본"
+],
+"Standard function key": [
+"표준 기능 키로 사용",
+"기능 키"
+],
+"Starlight effect": [
+"별빛 조명 효과",
+"별빛"
+],
+"Stars": [
+"별빛 효과",
+"별빛"
+],
+"Start / stop dictation": [
+"받아쓰기 시작/중단",
+"받아쓰기"
+],
+"Start / stop macro record": [
+"매크로 기록 시작/종료",
+"기록 시작/종료"
+],
+"Start / stop recording": [
+"화면 녹화 시작/중지",
+"녹화"
+],
+"Start debugging": [
+"디버깅 시작/계속",
+"디버그"
+],
+"Start macro recording": [
+"매크로 기록 시작",
+"매크로 기록"
+],
+"Start menu": [
+"시작 메뉴",
+"시작 메뉴"
+],
+"Start/stop macro record": [
+"매크로 기록 시작/종료",
+"매크로"
+],
+"Start/stop recording": [
+"화면 녹화 시작/중지",
+"녹화"
+],
+"Static effect": [
+"고정 조명 효과",
+"고정"
+],
+"Stealth key": [
+"스텔스 키(화면 숨기기 및 음소거)",
+"스텔스"
+],
+"Stop": [
+"재생 중지",
+"중지"
+],
+"Stop loading": [
+"웹 페이지 로드 중지",
+"로드 중지"
+],
+"Strikethrough": [
+"취소선",
+"취소선"
+],
+"Strip battery mode": [
+"LED 스트립을 배터리 잔량 표시 모드로 전환",
+"배터리 잔량"
+],
+"Strip brighter": [
+"라이트 스트립 밝게",
+"스트립 밝게"
+],
+"Strip dimmer": [
+"라이트 스트립 어둡게",
+"스트립 어둡게"
+],
+"Strip shows battery": [
+"라이트 바에 배터리 잔량 표시",
+"배터리 잔량"
+],
+"Swap Alt and Win": [
+"Alt 키와 Win 키 맞바꾸기",
+"Alt/Win 교환"
+],
+"Swap Ctrl / Caps Lock": [
+"Ctrl과 Caps Lock 맞바꾸기",
+"Ctrl⇄ Caps"
+],
+"Swap WASD and arrows": [
+"WASD와 방향키 맞바꾸기",
+"WASD ↔방향키"
+],
+"Swap WASD/arrows": [
+"WASD와 방향키 맞바꾸기",
+"WASD 교환"
+],
+"Swap colors": [
+"전경색과 배경색 바꾸기",
+"색상 교환"
+],
+"Swap modifiers": [
+"키 위치 교환 모드 진입",
+"키 교환"
+],
+"Swap number row and F keys": [
+"숫자 키열과 F키열 맞바꾸기",
+"숫자⇄F키"
+],
+"Swap primary/secondary keys": [
+"기본 기능과 보조 기능 맞바꾸기",
+"기능 교환"
+],
+"Swap right Ctrl/Alt": [
+"오른쪽 Ctrl과 오른쪽 Alt 맞바꾸기",
+"Ctrl⇄Alt"
+],
+"Swirl": [
+"소용돌이",
+"소용돌이"
+],
+"Switch BT device": [
+"블루투스 기기 전환",
+"BT 전환"
+],
+"Switch Bluetooth 1-3": [
+"블루투스 기기 1-3 전환",
+"BT 1-3"
+],
+"Switch Bluetooth 1–3": [
+"블루투스 기기 1–3 전환",
+"BT 1–3"
+],
+"Switch Bluetooth channel": [
+"블루투스 기기 전환",
+"BT 전환"
+],
+"Switch Bluetooth device": [
+"블루투스 기기 전환",
+"BT 전환"
+],
+"Switch Bluetooth device 1–8": [
+"블루투스 기기 1–8 전환",
+"BT 1–8"
+],
+"Switch Bluetooth host": [
+"블루투스 기기 전환",
+"BT 전환"
+],
+"Switch Mac / Win": [
+"Mac/Win 전환",
+"OS"
+],
+"Switch Mac / Windows": [
+"Mac/Win 전환",
+"Mac/Win"
+],
+"Switch Win / Mac": [
+"Win/Mac 전환",
+"OS"
+],
+"Switch Win / Mac (wired)": [
+"Win/Mac 전환(유선 버전)",
+"OS"
+],
+"Switch Win/Mac": [
+"Win/Mac 전환",
+"OS"
+],
+"Switch Windows / Mac": [
+"Win/Mac 전환",
+"Win Mac"
+],
+"Switch Windows/Mac": [
+"Win/Mac 모드 전환",
+"OS"
+],
+"Switch app windows": [
+"같은 앱의 윈도우 간 전환",
+"앱 창전환"
+],
+"Switch apps": [
+"앱 전환",
+"앱 전환"
+],
+"Switch connection": [
+"연결 방식 전환",
+"연결 전환"
+],
+"Switch device": [
+"블루투스 기기 전환",
+"기기 전환"
+],
+"Switch display": [
+"외부 디스플레이 전환",
+"외부 화면"
+],
+"Switch displays / windows": [
+"다중 디스플레이 전환",
+"화면 전환"
+],
+"Switch input language": [
+"입력 언어 전환",
+"언어 전환"
+],
+"Switch input method": [
+"입력 방법 전환",
+"입력 방법"
+],
+"Switch language": [
+"입력 언어 전환",
+"입력 언어"
+],
+"Switch light color": [
+"백라이트 색상 변경",
+"조명 색상"
+],
+"Switch lighting effect": [
+"조명 효과 전환",
+"효과"
+],
+"Switch performance mode": [
+"성능 모드 전환",
+"성능 모드"
+],
+"Switch profile": [
+"프로필 전환",
+"프로필"
+],
+"Switch profile 1–2": [
+"프로필 1–2 전환",
+"프로필 1–2"
+],
+"Switch profile 1–3": [
+"프로필 1–3 전환",
+"프로필 1–3"
+],
+"Switch profile 1–4": [
+"프로필 1–4 전환",
+"프로필 1–4"
+],
+"Switch profile 1–5": [
+"프로필 1–5 전환",
+"프로필 1–5"
+],
+"Switch screen": [
+"표시 화면 전환",
+"화면 전환"
+],
+"Switch tasks": [
+"작업 전환",
+"작업 전환"
+],
+"Switch to 2.4 GHz": [
+"2.4G로 전환",
+"2.4G"
+],
+"Switch to 2.4G": [
+"2.4G로 전환",
+"2.4G"
+],
+"Switch to Bluetooth": [
+"블루투스로 전환",
+"BT"
+],
+"Switch to Mac mode": [
+"Mac 모드로 전환",
+"Mac"
+],
+"Switch to USB": [
+"USB 유선 연결로 전환",
+"USB"
+],
+"Switch to Win mode": [
+"Win 모드로 전환",
+"Win"
+],
+"Switch to wired": [
+"유선 모드로 전환",
+"유선"
+],
+"Switch window": [
+"창 전환",
+"창 전환"
+],
+"Switch windows": [
+"창 전환",
+"창 전환"
+],
+"Switch zone": [
+"기록한 조명 영역 전환",
+"영역 전환"
+],
+"System": [
+"시스템",
+"시스템"
+],
+"System and screenshots": [
+"시스템 및 스크린샷",
+"시스템 스크린샷"
+],
+"System settings": [
+"시스템 설정 열기",
+"시스템 설정"
+],
+"Tabs": [
+"탭",
+"탭"
+],
+"Task Manager": [
+"작업 관리자",
+"작업 관리자"
+],
+"Task View": [
+"작업 보기",
+"작업 보기"
+],
+"Task list": [
+"작업 목록",
+"작업 목록"
+],
+"Task view": [
+"작업 보기",
+"작업 보기"
+],
+"Test": [
+"테스트",
+"테스트"
+],
+"Text editing": [
+"텍스트 편집",
+"텍스트 편집"
+],
+"The other of Ctrl/Alt": [
+"오른쪽 Ctrl/Alt 중 나머지 키",
+"Ctrl/Alt"
+],
+"This PC": [
+"내 PC 열기",
+"내 PC"
+],
+"Three gaming light layouts": [
+"게임 조명 패턴 3종",
+"게임조명 3종"
+],
+"Tilde": [
+"~ 입력",
+"~"
+],
+"Tilde key": [
+"~ 키 입력",
+"~"
+],
+"Tilde ~": [
+"물결표(~) 입력",
+"물결표 ~"
+],
+"Toggle 6KRO/NKRO": [
+"6키 동시 입력(6KRO)/무한 동시 입력(NKRO) 전환",
+"6KRO NKRO"
+],
+"Toggle F-keys/hotkeys": [
+"F키/단축키 전환",
+"F키/단축키"
+],
+"Toggle F-keys/media": [
+"F키/미디어 키 전환",
+"F키 전환"
+],
+"Toggle F-row function": [
+"F키열 기능 전환",
+"F키 기능"
+],
+"Toggle F1–F12 layer": [
+"F1–F12 키 레이어 전환",
+"F1–F12 레이어"
+],
+"Toggle Fn lock": [
+"F 키 잠금/해제",
+"F키 잠금"
+],
+"Toggle Mac mode": [
+"Mac 모드 진입/종료",
+"Mac 모드"
+],
+"Toggle Mac/PC mode": [
+"Mac/PC 모드 전환",
+"Mac/PC 모드"
+],
+"Toggle N-key rollover": [
+"무한 동시 입력(NKRO) 전환",
+"NKRO"
+],
+"Toggle NKRO": [
+"무한 동시 입력(NKRO) 켜기/끄기",
+"NKRO"
+],
+"Toggle NKRO/6KRO": [
+"무한 동시 입력(NKRO)/6키 동시 입력(6KRO) 전환",
+"NKRO 6KRO"
+],
+"Toggle PC wireless": [
+"PC 무선 기능 켜기/끄기",
+"PC 무선"
+],
+"Toggle absolute ref": [
+"절대 참조 전환",
+"$ 참조"
+],
+"Toggle arrow keys": [
+"방향키 레이어 켜기/끄기",
+"방향키"
+],
+"Toggle auto sleep": [
+"자동 절전 켜기/끄기",
+"자동 절전"
+],
+"Toggle backlight": [
+"백라이트 켜기/끄기",
+"조명 켬/끔"
+],
+"Toggle block comment": [
+"블록 주석 전환",
+"블록 주석"
+],
+"Toggle breakpoint": [
+"중단점 설정/해제",
+"중단점"
+],
+"Toggle camera": [
+"카메라 켜기/끄기",
+"카메라 켬/끔"
+],
+"Toggle filter": [
+"필터 설정/해제",
+"필터 켬/끔"
+],
+"Toggle full screen": [
+"전체 화면 전환",
+"전체 화면"
+],
+"Toggle game mode": [
+"게임 모드 켜기/끄기",
+"게임 모드"
+],
+"Toggle group panel": [
+"그룹 패널 펼치기/접기",
+"그룹 패널"
+],
+"Toggle line comment": [
+"줄 주석 전환",
+"줄 주석"
+],
+"Toggle mic": [
+"마이크 켜기/끄기",
+"마이크 켬/끔"
+],
+"Toggle second Fn layer": [
+"두 번째 Fn 레이어 전환",
+"Fn 레이어2"
+],
+"Toggle side light": [
+"측면 조명 전환",
+"측면 조명"
+],
+"Toggle sidebar": [
+"사이드바 표시 전환",
+"사이드바 전환"
+],
+"Toggle sleep mode": [
+"절전 모드 켜기/끄기",
+"절전 모드"
+],
+"Toggle terminal": [
+"터미널 표시/숨기기",
+"터미널 표시"
+],
+"Toggle word wrap": [
+"자동 줄 바꿈 전환",
+"자동 줄바꿈"
+],
+"Tools": [
+"도구",
+"도구"
+],
+"Tri-mode: 2.4G": [
+"2.4G로 전환(트라이 모드 모델)",
+"2.4G"
+],
+"Tri-mode: Bluetooth 1": [
+"블루투스 기기 1(트라이 모드 모델)",
+"BT 1"
+],
+"Tri-mode: Bluetooth 2": [
+"블루투스 기기 2(트라이 모드 모델)",
+"BT 2"
+],
+"Tri-mode: Bluetooth 3": [
+"블루투스 기기 3(트라이 모드 모델)",
+"BT 3"
+],
+"Tri-mode: battery": [
+"배터리 잔량 확인(트라이 모드 모델)",
+"배터리"
+],
+"Tri-mode: pair 2.4G": [
+"2.4G 페어링(트라이 모드 모델)",
+"2.4G 페어링"
+],
+"Tri-mode: pair BT 1": [
+"블루투스 기기 1 페어링(트라이 모드 모델)",
+"BT1 페어링"
+],
+"Tri-mode: pair BT 2": [
+"블루투스 기기 2 페어링(트라이 모드 모델)",
+"BT2 페어링"
+],
+"Tri-mode: pair BT 3": [
+"블루투스 기기 3 페어링(트라이 모드 모델)",
+"BT3 페어링"
+],
+"Twinkle": [
+"반짝임",
+"반짝임"
+],
+"Type F12": [
+"F12 입력",
+"F12"
+],
+"Type F1–F10": [
+"F1–F10 입력",
+"F1–F10"
+],
+"Type `": [
+"` 입력",
+"`"
+],
+"Type ` / ~": [
+"` / ~ 입력",
+"` /~"
+],
+"Type ` ~": [
+"` ~ 입력",
+"` ~"
+],
+"Type tool": [
+"문자 도구",
+"문자"
+],
+"Type ~": [
+"~ 입력",
+"~"
+],
+"Ultra-low latency": [
+"초저지연 모드",
+"초저지연"
+],
+"Ultra-low latency mode": [
+"저지연 모드",
+"저지연"
+],
+"Ultra-low latency on/off": [
+"초저지연 모드 켜기/끄기",
+"초저지연 켬/끔"
+],
+"Underline": [
+"밑줄",
+"밑줄"
+],
+"Undo": [
+"실행 취소",
+"실행 취소"
+],
+"Ungroup layers": [
+"레이어 그룹 해제",
+"그룹 해제"
+],
+"Unlock Win": [
+"Win 키 잠금 해제",
+"Win 잠금해제"
+],
+"Unpair (Bluetooth model)": [
+"블루투스 페어링 삭제(블루투스 모델)",
+"BT 삭제"
+],
+"Unswap Alt and Win": [
+"Alt 키와 Win 키 원래대로 복원",
+"Alt/Win 복원"
+],
+"Up arrow": [
+"위쪽 방향키",
+"↑"
+],
+"Upper / lower lights": [
+"상단/하단 조명 전환",
+"상단/하단"
+],
+"Upper LEDs on/off (HE)": [
+"상단 LED 켜기/끄기 (HE)",
+"상단 LED"
+],
+"Use 2.4 GHz": [
+"2.4 GHz 무선 연결",
+"2.4 GHz"
+],
+"Use Bluetooth": [
+"블루투스로 전환",
+"BT 전환"
+],
+"Use cable": [
+"유선 연결",
+"유선"
+],
+"Use the 2.4G receiver": [
+"2.4G 수신기 연결",
+"2.4G 수신기"
+],
+"Use the cable": [
+"유선 모드로 전환",
+"유선"
+],
+"Use the receiver": [
+"2.4G 수신기로 전환",
+"2.4G 수신기"
+],
+"User lighting 1–3": [
+"사용자 지정 조명 1–3 전환",
+"맞춤조명 1–3"
+],
+"Video on / off": [
+"카메라 켜기/끄기",
+"카메라 켬/끔"
+],
+"View": [
+"보기",
+"보기"
+],
+"View and debug": [
+"보기 및 디버그",
+"보기 디버그"
+],
+"View at 100%": [
+"100%로 보기",
+"100% 보기"
+],
+"View shortcuts": [
+"바로 가기 키 보기",
+"단축키 보기"
+],
+"Virtual desktops": [
+"가상 데스크톱",
+"가상 데스크톱"
+],
+"Voice assistant": [
+"음성 비서",
+"음성 비서"
+],
+"Voice typing": [
+"음성 입력",
+"음성 입력"
+],
+"Volume down": [
+"볼륨 낮추기",
+"볼륨-"
+],
+"Volume up": [
+"볼륨 높이기",
+"볼륨+"
+],
+"Wake": [
+"절전 모드 해제",
+"깨우기"
+],
+"Water drop": [
+"물방울 효과",
+"물방울"
+],
+"Wave": [
+"물결 효과",
+"물결"
+],
+"Wave effect": [
+"웨이브 조명 효과",
+"웨이브"
+],
+"Web browser": [
+"웹 브라우저 열기",
+"브라우저"
+],
+"Wheel effect": [
+"회전 조명 효과",
+"회전"
+],
+"Wheel mode": [
+"휠 기능 전환",
+"휠 기능"
+],
+"Wheel: volume or light": [
+"휠 기능을 볼륨/조명 조절로 전환",
+"볼륨/조명"
+],
+"While pairing: cancel and erase": [
+"페어링 중 누르면 페어링 취소 및 삭제",
+"취소 삭제"
+],
+"White light": [
+"흰색 조명으로 전환",
+"흰색 조명"
+],
+"Widgets": [
+"위젯 열기",
+"위젯"
+],
+"Win key lock": [
+"Win 키 잠금",
+"Win 잠금"
+],
+"Win lock": [
+"Win 키 잠금/해제",
+"Win 잠금"
+],
+"Windows": [
+"창",
+"창"
+],
+"Windows / Mac switch": [
+"Win/Mac 전환",
+"Win/Mac"
+],
+"Windows / macOS": [
+"Win/Mac 전환",
+"Win Mac"
+],
+"Windows Search": [
+"Windows 검색",
+"Win 검색"
+],
+"Windows and apps": [
+"윈도우 및 앱",
+"윈도우 앱"
+],
+"Windows layout": [
+"Windows 배열로 전환",
+"Win"
+],
+"Windows mode": [
+"Windows 모드로 전환",
+"Win"
+],
+"Windows search": [
+"Windows 검색",
+"Win 검색"
+],
+"Wired USB mode": [
+"USB 유선 모드로 전환",
+"USB 유선"
+],
+"Wired mode": [
+"유선 모드로 전환",
+"유선"
+],
+"Wired mode (cable in)": [
+"유선 모드로 전환(케이블 먼저 연결)",
+"유선 모드"
+],
+"Word left": [
+"한 단어 왼쪽으로 이동",
+"단어 왼쪽"
+],
+"Word right": [
+"한 단어 오른쪽으로 이동",
+"단어 오른쪽"
+],
+"Zoom and display": [
+"확대/축소 및 표시",
+"확대/축소 표시"
+],
+"Zoom in": [
+"화면 또는 이미지 확대",
+"확대"
+],
+"Zoom out": [
+"화면 또는 이미지 축소",
+"축소"
+],
+"Zoom tool": [
+"돋보기 도구",
+"돋보기"
+],
+"` / ~": [
+"` / ~ 입력",
+"` /~"
+],
+"` key": [
+"` 입력",
+"`"
+],
+"` ~": [
+"` ~ 입력",
+"` ~"
+],
+"iOS layout": [
+"iPad/iPhone용 iOS 배열로 전환",
+"iOS 배열"
+],
+"iOS mode": [
+"iOS 모드로 전환",
+"iOS"
+],
+"macOS layout": [
+"macOS 배열로 전환",
+"macOS 배열"
+],
+"macOS mode": [
+"Mac 모드로 전환",
+"Mac"
+],
+"~ / ` key": [
+"~ / ` 키 입력",
+"~ /`"
+]
+}

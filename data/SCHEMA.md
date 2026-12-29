@@ -1,6 +1,6 @@
 # The shape of data/keyboards/<id>.json
 
-One UTF-8 JSON file per model. `t` is the Chinese text and `tEn` the English one; both are needed. If you cannot write the Chinese, put the English in both and say so in the pull request. Notes may be in either language.
+One UTF-8 JSON file per model. `t` is the Chinese text and `tEn` the English one; both are needed. If you cannot write the Chinese, put the English in both and say so in the pull request. Notes may be in either language. A new English phrase also needs Japanese and Korean in `data/i18n/`; if you do not write them, say so and they will be added.
 
 ```json
 {

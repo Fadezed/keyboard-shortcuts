@@ -61,20 +61,20 @@ put(LIGHT, 0x7840, '打开|On;关闭|Off;开关|On / off;换灯效|Next effect;�
 Object.assign(LINK, { 0x7780:'自动选连接方式|Pick connection automatically', 0x7781:'下一种连接|Next connection', 0x7782:'上一种连接|Previous connection', 0x7784:'用数据线|Use cable', 0x7785:'用 2.4G|Use 2.4 GHz', 0x7786:'用蓝牙|Use Bluetooth', 0x7790:'下一台蓝牙设备|Next Bluetooth device', 0x7791:'上一台蓝牙设备|Previous Bluetooth device', 0x7792:'清除配对|Clear pairing', 0x7C20:'自动选连接方式|Pick connection automatically', 0x7C21:'用数据线|Use cable', 0x7C22:'用蓝牙|Use Bluetooth' });
 for (let i = 0; i < 5; i++) LINK[0x7793 + i] = `蓝牙设备 ${i + 1}|Bluetooth device ${i + 1}`;
 
-import { flow, keyName } from './render.js';
-const say = s => { const [t, tEn] = s.split('|'); return { t, tEn }; };
+import { flow, keyName, word } from './render.js';
+const say = s => { const [t, tEn] = s.split('|'); return { t, tEn:word(tEn) }; };
 function meaning(k, lang, isMac) {
   if (MEDIA[k]) return { g:k >= 0xBD || k === 0xB4 ? 'screen' : 'media', ...say(MEDIA[k]) };
   if (LIGHT[k]) return { g:'light', ...say(LIGHT[k]) };
   if (LINK[k]) return { g:'link', ...say(LINK[k]), danger:k === 0x7792 };
   if (SYS[k]) return { g:'sys', ...say(SYS[k]) };
-  if (k === 0x7C00) return { g:'sys', t:'进入刷机模式', tEn:'Enter bootloader', danger:true };
-  if (k === 0x7C03) return { g:'sys', t:'恢复出厂设置', tEn:'Factory reset', danger:true };
+  if (k === 0x7C00) return { g:'sys', t:'进入刷机模式', tEn:word('Enter bootloader'), danger:true };
+  if (k === 0x7C03) return { g:'sys', t:'恢复出厂设置', tEn:word('Factory reset'), danger:true };
   const os = isMac ? 'mac' : 'win', name = c => keyName(c, null, lang, os), both = t => ({ g:'other', t, tEn:t });
   if (CODE[k]) return both(name(CODE[k]));
   if (k >= 0x0100 && k < 0x2000 && CODE[k & 0xFF]) return both([...['ControlLeft','ShiftLeft','AltLeft','MetaLeft'].filter((_, i) => (k >> 8) >> i & 1), CODE[k & 0xFF]].map(name).join(' + '));
-  if (k >= 0x7700 && k < 0x7780) return { g:'other', t:'宏 ' + (k - 0x7700 + 1), tEn:'Macro ' + (k - 0x7700 + 1) };
-  if (k >= 0x7E00 && k < 0x8000) return { g:'other', t:'厂商功能 ' + (k & 0xFF), tEn:'Vendor function ' + (k & 0xFF) };
+  if (k >= 0x7700 && k < 0x7780) return { g:'other', t:'宏 ' + (k - 0x7700 + 1), tEn:word('Macro ' + (k - 0x7700 + 1)) };
+  if (k >= 0x7E00 && k < 0x8000) return { g:'other', t:'厂商功能 ' + (k & 0xFF), tEn:word('Vendor function ' + (k & 0xFF)) };
   return null;
 }
 const L = s => [...s].map(c => [c, 1, 'Key' + c]);
@@ -103,12 +103,12 @@ export function fromKeymap(name, map, lang, isMac, keychron) {
       const at = tap(map[b][i]), m = k > 1 && meaning(k, lang, isMac); if (!m) return;
       const via = holds.length > 1 ? 'Fn' + (n + 1) : 'Fn', code = at || 'matrix' + i, id = via + code; if (seen.has(id)) return; seen.add(id);
       if (at) combos.push({ ...m, k:[code], via, modes:[ids[bi]] });
-      else { const own = meaning(map[b][i], lang, isMac); if (own && own.g !== 'other') combos.push({ ...m, k:[code], n:lang === 'en' ? own.tEn + ' key' : own.t + '键', via, modes:[ids[bi]] }); }
+      else { const own = meaning(map[b][i], lang, isMac); if (own && own.g !== 'other') combos.push({ ...m, k:[code], n:lang === 'zh' ? own.t + '键' : own.tEn + (lang === 'en' ? ' key' : ''), via, modes:[ids[bi]] }); }
     }));
   });
   const full = flow(FULL_ROWS), keys = full.keys.filter(k => used.has(k.code));
   const spot = keychron && ['ContextMenu', 'MetaRight', 'AltRight', 'ControlRight'].find(c => !used.has(c));
   if (spot) keys.push({ ...full.keys.find(k => k.code === spot), l:'Fn', code:'Fn' });
   return { name, nameEn:name, sent:true, combos, layout:{ keys, cols:Math.max(...keys.map(k => k.x + k.w)), rows:6 },
-    modes:bases.map((_, i) => ({ id:ids[i], label:two ? ['Mac', 'Windows'][i] : (lang === 'en' ? 'Layout ' : '布局 ') + (i + 1) })) };
+    modes:bases.map((_, i) => ({ id:ids[i], label:two ? ['Mac', 'Windows'][i] : lang === 'zh' ? '布局 ' + (i + 1) : word('Layout ' + (i + 1)) })) };
 }

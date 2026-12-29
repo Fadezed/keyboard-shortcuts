@@ -22,7 +22,13 @@ main,.top{max-width:1304px;margin:0 auto;padding-inline:32px}
 main{padding-bottom:64px}
 .top{display:flex;justify-content:space-between;align-items:center;height:68px}
 .top a{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:14px;font-weight:650}
-.top a:first-child{font-size:23px;font-weight:800;letter-spacing:-.04em}
+.top>a{font-size:23px;font-weight:800;letter-spacing:-.04em}
+.lang{position:relative;font-size:14px;font-weight:650}
+.lang summary{display:flex;align-items:center;gap:8px;min-height:44px;cursor:pointer;list-style:none}.lang summary::-webkit-details-marker{display:none}
+.lang div{position:absolute;z-index:5;right:-10px;top:42px;display:grid;min-width:132px;padding:6px;border-radius:12px;background:#fff;box-shadow:0 0 0 1px #1a232b14,0 14px 34px -10px #1a232b4d}
+.lang div a{padding:0 12px;border-radius:8px}.lang [aria-current]{color:var(--link)}
+@media(hover:hover){.lang summary:hover{color:var(--link)}.lang div a:hover{background:#1a232b0d}}
+:lang(ko) .key .f,:lang(ko) .row .t,:lang(ko) h1,:lang(ja) h1{word-break:keep-all}:lang(ja) h1{overflow-wrap:anywhere}
 .top a:hover,.txt:hover{color:var(--link)}
 h1,h2{margin:0}
 
@@ -228,6 +234,7 @@ h1,h2{margin:0}
 .key.none .l{color:var(--dim);font-weight:600}
 .key.fn .f{color:var(--fn)}
 /* New words fade in; the old ones are gone at once, so nothing is ever read through something else. */
+:lang(ja) .key .f{font-size:clamp(9px,.85cqw,11.4px);letter-spacing:-.05em}:lang(ja) .wide .f{font-size:clamp(8.8px,.78cqw,11px)}
 .key .f{transition:opacity .15s}@starting-style{.key .f{opacity:0}}
 .key.hold,:not(.soft)>#board .key.hit{--cap:var(--accent);--print:var(--on-accent);--dim:var(--on-accent);--fn:var(--on-accent)}
 /* Down: held for the shortcuts on show, under a finger, or on the real keyboard. The light is what tells it from a cap that is this colour anyway. */
@@ -249,8 +256,8 @@ h1,h2{margin:0}
 .part{border-radius:.3cqw}
 .knob{border-radius:50%;background:radial-gradient(circle at 42% 34%,#ffffff73,#fff0 46%),conic-gradient(from 210deg,#fff6,#0002 18%,#fff5 34%,#0003 56%,#fff5 74%,#0002 90%,#fff6),var(--part,color-mix(in srgb,var(--shell) 60%,var(--edge)));box-shadow:0 0 0 .14cqw color-mix(in srgb,var(--edge) 72%,#000),.1cqw .35cqw .5cqw #0007,inset 0 0 0 .28cqw #0000001c}
 .screen{background:linear-gradient(130deg,#ffffff2b,#fff0 38%),#12161a;box-shadow:inset 0 0 0 .12cqw #000,0 .08cqw .05cqw #ffffff59,0 0 0 .1cqw #0005}
-.roller{background:repeating-linear-gradient(#0000 0 .22cqw,#0004 .22cqw .3cqw),linear-gradient(90deg,#0004,#fff8 45%,#0005),var(--edge);border-radius:.2cqw;box-shadow:0 0 0 .1cqw #0005}
-.panel{background:linear-gradient(115deg,#fff9,#fff0 40%,#fff5 70%,#0001),var(--shell);box-shadow:inset 0 .1cqw .1cqw #fff9,0 .15cqw .25cqw #0004,0 0 0 .06cqw #0003}
+.roller{background:repeating-linear-gradient(#0000 0 .22cqw,#0004 .22cqw .3cqw),linear-gradient(90deg,#0004,#fff8 45%,#0005),var(--part,var(--edge));border-radius:.2cqw;box-shadow:0 0 0 .1cqw #0005}
+.panel{background:linear-gradient(115deg,#fff9,#fff0 40%,#fff5 70%,#0001),var(--part,var(--shell));box-shadow:inset 0 .1cqw .1cqw #fff9,0 .15cqw .25cqw #0004,0 0 0 .06cqw #0003}
 .leds{background:radial-gradient(circle,#e8f3ff 0 .13cqw,#0000 .17cqw) 0 50%/25% 100%;opacity:.75}
 
 /* The list */
@@ -282,7 +289,7 @@ kbd.fn{background:var(--wash);border-color:color-mix(in srgb,var(--accent) 30%,#
   .models{grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 5%}.row{min-height:44px}
 }
 @media(max-width:760px){
-  main,.top{padding-inline:20px}.top{height:56px}.top a:first-child{font-size:20px}
+  main,.top{padding-inline:20px}.top{height:56px}.top>a{font-size:20px}
   .models{grid-template-columns:1fr 1fr;gap:28px 6%;padding-top:28px}.model{gap:10px;font-size:14px}.model>span{height:84px}.model :is(svg,img){max-height:84px}
   .sift{gap:0;padding-top:12px}.sift .filter{flex-wrap:nowrap;justify-content:flex-start;min-height:52px}
   #brands{-webkit-mask:linear-gradient(90deg,#000 calc(100% - 56px),#0000);mask:linear-gradient(90deg,#000 calc(100% - 56px),#0000)}#brands .rest:not([hidden]){display:inline-flex!important}#brands #more{display:none}

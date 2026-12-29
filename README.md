@@ -5,7 +5,7 @@
   <a href="https://fnkeys.app/"><img src="assets/og-en.png" width="760" alt="A keyboard drawn on the page, with its backlight and Bluetooth shortcuts marked on the keys"></a>
 </div>
 
-Which keys change the backlight? How do you pair a second device? Click once and the page tells you, for the keyboard in front of you. 268 models so far, plus the shortcuts of macOS, Windows, WeChat, DingTalk, Feishu, VS Code, Photoshop and Excel. In English and Chinese.
+Which keys change the backlight? How do you pair a second device? Click once and the page tells you, for the keyboard in front of you. 276 models so far, plus the shortcuts of macOS, Windows, WeChat, DingTalk, Feishu, VS Code, Photoshop and Excel. In English, Chinese, Japanese and Korean, whichever your browser asks for.
 
 ## What it can identify
 
@@ -49,7 +49,8 @@ I look after this in my spare time, so an answer may take a while or not come at
 | `src/skins.js` | What each keyboard looks like |
 | `src/look.js` | Colours worked out from a look |
 | `src/mini.js` | The small pictures on the start page |
-| `src/keys-en.js` | Key names on the English pages |
+| `src/keys-en.js` | Key names on the pages that are not in Chinese |
+| `data/i18n/` | Japanese and Korean, by the English phrase: `[in the list, on the keycap]`. The build stops at a phrase that is missing |
 | `build.mjs` | Writes the site to `dist/` |
 
 ## License

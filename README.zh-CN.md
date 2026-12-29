@@ -5,7 +5,7 @@
   <a href="https://fnkeys.app/zh/"><img src="assets/og-zh.png" width="760" alt="网页上画出的键盘，背光和蓝牙的快捷键标在键帽上"></a>
 </div>
 
-背光按哪个键调？怎么配对第二台设备？点一下，就能看到你手上这把键盘的答案。现在有 268 款键盘，还能查 macOS、Windows、微信、钉钉、飞书、VS Code、Photoshop、Excel 的快捷键。有中文和英文。
+背光按哪个键调？怎么配对第二台设备？点一下，就能看到你手上这把键盘的答案。现在有 276 款键盘，还能查 macOS、Windows、微信、钉钉、飞书、VS Code、Photoshop、Excel 的快捷键。有中文、英文、日语和韩语，跟着浏览器的语言走。
 
 ## 能认出哪些
 
@@ -49,7 +49,8 @@ npm run dev
 | `src/skins.js` | 每款键盘的样子 |
 | `src/look.js` | 由样子算出页面用的颜色 |
 | `src/mini.js` | 首页的键盘小图 |
-| `src/keys-en.js` | 英文页的键名 |
+| `src/keys-en.js` | 中文以外各页的键名 |
+| `data/i18n/` | 日语和韩语，按英文短语对应：`[列表里的说法, 键帽上的短词]`。缺一条就停止构建 |
 | `build.mjs` | 把网站生成到 `dist/` |
 
 ## 许可证
