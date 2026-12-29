@@ -8,4 +8,4 @@ export const serve = port => new Promise(ok => { const s = createServer(async (q
   try { const b = await readFile(join('dist', p)); r.writeHead(200, { 'content-type':type[extname(p)] || 'application/octet-stream', 'cache-control':'no-store', 'content-security-policy':"base-uri 'self'; object-src 'none'; form-action 'self'; frame-ancestors 'self'" }); r.end(b); }
   catch { r.writeHead(404); r.end('404'); }
 }).listen(port, '127.0.0.1', () => ok(s)); });
-if (import.meta.url === `file://${process.argv[1]}`) { const port = +process.env.PORT || 4173; await serve(port); console.log(`http://localhost:${port}/zh/keyboard-shortcuts/`); }
+if (import.meta.url === `file://${process.argv[1]}`) { const port = +process.env.PORT || 4173; await serve(port); console.log(`http://localhost:${port}/zh/`); }

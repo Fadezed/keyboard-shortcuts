@@ -1,4 +1,4 @@
-// Writes dist/, laid out as the paths under https://www.fadezed.com : keyboard-shortcuts/ and zh/keyboard-shortcuts/.
+// Writes dist/, the whole of https://fnkeys.app : English at the root, Chinese under zh/.
 import { build } from 'esbuild';
 import { createHash } from 'node:crypto';
 import { copyFileSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
@@ -9,7 +9,7 @@ import { PLAIN, look, pageVars } from './src/look.js';
 import { tidy } from './src/tidy.js';
 import { inEnglish } from './src/keys-en.js';
 
-const SITE = 'https://www.fadezed.com', PATH = { en:'/keyboard-shortcuts/', zh:'/zh/keyboard-shortcuts/' };
+const SITE = 'https://fnkeys.app', PATH = { en:'/', zh:'/zh/' };
 const read = f => JSON.parse(readFileSync(f, 'utf8'));
 const load = d => readdirSync(d).filter(f => f.endsWith('.json')).map(f => read(`${d}/${f}`));
 const { order, index } = read('data/list.json');
@@ -55,10 +55,10 @@ ${indexed === 'both' ? `<link rel="alternate" hreflang="en" href="${SITE}${en}">
 ${ld ? `<script type="application/ld+json">${data(ld)}</script>` : ''}
 </head>
 <body data-lang="${lang}" data-page="${page}" data-base="${PATH[lang]}"${id ? ` data-id="${id}"` : ''} style="${pageVars(skin)}">
-<header class="top"><a href="${lang === 'en' ? '/' : '/zh/'}">zed</a><a href="${other}" hreflang="${lang === 'en' ? 'zh-CN' : 'en'}" lang="${lang === 'en' ? 'zh-CN' : 'en'}">${icon('globe')}${lang === 'en' ? '中文' : 'English'}</a></header>
+<header class="top"><a href="${PATH[lang]}">fnkeys</a><a href="${other}" hreflang="${lang === 'en' ? 'zh-CN' : 'en'}" lang="${lang === 'en' ? 'zh-CN' : 'en'}">${icon('globe')}${lang === 'en' ? '中文' : 'English'}</a></header>
 ${body}
-<script src="${JS}" defer></script>
-</body>
+${page === 'none' ? '' : `<script src="${JS}" defer></script>
+`}</body>
 </html>
 `;
 }
@@ -104,7 +104,7 @@ ${sift}
 <nav class="models" id="models-list" aria-label="${lang === 'en' ? 'Keyboards' : '键盘型号'}">${cards}</nav></section>
 ${view({ lang, h:'', hidden:true })}
 </main><script type="application/json" id="models">${data(idx)}</script>`;
-  const ld = { '@context':'https://schema.org', '@type':'WebApplication', name:lang === 'en' ? 'Keyboard Shortcut Finder' : '键盘快捷键查询', url:SITE + PATH[lang], description, applicationCategory:'UtilitiesApplication', operatingSystem:'Any', inLanguage:lang === 'en' ? 'en' : 'zh-CN', offers:{ '@type':'Offer', price:'0', priceCurrency:'USD' }, author:{ '@id':SITE + '/#person' } };
+  const ld = { '@context':'https://schema.org', '@type':'WebApplication', name:lang === 'en' ? 'Keyboard Shortcut Finder' : '键盘快捷键查询', url:SITE + PATH[lang], description, applicationCategory:'UtilitiesApplication', operatingSystem:'Any', inLanguage:lang === 'en' ? 'en' : 'zh-CN', offers:{ '@type':'Offer', price:'0', priceCurrency:'USD' }, author:{ '@type':'Person', name:'zed', url:'https://www.fadezed.com/' } };
   out(PATH[lang] + 'index.html', shell({ lang, path:PATH[lang], other:PATH[other], title, description, body, page:'hub', indexed:'both', ld }));
   urls.push(PATH[lang]);
 
@@ -124,6 +124,7 @@ ${view({ lang, h:'', hidden:true })}
   }
 }
 for (const f of readdirSync('assets')) copyFileSync('assets/' + f, 'dist' + PATH.en + f);
-// A sitemap only speaks for its own folder, so each language has one.
-for (const lang of ['zh', 'en']) out(PATH[lang] + 'sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.filter(u => u.startsWith(PATH[lang])).map(u => `<url><loc>${SITE}${u}</loc></url>`).join('\n')}\n</urlset>\n`);
+out('/404.html', shell({ lang:'en', path:'/404.html', other:PATH.zh, title:'Page not found', description:'This page does not exist.', page:'none', indexed:false, body:`<main><section id="start"><h1>This page does not exist</h1><p style="text-align:center"><a class="txt" href="/">All keyboards</a></p></section></main>` }));
+out('/robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
+out('/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `<url><loc>${SITE}${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 console.log(`${models.length} keyboards, ${apps.length} apps, ${urls.length} indexed pages, js ${(js.outputFiles[0].text.length / 1024).toFixed(0)} KB, css ${(css.outputFiles[0].text.length / 1024).toFixed(0)} KB`);

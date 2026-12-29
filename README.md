@@ -1,8 +1,8 @@
 <div align="center">
   <h1>Keyboard Shortcuts</h1>
   <p><b>Identifies the keyboard you have plugged in and shows its Fn shortcuts on a picture of it.</b></p>
-  <p><a href="https://www.fadezed.com/keyboard-shortcuts/">Open it</a> · <a href="#add-a-keyboard">Add a keyboard</a> · <a href="README.zh-CN.md">中文</a></p>
-  <a href="https://www.fadezed.com/keyboard-shortcuts/"><img src="assets/og-en.png" width="760" alt="A keyboard drawn on the page, with its backlight and Bluetooth shortcuts marked on the keys"></a>
+  <p><a href="https://fnkeys.app/">Open it</a> · <a href="#add-a-keyboard">Add a keyboard</a> · <a href="README.zh-CN.md">中文</a></p>
+  <a href="https://fnkeys.app/"><img src="assets/og-en.png" width="760" alt="A keyboard drawn on the page, with its backlight and Bluetooth shortcuts marked on the keys"></a>
 </div>
 
 Which keys change the backlight? How do you pair a second device? Click once and the page tells you, for the keyboard in front of you. 268 models so far, plus the shortcuts of macOS, Windows, WeChat, DingTalk, Feishu, VS Code, Photoshop and Excel. In English and Chinese.

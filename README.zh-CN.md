@@ -1,8 +1,8 @@
 <div align="center">
   <h1>键盘快捷键</h1>
   <p><b>认出接在电脑上的键盘，把它的 Fn 组合键标在键盘图上。</b></p>
-  <p><a href="https://www.fadezed.com/zh/keyboard-shortcuts/">打开网页</a> · <a href="#加一款键盘">加一款键盘</a> · <a href="README.md">English</a></p>
-  <a href="https://www.fadezed.com/zh/keyboard-shortcuts/"><img src="assets/og-zh.png" width="760" alt="网页上画出的键盘，背光和蓝牙的快捷键标在键帽上"></a>
+  <p><a href="https://fnkeys.app/zh/">打开网页</a> · <a href="#加一款键盘">加一款键盘</a> · <a href="README.md">English</a></p>
+  <a href="https://fnkeys.app/zh/"><img src="assets/og-zh.png" width="760" alt="网页上画出的键盘，背光和蓝牙的快捷键标在键帽上"></a>
 </div>
 
 背光按哪个键调？怎么配对第二台设备？点一下，就能看到你手上这把键盘的答案。现在有 268 款键盘，还能查 macOS、Windows、微信、钉钉、飞书、VS Code、Photoshop、Excel 的快捷键。有中文和英文。

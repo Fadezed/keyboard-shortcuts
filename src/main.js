@@ -312,7 +312,7 @@ if (page === 'hub') {
 
 /* ---------- From a picture on the start page to the board, and back ---------- */
 /* The browser moves one into the other where it can (see @view-transition in style.css); it only has to know which picture. */
-const card = to => { const id = to && /\/keyboard-shortcuts\/([^/]+)\/$/.exec(new URL(to).pathname)?.[1], c = id && document.querySelector(`[data-model="${CSS.escape(id)}"]:not([hidden]) :is(svg,img)`), r = c?.getBoundingClientRect(); return r && r.bottom > 0 && r.top < innerHeight ? c : null; };
+const card = to => { const base = document.body.dataset.base, path = to ? new URL(to).pathname : '', id = path.startsWith(base) ? /^([^/]+)\/$/.exec(path.slice(base.length))?.[1] : null, c = id && document.querySelector(`[data-model="${CSS.escape(id)}"]:not([hidden]) :is(svg,img)`), r = c?.getBoundingClientRect(); return r && r.bottom > 0 && r.top < innerHeight ? c : null; };
 const plain = () => document.querySelectorAll('#models-list [style*=view-transition]').forEach(c => { c.style.viewTransitionName = ''; });
 let last = null;         // a page brought back as it was left may still carry the name from its way out
 const pair = (e, to) => { plain(); const v = last = e.viewTransition, c = v && $('models-list') && card(to); if (!c) return; c.style.viewTransitionName = 'board'; v.finished.catch(() => {}).then(() => { if (last === v) plain(); }); };
