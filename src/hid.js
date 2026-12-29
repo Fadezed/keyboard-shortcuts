@@ -20,23 +20,28 @@ export async function readVia(d, lang, isMac) {
   try {
     const send = link(d), v = await send(0x01), proto = v[1] << 8 | v[2], layers = (await send(0x11))[1];
     if (!layers || layers > 32) throw new Error('timeout: layers ' + layers);
-    const get = async (l, r, c) => { const b = await send(0x04, l, r, c); return modern(b[4] << 8 | b[5], proto); };
+    const get = async (l, r, c) => { const b = await send(0x04, l, r, c); return b[4] << 8 | b[5]; };
     const cells = [], first = []; let empty = 0;                // find the size of the matrix on layer 0
     for (let r = 0; r < 24 && empty < 2; r++) { let hit = 0; for (let c = 0; c < 24; c++) { const k = await get(0, r, c); if (k) { cells.push([r, c]); first.push(k); hit = 1; } } empty = hit ? 0 : empty + 1; }
     if (!cells.length) throw new Error('empty');
     const map = [first];
     for (let l = 1; l < layers; l++) { map[l] = []; for (const [r, c] of cells) map[l].push(await get(l, r, c)); }
-    const kb = fromKeymap(d.productName || 'VIA', map, lang, isMac, d.vendorId === 0x3434);
+    const kb = fromKeymap(d.productName || 'VIA', renumber(map, proto), cells, lang, isMac, d.vendorId === 0x3434);
     if (!kb.combos.length || !kb.layout.keys.length) throw new Error('empty');
     return kb;
   } finally { await d.close(); }
 }
-/* Protocol 10 and older number the keycodes differently. */
+/* Protocol 10 and older number the keycodes differently. Vial says 9 and has used the new numbers since its own version 6; in the old ones nothing is between 0x5220 and 0x52FF. A board whose only layer key is a tap key has none of those: then two or more functions above the first layer (one could be an old tap key), and nothing the old numbers would have put at 0x5000. */
+const within = (map, a, b) => map.some(l => l.some(k => k >= a && k < b));
+const already = map => within(map, 0x5220, 0x5300) || !within(map, 0x5000, 0x6000) && new Set(map.slice(1).flat().filter(k => k >= 0x7000 && k < 0x8000)).size > 1;
+export const renumber = (map, proto) => already(map) ? map : map.map(l => l.map(k => modern(k, proto)));
 export function modern(k, proto) {
   if (proto > 10) return k;
   if (k >= 0x5100 && k < 0x5120) return 0x5220 | k & 31;
   if (k >= 0x5000 && k < 0x5020) return 0x5200 | k & 31;
   if (k >= 0x5300 && k < 0x5320) return 0x5260 | k & 31;
+  if (k >= 0x5800 && k < 0x5820) return 0x52C0 | k & 31;
+  if (k >= 0x6000 && k < 0x8000) return 0x2000 | k & 0x1FFF;   // a modifier when held, a key when tapped
   if (k >= 0x5CC2 && k <= 0x5CCC) return 0x7820 + k - 0x5CC2;
   const bl = { 0x5CBB:0x7800, 0x5CBC:0x7801, 0x5CBD:0x7803, 0x5CBE:0x7804, 0x5CBF:0x7802, 0x5CC0:0x7805, 0x5CC1:0x7806, 0x5C00:0x7C00, 0x5C14:0x7013 };
   if (bl[k]) return bl[k];
@@ -62,6 +67,7 @@ Object.assign(LINK, { 0x7780:'自动选连接方式|Pick connection automaticall
 for (let i = 0; i < 5; i++) LINK[0x7793 + i] = `蓝牙设备 ${i + 1}|Bluetooth device ${i + 1}`;
 
 import { flow, keyName, word } from './render.js';
+import { shape } from './shape.js';
 const say = s => { const [t, tEn] = s.split('|'); return { t, tEn:word(tEn) }; };
 function meaning(k, lang, isMac) {
   if (MEDIA[k]) return { g:k >= 0xBD || k === 0xB4 ? 'screen' : 'media', ...say(MEDIA[k]) };
@@ -87,12 +93,12 @@ export const FULL_ROWS = [
   [['Shift',2.25,'ShiftLeft'], ...L('ZXCVBNM'), [',',1,'Comma'], ['.',1,'Period'], ['/',1,'Slash'], ['Shift',2.75,'ShiftRight'], ['',1.25], ['↑',1,'ArrowUp'], ['',1.25], ...N(['1','Numpad1'],['2','Numpad2'],['3','Numpad3'],['↵','NumpadEnter'])],
   [['Ctrl',1.25,'ControlLeft'], ['Win',1.25,'MetaLeft'], ['Alt',1.25,'AltLeft'], ['',6.25,'Space'], ['Alt',1.25,'AltRight'], ['Win',1.25,'MetaRight'], ['Menu',1.25,'ContextMenu'], ['Ctrl',1.25,'ControlRight'], ['',.25], ...N(['←','ArrowLeft'],['↓','ArrowDown'],['→','ArrowRight']), ['',.25], ['0',2,'Numpad0'], ['.',1,'NumpadDecimal']],
 ];
-const holdLayer = k => k >= 0x5220 && k < 0x5240 || k >= 0x52C0 && k < 0x52E0 || k >= 0x5260 && k < 0x5280 ? k & 31 : k >= 0x4000 && k < 0x5000 ? k >> 8 & 15 : null;
-const tap = k => CODE[k] || (k >= 0x2000 && k < 0x5000 ? CODE[k & 0xFF] : null);
+const holdLayer = k => k >= 0x5220 && k < 0x5240 || k >= 0x52C0 && k < 0x52E0 || k >= 0x5260 && k < 0x5280 ? k & 31 : k === 0x7C77 || k === 0x7C78 ? k - 0x7C76 : k >= 0x4000 && k < 0x5000 ? k >> 8 & 15 : null;
+const tap = k => k === 0x7C16 ? 'Escape' : CODE[k] || (k >= 0x2000 && k < 0x5000 ? CODE[k & 0xFF] : null);
 
 /* Returns the same shape as data/keyboards/*.json, one mode per base layer. */
 // keychron: their boards keep Mac on the first layer, Windows on the third, and Fn next to the right modifiers. Others follow no rule, so nothing is claimed.
-export function fromKeymap(name, map, lang, isMac, keychron) {
+export function fromKeymap(name, map, cells, lang, isMac, keychron) {
   const bases = map.map((m, i) => i).filter(i => map[i].filter(k => k >= 4 && k <= 29).length >= 20);
   if (!bases.length) bases.push(0);
   const two = keychron && bases.length === 2, ids = bases.map((_, i) => two ? ['mac', 'win'][i] : 'l' + i), used = new Set(), combos = [];
@@ -106,9 +112,10 @@ export function fromKeymap(name, map, lang, isMac, keychron) {
       else { const own = meaning(map[b][i], lang, isMac); if (own && own.g !== 'other') combos.push({ ...m, k:[code], n:lang === 'zh' ? own.t + '键' : own.tEn + (lang === 'en' ? ' key' : ''), via, modes:[ids[bi]] }); }
     }));
   });
-  const full = flow(FULL_ROWS), keys = full.keys.filter(k => used.has(k.code));
-  const spot = keychron && ['ContextMenu', 'MetaRight', 'AltRight', 'ControlRight'].find(c => !used.has(c));
-  if (spot) keys.push({ ...full.keys.find(k => k.code === spot), l:'Fn', code:'Fn' });
-  return { name, nameEn:name, sent:true, combos, layout:{ keys, cols:Math.max(...keys.map(k => k.x + k.w)), rows:6 },
+  const layers = [...new Set(map[bases[0]].map(holdLayer).filter(l => l != null && map[l] && l !== bases[0]))], placed = new Set();
+  const at = map[bases[0]].map((k, i) => ({ row:cells[i][0], col:cells[i][1], code:tap(k) || (l => l < 0 ? '' : l ? 'Fn' + (l + 1) : 'Fn')(layers.indexOf(holdLayer(k))) })).filter(k => k.code && (/^Fn/.test(k.code) || !placed.has(k.code)) && placed.add(k.code));
+  const layout = shape(FULL_ROWS, used, at), spot = keychron && !layout.keys.some(k => k.code === 'Fn') && ['ContextMenu', 'MetaRight', 'AltRight', 'ControlRight'].find(c => !used.has(c));
+  if (spot && layout.cols > 16) layout.keys.push({ ...flow(FULL_ROWS).keys.find(k => k.code === spot), l:'Fn', code:'Fn' });
+  return { name, nameEn:name, sent:true, combos, layout,
     modes:bases.map((_, i) => ({ id:ids[i], label:two ? ['Mac', 'Windows'][i] : lang === 'zh' ? '布局 ' + (i + 1) : word('Layout ' + (i + 1)) })) };
 }

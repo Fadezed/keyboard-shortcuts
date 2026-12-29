@@ -11,7 +11,7 @@ Which keys change the backlight? How do you pair a second device? Click once and
 
 - Identifying needs Chrome, Edge or another browser with WebHID, on a computer. The browser asks you which device to share. In any other browser, search for the model.
 - A model is recognised by its USB ids or its name. Many 2.4 GHz receivers do not say which keyboard is behind them; then you pick the model yourself.
-- A keyboard that supports [VIA](https://www.caniusevia.com/) is not limited to the list: its own key map is read and drawn.
+- A keyboard that supports [VIA](https://www.caniusevia.com/) or [Vial](https://get.vial.today/), such as one you built yourself, is not limited to the list: its own key map is read and drawn as a 60%, 65%, 67-key, 75%, tenkeyless or full-size board.
 
 ## What it does with your keyboard
 

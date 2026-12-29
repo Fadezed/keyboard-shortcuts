@@ -224,6 +224,7 @@ function ask(title, { list = true, go = true, all = false, lost = false, picks =
 const sift = { type:'', brand:'' };
 /* The cards to choose from. ids: what a search or a connected device leaves; a device's own short list is not sifted further. */
 let among = null, wide = false;
+const OWN = /diy|via\b|vial|qmk|custom|kit|gh60|组装|自组|客制|套件|自己|自作|カスタム|キット|커스텀|조립|\b(60|65|66|67|68|75|80|87|96|98|100|104|108)\b/i;
 function only(ids, searching) { among = ids; $('sift').hidden = !!ids && !searching; if (!searching) sift.type = sift.brand = '';
   // A search looks everywhere when the picked brand or type has nothing for it.
   if (ids?.length && !document.querySelector(ids.map(id => `[data-model="${id}"]${sift.type && `[data-type="${sift.type}"]`}${sift.brand && `[data-brand="${sift.brand}"]`}`).join())) sift.type = sift.brand = '';
@@ -237,6 +238,8 @@ function show() {
   // Only the brands with the most models at first; a type or a search leaves few enough to see them all.
   $('brands').classList.toggle('open', wide || !!sift.type || !!among);
   $('nobody').hidden = cards.some(c => !c.el.hidden);
+  // A board someone built has no model to find: offered up front, to a search for one, and when a search finds nothing.
+  $('diy').hidden = !navigator.hid || !!sift.type || !!sift.brand || !(!among || $('find').value && (OWN.test($('find').value) || !$('nobody').hidden));
 }
 /* Every keyboard reports the keyboard usage, so asking for that keeps most mice and headsets out of the browser's window. */
 async function choose(every) {
@@ -289,6 +292,7 @@ if (page === 'hub') {
   $('go').onclick = () => choose(false).catch(lost); $('all').onclick = () => choose(true).catch(lost);
   const text = s => s.toLowerCase().replace(/[\s_·-]+/g, '');
   $('find').oninput = () => { const q = text($('find').value); only(q ? MODELS.filter(m => m.words.some(w => text(w).includes(q))).map(m => m.id) : null, true); };
+  $('diy').onclick = () => $('go').click();
   $('more').onclick = () => { wide = true; show(); document.querySelector('#brands .rest:not([hidden])').focus(); };
   $('sift').onclick = e => { const b = e.target.closest('[data-by]'); if (!b) return; const { by, id } = b.dataset; if (by) sift[by] = sift[by] === id ? '' : id; else sift.type = sift.brand = ''; show(); };
   $('find').onkeydown = e => { const hits = [...document.querySelectorAll('[data-model]:not([hidden])')]; if (e.key === 'Enter' && hits.length === 1) hits[0].click(); };

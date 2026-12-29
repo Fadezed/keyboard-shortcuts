@@ -1,4 +1,6 @@
 // Writes dist/, the whole of https://fnkeys.app : English at the root, the others under zh/, ja/ and ko/.
+import { DIY } from './src/shape.js';
+import { FULL_ROWS } from './src/hid.js';
 import { build } from 'esbuild';
 import { createHash } from 'node:crypto';
 import { copyFileSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
@@ -108,7 +110,9 @@ for (const lang of ['zh', 'en', 'ja', 'ko']) {
   const n = models.length;
   // The first ones are part of the page, the rest are fetched as they scroll into sight.
   const small = (k, i) => { const svg = mini(k.id, flow(k.rows)); return i < 12 ? svg : `<img src="${hashed('m/' + k.id, 'svg', svg)}" ${/width="\d+" height="\d+"/.exec(svg)[0]} alt="" loading="lazy">`; };
-  const cards = models.map((k, i) => `<a class="model" href="${PATH[lang]}${k.id}/" data-model="${k.id}" data-brand="${esc(k.brandEn)}" data-type="${typeOf(k)}"><span>${small(k, i)}</span><b>${esc(nameOf(k, lang)).replace(/\S+-\S+/g, '<span>$&</span>')}</b></a>`).join('\n');
+  const cardList = models.map((k, i) => `<a class="model" href="${PATH[lang]}${k.id}/" data-model="${k.id}" data-brand="${esc(k.brandEn)}" data-type="${typeOf(k)}"><span>${small(k, i)}</span><b>${esc(nameOf(k, lang)).replace(/\S+-\S+/g, '<span>$&</span>')}</b></a>`);
+  // Boards people put together themselves: nothing to look up, the page reads them.
+  const own67 = `<button class="model" id="diy" type="button" hidden><span>${mini('diy', DIY(FULL_ROWS))}</span><b>${say(lang, '自己组装的键盘', 'Custom-built')} <span>VIA / Vial</span></b></button><script>navigator.hid&&(document.getElementById('diy').hidden=false)</script>`;
   const chip = (by, id, text, rest) => `<button type="button"${rest ? ' class="rest"' : ''} data-by="${by}" data-id="${esc(id)}" aria-pressed="${!id}">${esc(text)}</button>`;
   const count = b => models.filter(k => k.brandEn === b).length, brands = [...new Map(models.map(k => [k.brandEn, k])).values()].sort((a, b) => count(b.brandEn) - count(a.brandEn));
   const sift = `<div class="sift" id="sift"><div class="filter" role="group" aria-label="${say(lang, '类型', 'Type')}">${chip('', '', T[lang].all)}${TYPES.filter(([t]) => models.some(k => typeOf(k) === t)).map(([t, zh, en]) => chip('type', t, say(lang, zh, en))).join('')}</div><div class="filter" role="group" aria-label="${say(lang, '品牌', 'Brand')}" id="brands">${brands.map((k, i) => chip('brand', k.brandEn, lang === 'zh' ? k.brand : k.brandEn, i > 14)).join('')}<button type="button" id="more">${say(lang, '更多', 'More')}${icon('down')}</button></div></div>`;
@@ -122,7 +126,7 @@ for (const lang of ['zh', 'en', 'ja', 'ko']) {
 ${picks(lang)}
 <p id="nobody" hidden>${say(lang, '还没有这个型号', 'We do not have this model yet')}</p>
 ${sift}
-<nav class="models" id="models-list" aria-label="${say(lang, '键盘型号', 'Keyboards')}">${cards}</nav></section>
+<nav class="models" id="models-list" aria-label="${say(lang, '键盘型号', 'Keyboards')}">${[...cardList.slice(0, 3), own67, ...cardList.slice(3)].join('\n')}</nav></section>
 ${view({ lang, h:'', hidden:true })}
 </main><script type="application/json" id="models">${data(idx)}</script>`;
   const ld = { '@context':'https://schema.org', '@type':'WebApplication', name:say(lang, '键盘快捷键查询', 'Keyboard Shortcut Finder'), url:SITE + PATH[lang], description, applicationCategory:'UtilitiesApplication', operatingSystem:'Any', inLanguage:LANGS[lang][0], offers:{ '@type':'Offer', price:'0', priceCurrency:'USD' }, author:{ '@type':'Person', name:'zed', url:'https://www.fadezed.com/' } };
