@@ -2,7 +2,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { flow, GROUPS, isMod } from '../src/render.js';
 import { untold } from '../src/keys-en.js';
-import { actOf } from '../src/tidy.js';
+import { actOf, tidy } from '../src/tidy.js';
 const err = [], warn = [], load = d => readdirSync(d).filter(f => f.endsWith('.json')).map(f => [f, JSON.parse(readFileSync(`${d}/${f}`, 'utf8'))]);
 const ids = new Map(), plain = s => s.toLowerCase().replace(/[\s_·-]+/g, '');
 for (const [f, k] of load('data/keyboards')) {
@@ -24,6 +24,9 @@ for (const [f, k] of load('data/keyboards')) {
     if (/出厂|清除(?!键)/.test(c.t) && !c.danger) e(`combo ${i} ${c.t}: not marked danger`);
     for (const m of c.modes?.length ? c.modes : (k.modes || [{ id:'win' }]).map(m => m.id)) { const id = [m, c.fn !== false && (c.via || 'Fn'), !!c.hold, ...(c.each ? ['each'] : []), ...c.k].join(); if (seen.has(id)) e(`combo ${i} ${c.t} same keys as ${seen.get(id)}`); seen.set(id, c.t); }
   });
+  // A mode src/tidy.js does not know takes its shortcuts off the page. Phones are left out on purpose.
+  const shown = new Set(tidy(k).modes.map(m => m.id)), PHONES = ['ios', 'android', 'and'];
+  for (const m of k.modes || []) if (!shown.has(m.id) && !PHONES.includes(m.id)) e(`mode ${m.id} is not in src/tidy.js: its shortcuts would not show`);
   (k.usb || []).forEach(u => {
     if ((u.vid && !Number.isInteger(u.vid)) || (u.pid && !Number.isInteger(u.pid))) e('vid or pid is not a number');
     if (u.productName && !u.shared && ![k.name, k.nameEn, ...(k.aliases || [])].filter(Boolean).some(w => plain(u.productName).includes(plain(w.split(/\s+/).at(-1))))) e(`"${u.productName}" does not name the model: mark it shared`);

@@ -27,7 +27,7 @@ const capWordEn = t => { for (const [re, to] of CAPS_EN) if (re.test(t)) { t = t
 // What a light key asks of a keyboard that takes it from a page (src/lights.js). "All lights" is more than the page can reach.
 const ACTS = [[/全部/, null], [/开关|开\/关/, 'toggle'], [/上一个/, 'prev'], [/颜色/, 'colour'], [/调亮/, 'val+'], [/调暗/, 'val-'], [/加速|加快|变快/, 'speed+'], [/减速|减慢|变慢/, 'speed-'], [/色[调相]增/, 'hue+'], [/色[调相]减/, 'hue-'], [/饱和度增|更饱和/, 'sat+'], [/饱和度[减降]|更淡/, 'sat-'], [/灯效/, 'next']];
 export const actOf = t => (ACTS.find(([re]) => re.test(t)) || [])[1];
-const EDITIONS = { wired:['有线版', 'Wired'], wireless:['无线版', 'Wireless'], hhk:['HHK', 'HHK'], office:['办公模式', 'Office'], game:['游戏模式', 'Game'] };
+const EDITIONS = { wired:['有线版', 'Wired'], wireless:['无线版', 'Wireless'], hhk:['HHK', 'HHK'], office:['办公模式', 'Office'], game:['游戏模式', 'Game'], rgb:['RGB 版', 'RGB'], bl:['单色背光版', 'Single-color'], nbl:['无光版', 'No backlight'] };
 export function tidy(k) {
   // Cherry sells one name in two editions with different keys, HHKB leaves the factory in a mode of its own, a knob changes what some AULA keys do: those get their own place in the switch.
   const own = (k.modes || []).filter(m => EDITIONS[m.id]).map(m => m.id), twoWay = k.modes?.length ? null : k.combos.some(c => /^切.*Mac.*Win|^切.*Win.*Mac/.test(c.t)), has = OS.filter(o => twoWay ?? k.modes?.some(m => m.id === o)), ids = own.length || has.length ? [...own, ...has] : ['win'];
