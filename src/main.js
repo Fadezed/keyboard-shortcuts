@@ -288,9 +288,11 @@ async function choose(every) {
 }
 // The name is part of it: two boards behind the same kind of receiver share their numbers.
 const keyOf = d => `kb:${d.vendorId}:${d.productId}:${d.productName}`;
+const isMine = (key, id) => { try { localStorage.removeItem(key); } catch {} store.set('kb:last', { key, id }); };   // the entry under the bare key is an old one, see the header in build.mjs
+const picked = key => 'pick:' + key;   // which model the user searched out for a device we could not place
 /* What we take a device for: what the user picked for it before, or what its name and numbers say. */
 function known(d, fresh) {
-  const m = match(d, MODELS), saved = !fresh && store.get(keyOf(d)), id = MODELS.some(x => x.id === saved) ? saved : m.id;
+  const m = match(d, MODELS), saved = !fresh && store.get(picked(keyOf(d))), id = MODELS.some(x => x.id === saved) ? saved : m.id;
   const mode = id && (MODELS.find(x => x.id === id).usb.find(u => u.vid === d.vendorId && u.pid === d.productId)?.mode || /wireless/i.test(d.productName) && 'wireless');
   return { ...m, id, mode };
 }
@@ -305,13 +307,13 @@ async function identify(list, mine) {
   let failed = '';
   if (via) {
     ask(L('正在读取 ', 'Reading ') + name, { list:false, go:false });
-    try { const own = await readVia(via, lang, isMac); if (now !== turn) return; lamps = null; asked = false; open(own); wire(via, own.proto); sweep(); $('name').textContent = name; document.title = name; store.set('kb:last', { key:keyOf(d) }); $('mine').hidden = false; $('mine').href = '#mine'; $('mine').setAttribute('aria-current', 'page'); if (location.hash !== '#mine') history.pushState(null, '', '#mine'); return; }
+    try { const own = await readVia(via, lang, isMac); if (now !== turn) return; lamps = null; asked = false; open(own); wire(via, own.proto); sweep(); $('name').textContent = name; document.title = name; isMine(keyOf(d)); $('mine').hidden = false; $('mine').href = '#mine'; $('mine').setAttribute('aria-current', 'page'); if (location.hash !== '#mine') history.pushState(null, '', '#mine'); return; }
     catch (e) { console.warn(e); if (now !== turn) return; failed = e.message === 'empty' ? L('没读到 {name} 的 Fn 组合键，搜一下型号', '{name} has no Fn combos we can read. Search for the model', name) : L('{name} 没有回应，插上数据线再试', '{name} did not answer. Plug in the cable and try again', name); }
   }
   // A VIA board that stays silent (often: on Bluetooth) may still be one we know by name.
   const { id, mode } = known(d, !mine && location.hash === '#pick');   // "change keyboard", then identify: start over
   pickFor = keyOf(d);
-  if (id) { store.set('kb:last', { key:pickFor, id }); tab('kb:found', id); if (mode) store.set('mode:' + id, mode); go(id); return; }
+  if (id) { isMine(pickFor, id); tab('kb:found', id); if (mode) store.set('mode:' + id, mode); go(id); return; }
   only(null);
   if (failed) ask(failed);
   // A receiver only ever gives its own name; on the cable the keyboard gives the model's.
@@ -332,7 +334,8 @@ if (page === 'hub') {
   $('sift').onclick = e => { const b = e.target.closest('[data-by]'); if (!b) return; const { by, id } = b.dataset; if (by) sift[by] = sift[by] === id ? '' : id; else { unsift(); hot = false; $('find').value = ''; among = null; } show(); };
   $('hot').onclick = () => { unsift(); hot = true; wide = false; show(); };
   $('find').onkeydown = e => { const hits = [...document.querySelectorAll('[data-model]:not([hidden])')]; if (e.key === 'Enter' && hits.length === 1) hits[0].click(); };
-  $('models-list').onclick = e => { const m = e.target.closest('[data-model]'); if (m && pickFor) { store.set(pickFor, m.dataset.model); store.set('kb:last', { key:pickFor, id:m.dataset.model }); } };
+  // Only a keyboard searched for is the user's own: one opened from the list may be just to have a look.
+  $('models-list').onclick = e => { const m = e.target.closest('[data-model]'); if (m && pickFor && text($('find').value)) { store.set(picked(pickFor), m.dataset.model); isMine(pickFor, m.dataset.model); } };
   const title = document.title, home = () => { pickFor = null; only(null); ask(L('看看你的键盘有哪些快捷键', 'See every shortcut your keyboard has')); document.title = title; };
   $('swap').onclick = e => { e.preventDefault(); home(); history.replaceState(null, '', '#pick'); };
   $('generic').onclick = () => { open({ name:L('软件快捷键', 'App shortcuts'), layout:flow(FULL_ROWS), combos:[], modes:[{ id:'mac' }, { id:'win' }] }); $('name').textContent = L('软件快捷键', 'App shortcuts'); };
