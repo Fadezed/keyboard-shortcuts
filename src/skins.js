@@ -13,6 +13,7 @@ export const SKINS = {
   'filco-convertible-3':{ ...black, shape:'tall brow', case:['#3b3d3f', '#242628'], accent:'#6fa3cf', parts:[['leds', 17.6, -.5, 2.6, .2]] },
   'filco-minila-r':{ shape:'tall brow', case:['#3d3f41', '#242628'], plate:'#1a1b1d', caps:{ base:['#c0c3c3', K], dark:['#65696c', W] }, on:{ dark:'big Delete' }, accent:'#4f97a3', parts:[['leds', 9.6, -.5, 4, .2]] },
   'cherry-mx-3-0s':{ ...black, shape:'tall metal', case:['#3a3d3f', '#1c1e1f'], accent:'#c3283a' },
+  'cherry-mx-3-0s-tkl':{ ...black, shape:'tall metal', case:['#3a3d3f', '#1c1e1f'], accent:'#c3283a' },
   'cherry-mx-2-0s':{ ...black, shape:'tall brow', case:['#303234', '#1d1f20'], accent:'#c3283a' },
   'cherry-mx-8-2':{ shape:'tall slim', case:['#eceeef', '#bfc4c7'], plate:'#c5cacd', caps:{ base:['#f5f6f6', '#363c41'] }, on:{}, accent:'#b5222d' },
   'logitech-mx-keys':{ shape:'flat beam dish', case:['#5a5e61', '#43474a'], plate:'#4b4f52', caps:{ base:['#24272a', '#e9ebec'] }, on:{}, accent:'#e3b26a' },
