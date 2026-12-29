@@ -28,6 +28,7 @@ One UTF-8 JSON file per model. `t` is the Chinese text and `tEn` the English one
 - `k`: the keys to press besides Fn, as KeyboardEvent.code. For keys used one at a time (such as 1/2/3) list them all and add `"each": true`. Keys pressed together have no `each`.
 - A board with a second Fn key: give that key the code `Fn2` and its combos `"via": "Fn2"`; leave it out of `k`.
 - `fn: false`: pressed without Fn. `hold` is how many seconds to hold, 0 for a press; `true` when the manual only says "hold".
+- When there is one key for Alt and Win/Cmd right of the space bar, the page writes it as Cmd on a Mac and Alt on Windows. If it is something else on Windows, add `"rightWin": "ControlRight"`. Write a cap that carries two words as printed, such as `opt|ctrl`; the page shows one of them, by system.
 - `fixed: true`: a board whose Alt and Win/Cmd do not change places with the system (such as the HHKB).
 - `g`: light (backlight) | side (side lights, light bars, logo) | link (Bluetooth, 2.4 GHz, pairing, wired) | sys (Win/Mac switch, Win lock, factory reset, battery, F-row mode) | screen | media | other.
 - `sure`: `manual` the official manual or page says so; `two` two independent third parties agree; `one` a single third party. What sources disagree on goes in `conflicts`, not in `combos`.

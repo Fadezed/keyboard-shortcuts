@@ -420,7 +420,7 @@
     "Fn"
    ],
    [
-    "Ctrl",
+    "opt|ctrl",
     1,
     "ControlRight"
    ],
@@ -462,7 +462,7 @@
    "label": "Windows"
   }
  ],
- "variants": "普通版，Fn 在空格右边；和 O2 for Mac 的键位不同",
+ "variants": "普通版，Fn 在空格右边；和 O2 for Mac 的键位不同。空格右边三个键：装苹果键帽的印 Cmd、Fn、Opt（实物照片 2026-12-29），Windows 是 Alt、Fn、Ctrl",
  "combos": [
   {
    "k": [

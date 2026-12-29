@@ -22,4 +22,12 @@ for (const [id, os, key, want] of [['ducky-one-3-sf', 'win', 'ArrowDown', 'Win +
   const kb = tidy(JSON.parse(readFileSync(`data/keyboards/${id}.json`, 'utf8'))), layout = flow(kb.rows), got = kbMarks(kbCombos(kb, os, boardFor({ ...kb, layout }, os)), 'zh', 18, os).get(key)?.text[0] ?? null;
   check(`${id} ${os} ${key} names every key to hold`, got === want, got);
 }
+// What sits right of the space bar, as printed: one key for Cmd and Alt, and "opt|ctrl" as one word at a time.
+for (const [id, mac, win] of [['melgeek-o2', 'Cmd Fn Opt', 'Alt Fn Ctrl'], ['melgeek-o2-mac', 'Cmd Opt', null], ['keychron-q1-max', 'Cmd Fn Ctrl', 'Alt Fn Ctrl'], ['nuphy-air75-v2', 'Cmd Fn Ctrl', 'Alt Fn Ctrl'], ['corsair-k65-plus', 'Cmd Fn Ctrl', 'Alt Fn Ctrl'], ['logitech-mx-keys', 'Cmd Fn Opt', 'Alt Fn Ctrl'], ['logitech-mx-mechanical', 'Cmd Fn Opt Ctrl', 'Alt Fn Win Ctrl'], ['keychron-k6', 'Cmd Fn1 Fn2', 'Ctrl Fn1 Fn2']]) {
+  const kb = tidy(JSON.parse(readFileSync(`data/keyboards/${id}.json`, 'utf8')));
+  for (const [os, want] of [['mac', mac], ['win', win]]) if (want) { const { keys } = boardFor({ ...kb, layout:flow(kb.rows) }, os), sp = keys.find(k => k.code === 'Space'), got = keys.filter(k => k.y === sp.y && k.x > sp.x && !/Arrow|Numpad/.test(k.code)).map(k => k.l).join(' '); check(`${id} ${os}: right of the space bar`, got === want, got); }
+}
+{ // Read from the keyboard itself: the codes are what it sends, so nothing is renamed.
+  const kb = tidy(JSON.parse(readFileSync('data/keyboards/melgeek-o2.json', 'utf8'))), keys = boardFor({ ...kb, sent:true, layout:flow(kb.rows) }, 'mac').keys; check('codes read from the keyboard stay as they are', keys.some(k => k.code === 'AltRight') && !keys.some(k => k.code === 'MetaRight')); }
+for (const f of readdirSync('data/keyboards')) { const kb = tidy(JSON.parse(readFileSync('data/keyboards/' + f, 'utf8'))); for (const { id } of kb.modes) { const c = boardFor({ ...kb, layout:flow(kb.rows) }, id).keys.map(k => k.code).filter(c => /^(Control|Alt|Meta)/.test(c)); check(`${kb.id} ${id}: no key twice`, new Set(c).size === c.length, c.filter((x, i) => c.indexOf(x) !== i)); } }
 console.log(`${n} checks, ${bad} failed`); process.exit(bad ? 1 : 0);

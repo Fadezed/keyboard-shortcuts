@@ -35,25 +35,36 @@ export function flow(rows) {
   return { keys, cols:Math.max(...keys.map(k => k.x + k.w)), rows:rows.length };
 }
 
-/* Windows order is Ctrl Win Alt, a keyboard in Mac mode is Ctrl Opt Cmd. */
-export function forOs(layout, os, swaps) {
+/* Windows order is Ctrl Win Alt, a keyboard in Mac mode is Ctrl Opt Cmd. `at` keeps the key's own place, which its colour goes by. */
+export function forOs(layout, os, swaps, { sent, rightWin = 'AltRight' } = {}) {
   const moved = {};
   const keys = layout.keys.map(k => ({ ...k }));
   for (const side of ['Left', 'Right']) {
     const alt = keys.find(k => k.code === 'Alt' + side), meta = keys.find(k => k.code === 'Meta' + side);
     if (swaps && alt && meta) {
       const altFirst = side === 'Left' ? os === 'mac' : os !== 'mac';
-      if ((alt.x < meta.x) !== altFirst) { alt.code = 'Meta' + side; meta.code = 'Alt' + side; moved[alt.code] = meta.code; moved[meta.code] = alt.code; }
+      if ((alt.x < meta.x) !== altFirst) { alt.at = alt.code; meta.at = meta.code; alt.code = 'Meta' + side; meta.code = 'Alt' + side; moved[alt.code] = meta.code; moved[meta.code] = alt.code; }
     }
   }
+  const say = (k, code) => { if (k.code !== code) { moved[k.code] = code; k.at = k.code; k.code = code; } };
+  if (swaps && !sent) {
+    // Most boards have room for one of the two on the right: Cmd on a Mac, Alt on Windows.
+    const alt = keys.find(k => k.code === 'AltRight'), meta = keys.find(k => k.code === 'MetaRight');
+    if (!alt !== !meta) say(alt || meta, os === 'mac' ? 'MetaRight' : rightWin);
+    // A key printed "opt|ctrl" is Option on a Mac and the other word elsewhere.
+    const two = keys.find(k => /(^|\|)opt/i.test(k.l) && !/^(Alt|Meta)/.test(k.code));
+    if (two && os === 'mac') { if (!keys.some(k => k.code === 'AltRight')) say(two, 'AltRight'); }
+    else if (two && two.l.includes('|')) { const l = two.l.split('|').find(s => !/^opt/i.test(s)); two.l = l[0].toUpperCase() + l.slice(1); }
+  }
   if (os !== 'hhk') keys.forEach(k => {
+    if (k.at && /^Control/.test(k.code)) k.l = 'Ctrl';
     if (/^Alt/.test(k.code)) k.l = os === 'mac' ? 'Opt' : 'Alt';
     if (/^Meta/.test(k.code)) k.l = os === 'mac' ? 'Cmd' : 'Win';
   });
   return { ...layout, keys, moved };
 }
-/* fixed: this board never trades Alt and Win/Cmd. */
-export const boardFor = (kb, os) => forOs(kb.layout, os, !kb.fixed && kb.modes.some(m => m.id === 'mac'));
+/* fixed: this board never trades Alt and Win/Cmd. rightWin: what its one key right of the space bar is on Windows, when not Alt. */
+export const boardFor = (kb, os) => forOs(kb.layout, os, !kb.fixed && kb.modes.some(m => m.id === 'mac'), kb);
 
 const NAMES = { ArrowUp:'↑', ArrowDown:'↓', ArrowLeft:'←', ArrowRight:'→', Escape:'Esc', Backquote:'`', Minus:'-', Equal:'=', BracketLeft:'[', BracketRight:']', Backslash:'\\', Semicolon:';', Quote:"'", Comma:',', Period:'.', Slash:'/', PageUp:'PgUp', PageDown:'PgDn', Insert:'Ins', PrintScreen:'PrtSc', CapsLock:'Caps', ControlLeft:'Ctrl', ControlRight:'Ctrl', ShiftLeft:'Shift', ShiftRight:'Shift', ContextMenu:'Menu', NumpadAdd:'+', NumpadSubtract:'-', NumpadMultiply:'*', NumpadDivide:'/', NumpadEnter:'Enter', NumpadDecimal:'.' };
 /* own: use the words printed on this keyboard, for its own shortcuts */
@@ -89,7 +100,7 @@ export function board({ layout, marks = new Map(), held = new Set(['Fn']), mods 
   const at = (x, y, w, h) => `--x:${+x.toFixed(3)};--y:${y}${w === 1 ? '' : `;--w:${w}`}${h === 1 ? '' : `;--h:${h}`}`;
   const keys = layout.keys.map(k => {
     const m = marks.get(k.code), on = held.has(k.code), slim = k.w < .7; // no room for more than its own symbol
-    const cls = `${on ? 'hold' : m ? 'on' : mods && isMod(k.code) ? 'mod' : 'none'} c${capOf(skin, k.code)}${k.w === 1 && k.h === 1 ? ' one-unit' : ''}${m?.fn ? ' fn' : ''}`;
+    const cls = `${on ? 'hold' : m ? 'on' : mods && isMod(k.code) ? 'mod' : 'none'} c${capOf(skin, k.at || k.code)}${k.w === 1 && k.h === 1 ? ' one-unit' : ''}${m?.fn ? ' fn' : ''}`;
     const text = m && !on && !slim ? [].concat(m.text) : [], own = text.join('') === k.l;
     return `<div class="key ${cls}" data-k="${esc(k.code)}" style="${at(k.x, k.y, k.w, k.h)}"><i><u><span class="l${k.l.length > k.w * 4 ? ' long' : ''}"${k.l.length > 3 ? ` data-s="${esc(k.w < 1.7 ? k.l === 'Ctrl' ? 'Ctl' : k.l.slice(0, 3) : k.l)}"` : ''}>${esc(k.l)}</span>${text.length && !own ? `<span class="f">${text.map(esc).join('<br>')}</span>` : ''}</u></i></div>`;
   }).join('');

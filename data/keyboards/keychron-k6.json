@@ -18,6 +18,7 @@
  ],
  "usb": [],
  "modes": [{"id": "win", "label": "Windows/Android"}, {"id": "mac", "label": "Mac/iOS"}],
+ "rightWin": "ControlRight",
  "variants": "本文件是初代 K6（蓝牙+有线，有 fn1、fn2 两个 Fn 键）。表里写“Fn”的组合指 fn1（左边那个）。K6 Pro、K6 Max、K6 HE 是不同键盘，不要套用。数字排默认出数字：fn1+数字排出屏幕/媒体功能，fn2+数字排出 F1–F12。Windows 档空格右边第一个键默认是右 Ctrl，可换成右 Alt。",
  "combos": [
   {"k": ["KeyQ", "KeyW", "KeyE"], "fn": true, "hold": 0, "g": "link", "t": "切换蓝牙设备", "tEn": "Switch device", "modes": ["win", "mac"], "danger": false, "src": [0, 1], "sure": "manual", "each": true, "via": "Fn1"},

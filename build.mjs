@@ -115,7 +115,7 @@ ${view({ lang, h:'', hidden:true })}
     const official = k.sources.find(s => s.kind === 'official-manual') || k.sources.find(s => s.kind === 'official-page');
     const source = official ? `<p id="source"><a class="txt" href="${esc(official.url)}" rel="noopener">${lang === 'en' ? official.kind === 'official-manual' ? 'Official manual' : 'Official guide' : official.kind === 'official-manual' ? '官方说明书' : '官方说明'}</a></p>` : '';
     const path = `${PATH[lang]}${k.id}/`, indexed = lang === 'zh' && index.includes(k.id);
-    const page = { name:k.name, nameEn:k.nameEn, layout, modes, combos:k.combos, fixed:k.fixed, skin:SKINS[k.id] };
+    const page = { name:k.name, nameEn:k.nameEn, layout, modes, combos:k.combos, fixed:k.fixed, rightWin:k.rightWin, skin:SKINS[k.id] };
     out(path + 'index.html', shell({ lang, path, other:`${PATH[other]}${k.id}/`, page:'model', id:k.id, indexed,
       title:lang === 'en' ? `${name} Shortcuts: ${topics.slice(0, 3).join(', ')}` : `${name} 快捷键：${topics.slice(0, 3).join('、')}`,
       description:lang === 'en' ? `Shortcuts of the ${name}, on a picture of the keyboard: ${topics.join(', ')}.` : `${name} 的快捷键，标在键盘图上：${topics.join('、')}。按一下键就能看到它的功能。`,
