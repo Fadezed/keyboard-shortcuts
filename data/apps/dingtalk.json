@@ -1,0 +1,62 @@
+{
+ "id": "dingtalk",
+ "name": "钉钉",
+ "nameEn": "DingTalk",
+ "sources": [
+  {"url": "https://help.dingtalk.io/zh/im/chats-send-message", "kind": "official", "note": "钉钉帮助中心「发送和编辑消息」：Enter 发送，Shift+Enter 换行", "checked": "2026-12-29"},
+  {"url": "https://help.dingtalk.io/zh/docs/dingtalk-docs/shortcuts-input/shortcuts", "kind": "official", "note": "钉钉帮助中心「快捷键」：钉钉文档 Mac 与 Windows 两列", "checked": "2026-12-29"},
+  {"url": "https://www.dingtalk.com/", "kind": "official", "note": "钉钉 Mac 版 9.0.15 程序自带的菜单：⌘, 偏好设置", "checked": "2026-12-29"},
+  {"url": "https://www.kjjw.cc/dingding/", "kind": "third-party", "note": "快捷键网「钉钉」：截图、搜索、跳转未读会话、打开 DING 窗口", "checked": "2026-12-29"},
+  {"url": "http://www.qiantao.net.cn/?id=1045", "kind": "third-party", "note": "千淘万漉「钉钉常用快捷键集合」（2020-10），四项与上一条一致", "checked": "2026-12-29"},
+  {"url": "https://juejin.cn/post/6948616008315699231", "kind": "third-party", "note": "掘金：钉钉截图的默认快捷键是 Ctrl+Shift+A", "checked": "2026-12-29"}
+ ],
+ "groups": [
+  {"t": "聊天", "tEn": "Chat", "items": [
+   {"t": "发送消息", "tEn": "Send message", "mac": ["Enter"], "win": ["Enter"], "src": [0]},
+   {"t": "换行", "tEn": "New line", "mac": ["ShiftLeft", "Enter"], "win": ["ShiftLeft", "Enter"], "src": [0]},
+   {"t": "截图", "tEn": "Screenshot", "win": ["ControlLeft", "ShiftLeft", "KeyA"], "src": [3, 4, 5]},
+   {"t": "搜索", "tEn": "Search", "win": ["ControlLeft", "ShiftLeft", "KeyF"], "src": [3, 4]},
+   {"t": "跳到未读会话", "tEn": "Next unread chat", "win": ["ControlLeft", "KeyG"], "src": [3, 4]},
+   {"t": "打开 DING", "tEn": "Open DING", "win": ["ControlLeft", "ShiftLeft", "KeyD"], "src": [3, 4]},
+   {"t": "打开设置", "tEn": "Open settings", "mac": ["MetaLeft", "Comma"], "src": [2]}
+  ]},
+  {"t": "文档：文字", "tEn": "Docs: text", "items": [
+   {"t": "粗体", "tEn": "Bold", "mac": ["MetaLeft", "KeyB"], "win": ["ControlLeft", "KeyB"], "src": [1]},
+   {"t": "斜体", "tEn": "Italic", "mac": ["MetaLeft", "KeyI"], "win": ["ControlLeft", "KeyI"], "src": [1]},
+   {"t": "下划线", "tEn": "Underline", "mac": ["MetaLeft", "KeyU"], "win": ["ControlLeft", "KeyU"], "src": [1]},
+   {"t": "删除线", "tEn": "Strikethrough", "mac": ["MetaLeft", "ShiftLeft", "KeyX"], "win": ["ControlLeft", "ShiftLeft", "KeyX"], "src": [1]},
+   {"t": "增大字号", "tEn": "Bigger text", "mac": ["MetaLeft", "ShiftLeft", "Period"], "win": ["ControlLeft", "ShiftLeft", "Period"], "src": [1]},
+   {"t": "减小字号", "tEn": "Smaller text", "mac": ["MetaLeft", "ShiftLeft", "Comma"], "win": ["ControlLeft", "ShiftLeft", "Comma"], "src": [1]},
+   {"t": "复制格式", "tEn": "Copy formatting", "mac": ["MetaLeft", "ShiftLeft", "KeyC"], "win": ["ControlLeft", "ShiftLeft", "KeyC"], "src": [1]},
+   {"t": "粘贴格式", "tEn": "Paste formatting", "mac": ["MetaLeft", "ShiftLeft", "KeyV"], "win": ["ControlLeft", "ShiftLeft", "KeyV"], "src": [1]},
+   {"t": "清除格式", "tEn": "Clear formatting", "mac": ["MetaLeft", "Backslash"], "win": ["ControlLeft", "Backslash"], "src": [1]},
+   {"t": "插入链接", "tEn": "Insert link", "mac": ["MetaLeft", "KeyK"], "win": ["ControlLeft", "KeyK"], "src": [1]}
+  ]},
+  {"t": "文档：段落", "tEn": "Docs: paragraph", "items": [
+   {"t": "正文", "tEn": "Body text", "mac": ["AltLeft", "MetaLeft", "Digit0"], "win": ["ControlLeft", "AltLeft", "Digit0"], "src": [1]},
+   {"t": "一级标题", "tEn": "Heading 1", "mac": ["AltLeft", "MetaLeft", "Digit1"], "win": ["ControlLeft", "AltLeft", "Digit1"], "src": [1]},
+   {"t": "二级标题", "tEn": "Heading 2", "mac": ["AltLeft", "MetaLeft", "Digit2"], "win": ["ControlLeft", "AltLeft", "Digit2"], "src": [1]},
+   {"t": "三级标题", "tEn": "Heading 3", "mac": ["AltLeft", "MetaLeft", "Digit3"], "win": ["ControlLeft", "AltLeft", "Digit3"], "src": [1]},
+   {"t": "有序列表", "tEn": "Numbered list", "mac": ["MetaLeft", "ShiftLeft", "Digit7"], "win": ["ControlLeft", "ShiftLeft", "Digit7"], "src": [1]},
+   {"t": "无序列表", "tEn": "Bulleted list", "mac": ["MetaLeft", "ShiftLeft", "Digit8"], "win": ["ControlLeft", "ShiftLeft", "Digit8"], "src": [1]},
+   {"t": "任务列表", "tEn": "Task list", "mac": ["MetaLeft", "ShiftLeft", "KeyY"], "win": ["ControlLeft", "ShiftLeft", "KeyY"], "src": [1]},
+   {"t": "居左", "tEn": "Align left", "mac": ["MetaLeft", "ShiftLeft", "KeyL"], "win": ["ControlLeft", "ShiftLeft", "KeyL"], "src": [1]},
+   {"t": "居中", "tEn": "Align center", "mac": ["MetaLeft", "ShiftLeft", "KeyE"], "win": ["ControlLeft", "ShiftLeft", "KeyE"], "src": [1]},
+   {"t": "居右", "tEn": "Align right", "mac": ["MetaLeft", "ShiftLeft", "KeyR"], "win": ["ControlLeft", "ShiftLeft", "KeyR"], "src": [1]}
+  ]},
+  {"t": "文档：编辑", "tEn": "Docs: editing", "items": [
+   {"t": "撤销", "tEn": "Undo", "mac": ["MetaLeft", "KeyZ"], "win": ["ControlLeft", "KeyZ"], "src": [1]},
+   {"t": "重做", "tEn": "Redo", "mac": ["MetaLeft", "KeyY"], "win": ["ControlLeft", "KeyY"], "src": [1]},
+   {"t": "查找", "tEn": "Find", "mac": ["MetaLeft", "KeyF"], "win": ["ControlLeft", "KeyF"], "src": [1]},
+   {"t": "查找与替换", "tEn": "Find and replace", "mac": ["MetaLeft", "KeyH"], "win": ["ControlLeft", "KeyH"], "src": [1]},
+   {"t": "演示模式", "tEn": "Present", "mac": ["MetaLeft", "ShiftLeft", "KeyP"], "win": ["ControlLeft", "ShiftLeft", "KeyP"], "src": [1]},
+   {"t": "打印", "tEn": "Print", "mac": ["MetaLeft", "KeyP"], "win": ["ControlLeft", "KeyP"], "src": [1]}
+  ]}
+ ],
+ "unknown": [
+   "聊天部分的快捷键可在「设置与隐私 > 快捷键」里改，个人实际键位可能不同。",
+   "Mac 版截图、搜索、激活窗口的默认键官方没有写明，未收。",
+   "下标在官方表里是 Cmd/Ctrl+逗号，和 Mac 版菜单里的「偏好设置」是同一组键，未收。",
+   "钉钉脑图、AI 表格另有各自的快捷键页，未收。"
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "wechat",
+ "name": "微信",
+ "nameEn": "WeChat",
+ "sources": [
+  {"url": "https://weixin.qq.com/updates?platform=windows&version=4.1.8", "kind": "official", "note": "微信 Windows 版 4.1.8 更新日志：语音输入文字，在微信外可按住 Ctrl+Win 键使用", "checked": "2026-12-29"},
+  {"url": "https://mac.weixin.qq.com/", "kind": "official", "note": "微信 Mac 版 4.1.15 程序自带的快捷键设置页默认值（Ctrl+Meta+A，即 Mac 的 ⌃⌘A）和提示文字「长按⌘Q退出」", "checked": "2026-12-29"},
+  {"url": "https://www.kjjw.cc/weixin/", "kind": "third-party", "note": "快捷键网「微信」：Alt+A 截图、Ctrl+L 锁定、Ctrl+Alt+W 打开/隐藏、Enter 发送", "checked": "2026-12-29"},
+  {"url": "https://www.cnblogs.com/zhangyunxi/p/Shortcut-in-wechat-for-windows.html", "kind": "third-party", "note": "博客园：Alt+A 截图、Ctrl+Alt+W 显示/隐藏、Enter 发送时 Ctrl+Enter 换行", "checked": "2026-12-29"},
+  {"url": "https://zhuanlan.zhihu.com/p/2002008969401624548", "kind": "third-party", "note": "知乎：Alt+A 截图、Ctrl+L 锁定（2026-02）", "checked": "2026-12-29"},
+  {"url": "https://withcb.net/post/wechat-weixin-karabiner-elements/", "kind": "third-party", "note": "微信 4.0 Mac 版换行只剩 Command+Enter，单按 Enter 是发送", "checked": "2026-12-29"}
+ ],
+ "groups": [
+  {"t": "消息", "tEn": "Messages", "items": [
+   {"t": "发送消息", "tEn": "Send message", "mac": ["Enter"], "win": ["Enter"], "src": [2, 3, 5]},
+   {"t": "换行", "tEn": "New line", "mac": ["MetaLeft", "Enter"], "win": ["ControlLeft", "Enter"], "src": [3, 5]},
+   {"t": "在微信外按住说话，转成文字", "tEn": "Hold to dictate outside WeChat", "win": ["ControlLeft", "MetaLeft"], "src": [0]}
+  ]},
+  {"t": "截图与窗口", "tEn": "Screenshot and window", "items": [
+   {"t": "截图", "tEn": "Screenshot", "mac": ["ControlLeft", "MetaLeft", "KeyA"], "win": ["AltLeft", "KeyA"], "src": [1, 2, 3, 4]},
+   {"t": "显示或隐藏微信", "tEn": "Show or hide WeChat", "win": ["ControlLeft", "AltLeft", "KeyW"], "src": [2, 3]},
+   {"t": "锁定微信", "tEn": "Lock WeChat", "win": ["ControlLeft", "KeyL"], "src": [2, 4]},
+   {"t": "退出微信（长按）", "tEn": "Quit WeChat (hold)", "mac": ["MetaLeft", "KeyQ"], "src": [1]}
+  ]}
+ ],
+ "unknown": [
+   "微信没有公开的官方完整快捷键表；「设置 > 快捷键」里能改的几项，个人实际键位可能不同。",
+   "Mac 版在微信外语音输入是按住 Fn（官方更新日志 https://weixin.qq.com/updates?platform=mac&version=4.1.8），Fn 没有标准 code，未收。",
+   "Mac 版截图各家说法不一（数据蛙、百度百科写 Command+Shift+A），以程序自带的默认值为准。",
+   "Mac 版显示/隐藏、锁定的默认键没有核实到，未收；程序里另有一条 ⌘⇧W，看不出对应哪个功能。"
+ ]
+}

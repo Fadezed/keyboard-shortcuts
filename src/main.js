@@ -176,6 +176,8 @@ addEventListener('keydown', e => { if (kb && !e.repeat && !e.target.matches('inp
 // macOS never says that a letter came up while Cmd was held.
 addEventListener('keyup', e => { e.key === 'Meta' ? allUp() : caps(e.code).forEach(k => k.classList.remove('down')); });
 addEventListener('blur', allUp);
+addEventListener('pointerdown', () => document.documentElement.classList.add('clicked'), true);
+addEventListener('keydown', e => e.key === 'Tab' && document.documentElement.classList.remove('clicked'), true);
 $('board')?.addEventListener('pointerdown', e => { if (!e.button) e.target.closest('.key')?.classList.add('down'); });
 ['pointerup', 'pointercancel'].forEach(on => addEventListener(on, allUp));
 addEventListener('keydown', e => {
@@ -183,7 +185,7 @@ addEventListener('keydown', e => {
   if (e.key === 'Escape' && (pin || group || peek) && !modsOf(e).length) { pin = peek = phys = null; group = ''; if (app()) held = bestHeld(combos); paint(); idle(); return; }
   if (app()) {
     const mods = modsOf(e);
-    if (isMod(e.code)) { if (!e.repeat) { phys = mods; peek = null; paint(); idle(); } return; }
+    if (isMod(e.code)) { if (!e.repeat) { phys = mods; peek = null; paint(); idle(); const i = combos.findIndex(c => !c.seq[0].keys.length && same(c.seq[0].mods, mods)); if (i >= 0) pickRow(i); } return; }
     if (e.code === 'Tab' && mods.every(m => m === 'ShiftLeft')) return;   // moving around the page
     if (!mods.length && (['Tab', 'Enter', 'Space'].includes(e.code) || /^(Arrow|Page|Home|End)/.test(e.code))) return;
     if (mods.length) { held = mods; phys = peek = null; paint(); } else if (!appMarks(combos, now(), lang).has(e.code)) { held = []; phys = peek = null; paint(); }

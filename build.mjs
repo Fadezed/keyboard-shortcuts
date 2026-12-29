@@ -19,7 +19,7 @@ const inOrder = order.map(id => all.find(k => k.id === id) || (() => { throw new
 // Brands in the order they first appear in the list, each brand's boards together.
 const models = [...new Set(inOrder.map(k => k.brandEn))].flatMap(b => inOrder.filter(k => k.brandEn === b));
 const SHORT = read('data/keycap-words-en.json');
-const APP_ORDER = ['macos', 'windows', 'feishu', 'vscode', 'photoshop', 'excel'];
+const APP_ORDER = ['macos', 'windows', 'wechat', 'dingtalk', 'feishu', 'vscode', 'photoshop', 'excel'];
 const apps = APP_ORDER.map(id => read(`data/apps/${id}.json`)).map(a => ({ id:a.id, name:a.name, nameEn:a.nameEn, groups:a.groups.map(g => ({ ...g, items:g.items.map(({ src, sure, ...it }) => SHORT[it.tEn] ? { ...it, sEn:SHORT[it.tEn] } : it) })) }));
 
 rmSync('dist', { recursive:true, force:true });
@@ -94,7 +94,7 @@ for (const lang of ['zh', 'en']) {
   const idx = models.map(k => ({ id:k.id, words:words(k), names:(k.usb || []).filter(u => u.productName && !u.shared && !u.maybe).map(u => u.productName), maybe:(k.usb || []).filter(u => u.maybe).map(u => u.productName), usb:(k.usb || []).filter(u => u.vid).map(({ vid, pid, brand, shared, mode }) => ({ vid, pid, brand, shared, mode })) }));
   const h1 = lang === 'en' ? 'See every shortcut your keyboard has' : '看看你的键盘有哪些快捷键';
   const title = lang === 'en' ? 'Keyboard Shortcut Finder: Fn Keys for Your Exact Keyboard' : '键盘快捷键查询：识别外接键盘，查背光、蓝牙和 Fn 组合键';
-  const description = lang === 'en' ? `Click once to identify the keyboard you have plugged in and see its Fn shortcuts on a picture of it: backlight, Bluetooth pairing, Mac and Windows. ${n} models.` : `点一下，认出接在电脑上的键盘，在键盘图上看它的 Fn 组合键：背光、灯条、蓝牙配对、Mac 和 Windows 切换。收录 ${n} 款键盘，也能查飞书、VS Code、Excel 的快捷键。`;
+  const description = lang === 'en' ? `Click once to identify the keyboard you have plugged in and see its Fn shortcuts on a picture of it: backlight, Bluetooth pairing, Mac and Windows. ${n} models.` : `点一下，认出接在电脑上的键盘，在键盘图上看它的 Fn 组合键：背光、灯条、蓝牙配对、Mac 和 Windows 切换。收录 ${n} 款键盘，也能查微信、钉钉、飞书、VS Code、Excel 的快捷键。`;
   const body = `<main>
 <section id="start"><h1 id="ask" aria-live="polite">${h1}</h1>
 <div class="acts"><div class="deck"><button class="cap go" id="go" type="button" hidden><span>${icon('keyboard')}<b>${lang === 'en' ? 'Identify my keyboard' : '识别键盘'}</b></span></button><label class="find">${icon('search')}<input id="find" type="search" autocomplete="off" spellcheck="false" placeholder="${lang === 'en' ? 'Search for a model' : '搜型号'}" aria-label="${lang === 'en' ? 'Search for a model' : '搜型号'}"></label><button class="cap" id="generic" type="button"><span>${lang === 'en' ? 'App shortcuts' : '软件快捷键'}</span></button><button class="cap" id="all" type="button" hidden><span>${lang === 'en' ? 'Not in the list? Show every device' : '没看到我的键盘，列出全部设备'}</span></button></div></div>
