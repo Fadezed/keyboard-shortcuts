@@ -5058,5 +5058,341 @@
 "Plain F1–F3": [
 "通常のF1〜F3として使う",
 "F1〜F3"
+],
+"Pick lighting zone": [
+"ライトの設定範囲を選択",
+"範囲選択"
+],
+"Open screen menu": [
+"画面のメニューを開く",
+"画面 メニュー"
+],
+"Full / macro / off": [
+"全体・マクロキーのみ・消灯を切り替え",
+"点灯 切替"
+],
+"Red light": [
+"バックライトを赤にする",
+"赤"
+],
+"Blue light": [
+"バックライトを青にする",
+"青"
+],
+"Yellow light": [
+"バックライトを黄色にする",
+"黄"
+],
+"Green light": [
+"バックライトを緑にする",
+"緑"
+],
+"Cyan light": [
+"バックライトをシアンにする",
+"シアン"
+],
+"Pink light": [
+"バックライトをピンクにする",
+"ピンク"
+],
+"Orange light": [
+"バックライトをオレンジにする",
+"橙"
+],
+"Start macro record": [
+"マクロ記録を開始",
+"マクロ 記録"
+],
+"Cancel macro": [
+"マクロ記録を中止",
+"記録 中止"
+],
+"Play macro": [
+"マクロを実行",
+"マクロ"
+],
+"Type F10": [
+"F10 を入力",
+"F10"
+],
+"Type F11": [
+"F11 を入力",
+"F11"
+],
+"Next fixed colour": [
+"次の固定色",
+"次の色"
+],
+"Custom lighting / edit": [
+"カスタムライトを使用・編集",
+"カスタム 照明"
+],
+"Zone colour (while editing)": [
+"編集中にゾーンの色を変更",
+"ゾーン 色"
+],
+"Mouse middle click": [
+"マウスの中クリック",
+"中クリック"
+],
+"Key colour": [
+"キーの色を変更",
+"キーの色"
+],
+"Background colour": [
+"背景の色を変更",
+"背景色"
+],
+"Custom key lock": [
+"指定したキーをロック",
+"キー ロック"
+],
+"Faster debounce": [
+"デバウンス時間を短くする",
+"デバウンス 短"
+],
+"Slower debounce": [
+"デバウンス時間を長くする",
+"デバウンス 長"
+],
+"Slower macro": [
+"マクロの再生を遅くする",
+"マクロ 遅く"
+],
+"Faster macro": [
+"マクロの再生を速くする",
+"マクロ 速く"
+],
+"Type firmware version": [
+"ファームウェアのバージョンを入力",
+"版 表示"
+],
+"Switch USB 2.0 / 3.0": [
+"USB 2.0 と 3.0 を切り替え",
+"USB 切替"
+],
+"Swap left Alt and Fn": [
+"左 Alt キーと Fn キーを入れ替える",
+"Alt/Fn 入替"
+],
+"Toggle 6-key / 10-key rollover": [
+"同時押し 6 キーと 10 キーを切り替え",
+"6/10 キー"
+],
+"Switch Mod Tap mode": [
+"Mod Tap モードを切り替え",
+"Mod Tap"
+],
+"Polling rate": [
+"ポーリングレートを切り替え",
+"レート 切替"
+],
+"Snappy Tap on/off": [
+"Snappy Tap のオン/オフ",
+"Snappy Tap"
+],
+"UWB pairing": [
+"UWB ペアリングを開始",
+"UWB ペア"
+],
+"Works as Fn": [
+"押している間 Fn キーとして働く",
+"Fn"
+],
+"Switch the screen page": [
+"画面の表示を切り替え",
+"画面 切替"
+],
+"Open AI Hub": [
+"AI Hub を開く",
+"AI Hub"
+],
+"Open AI Hub download page": [
+"AI Hub のダウンロードページを開く",
+"AI Hub 入手"
+],
+"Typing effect dimmer": [
+"打鍵エフェクトを暗くする",
+"打鍵 暗く"
+],
+"Typing effect brighter": [
+"打鍵エフェクトを明るくする",
+"打鍵 明るく"
+],
+"Next typing effect": [
+"次の打鍵エフェクト",
+"打鍵 効果"
+],
+"Game lighting presets": [
+"ゲーム別のライト設定を切り替え",
+"ゲーム 照明"
+],
+"Sound equaliser effect": [
+"音に反応するイコライザーエフェクト",
+"音 連動"
+],
+"Pick keys to colour": [
+"色を変えるキーを選ぶ",
+"キー選択"
+],
+"Recolour all, clears picks": [
+"全キーの色を変更し、キー別設定を消去",
+"全キーの色"
+],
+"Load saved lighting": [
+"保存したライト設定を呼び出す",
+"照明 呼出"
+],
+"Save current lighting": [
+"現在のライト設定を保存",
+"照明 保存"
+],
+"Run timed macro": [
+"時間差つきマクロを実行",
+"時間 マクロ"
+],
+"Record timed macro": [
+"時間差つきマクロを記録",
+"時間 記録"
+],
+"Loop macro on/off": [
+"繰り返しマクロの開始/停止",
+"反復 マクロ"
+],
+"Record loop macro": [
+"繰り返しマクロを記録",
+"反復 記録"
+],
+"Hold-keys macro on/off": [
+"押し続けマクロの開始/停止",
+"長押し維持"
+],
+"Record hold-keys macro": [
+"押し続けマクロを記録",
+"維持 記録"
+],
+"PS/2 repeat: normal": [
+"PS/2 のキーリピートを標準にする",
+"反復 標準"
+],
+"PS/2 repeat: faster": [
+"PS/2 のキーリピートを 1 段速くする",
+"反復 +1"
+],
+"PS/2 repeat: faster still": [
+"PS/2 のキーリピートを 2 段速くする",
+"反復 +2"
+],
+"PS/2 repeat: fastest": [
+"PS/2 のキーリピートを最速にする",
+"反復 最速"
+],
+"Switch X mode": [
+"X モードと互換モードを切り替え",
+"X/互換"
+],
+"Disable other keys": [
+"選んだキー以外を無効にする",
+"選択外 無効"
+],
+"Colour other keys": [
+"選んでいないキーの色を変更",
+"選択外の色"
+],
+"Open Steam site": [
+"steampowered.com を開く",
+"Steam"
+],
+"Open Google site": [
+"google.com を開く",
+"Google"
+],
+"Open Xtrfy site": [
+"xtrfy.com を開く",
+"Xtrfy"
+],
+"Open HLTV site": [
+"hltv.org を開く",
+"HLTV"
+],
+"Open NIP site": [
+"nip.gl を開く",
+"NIP"
+],
+"Open FB site": [
+"facebook.com を開く",
+"FB"
+],
+"Backlight 1% darker": [
+"バックライトを 1% 暗くする",
+"暗く 1%"
+],
+"Backlight 1% brighter": [
+"バックライトを 1% 明るくする",
+"明るく 1%"
+],
+"Backlight 10% darker": [
+"バックライトを 10% 暗くする",
+"暗く 10%"
+],
+"Backlight 10% brighter": [
+"バックライトを 10% 明るくする",
+"明るく 10%"
+],
+"Knob: volume or light": [
+"ノブの操作対象を音量/ライトに切り替える",
+"ノブ 切替"
+],
+"Keyboard on/off": [
+"キーボードの電源オン/オフ",
+"電源 切替"
+],
+"Bluetooth channel 1–3": [
+"Bluetooth デバイス 1–3 に切り替える",
+"BT 1–3"
+],
+"Zoom the screen": [
+"画面を拡大/元に戻す",
+"画面 拡大"
+],
+"Screen brightness": [
+"画面の明るさを調整",
+"画面 輝度"
+],
+"Embedded keypad on/off": [
+"埋め込みテンキーの常時オン/オフ",
+"テンキー 切替"
+],
+"Num Lock on/off": [
+"Num Lock のオン/オフ",
+"Num Lock"
+],
+"Keypad 7–9": [
+"テンキーの 7–9",
+"テンキー 7–9"
+],
+"Keypad 4–6": [
+"テンキーの 4–6",
+"テンキー 4–6"
+],
+"Keypad 1–3": [
+"テンキーの 1–3",
+"テンキー 1–3"
+],
+"Keypad 0": [
+"テンキーの 0",
+"テンキー 0"
+],
+"Keypad .": [
+"テンキーの小数点",
+"テンキー ."
+],
+"F11": [
+"F11",
+"F11"
+],
+"F12": [
+"F12",
+"F12"
 ]
 }

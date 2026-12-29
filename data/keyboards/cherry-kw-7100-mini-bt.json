@@ -1,0 +1,47 @@
+{
+ "id": "cherry-kw-7100-mini-bt",
+ "brand": "樱桃",
+ "brandEn": "CHERRY",
+ "name": "樱桃 KW 7100 MINI BT",
+ "nameEn": "CHERRY KW 7100 MINI BT",
+ "aliases": ["CHERRY KW 7100 MINI BT","KW 7100 MINI BT","KW 7100 MINI","KW7100 MINI BT","KW 7100","KW7100","JK-7100"],
+ "type": "scissor",
+ "layout": "75",
+ "keys": 78,
+ "knob": false,
+ "rows": [
+  [["Esc",1,"Escape"],["",0.25],["F1",1,"F1"],["F2",1,"F2"],["F3",1,"F3"],["F4",1,"F4"],["",0.25],["F5",1,"F5"],["F6",1,"F6"],["F7",1,"F7"],["F8",1,"F8"],["",0.25],["F9",1,"F9"],["F10",1,"F10"],["F11",1,"F11"],["F12",1,"F12"],["",0.25],["Del",1,"Delete"]],
+  [["`",1,"Backquote"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",1.75,"ShiftRight"],["Fn",1,"Fn"]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",5.75,"Space"],["Alt",1.25,"AltRight"],["Ctrl",1.25,"ControlRight"],["←",1,"ArrowLeft"],["↑",0.5,"ArrowUp"],["↓",0.5,"ArrowDown"],["→",1,"ArrowRight"]]
+ ],
+ "usb": [],
+ "modes": [{"id":"win","label":"Windows"}],
+ "variants": "三路蓝牙，没有背光，不同配色键位一样。单按 Fn 会亮出当前用的是哪一路。按 Ctrl+Fn 锁定后，F 键直接按就是图标功能，方向键上的切歌不受影响，还是要按住 Fn。苹果版 KW 7100 MINI BT FOR MAC 键位不同，是另一款。",
+ "combos": [
+  {"k":["F1","F2","F3"],"fn":true,"hold":0,"g":"link","t":"切到蓝牙 1–3","tEn":"Bluetooth channel 1–3","modes":["win"],"danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["F1","F2","F3"],"fn":true,"hold":5,"g":"link","t":"进入蓝牙配对","tEn":"Pair this channel","modes":["win"],"danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["F4"],"fn":true,"hold":0,"g":"other","t":"打开计算器","tEn":"Calculator","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F5"],"fn":true,"hold":0,"g":"other","t":"输出 Insert","tEn":"Insert","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F6"],"fn":true,"hold":0,"g":"other","t":"输出 PrtSc","tEn":"Print Screen","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F7"],"fn":true,"hold":0,"g":"other","t":"输出 Home","tEn":"Home","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F8"],"fn":true,"hold":0,"g":"other","t":"输出 End","tEn":"End","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F9"],"fn":true,"hold":0,"g":"other","t":"输出 PgUp","tEn":"Page Up","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F10"],"fn":true,"hold":0,"g":"other","t":"输出 PgDn","tEn":"Page Down","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F11"],"fn":true,"hold":0,"g":"media","t":"音量减","tEn":"Volume down","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F11"],"fn":true,"hold":2,"g":"media","t":"静音开关","tEn":"Mute","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F12"],"fn":true,"hold":0,"g":"media","t":"音量加","tEn":"Volume up","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowLeft"],"fn":true,"hold":0,"g":"media","t":"上一曲","tEn":"Previous track","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowDown"],"fn":true,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play / pause","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowRight"],"fn":true,"hold":0,"g":"media","t":"下一曲","tEn":"Next track","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定/解锁 Fn","tEn":"Fn lock on/off","modes":["win"],"danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://pim.cherry-world.net/downloads/downloads/63681/64410182-02-18spr-kw7100minibt-web-2.pdf","kind":"official-manual","note":"说明书：按键图、编号说明、配对、Fn 锁"},
+  {"url":"https://www.cherry.cn/kboffice-6354.html","kind":"official","note":"中国官网产品图：美式键位"}
+ ],
+ "conflicts": [],
+ "unknown": ["USB 厂商号和 PID 没找到公开出处，留空","恢复出厂不是组合键：用笔尖按底部的小孔"]
+}

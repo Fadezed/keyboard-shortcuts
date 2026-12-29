@@ -19,7 +19,7 @@
  ],
  "usb": [],
  "modes": [{"id": "win", "label": "Windows"}],
- "variants": "本文件是全尺寸三模的 KW X ULP（型号 G8U-27000）。小号的 KW X ULP 2.0 Mini 是另一款，没有核对。说明书的图是德语键位，这里按美式键位画。出厂时 F1–F12 直接按就是图标上的功能。",
+ "variants": "本文件是全尺寸三模的 KW X ULP（型号 G8U-27000）。小号的 KW X ULP 2.0 MINI 是另一款。说明书的图是德语键位，这里按美式键位画。出厂时 F1–F12 直接按就是图标上的功能。",
  "combos": [
   {"k": ["F9"], "fn": false, "hold": 0, "g": "light", "t": "背光调暗", "tEn": "Backlight dimmer", "danger": false, "src": [0], "sure": "manual"},
   {"k": ["F10"], "fn": false, "hold": 0, "g": "light", "t": "背光调亮", "tEn": "Backlight brighter", "danger": false, "src": [0], "sure": "manual"},

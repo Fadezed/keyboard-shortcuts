@@ -8,7 +8,10 @@
   "CHERRY MX 8.2 TKL Wireless",
   "CHERRY MX BOARD 8.2 TKL Wireless",
   "MX 8.2",
-  "G80-3882"
+  "G80-3882",
+  "MX 8.2 XAGA",
+  "MX8.2 XAGA 曜石",
+  "MX8.2 耿鬼"
  ],
  "type": "mechanical",
  "layout": "80",
@@ -510,7 +513,7 @@
    "shared": true
   }
  ],
- "variants": "本文件对应 MX 8.2 TKL Wireless（G80-3882 / G80-3882R，蓝牙、2.4G、USB 线三模，带背光）。其他叫 8.2 的版本（如 XAGA、Pro TMR、纯有线版）没有核对，不能套用。rows 是美式 ANSI 配列，没有右 Win 键，Fn 在右 Alt 右边；樱桃图标印在 Esc 上。Fn+Pause 单按是切 2.4G，按住 5 秒是恢复出厂。",
+ "variants": "本文件对应 MX 8.2 TKL Wireless（G80-3882 / G80-3882R，蓝牙、2.4G、USB 线三模，带背光）。XAGA 曜石和耿鬼联名款用的是同一份说明书，按键相同。MX 8.2 PRO TMR 是另一款，键表不一样；纯有线版没有核对。rows 是美式 ANSI 配列，没有右 Win 键，Fn 在右 Alt 右边；樱桃图标印在 Esc 上。Fn+Pause 单按是切 2.4G，按住 5 秒是恢复出厂。",
  "combos": [
   {
    "k": [

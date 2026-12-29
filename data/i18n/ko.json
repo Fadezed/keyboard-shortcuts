@@ -5058,5 +5058,341 @@
 "Plain F1–F3": [
 "일반 F1~F3으로 사용",
 "F1~F3"
+],
+"Pick lighting zone": [
+"조명 영역 선택",
+"영역 선택"
+],
+"Open screen menu": [
+"화면 메뉴 열기",
+"화면 메뉴"
+],
+"Full / macro / off": [
+"전체·매크로 키만·끄기 전환",
+"조명 전환"
+],
+"Red light": [
+"백라이트를 빨간색으로",
+"빨강"
+],
+"Blue light": [
+"백라이트를 파란색으로",
+"파랑"
+],
+"Yellow light": [
+"백라이트를 노란색으로",
+"노랑"
+],
+"Green light": [
+"백라이트를 초록색으로",
+"초록"
+],
+"Cyan light": [
+"백라이트를 청록색으로",
+"청록"
+],
+"Pink light": [
+"백라이트를 분홍색으로",
+"분홍"
+],
+"Orange light": [
+"백라이트를 주황색으로",
+"주황"
+],
+"Start macro record": [
+"매크로 녹화 시작",
+"매크로 녹화"
+],
+"Cancel macro": [
+"매크로 녹화 취소",
+"녹화 취소"
+],
+"Play macro": [
+"매크로 실행",
+"매크로"
+],
+"Type F10": [
+"F10 입력",
+"F10"
+],
+"Type F11": [
+"F11 입력",
+"F11"
+],
+"Next fixed colour": [
+"다음 고정 색상",
+"다음 색"
+],
+"Custom lighting / edit": [
+"사용자 조명 사용/편집",
+"사용자 조명"
+],
+"Zone colour (while editing)": [
+"편집 중 영역 색상 변경",
+"영역 색"
+],
+"Mouse middle click": [
+"마우스 가운데 클릭",
+"가운데 클릭"
+],
+"Key colour": [
+"키 색상 변경",
+"키 색상"
+],
+"Background colour": [
+"배경 색상 변경",
+"배경색"
+],
+"Custom key lock": [
+"지정한 키 잠금",
+"키 잠금"
+],
+"Faster debounce": [
+"디바운스 시간 줄이기",
+"디바운스 단축"
+],
+"Slower debounce": [
+"디바운스 시간 늘리기",
+"디바운스 연장"
+],
+"Slower macro": [
+"매크로 재생 느리게",
+"매크로 느리게"
+],
+"Faster macro": [
+"매크로 재생 빠르게",
+"매크로 빠르게"
+],
+"Type firmware version": [
+"펌웨어 버전 입력",
+"펌웨어 버전"
+],
+"Switch USB 2.0 / 3.0": [
+"USB 2.0/3.0 전환",
+"USB 전환"
+],
+"Swap left Alt and Fn": [
+"왼쪽 Alt와 Fn 키 바꾸기",
+"Alt/Fn 교체"
+],
+"Toggle 6-key / 10-key rollover": [
+"동시 입력 6키/10키 전환",
+"6/10키"
+],
+"Switch Mod Tap mode": [
+"Mod Tap 모드 전환",
+"Mod Tap"
+],
+"Polling rate": [
+"폴링 레이트 전환",
+"폴링 레이트"
+],
+"Snappy Tap on/off": [
+"Snappy Tap 켜기/끄기",
+"Snappy Tap"
+],
+"UWB pairing": [
+"UWB 페어링 시작",
+"UWB 페어링"
+],
+"Works as Fn": [
+"누르는 동안 Fn 키로 작동",
+"Fn"
+],
+"Switch the screen page": [
+"화면 표시 전환",
+"화면 전환"
+],
+"Open AI Hub": [
+"AI Hub 열기",
+"AI Hub"
+],
+"Open AI Hub download page": [
+"AI Hub 다운로드 페이지 열기",
+"AI Hub 받기"
+],
+"Typing effect dimmer": [
+"타건 효과 어둡게",
+"타건 어둡게"
+],
+"Typing effect brighter": [
+"타건 효과 밝게",
+"타건 밝게"
+],
+"Next typing effect": [
+"다음 타건 효과",
+"타건 효과"
+],
+"Game lighting presets": [
+"게임별 조명 전환",
+"게임 조명"
+],
+"Sound equaliser effect": [
+"소리에 반응하는 이퀄라이저 효과",
+"소리 반응"
+],
+"Pick keys to colour": [
+"색을 바꿀 키 선택",
+"키 선택"
+],
+"Recolour all, clears picks": [
+"모든 키 색상 변경, 개별 설정 삭제",
+"전체 색상"
+],
+"Load saved lighting": [
+"저장한 조명 불러오기",
+"조명 호출"
+],
+"Save current lighting": [
+"현재 조명 저장",
+"조명 저장"
+],
+"Run timed macro": [
+"시간차 매크로 실행",
+"시간 매크로"
+],
+"Record timed macro": [
+"시간차 매크로 녹화",
+"시간 녹화"
+],
+"Loop macro on/off": [
+"반복 매크로 시작/정지",
+"반복 매크로"
+],
+"Record loop macro": [
+"반복 매크로 녹화",
+"반복 녹화"
+],
+"Hold-keys macro on/off": [
+"누름 유지 매크로 시작/정지",
+"누름 유지"
+],
+"Record hold-keys macro": [
+"누름 유지 매크로 녹화",
+"유지 녹화"
+],
+"PS/2 repeat: normal": [
+"PS/2 키 반복을 보통으로",
+"반복 보통"
+],
+"PS/2 repeat: faster": [
+"PS/2 키 반복 1단계 빠르게",
+"반복 +1"
+],
+"PS/2 repeat: faster still": [
+"PS/2 키 반복 2단계 빠르게",
+"반복 +2"
+],
+"PS/2 repeat: fastest": [
+"PS/2 키 반복 가장 빠르게",
+"반복 최고"
+],
+"Switch X mode": [
+"X 모드와 호환 모드 전환",
+"X/호환"
+],
+"Disable other keys": [
+"선택하지 않은 키 비활성화",
+"나머지 잠금"
+],
+"Colour other keys": [
+"선택하지 않은 키 색상 변경",
+"나머지 색"
+],
+"Open Steam site": [
+"steampowered.com 열기",
+"Steam"
+],
+"Open Google site": [
+"google.com 열기",
+"Google"
+],
+"Open Xtrfy site": [
+"xtrfy.com 열기",
+"Xtrfy"
+],
+"Open HLTV site": [
+"hltv.org 열기",
+"HLTV"
+],
+"Open NIP site": [
+"nip.gl 열기",
+"NIP"
+],
+"Open FB site": [
+"facebook.com 열기",
+"FB"
+],
+"Backlight 1% darker": [
+"백라이트 1% 어둡게",
+"-1% 밝기"
+],
+"Backlight 1% brighter": [
+"백라이트 1% 밝게",
+"+1% 밝기"
+],
+"Backlight 10% darker": [
+"백라이트 10% 어둡게",
+"-10% 밝기"
+],
+"Backlight 10% brighter": [
+"백라이트 10% 밝게",
+"+10% 밝기"
+],
+"Knob: volume or light": [
+"노브 기능을 볼륨/조명 조절로 전환",
+"볼륨/조명"
+],
+"Keyboard on/off": [
+"키보드 전원 켜기/끄기",
+"전원"
+],
+"Bluetooth channel 1–3": [
+"블루투스 기기 1–3으로 전환",
+"BT 1–3"
+],
+"Zoom the screen": [
+"화면 확대/원래대로",
+"화면 확대"
+],
+"Screen brightness": [
+"화면 밝기 조절",
+"화면 밝기"
+],
+"Embedded keypad on/off": [
+"내장 숫자 키패드 상시 켜기/끄기",
+"숫자판"
+],
+"Num Lock on/off": [
+"Num Lock 켜기/끄기",
+"Num Lock"
+],
+"Keypad 7–9": [
+"숫자 키패드 7–9",
+"숫자 7–9"
+],
+"Keypad 4–6": [
+"숫자 키패드 4–6",
+"숫자 4–6"
+],
+"Keypad 1–3": [
+"숫자 키패드 1–3",
+"숫자 1–3"
+],
+"Keypad 0": [
+"숫자 키패드 0",
+"숫자 0"
+],
+"Keypad .": [
+"숫자 키패드 소수점",
+"숫자 ."
+],
+"F11": [
+"F11",
+"F11"
+],
+"F12": [
+"F12",
+"F12"
 ]
 }

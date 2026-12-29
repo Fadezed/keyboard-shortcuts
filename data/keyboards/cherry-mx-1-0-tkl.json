@@ -1,0 +1,55 @@
+{
+ "id": "cherry-mx-1-0-tkl",
+ "brand": "樱桃",
+ "brandEn": "CHERRY",
+ "name": "樱桃 CHERRY MX 1.0 TKL",
+ "nameEn": "CHERRY MX 1.0 TKL",
+ "aliases": ["CHERRY MX BOARD 1.0 TKL","MX 1.0 TKL","MX1.0 TKL","樱桃 1.0 87 键","G80-3810","G80-3811","G80-3814"],
+ "type": "mechanical",
+ "layout": "80",
+ "keys": 87,
+ "knob": false,
+ "rows": [
+  [["Esc",1,"Escape"],["",1],["F1",1,"F1"],["F2",1,"F2"],["F3",1,"F3"],["F4",1,"F4"],["",0.5],["F5",1,"F5"],["F6",1,"F6"],["F7",1,"F7"],["F8",1,"F8"],["",0.5],["F9",1,"F9"],["F10",1,"F10"],["F11",1,"F11"],["F12",1,"F12"],["",0.25],["PrtSc",1,"PrintScreen"],["ScrLk",1,"ScrollLock"],["Pause",1,"Pause"]],
+  [["`",1,"Backquote"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["",0.25],["Ins",1,"Insert"],["Home",1,"Home"],["PgUp",1,"PageUp"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["",0.25],["Del",1,"Delete"],["End",1,"End"],["PgDn",1,"PageDown"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["",3.25]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",2.75,"ShiftRight"],["",1.25],["↑",1,"ArrowUp"],["",1]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1.25,"AltRight"],["Fn",1.25,"Fn"],["Menu",1.25,"ContextMenu"],["Ctrl",1.25,"ControlRight"],["",0.25],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"]]
+ ],
+ "usb": [
+  {"vid":1130,"pid":172,"productName":"MX BOARD 1.0 TKL RGB","via":"usb","source":"http://www.linux-usb.org/usb.ids"},
+  {"vid":1130,"pid":202,"productName":"CCF MX 1.0 TKL BL","via":"usb","source":"http://www.linux-usb.org/usb.ids"},
+  {"vid":1130,"pid":203,"productName":"CCF MX 1.0 TKL NBL","via":"usb","source":"http://www.linux-usb.org/usb.ids"},
+  {"vid":1130,"brand":true,"shared":true}
+ ],
+ "modes": [{"id":"rgb","label":"RGB 版"},{"id":"bl","label":"单色背光版"},{"id":"nbl","label":"无光版"}],
+ "variants": "本文件对应 MX 1.0 TKL（MX BOARD 1.0 TKL），没有小键盘，也没有樱桃键，打开软件用 Fn+Esc。分 RGB 版（G80-3814）、单色背光版（G80-3811）和无光版（G80-3810），灯光键只有带灯的版本有，选颜色只有 RGB 版有。带小键盘的 MX 1.0 是另一款。",
+ "combos": [
+  {"k":["Escape"],"fn":true,"hold":0,"g":"other","t":"打开樱桃软件","tEn":"Launch CHERRY software","modes":["rgb","bl","nbl"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F1"],"fn":true,"hold":0,"g":"media","t":"静音开关","tEn":"Mute","modes":["rgb","bl","nbl"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F2"],"fn":true,"hold":0,"g":"media","t":"音量减小","tEn":"Volume down","modes":["rgb","bl","nbl"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F3"],"fn":true,"hold":0,"g":"media","t":"音量增大","tEn":"Volume up","modes":["rgb","bl","nbl"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F4"],"fn":true,"hold":0,"g":"light","t":"背光开关","tEn":"Backlight on/off","modes":["rgb","bl"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F5"],"fn":true,"hold":0,"g":"light","t":"背光调亮","tEn":"Backlight brighter","modes":["rgb","bl"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F6"],"fn":true,"hold":0,"g":"light","t":"背光调暗","tEn":"Backlight darker","modes":["rgb","bl"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F7"],"fn":true,"hold":0,"g":"light","t":"灯效变慢","tEn":"Effect slower","modes":["rgb","bl"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F8"],"fn":true,"hold":0,"g":"light","t":"灯效变快","tEn":"Effect faster","modes":["rgb","bl"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F12"],"fn":true,"hold":0,"g":"light","t":"切换灯效","tEn":"Next effect","modes":["rgb","bl"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["End"],"fn":true,"hold":0,"g":"light","t":"单键背光设置","tEn":"Per-key lighting setup","modes":["rgb","bl"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Space"],"fn":true,"hold":0,"g":"light","t":"选灯效颜色","tEn":"Effect color","modes":["rgb"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F9"],"fn":true,"hold":0,"g":"sys","t":"游戏模式锁键","tEn":"Gaming mode (Win lock)","modes":["rgb","bl","nbl"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F10"],"fn":true,"hold":0,"g":"other","t":"打开计算器","tEn":"Calculator","modes":["rgb","bl","nbl"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F11"],"fn":true,"hold":0,"g":"other","t":"打开浏览器","tEn":"Open web browser","modes":["rgb","bl","nbl"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定/解锁 Fn","tEn":"Fn lock on/off","modes":["rgb","bl","nbl"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Pause"],"fn":true,"hold":5,"g":"sys","t":"恢复出厂设置","tEn":"Factory reset","modes":["rgb","bl","nbl"],"danger":true,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://pim.cherry-world.net/downloads/downloads/63341/64410042-05-de-en-sv-no-dk-fi-2zh-ko-id-mx-board1-0-tkl-web.pdf","kind":"official-manual","note":"说明书 64410042-05（G80-3810 / 3811 / 3814）：键位图和全部 Fn 功能"},
+  {"url":"https://file.cherry.cn/keypads/MX%201.0%20TKL%20RGB.pdf","kind":"official-manual","note":"中国官网说明书，键表一致"},
+  {"url":"https://www.cherry.cn/kbgame-6197.html","kind":"official-page","note":"产品图，核对配列"},
+  {"url":"http://www.linux-usb.org/usb.ids","kind":"third-party","note":"USB 编号"}
+ ],
+ "conflicts": [],
+ "unknown": ["单键灯色要先用 Fn+F12 切到单键灯效再设置"]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "cherry-g84-5400-xs",
+ "brand": "樱桃",
+ "brandEn": "CHERRY",
+ "name": "樱桃 G84-5400 XS / G84-5500 XS",
+ "nameEn": "CHERRY G84-5400 XS / G84-5500 XS",
+ "aliases": ["CHERRY G84-5400 XS","G84-5400 XS","G84-5400","XS Trackball Keyboard","CHERRY G84-5500 XS","G84-5500 XS","G84-5500","XS Touchpad Keyboard","ML5400"],
+ "type": "mechanical",
+ "layout": "75",
+ "keys": 88,
+ "knob": false,
+ "rows": [
+  [["Esc",0.9,"Escape"],["F1",0.9,"F1"],["F2",0.9,"F2"],["F3",0.9,"F3"],["F4",0.9,"F4"],["F5",0.9,"F5"],["F6",0.9,"F6"],["F7",0.9,"F7"],["F8",0.9,"F8"],["F9",0.9,"F9"],["F10",0.9,"F10"],["F11",0.9,"F11"],["F12",0.9,"F12"],["Num",0.9,"NumLock"],["PrtSc",0.9,"PrintScreen"],["ScrLk",0.9,"ScrollLock"],["Pause",1,"Pause"]],
+  [["`",1,"Backquote"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",1.4,"Backspace"],["Home",1,"Home"]],
+  [["Tab",1,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["",0.4],["Enter",1,"Enter"],["PgUp",1,"PageUp"]],
+  [["Caps",1.4,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["\\",1,"Backslash"],["",1],["PgDn",1,"PageDown"]],
+  [["Shift",1.9,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",1.5,"ShiftRight"],["↑",1,"ArrowUp"],["End",1,"End"]],
+  [["Ctrl",1.1,"ControlLeft"],["Fn",1,"Fn"],["Win",0.9,"MetaLeft"],["Alt",0.9,"AltLeft"],["Space",4,"Space"],["Alt",0.9,"AltRight"],["Menu",0.9,"ContextMenu"],["Ctrl",0.9,"ControlRight"],["Ins",0.9,"Insert"],["Del",0.9,"Delete"],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"]]
+ ],
+ "usb": [
+  {"vid":1130,"pid":75,"productName":"G84-5400 Keyboard with Trackball","via":"usb","source":"http://www.linux-usb.org/usb.ids"}
+ ],
+ "modes": [{"id":"win","label":"Windows"}],
+ "variants": "G84-5400 XS 右边是轨迹球，G84-5500 XS 右边是触摸板，键盘部分一样。键帽上带方框的字要按住 Fn 才有：先开 Num Lock，再按 Fn 加带框的键就是小键盘数字。Fn+F12 可以把这组数字键一直开着；Num Lock 关着时按 Fn+F12，这组键变成控制光标。带独立小键盘的 G84-5200 XS 没有 Fn 键。",
+ "combos": [
+  {"k":["Digit7","Digit8","Digit9"],"fn":true,"hold":0,"g":"other","t":"小键盘 7–9","tEn":"Keypad 7–9","modes":["win"],"danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["KeyU","KeyI","KeyO"],"fn":true,"hold":0,"g":"other","t":"小键盘 4–6","tEn":"Keypad 4–6","modes":["win"],"danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["KeyJ","KeyK","KeyL"],"fn":true,"hold":0,"g":"other","t":"小键盘 1–3","tEn":"Keypad 1–3","modes":["win"],"danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["KeyM"],"fn":true,"hold":0,"g":"other","t":"小键盘 0","tEn":"Keypad 0","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Period"],"fn":true,"hold":0,"g":"other","t":"小键盘小数点","tEn":"Keypad .","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit0"],"fn":true,"hold":0,"g":"other","t":"小键盘乘号","tEn":"Keypad *","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Semicolon"],"fn":true,"hold":0,"g":"other","t":"小键盘加号","tEn":"Keypad +","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyP"],"fn":true,"hold":0,"g":"other","t":"小键盘除号","tEn":"Keypad /","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Slash"],"fn":true,"hold":0,"g":"other","t":"小键盘减号","tEn":"Keypad -","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Enter"],"fn":true,"hold":0,"g":"other","t":"小键盘回车","tEn":"Keypad Enter","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F12"],"fn":true,"hold":0,"g":"sys","t":"嵌入数字键常开/关","tEn":"Embedded keypad on/off","modes":["win"],"danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://pim.cherry-world.net/downloads/downloads/63162/6440539-08-15spr-xs-keyboards-web.pdf","kind":"official-manual","note":"XS 系列说明书：带框字符、数字键常开"},
+  {"url":"https://www.cherry.de/en-gb/product/g84-5500-xs","kind":"official","note":"G84-5500 XS 产品图：美式键帽，带框的字"},
+  {"url":"https://www.cherry.de/en-gb/product/g84-5400-xs","kind":"official","note":"G84-5400 XS 产品图"}
+ ],
+ "conflicts": [],
+ "unknown": ["G84-5500 XS 的 USB 编号没找到公开出处"]
+}

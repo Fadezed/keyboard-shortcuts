@@ -1,0 +1,43 @@
+{
+ "id": "cherry-g84-4100",
+ "brand": "樱桃",
+ "brandEn": "CHERRY",
+ "name": "樱桃 G84-4100",
+ "nameEn": "CHERRY G84-4100",
+ "aliases": ["CHERRY G84-4100","G84-4100","G84-4100 Compact Keyboard","ML4100"],
+ "type": "mechanical",
+ "layout": "75",
+ "keys": 86,
+ "knob": false,
+ "rows": [
+  [["Esc",0.96,"Escape"],["F1",0.96,"F1"],["F2",0.96,"F2"],["F3",0.96,"F3"],["F4",0.96,"F4"],["F5",0.96,"F5"],["F6",0.96,"F6"],["F7",0.96,"F7"],["F8",0.96,"F8"],["F9",0.96,"F9"],["F10",0.96,"F10"],["Num",0.96,"NumLock"],["PrtSc",0.96,"PrintScreen"],["ScrLk",0.96,"ScrollLock"],["Pause",1.06,"Pause"]],
+  [["",0.5],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",1,"Backspace"],["Home",1,"Home"]],
+  [["Tab",1,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",0.85,"BracketLeft"],["]",0.85,"BracketRight"],["#",0.8,"Backslash"],["PgUp",1,"PageUp"]],
+  [["Caps",1.25,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",1.25,"Enter"],["PgDn",1,"PageDown"]],
+  [["Shift",1.75,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",0.9,"ShiftRight"],["↑",0.85,"ArrowUp"],["End",1,"End"]],
+  [["Ctrl",0.9,"ControlLeft"],["Fn",0.9,"Fn"],["Win",0.9,"MetaLeft"],["Alt",0.9,"AltLeft"],["\\",0.9,"IntlBackslash"],["Space",3,"Space"],["Alt",0.9,"AltRight"],["Win",0.9,"MetaRight"],["Menu",0.85,"ContextMenu"],["Ins",0.9,"Insert"],["Del",0.8,"Delete"],["←",0.8,"ArrowLeft"],["↓",0.85,"ArrowDown"],["→",1,"ArrowRight"]]
+ ],
+ "usb": [],
+ "modes": [{"id":"win","label":"Windows"}],
+ "variants": "没有 F11、F12 和左上角的 ` 键，都要按住 Fn 才有。官方正面图是英式版，这里照它画，别的语言版标点位置会不同。键帽上带方框的字就是按住 Fn 的功能。",
+ "combos": [
+  {"k":["F1"],"fn":true,"hold":0,"g":"sys","t":"输出 F11","tEn":"F11","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F2"],"fn":true,"hold":0,"g":"sys","t":"输出 F12","tEn":"F12","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit1"],"fn":true,"hold":0,"g":"sys","t":"输出 `","tEn":"` key","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit7","Digit8","Digit9"],"fn":true,"hold":0,"g":"other","t":"小键盘 7–9","tEn":"Keypad 7–9","modes":["win"],"danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["KeyU","KeyI","KeyO"],"fn":true,"hold":0,"g":"other","t":"小键盘 4–6","tEn":"Keypad 4–6","modes":["win"],"danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["KeyJ","KeyK","KeyL"],"fn":true,"hold":0,"g":"other","t":"小键盘 1–3","tEn":"Keypad 1–3","modes":["win"],"danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["KeyM"],"fn":true,"hold":0,"g":"other","t":"小键盘 0","tEn":"Keypad 0","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Period"],"fn":true,"hold":0,"g":"other","t":"小键盘小数点","tEn":"Keypad .","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit0"],"fn":true,"hold":0,"g":"other","t":"小键盘乘号","tEn":"Keypad *","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Semicolon"],"fn":true,"hold":0,"g":"other","t":"小键盘加号","tEn":"Keypad +","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyP"],"fn":true,"hold":0,"g":"other","t":"小键盘除号","tEn":"Keypad /","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Slash"],"fn":true,"hold":0,"g":"other","t":"小键盘减号","tEn":"Keypad -","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Enter"],"fn":true,"hold":0,"g":"other","t":"小键盘回车","tEn":"Keypad Enter","modes":["win"],"danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://www.cherry.de/en-gb/product/g84-4100","kind":"official","note":"官方产品正面图（资料 PDF 封面同图）：带框的 Fn 键和键帽上带框的字"}
+ ],
+ "conflicts": [],
+ "unknown": ["USB 厂商号和 PID 没找到公开出处，留空","说明书没写 Fn 的用法，按键帽上的方框字记；数字键要不要先开 Num Lock 没写"]
+}

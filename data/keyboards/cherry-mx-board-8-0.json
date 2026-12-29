@@ -1,0 +1,51 @@
+{
+ "id": "cherry-mx-board-8-0",
+ "brand": "樱桃",
+ "brandEn": "CHERRY",
+ "name": "樱桃 CHERRY MX BOARD 8.0 TKL",
+ "nameEn": "CHERRY MX BOARD 8.0 TKL",
+ "aliases": ["MX BOARD 8.0","MX 8.0 TKL","CHERRY MX 8.0","樱桃 8.0","G80-3888"],
+ "type": "mechanical",
+ "layout": "80",
+ "keys": 87,
+ "knob": false,
+ "rows": [
+  [["Esc",1,"Escape"],["",1],["F1",1,"F1"],["F2",1,"F2"],["F3",1,"F3"],["F4",1,"F4"],["",0.5],["F5",1,"F5"],["F6",1,"F6"],["F7",1,"F7"],["F8",1,"F8"],["",0.5],["F9",1,"F9"],["F10",1,"F10"],["F11",1,"F11"],["F12",1,"F12"],["",0.25],["PrtSc",1,"PrintScreen"],["ScrLk",1,"ScrollLock"],["Pause",1,"Pause"]],
+  [["`",1,"Backquote"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["",0.25],["Ins",1,"Insert"],["Home",1,"Home"],["PgUp",1,"PageUp"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["",0.25],["Del",1,"Delete"],["End",1,"End"],["PgDn",1,"PageDown"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["",3.25]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",2.75,"ShiftRight"],["",1.25],["↑",1,"ArrowUp"],["",1]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1.25,"AltRight"],["Fn",1.25,"Fn"],["Menu",1.25,"ContextMenu"],["Ctrl",1.25,"ControlRight"],["",0.25],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"]]
+ ],
+ "usb": [
+  {"vid":1130,"pid":183,"productName":"MX BOARD 8.0 TKL RGB","via":"usb","source":"http://www.linux-usb.org/usb.ids"},
+  {"vid":1130,"pid":201,"productName":"CCF MX 8.0 TKL BL","via":"usb","source":"http://www.linux-usb.org/usb.ids"}
+ ],
+ "modes": [],
+ "variants": "本文件对应 MX BOARD 8.0 TKL，有线，没有小键盘。选颜色需要 RGB 版。Fn+End 后按哪个键就改哪个键的灯，按空格放弃修改。",
+ "combos": [
+  {"k":["Escape"],"fn":true,"hold":0,"g":"other","t":"打开樱桃软件","tEn":"Launch CHERRY software","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F1"],"fn":true,"hold":0,"g":"media","t":"静音开关","tEn":"Mute","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F2"],"fn":true,"hold":0,"g":"media","t":"音量减小","tEn":"Volume down","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F3"],"fn":true,"hold":0,"g":"media","t":"音量增大","tEn":"Volume up","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F4"],"fn":true,"hold":0,"g":"light","t":"背光开关","tEn":"Backlight on/off","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F5"],"fn":true,"hold":0,"g":"light","t":"背光调亮","tEn":"Backlight brighter","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F6"],"fn":true,"hold":0,"g":"light","t":"背光调暗","tEn":"Backlight darker","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F7"],"fn":true,"hold":0,"g":"light","t":"灯效变慢","tEn":"Effect slower","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F8"],"fn":true,"hold":0,"g":"light","t":"灯效变快","tEn":"Effect faster","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F9"],"fn":true,"hold":0,"g":"sys","t":"游戏模式锁键","tEn":"Gaming mode (Win lock)","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F10"],"fn":true,"hold":0,"g":"other","t":"打开计算器","tEn":"Calculator","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F11"],"fn":true,"hold":0,"g":"other","t":"打开此电脑","tEn":"Open File Explorer","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F12"],"fn":true,"hold":0,"g":"light","t":"切换灯效","tEn":"Next effect","danger":false,"src":[0],"sure":"manual"},
+  {"k":["End"],"fn":true,"hold":0,"g":"light","t":"单键灯色设置","tEn":"Per-key lighting setup","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Space"],"fn":true,"hold":0,"g":"light","t":"选灯效颜色","tEn":"Effect color","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定/解锁 Fn","tEn":"Fn lock on/off","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Pause"],"fn":true,"hold":5,"g":"sys","t":"恢复出厂设置","tEn":"Factory reset","danger":true,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://www.manualslib.mx/guide/938340/cherry-mx-board-8-0-tkl-manual-del-teclado-para-juegos-con-cable.html","kind":"official-manual","note":"官方说明书的在线副本：带编号的键位图和全部功能"},
+  {"url":"http://www.linux-usb.org/usb.ids","kind":"third-party","note":"USB 编号"}
+ ],
+ "conflicts": [],
+ "unknown": ["说明书把空格键写成“颜色换成彩虹色”，没写明要加 Fn；按 FN 层的其他功能和同系列的写法标成 Fn+空格"]
+}

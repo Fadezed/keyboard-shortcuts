@@ -1,0 +1,49 @@
+{
+ "id": "cherry-pixiu-68",
+ "brand": "樱桃",
+ "brandEn": "CHERRY",
+ "name": "樱桃 CHERRY PIXIU 68 貔貅",
+ "nameEn": "CHERRY XTRFY PIXIU 68",
+ "aliases": ["PIXIU68","PIXIU 68","CHERRY PIXIU 68","貔貅 68","樱桃貔貅68","G8E-24500"],
+ "type": "magnetic",
+ "layout": "65",
+ "keys": 68,
+ "knob": false,
+ "rows": [
+  [["Esc",1,"Escape"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["Del",1,"Delete"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["Home",1,"Home"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["PgUp",1,"PageUp"]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",1.75,"ShiftRight"],["↑",1,"ArrowUp"],["PgDn",1,"PageDown"]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1,"AltRight"],["Fn",1,"Fn"],["Ctrl",1,"ControlRight"],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"]]
+ ],
+ "usb": [
+  {"vid":1130,"brand":true,"shared":true}
+ ],
+ "modes": [],
+ "variants": "本文件对应 PIXIU 68 貔貅（G8E-24500），有线磁轴，65% 配列，F1–F12 要按住 Fn 再按数字行。机身背面有一个切换配置的实体按钮。",
+ "combos": [
+  {"k":["Digit1","Digit2","Digit3","Digit4","Digit5","Digit6","Digit7","Digit8","Digit9"],"fn":true,"hold":0,"g":"other","t":"输出 F1–F9","tEn":"Type F1–F9","danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["Digit0"],"fn":true,"hold":0,"g":"other","t":"输出 F10","tEn":"Type F10","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Minus"],"fn":true,"hold":0,"g":"other","t":"输出 F11","tEn":"Type F11","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Equal"],"fn":true,"hold":0,"g":"other","t":"输出 F12","tEn":"Type F12","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Escape"],"fn":true,"hold":0,"g":"other","t":"输出 `","tEn":"Type `","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ShiftLeft","Escape"],"fn":true,"hold":0,"g":"other","t":"输出 ~","tEn":"Type ~","danger":false,"src":[0],"sure":"manual"},
+  {"k":["PageDown"],"fn":true,"hold":0,"g":"other","t":"打开樱桃软件","tEn":"Launch CHERRY software","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowUp"],"fn":true,"hold":0,"g":"light","t":"背光调亮","tEn":"Backlight brighter","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowDown"],"fn":true,"hold":0,"g":"light","t":"背光调暗","tEn":"Backlight darker","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowLeft"],"fn":true,"hold":0,"g":"light","t":"灯效变慢","tEn":"Effect slower","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowRight"],"fn":true,"hold":0,"g":"light","t":"灯效变快","tEn":"Effect faster","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Tab"],"fn":true,"hold":0,"g":"light","t":"选灯光区域","tEn":"Pick lighting zone","danger":false,"src":[0],"sure":"manual"},
+  {"k":["CapsLock"],"fn":true,"hold":0,"g":"light","t":"切换灯效","tEn":"Next effect","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Space"],"fn":true,"hold":0,"g":"light","t":"选灯效颜色","tEn":"Effect color","danger":false,"src":[0],"sure":"manual"},
+  {"k":["MetaLeft"],"fn":true,"hold":0,"g":"sys","t":"游戏模式锁键","tEn":"Gaming mode (Win lock)","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Enter"],"fn":true,"hold":0,"g":"sys","t":"切换 Win/Mac","tEn":"Switch Win/Mac","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Backspace"],"fn":true,"hold":true,"g":"sys","t":"恢复出厂设置","tEn":"Factory reset","danger":true,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://file.cherry.cn/keypads/PIXIU68_USER_MANUAL.pdf","kind":"official-manual","note":"说明书 64420085-00（2026 年 8 月，G8E-24500）：键位图和全部功能"},
+  {"url":"https://www.cherry.cn/kbgame-6439.html","kind":"official-page","note":"产品图，核对配色"}
+ ],
+ "conflicts": [],
+ "unknown": ["USB 编号没有查到出处","恢复出厂要按多久，说明书没写"]
+}
