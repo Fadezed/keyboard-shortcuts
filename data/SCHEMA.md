@@ -25,7 +25,6 @@ One UTF-8 JSON file per model. `t` is the Chinese text and `tEn` the English one
 
 - `type`: `mechanical`, `magnetic`, `membrane`, `scissor` (listed with membrane) or `capacitive`. Spell `brand` and `brandEn` the same in every file of a brand: the front page groups by them.
 - `rows`: each row from left to right, `[print on the keycap, width (1u = 1), KeyboardEvent.code]`. A gap is `["", width]`, without a code. Leave out what the board does not have; knobs do not go in the rows, unless pressing the knob does something the source lists: then it is a key with the code `Knob`. The code of the Fn key is `Fn`.
-- `usb`: add `"maybe": true` to a name other models give as well ("USB Gaming Keyboard"): the site then asks whether it is this one.
 - `k`: the keys to press besides Fn, as KeyboardEvent.code. For keys used one at a time (such as 1/2/3) list them all and add `"each": true`. Keys pressed together have no `each`.
 - A board with a second Fn key: give that key the code `Fn2` and its combos `"via": "Fn2"`; leave it out of `k`.
 - `fn: false`: pressed without Fn. `hold` is how many seconds to hold, 0 for a press; `true` when the manual only says "hold".

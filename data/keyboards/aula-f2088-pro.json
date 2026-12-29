@@ -17,7 +17,7 @@
   [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",2.75,"ShiftRight"],["",1.25],["↑",1,"ArrowUp"],["",1.25],["1",1,"Numpad1"],["2",1,"Numpad2"],["3",1,"Numpad3"],["Ent",1,"NumpadEnter"]],
   [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1.25,"AltRight"],["Fn",1.25,"Fn"],["Menu",1.25,"ContextMenu"],["Ctrl",1.25,"ControlRight"],["",0.25],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"],["",0.25],["0",2,"Numpad0"],[".",1,"NumpadDecimal"],["",1.0]]
  ],
- "usb": [{"vid":null,"pid":null,"productName":"USB Gaming Keyboard","via":"usb","source":"read off the board in the browser's device window","shared":true,"maybe":true}],
+ "usb": [],
  "modes": [{"id": "office", "label": "办公模式"}, {"id": "game", "label": "游戏模式"}],
  "variants": "本文件是有线、冰蓝光的 F2088 Pro（可拆磁吸上盖）。F2088 是混光、带手托的另一款，F2088 Air 是三模款，都没有按本文件算。右上角旋钮：长按 3 秒切换游戏模式（旋钮亮灯）和办公模式（旋钮不亮）；游戏模式短按换灯效，办公模式短按静音。",
  "combos": [
@@ -56,5 +56,5 @@
   {"url":"https://item.jd.com/10101378404287.html","kind":"official-page","note":"狼蛛京东旗舰店 F2088Pro 主题版详情图，键表相同；另有 F2088 系列对比图"}
  ],
  "conflicts": ["M1–M3 的顺序：详情页文字写“上一首/下一首/播放暂停”，键帽上印的是 M1 上一首、M2 播放暂停、M3 下一首，按键帽写"],
- "unknown": ["USB 编号（插线后的设备名是很多键盘共用的 USB Gaming Keyboard）", "有没有锁 Win 键的组合：F2088 有 Fn+Win，Pro 的键表里没写", "详情图只写左右调速度、上下调亮度，没写哪边是加；按右加左减、上加下减写"]
+ "unknown": ["USB 编号（插线后的设备名是很多键盘共用的 USB Gaming Keyboard，不拿来认型号）", "有没有锁 Win 键的组合：F2088 有 Fn+Win，Pro 的键表里没写", "详情图只写左右调速度、上下调亮度，没写哪边是加；按右加左减、上加下减写"]
 }

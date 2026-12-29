@@ -309,13 +309,11 @@ async function identify(list, mine) {
     catch (e) { console.warn(e); if (now !== turn) return; failed = e.message === 'empty' ? L('没读到 {name} 的 Fn 组合键，搜一下型号', '{name} has no Fn combos we can read. Search for the model', name) : L('{name} 没有回应，插上数据线再试', '{name} did not answer. Plug in the cable and try again', name); }
   }
   // A VIA board that stays silent (often: on Bluetooth) may still be one we know by name.
-  const { id, ids, near, mode } = known(d, !mine && location.hash === '#pick');   // "change keyboard", then identify: start over
+  const { id, mode } = known(d, !mine && location.hash === '#pick');   // "change keyboard", then identify: start over
   pickFor = keyOf(d);
   if (id) { store.set('kb:last', { key:pickFor, id }); tab('kb:found', id); if (mode) store.set('mode:' + id, mode); go(id); return; }
-  only(ids.length ? ids : null);
-  if (near) ask(L('还没有 {name}，最接近的是', 'We do not have {name} yet. The closest is', name), { lost:true });
-  else if (ids.length) ask(ids.length > 1 ? L('{name}，是哪一把？', '{name}: which one is it?', name) : L('{name}，是这把吗？', '{name}: is it this one?', name), { lost:true });
-  else if (failed) ask(failed);
+  only(null);
+  if (failed) ask(failed);
   // A receiver only ever gives its own name; on the cable the keyboard gives the model's.
   else { ask(/receiver|dongle|接收器|2\.4 ?g/i.test(name) ? L('这是无线接收器，插上数据线再识别', 'That is a wireless receiver. Plug in the cable and try again') : L('没认出 {name}，搜一下型号', '{name} is new to us. Search for the model', name), { lost:true }); $('find').focus(); }
 }
