@@ -9,6 +9,7 @@
   "Minila-R Convertible",
   "Majestouch MINILA-R"
  ],
+ "type": "mechanical",
  "layout": "60",
  "keys": 63,
  "knob": false,

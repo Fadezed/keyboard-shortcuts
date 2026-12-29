@@ -9,6 +9,7 @@
     "RK-R75",
     "Royal Kludge R75"
   ],
+  "type": "mechanical",
   "layout": "75",
   "keys": 80,
   "knob": true,

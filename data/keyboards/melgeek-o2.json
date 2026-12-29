@@ -8,6 +8,7 @@
   "MelGeek O2",
   "O2"
  ],
+ "type": "mechanical",
  "layout": "75",
  "keys": 83,
  "knob": false,
@@ -744,7 +745,7 @@
    ],
    "g": "screen",
    "t": "多窗口",
-   "tEn": "Mission Control",
+   "tEn": "Task view",
    "sure": "two",
    "src": [
     1,

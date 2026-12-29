@@ -8,6 +8,7 @@
     "Aula F99",
     "AULA WIND F99"
   ],
+  "type": "mechanical",
   "layout": "96",
   "keys": 99,
   "knob": false,

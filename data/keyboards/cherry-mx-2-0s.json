@@ -11,6 +11,7 @@
   "G80-3820",
   "G80-3824"
  ],
+ "type": "mechanical",
  "layout": "100",
  "keys": 109,
  "knob": false,

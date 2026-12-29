@@ -1,0 +1,698 @@
+{
+ "id": "atk-rs6-v2",
+ "brand": "ATK",
+ "brandEn": "ATK",
+ "name": "ATK RS6 V2",
+ "nameEn": "ATK RS6 V2",
+ "aliases": [
+  "ATK RS6 V2",
+  "ATKRS6V2",
+  "ATK RS6V2"
+ ],
+ "layout": "65",
+ "keys": 68,
+ "knob": false,
+ "type": "magnetic",
+ "rows": [
+  [
+   [
+    "Esc",
+    1,
+    "Escape"
+   ],
+   [
+    "1",
+    1,
+    "Digit1"
+   ],
+   [
+    "2",
+    1,
+    "Digit2"
+   ],
+   [
+    "3",
+    1,
+    "Digit3"
+   ],
+   [
+    "4",
+    1,
+    "Digit4"
+   ],
+   [
+    "5",
+    1,
+    "Digit5"
+   ],
+   [
+    "6",
+    1,
+    "Digit6"
+   ],
+   [
+    "7",
+    1,
+    "Digit7"
+   ],
+   [
+    "8",
+    1,
+    "Digit8"
+   ],
+   [
+    "9",
+    1,
+    "Digit9"
+   ],
+   [
+    "0",
+    1,
+    "Digit0"
+   ],
+   [
+    "-",
+    1,
+    "Minus"
+   ],
+   [
+    "=",
+    1,
+    "Equal"
+   ],
+   [
+    "Back",
+    2,
+    "Backspace"
+   ],
+   [
+    "Ins",
+    1,
+    "Insert"
+   ]
+  ],
+  [
+   [
+    "Tab",
+    1.5,
+    "Tab"
+   ],
+   [
+    "Q",
+    1,
+    "KeyQ"
+   ],
+   [
+    "W",
+    1,
+    "KeyW"
+   ],
+   [
+    "E",
+    1,
+    "KeyE"
+   ],
+   [
+    "R",
+    1,
+    "KeyR"
+   ],
+   [
+    "T",
+    1,
+    "KeyT"
+   ],
+   [
+    "Y",
+    1,
+    "KeyY"
+   ],
+   [
+    "U",
+    1,
+    "KeyU"
+   ],
+   [
+    "I",
+    1,
+    "KeyI"
+   ],
+   [
+    "O",
+    1,
+    "KeyO"
+   ],
+   [
+    "P",
+    1,
+    "KeyP"
+   ],
+   [
+    "[",
+    1,
+    "BracketLeft"
+   ],
+   [
+    "]",
+    1,
+    "BracketRight"
+   ],
+   [
+    "\\",
+    1.5,
+    "Backslash"
+   ],
+   [
+    "Del",
+    1,
+    "Delete"
+   ]
+  ],
+  [
+   [
+    "Caps",
+    1.75,
+    "CapsLock"
+   ],
+   [
+    "A",
+    1,
+    "KeyA"
+   ],
+   [
+    "S",
+    1,
+    "KeyS"
+   ],
+   [
+    "D",
+    1,
+    "KeyD"
+   ],
+   [
+    "F",
+    1,
+    "KeyF"
+   ],
+   [
+    "G",
+    1,
+    "KeyG"
+   ],
+   [
+    "H",
+    1,
+    "KeyH"
+   ],
+   [
+    "J",
+    1,
+    "KeyJ"
+   ],
+   [
+    "K",
+    1,
+    "KeyK"
+   ],
+   [
+    "L",
+    1,
+    "KeyL"
+   ],
+   [
+    ";",
+    1,
+    "Semicolon"
+   ],
+   [
+    "'",
+    1,
+    "Quote"
+   ],
+   [
+    "Enter",
+    2.25,
+    "Enter"
+   ],
+   [
+    "PgUp",
+    1,
+    "PageUp"
+   ]
+  ],
+  [
+   [
+    "Shift",
+    2.25,
+    "ShiftLeft"
+   ],
+   [
+    "Z",
+    1,
+    "KeyZ"
+   ],
+   [
+    "X",
+    1,
+    "KeyX"
+   ],
+   [
+    "C",
+    1,
+    "KeyC"
+   ],
+   [
+    "V",
+    1,
+    "KeyV"
+   ],
+   [
+    "B",
+    1,
+    "KeyB"
+   ],
+   [
+    "N",
+    1,
+    "KeyN"
+   ],
+   [
+    "M",
+    1,
+    "KeyM"
+   ],
+   [
+    ",",
+    1,
+    "Comma"
+   ],
+   [
+    ".",
+    1,
+    "Period"
+   ],
+   [
+    "/",
+    1,
+    "Slash"
+   ],
+   [
+    "Shift",
+    1.75,
+    "ShiftRight"
+   ],
+   [
+    "↑",
+    1,
+    "ArrowUp"
+   ],
+   [
+    "PgDn",
+    1,
+    "PageDown"
+   ]
+  ],
+  [
+   [
+    "Ctrl",
+    1.25,
+    "ControlLeft"
+   ],
+   [
+    "Win",
+    1.25,
+    "MetaLeft"
+   ],
+   [
+    "Alt",
+    1.25,
+    "AltLeft"
+   ],
+   [
+    "Space",
+    6.25,
+    "Space"
+   ],
+   [
+    "Alt",
+    1,
+    "AltRight"
+   ],
+   [
+    "Fn",
+    1,
+    "Fn"
+   ],
+   [
+    "Ctrl",
+    1,
+    "ControlRight"
+   ],
+   [
+    "←",
+    1,
+    "ArrowLeft"
+   ],
+   [
+    "↓",
+    1,
+    "ArrowDown"
+   ],
+   [
+    "→",
+    1,
+    "ArrowRight"
+   ]
+  ]
+ ],
+ "usb": [],
+ "modes": [
+  {
+   "id": "win",
+   "label": "Windows"
+  },
+  {
+   "id": "mac",
+   "label": "Mac"
+  }
+ ],
+ "variants": "本文件只对应 RS6 V2（68 键、Type-C 有线磁轴）。初代 RS6、RS6 Air、RS6 Ultra、RS6 Cube、RS6+ 各有自己的型号，别套用。",
+ "combos": [
+  {
+   "k": [
+    "Tab"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "开关全部灯光",
+   "tEn": "All lighting on/off",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyQ"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "背光调亮",
+   "tEn": "Brightness up",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyA"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "背光调暗",
+   "tEn": "Brightness down",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyW"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "下一个灯效",
+   "tEn": "Next light effect",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyS"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "上一个灯效",
+   "tEn": "Previous light effect",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyE"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "下一个灯光颜色",
+   "tEn": "Next color",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyD"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "上一个灯光颜色",
+   "tEn": "Previous color",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyR"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "灯效变快",
+   "tEn": "Effect faster",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyF"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "灯效变慢",
+   "tEn": "Effect slower",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Digit1",
+    "Digit2",
+    "Digit3",
+    "Digit4",
+    "Digit5",
+    "Digit6",
+    "Digit7",
+    "Digit8",
+    "Digit9",
+    "Digit0",
+    "Minus",
+    "Equal"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 F1–F12",
+   "tEn": "F1–F12",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual",
+   "each": true
+  },
+  {
+   "k": [
+    "MetaLeft"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "sys",
+   "t": "锁定或解锁 Win",
+   "tEn": "Lock / unlock Win key",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ShiftLeft",
+    "ShiftRight"
+   ],
+   "fn": true,
+   "hold": 3,
+   "g": "sys",
+   "t": "WASD 与方向键互换",
+   "tEn": "Swap WASD and arrows",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual",
+   "each": true
+  },
+  {
+   "k": [
+    "KeyN"
+   ],
+   "fn": true,
+   "hold": 3,
+   "g": "sys",
+   "t": "全键无冲/6 键切换",
+   "tEn": "NKRO / 6KRO",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyM"
+   ],
+   "fn": true,
+   "hold": 3,
+   "g": "sys",
+   "t": "切换 Win/Mac",
+   "tEn": "Switch Win / Mac",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Backspace",
+    "Escape"
+   ],
+   "fn": true,
+   "hold": 5,
+   "g": "sys",
+   "t": "恢复出厂设置",
+   "tEn": "Factory reset",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": true,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0691/4942/5882/files/RS6_V2.pdf?v=1796895949",
+   "kind": "official-manual",
+   "note": "ATK RS6 V2 使用指南（中文页和英文页），含 Fn 组合图和长按秒数"
+  },
+  {
+   "url": "https://www.atk.store/pages/product-manual",
+   "kind": "official-page",
+   "note": "ATK 国际站说明书下载页"
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "USB VID/PID",
+  "右侧一列 PgUp/PgDn 图标键没有 Fn 功能说明"
+ ]
+}

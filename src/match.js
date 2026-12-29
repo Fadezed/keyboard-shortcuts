@@ -18,7 +18,9 @@ export function match(d, models) {
       if (best.length === 1 && /^(bt\d*|ble|2\.?4g(hz)?|usb|dongle|receiver|keyboard|wireless|[35]\.[0-4])*$/.test(rest)) return { id:best[0], ids:best };
       // "_1" is a Bluetooth slot; " 2" may be one or a newer version.
       if (best.length === 1 && /^\d$/.test(rest) && /[_-]\d$/.test(d.productName)) return { id:best[0], ids:best };
-      if (/^\d+$/.test(rest)) return { id:null, ids:best };
+      if (/^\d$/.test(rest)) return { id:null, ids:best };   // "65" is another model, "2" may be a slot
+      // The words around the name differ, but this very USB id is on file for it.
+      if (best.length === 1 && !BORROWED.has(d.vendorId) && models.filter(m => m.usb.some(u => u.vid === d.vendorId && u.pid && u.pid === d.productId && !u.shared)).map(m => m.id).join() === best[0]) return { id:best[0], ids:best };
       return { id:null, ids:best, near:true };
     }
   }

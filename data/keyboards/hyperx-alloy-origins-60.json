@@ -1,0 +1,1048 @@
+{
+ "id": "hyperx-alloy-origins-60",
+ "brand": "HyperX",
+ "brandEn": "HyperX",
+ "name": "HyperX Alloy Origins 60",
+ "nameEn": "HyperX Alloy Origins 60",
+ "aliases": [
+  "Alloy Origins 60",
+  "阿洛伊起源60"
+ ],
+ "type": "mechanical",
+ "layout": "60",
+ "keys": 61,
+ "knob": false,
+ "rows": [
+  [
+   [
+    "Esc",
+    1,
+    "Escape"
+   ],
+   [
+    "1",
+    1,
+    "Digit1"
+   ],
+   [
+    "2",
+    1,
+    "Digit2"
+   ],
+   [
+    "3",
+    1,
+    "Digit3"
+   ],
+   [
+    "4",
+    1,
+    "Digit4"
+   ],
+   [
+    "5",
+    1,
+    "Digit5"
+   ],
+   [
+    "6",
+    1,
+    "Digit6"
+   ],
+   [
+    "7",
+    1,
+    "Digit7"
+   ],
+   [
+    "8",
+    1,
+    "Digit8"
+   ],
+   [
+    "9",
+    1,
+    "Digit9"
+   ],
+   [
+    "0",
+    1,
+    "Digit0"
+   ],
+   [
+    "-",
+    1,
+    "Minus"
+   ],
+   [
+    "=",
+    1,
+    "Equal"
+   ],
+   [
+    "Backspace",
+    2,
+    "Backspace"
+   ]
+  ],
+  [
+   [
+    "Tab",
+    1.5,
+    "Tab"
+   ],
+   [
+    "Q",
+    1,
+    "KeyQ"
+   ],
+   [
+    "W",
+    1,
+    "KeyW"
+   ],
+   [
+    "E",
+    1,
+    "KeyE"
+   ],
+   [
+    "R",
+    1,
+    "KeyR"
+   ],
+   [
+    "T",
+    1,
+    "KeyT"
+   ],
+   [
+    "Y",
+    1,
+    "KeyY"
+   ],
+   [
+    "U",
+    1,
+    "KeyU"
+   ],
+   [
+    "I",
+    1,
+    "KeyI"
+   ],
+   [
+    "O",
+    1,
+    "KeyO"
+   ],
+   [
+    "P",
+    1,
+    "KeyP"
+   ],
+   [
+    "[",
+    1,
+    "BracketLeft"
+   ],
+   [
+    "]",
+    1,
+    "BracketRight"
+   ],
+   [
+    "\\",
+    1.5,
+    "Backslash"
+   ]
+  ],
+  [
+   [
+    "Caps",
+    1.75,
+    "CapsLock"
+   ],
+   [
+    "A",
+    1,
+    "KeyA"
+   ],
+   [
+    "S",
+    1,
+    "KeyS"
+   ],
+   [
+    "D",
+    1,
+    "KeyD"
+   ],
+   [
+    "F",
+    1,
+    "KeyF"
+   ],
+   [
+    "G",
+    1,
+    "KeyG"
+   ],
+   [
+    "H",
+    1,
+    "KeyH"
+   ],
+   [
+    "J",
+    1,
+    "KeyJ"
+   ],
+   [
+    "K",
+    1,
+    "KeyK"
+   ],
+   [
+    "L",
+    1,
+    "KeyL"
+   ],
+   [
+    ";",
+    1,
+    "Semicolon"
+   ],
+   [
+    "'",
+    1,
+    "Quote"
+   ],
+   [
+    "Enter",
+    2.25,
+    "Enter"
+   ]
+  ],
+  [
+   [
+    "Shift",
+    2.25,
+    "ShiftLeft"
+   ],
+   [
+    "Z",
+    1,
+    "KeyZ"
+   ],
+   [
+    "X",
+    1,
+    "KeyX"
+   ],
+   [
+    "C",
+    1,
+    "KeyC"
+   ],
+   [
+    "V",
+    1,
+    "KeyV"
+   ],
+   [
+    "B",
+    1,
+    "KeyB"
+   ],
+   [
+    "N",
+    1,
+    "KeyN"
+   ],
+   [
+    "M",
+    1,
+    "KeyM"
+   ],
+   [
+    ",",
+    1,
+    "Comma"
+   ],
+   [
+    ".",
+    1,
+    "Period"
+   ],
+   [
+    "/",
+    1,
+    "Slash"
+   ],
+   [
+    "Shift",
+    2.75,
+    "ShiftRight"
+   ]
+  ],
+  [
+   [
+    "Ctrl",
+    1.25,
+    "ControlLeft"
+   ],
+   [
+    "Win",
+    1.25,
+    "MetaLeft"
+   ],
+   [
+    "Alt",
+    1.25,
+    "AltLeft"
+   ],
+   [
+    "Space",
+    6.25,
+    "Space"
+   ],
+   [
+    "Alt",
+    1.25,
+    "AltRight"
+   ],
+   [
+    "Menu",
+    1.25,
+    "ContextMenu"
+   ],
+   [
+    "Ctrl",
+    1.25,
+    "ControlRight"
+   ],
+   [
+    "Fn",
+    1.25,
+    "Fn"
+   ]
+  ]
+ ],
+ "usb": [],
+ "modes": [
+  {
+   "id": "win",
+   "label": "Windows"
+  }
+ ],
+ "variants": "本文件是 Alloy Origins 60（有线，美式 ANSI）。全尺寸、Core、65 版不适用（65 的键位不同）。快捷功能印在键帽侧面；官方快速指南只列功能、没标在哪个键上，键的位置按两家评测的实物照片。",
+ "combos": [
+  {
+   "k": [
+    "KeyJ",
+    "KeyK",
+    "KeyL"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "sys",
+   "t": "切换板载配置",
+   "tEn": "Onboard profiles",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0,
+    2,
+    3
+   ],
+   "sure": "two",
+   "each": true
+  },
+  {
+   "k": [
+    "KeyV"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "上一曲",
+   "tEn": "Previous track",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0,
+    2,
+    3
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "KeyB"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "播放/暂停",
+   "tEn": "Play / pause",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0,
+    2,
+    3
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "KeyN"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "下一曲",
+   "tEn": "Next track",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0,
+    2,
+    3
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "KeyM"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "静音",
+   "tEn": "Mute",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0,
+    2,
+    3
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Comma"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "音量减",
+   "tEn": "Volume down",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0,
+    2,
+    3
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Period"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "音量加",
+   "tEn": "Volume up",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0,
+    2,
+    3
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "KeyI"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "sys",
+   "t": "游戏模式开关",
+   "tEn": "Game Mode on/off",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0,
+    2,
+    3
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "KeyG"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "背光调暗",
+   "tEn": "Backlight down",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0,
+    2,
+    3
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "KeyH"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "背光调亮",
+   "tEn": "Backlight up",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0,
+    2,
+    3
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Digit1"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 F1",
+   "tEn": "Type F1",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2,
+    3
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Digit2"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 F2",
+   "tEn": "Type F2",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2,
+    3
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Digit3"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 F3",
+   "tEn": "Type F3",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2,
+    3
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Digit4"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 F4",
+   "tEn": "Type F4",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2,
+    3
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Digit5"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 F5",
+   "tEn": "Type F5",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2,
+    3
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Digit6"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 F6",
+   "tEn": "Type F6",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2,
+    3
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Digit7"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 F7",
+   "tEn": "Type F7",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2,
+    3
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Digit8"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 F8",
+   "tEn": "Type F8",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2,
+    3
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Digit9"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 F9",
+   "tEn": "Type F9",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2,
+    3
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Digit0"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 F10",
+   "tEn": "Type F10",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2,
+    3
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Minus"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 F11",
+   "tEn": "Type F11",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2,
+    3
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Equal"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 F12",
+   "tEn": "Type F12",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2,
+    3
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Escape"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 ` 和 ~",
+   "tEn": "Type ` / ~",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2,
+    3
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Backspace"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 Delete",
+   "tEn": "Delete",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2,
+    3
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "KeyO"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 Insert",
+   "tEn": "Insert",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2,
+    3
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "KeyP"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 PgUp",
+   "tEn": "Page Up",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2,
+    3
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "BracketLeft"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 Home",
+   "tEn": "Home",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2,
+    3
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "BracketRight"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 PrtSc",
+   "tEn": "Print Screen",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2,
+    3
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Semicolon"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 PgDn",
+   "tEn": "Page Down",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2,
+    3
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Quote"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 End",
+   "tEn": "End",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2,
+    3
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "Slash"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "方向键 上",
+   "tEn": "Arrow up",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2,
+    3
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "AltRight"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "方向键 左",
+   "tEn": "Arrow left",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2,
+    3
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "ContextMenu"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "方向键 下",
+   "tEn": "Arrow down",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2,
+    3
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "ControlRight"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "方向键 右",
+   "tEn": "Arrow right",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2,
+    3
+   ],
+   "sure": "two"
+  },
+  {
+   "k": [
+    "AltLeft",
+    "Space"
+   ],
+   "fn": true,
+   "hold": true,
+   "g": "sys",
+   "t": "恢复出厂设置",
+   "tEn": "Factory reset",
+   "modes": [
+    "win"
+   ],
+   "danger": true,
+   "src": [
+    1
+   ],
+   "sure": "manual"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://media.kingston.com/support/downloads/HX-Alloy-Origins-60-QSG.pdf",
+   "kind": "official-manual",
+   "note": "HyperX 官方快速指南：Fn 功能清单"
+  },
+  {
+   "url": "https://supportcenter.hyperx.com/articles/alloy-origins-60/how-do-i-reset-the-hyperx-alloy-origins-60-keyboard/68d6c98e7579af534d6cc65f",
+   "kind": "official-page",
+   "note": "HyperX 支持中心的复位说明：按住到灯光闪烁"
+  },
+  {
+   "url": "https://www.tomshardware.com/reviews/hyperx-alloy-origins-60-review-big-wins-small-keyboard",
+   "kind": "review",
+   "note": "Tom's Hardware 评测实拍，键帽侧面印字"
+  },
+  {
+   "url": "https://www.highgroundgaming.com/hyperx-alloy-origins-60-mechanical-gaming-keyboard-review/",
+   "kind": "review",
+   "note": "HighGround Gaming 评测实拍，键帽侧面印字"
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "复位要按几秒，官方只写“按到灯光闪烁”",
+  "配置 1–3 和 J、K、L 的对应顺序按键位从左到右推断",
+  "没有查到可靠的 VID/PID"
+ ]
+}

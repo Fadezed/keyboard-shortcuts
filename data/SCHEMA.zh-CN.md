@@ -8,7 +8,7 @@
   "brand": "狼蛛", "brandEn": "AULA",
   "name": "狼蛛 F75", "nameEn": "AULA F75",
   "aliases": ["Aula F75", "EPOMAKER x AULA F75"],
-  "layout": "75", "keys": 80, "knob": true,
+  "type": "mechanical", "layout": "75", "keys": 80, "knob": true,
   "rows": [[["Esc",1,"Escape"],["",0.5],["F1",1,"F1"]]],
   "usb": [{"vid": null, "pid": null, "productName": null, "via": "usb|bt|2.4g", "source": "url"}],
   "modes": [{"id": "win", "label": "Windows"}, {"id": "mac", "label": "Mac"}],
@@ -23,8 +23,10 @@
 }
 ```
 
+- `type`：`mechanical` 机械｜`magnetic` 磁轴｜`membrane` 薄膜｜`scissor` 剪刀脚（筛选时归到薄膜）｜`capacitive` 静电容。同一品牌的 `brand`、`brandEn` 要写得一样，首页按它分组。
 - `rows`：每行从左到右 `[键帽文字, 宽度(1u=1), KeyboardEvent.code]`；空隙写 `["", 宽度]`（没有 code）。方向键区、旋钮不进 rows 里编造；Fn 键的 code 写 `Fn`。
 - `k`：Fn 之外要按的键，用 KeyboardEvent.code；几个键轮着用（如 1/2/3）就写多个，并加 `"each": true`。同时按的多键不加 each。
+- 键盘有第二个 Fn 键：它的 code 写 `Fn2`，走它的组合写 `"via": "Fn2"`，`k` 里不写它。
 - `fn: false` 表示不用按 Fn。`hold` 是长按秒数，0 为单击，说明书只写“长按”没写秒数就写 true。
 - `fixed: true`：换系统时 Alt 和 Win/Cmd 不对调位置的键盘（如 HHKB）。
 - `g`：light 背光｜side 侧灯、灯条、氛围灯、logo 灯｜link 蓝牙、2.4G、配对、有线｜sys Win/Mac 切换、锁 Win、恢复出厂、电量、F 键模式｜screen 屏幕｜media 声音播放｜other 其他。

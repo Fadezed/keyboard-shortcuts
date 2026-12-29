@@ -8,6 +8,7 @@
   "MCHOSE X75",
   "迈从 X75 三模"
  ],
+ "type": "mechanical",
  "layout": "75",
  "keys": 82,
  "knob": true,

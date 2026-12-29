@@ -9,6 +9,7 @@
     "Logitech K380",
     "K380 Multi-Device"
   ],
+  "type": "scissor",
   "layout": "75",
   "keys": 79,
   "knob": false,

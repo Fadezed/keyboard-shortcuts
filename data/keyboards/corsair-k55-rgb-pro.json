@@ -1,0 +1,840 @@
+{
+ "id": "corsair-k55-rgb-pro",
+ "brand": "海盗船",
+ "brandEn": "Corsair",
+ "name": "海盗船 K55 RGB PRO",
+ "nameEn": "Corsair K55 RGB PRO",
+ "aliases": [
+  "K55 RGB PRO",
+  "Corsair K55 RGB Pro"
+ ],
+ "type": "membrane",
+ "layout": "100",
+ "keys": 110,
+ "knob": false,
+ "rows": [
+  [
+   [
+    "G1",
+    1,
+    "G1"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "Esc",
+    1,
+    "Escape"
+   ],
+   [
+    "",
+    1
+   ],
+   [
+    "F1",
+    1,
+    "F1"
+   ],
+   [
+    "F2",
+    1,
+    "F2"
+   ],
+   [
+    "F3",
+    1,
+    "F3"
+   ],
+   [
+    "F4",
+    1,
+    "F4"
+   ],
+   [
+    "",
+    0.5
+   ],
+   [
+    "F5",
+    1,
+    "F5"
+   ],
+   [
+    "F6",
+    1,
+    "F6"
+   ],
+   [
+    "F7",
+    1,
+    "F7"
+   ],
+   [
+    "F8",
+    1,
+    "F8"
+   ],
+   [
+    "",
+    0.5
+   ],
+   [
+    "F9",
+    1,
+    "F9"
+   ],
+   [
+    "F10",
+    1,
+    "F10"
+   ],
+   [
+    "F11",
+    1,
+    "F11"
+   ],
+   [
+    "F12",
+    1,
+    "F12"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "PrtSc",
+    1,
+    "PrintScreen"
+   ],
+   [
+    "ScrLk",
+    1,
+    "ScrollLock"
+   ],
+   [
+    "Pause",
+    1,
+    "Pause"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "",
+    4
+   ]
+  ],
+  [
+   [
+    "G2",
+    1,
+    "G2"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "`",
+    1,
+    "Backquote"
+   ],
+   [
+    "1",
+    1,
+    "Digit1"
+   ],
+   [
+    "2",
+    1,
+    "Digit2"
+   ],
+   [
+    "3",
+    1,
+    "Digit3"
+   ],
+   [
+    "4",
+    1,
+    "Digit4"
+   ],
+   [
+    "5",
+    1,
+    "Digit5"
+   ],
+   [
+    "6",
+    1,
+    "Digit6"
+   ],
+   [
+    "7",
+    1,
+    "Digit7"
+   ],
+   [
+    "8",
+    1,
+    "Digit8"
+   ],
+   [
+    "9",
+    1,
+    "Digit9"
+   ],
+   [
+    "0",
+    1,
+    "Digit0"
+   ],
+   [
+    "-",
+    1,
+    "Minus"
+   ],
+   [
+    "=",
+    1,
+    "Equal"
+   ],
+   [
+    "Backspace",
+    2,
+    "Backspace"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "Ins",
+    1,
+    "Insert"
+   ],
+   [
+    "Home",
+    1,
+    "Home"
+   ],
+   [
+    "PgUp",
+    1,
+    "PageUp"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "Num",
+    1,
+    "NumLock"
+   ],
+   [
+    "/",
+    1,
+    "NumpadDivide"
+   ],
+   [
+    "*",
+    1,
+    "NumpadMultiply"
+   ],
+   [
+    "-",
+    1,
+    "NumpadSubtract"
+   ]
+  ],
+  [
+   [
+    "G3",
+    1,
+    "G3"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "Tab",
+    1.5,
+    "Tab"
+   ],
+   [
+    "Q",
+    1,
+    "KeyQ"
+   ],
+   [
+    "W",
+    1,
+    "KeyW"
+   ],
+   [
+    "E",
+    1,
+    "KeyE"
+   ],
+   [
+    "R",
+    1,
+    "KeyR"
+   ],
+   [
+    "T",
+    1,
+    "KeyT"
+   ],
+   [
+    "Y",
+    1,
+    "KeyY"
+   ],
+   [
+    "U",
+    1,
+    "KeyU"
+   ],
+   [
+    "I",
+    1,
+    "KeyI"
+   ],
+   [
+    "O",
+    1,
+    "KeyO"
+   ],
+   [
+    "P",
+    1,
+    "KeyP"
+   ],
+   [
+    "[",
+    1,
+    "BracketLeft"
+   ],
+   [
+    "]",
+    1,
+    "BracketRight"
+   ],
+   [
+    "\\",
+    1.5,
+    "Backslash"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "Del",
+    1,
+    "Delete"
+   ],
+   [
+    "End",
+    1,
+    "End"
+   ],
+   [
+    "PgDn",
+    1,
+    "PageDown"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "7",
+    1,
+    "Numpad7"
+   ],
+   [
+    "8",
+    1,
+    "Numpad8"
+   ],
+   [
+    "9",
+    1,
+    "Numpad9"
+   ],
+   [
+    "+",
+    1,
+    "NumpadAdd"
+   ]
+  ],
+  [
+   [
+    "G4",
+    1,
+    "G4"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "Caps",
+    1.75,
+    "CapsLock"
+   ],
+   [
+    "A",
+    1,
+    "KeyA"
+   ],
+   [
+    "S",
+    1,
+    "KeyS"
+   ],
+   [
+    "D",
+    1,
+    "KeyD"
+   ],
+   [
+    "F",
+    1,
+    "KeyF"
+   ],
+   [
+    "G",
+    1,
+    "KeyG"
+   ],
+   [
+    "H",
+    1,
+    "KeyH"
+   ],
+   [
+    "J",
+    1,
+    "KeyJ"
+   ],
+   [
+    "K",
+    1,
+    "KeyK"
+   ],
+   [
+    "L",
+    1,
+    "KeyL"
+   ],
+   [
+    ";",
+    1,
+    "Semicolon"
+   ],
+   [
+    "'",
+    1,
+    "Quote"
+   ],
+   [
+    "Enter",
+    2.25,
+    "Enter"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "",
+    3
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "4",
+    1,
+    "Numpad4"
+   ],
+   [
+    "5",
+    1,
+    "Numpad5"
+   ],
+   [
+    "6",
+    1,
+    "Numpad6"
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  [
+   [
+    "G5",
+    1,
+    "G5"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "Shift",
+    2.25,
+    "ShiftLeft"
+   ],
+   [
+    "Z",
+    1,
+    "KeyZ"
+   ],
+   [
+    "X",
+    1,
+    "KeyX"
+   ],
+   [
+    "C",
+    1,
+    "KeyC"
+   ],
+   [
+    "V",
+    1,
+    "KeyV"
+   ],
+   [
+    "B",
+    1,
+    "KeyB"
+   ],
+   [
+    "N",
+    1,
+    "KeyN"
+   ],
+   [
+    "M",
+    1,
+    "KeyM"
+   ],
+   [
+    ",",
+    1,
+    "Comma"
+   ],
+   [
+    ".",
+    1,
+    "Period"
+   ],
+   [
+    "/",
+    1,
+    "Slash"
+   ],
+   [
+    "Shift",
+    2.75,
+    "ShiftRight"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "",
+    1
+   ],
+   [
+    "↑",
+    1,
+    "ArrowUp"
+   ],
+   [
+    "",
+    1
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "1",
+    1,
+    "Numpad1"
+   ],
+   [
+    "2",
+    1,
+    "Numpad2"
+   ],
+   [
+    "3",
+    1,
+    "Numpad3"
+   ],
+   [
+    "Ent",
+    1,
+    "NumpadEnter"
+   ]
+  ],
+  [
+   [
+    "G6",
+    1,
+    "G6"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "Ctrl",
+    1.25,
+    "ControlLeft"
+   ],
+   [
+    "Win",
+    1.25,
+    "MetaLeft"
+   ],
+   [
+    "Alt",
+    1.25,
+    "AltLeft"
+   ],
+   [
+    "Space",
+    6.25,
+    "Space"
+   ],
+   [
+    "Alt",
+    1.25,
+    "AltRight"
+   ],
+   [
+    "Fn",
+    1.25,
+    "Fn"
+   ],
+   [
+    "Menu",
+    1.25,
+    "ContextMenu"
+   ],
+   [
+    "Ctrl",
+    1.25,
+    "ControlRight"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "←",
+    1,
+    "ArrowLeft"
+   ],
+   [
+    "↓",
+    1,
+    "ArrowDown"
+   ],
+   [
+    "→",
+    1,
+    "ArrowRight"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "0",
+    2,
+    "Numpad0"
+   ],
+   [
+    ".",
+    1,
+    "NumpadDecimal"
+   ],
+   [
+    "",
+    1
+   ]
+  ]
+ ],
+ "usb": [
+  {
+   "vid": 6940,
+   "pid": 7076,
+   "productName": null,
+   "via": "usb",
+   "source": "https://github.com/CalcProgrammer1/OpenRGB/blob/master/Controllers/CorsairPeripheralV2Controller/CorsairPeripheralV2Devices.h"
+  }
+ ],
+ "variants": "本文件是有线薄膜版 K55 RGB PRO（说明书 49-002202，型号 RGP0118，按美式布局画）。K55 RGB PRO XT、K55 CORE、老款 K55 RGB 都不适用。录宏、亮度、Win 锁定、音量和媒体键是上方独立按键，不在图上。灯效快捷键只在 iCUE 没运行时有效。",
+ "combos": [
+  {
+   "k": [
+    "Digit1",
+    "Digit2",
+    "Digit3",
+    "Digit4",
+    "Digit5"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "改第1–5区颜色",
+   "tEn": "Change color of zone 1-5",
+   "each": true,
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Digit6",
+    "Digit7",
+    "Digit8",
+    "Digit9",
+    "Digit0"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "换灯效（共5种）",
+   "tEn": "Pick a lighting effect",
+   "each": true,
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Backquote"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "回到默认灯效",
+   "tEn": "Reset to default effect",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Minus"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "灯效调慢",
+   "tEn": "Effect slower",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Equal"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "灯效调快",
+   "tEn": "Effect faster",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "BracketLeft"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "灯效向左转",
+   "tEn": "Rotate effect left",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "BracketRight"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "灯效向右转",
+   "tEn": "Rotate effect right",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Escape"
+   ],
+   "fn": false,
+   "hold": 2,
+   "g": "sys",
+   "t": "插线时按住恢复出厂",
+   "tEn": "Hold while plugging in: factory reset",
+   "danger": true,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://assets.corsair.com/image/upload/corsairmedia/sys_master/productcontent/49_002202_AA_AP_K55_RGB_PRO_QSG_Web.pdf",
+   "kind": "official-manual",
+   "note": "K55 RGB PRO 快速指南（英中日韩）：灯效组合键、恢复出厂、独立热键"
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "调速和转向只对部分灯效有效"
+ ]
+}

@@ -9,6 +9,7 @@
   "MCHOSE ACE68",
   "迈从 ACE68"
  ],
+ "type": "magnetic",
  "layout": "65",
  "keys": 68,
  "knob": false,

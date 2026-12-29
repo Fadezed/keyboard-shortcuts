@@ -2,7 +2,7 @@
 import { build } from 'esbuild';
 import { createHash } from 'node:crypto';
 import { copyFileSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
-import { esc, flow, boardFor, board, kbCombos, kbMarks, kbList, kbFilter, icon, mini, T } from './src/render.js';
+import { esc, flow, boardFor, board, kbCombos, kbMarks, fnKeys, kbList, kbFilter, icon, mini, T } from './src/render.js';
 import { SKINS, PLAIN, look, pageVars } from './src/skins.js';
 import { tidy } from './src/tidy.js';
 
@@ -12,7 +12,9 @@ const load = d => readdirSync(d).filter(f => f.endsWith('.json')).map(f => read(
 const { order, index } = read('data/list.json');
 const all = load('data/keyboards').map(tidy);
 for (const id of order) if (!SKINS[id]) throw new Error('no look for ' + id);
-const models = order.map(id => all.find(k => k.id === id) || (() => { throw new Error('no data for ' + id); })());
+const inOrder = order.map(id => all.find(k => k.id === id) || (() => { throw new Error('no data for ' + id); })());
+// Brands in the order they first appear in the list, each brand's boards together.
+const models = [...new Set(inOrder.map(k => k.brandEn))].flatMap(b => inOrder.filter(k => k.brandEn === b));
 const SHORT = read('data/keycap-words-en.json');
 const APP_ORDER = ['macos', 'windows', 'feishu', 'vscode', 'photoshop', 'excel'];
 const apps = APP_ORDER.map(id => read(`data/apps/${id}.json`)).map(a => ({ id:a.id, name:a.name, nameEn:a.nameEn, groups:a.groups.map(g => ({ ...g, items:g.items.map(({ src, sure, ...it }) => SHORT[it.tEn] ? { ...it, sEn:SHORT[it.tEn] } : it) })) }));
@@ -64,11 +66,15 @@ const view = ({ lang, h, boardHtml = '', filter = '', list = '', source = '', hi
 <div class="groups" id="groups">${list}</div>
 ${source}</section>`;
 
+// What people shop by: a scissor board is sold as a membrane one.
+const TYPES = [['mechanical', '机械', 'Mechanical'], ['magnetic', '磁轴', 'Magnetic'], ['membrane', '薄膜', 'Membrane'], ['capacitive', '静电容', 'Capacitive']], typeOf = k => k.type === 'scissor' ? 'membrane' : k.type;
 const TOPICS = { light:['背光', 'backlight'], side:['灯条', 'side lights'], link:['蓝牙', 'Bluetooth'], os:['Mac/Win 切换', 'Mac/Win switch'], reset:['恢复出厂', 'reset'], media:['音量', 'media keys'] };
 const urls = [];
 for (const lang of ['zh', 'en']) {
   const other = lang === 'en' ? 'zh' : 'en', n = models.length;
-  const cards = models.map(k => `<a class="model" href="${PATH[lang]}${k.id}/" data-model="${k.id}"><span>${mini(k.id, flow(k.rows))}</span><b>${esc(nameOf(k, lang)).replace(/\S+-\S+/g, '<span>$&</span>')}</b></a>`).join('\n');
+  const cards = models.map(k => `<a class="model" href="${PATH[lang]}${k.id}/" data-model="${k.id}" data-brand="${esc(k.brandEn)}" data-type="${typeOf(k)}"><span>${mini(k.id, flow(k.rows))}</span><b>${esc(nameOf(k, lang)).replace(/\S+-\S+/g, '<span>$&</span>')}</b></a>`).join('\n');
+  const chip = (by, id, text) => `<button type="button" data-by="${by}" data-id="${esc(id)}" aria-pressed="${!id}">${esc(text)}</button>`;
+  const sift = `<div class="sift" id="sift"><div class="filter" role="group" aria-label="${lang === 'en' ? 'Type' : '类型'}">${chip('', '', T[lang].all)}${TYPES.filter(([t]) => models.some(k => typeOf(k) === t)).map(([t, zh, en]) => chip('type', t, lang === 'en' ? en : zh)).join('')}</div><div class="filter" role="group" aria-label="${lang === 'en' ? 'Brand' : '品牌'}">${[...new Map(models.map(k => [k.brandEn, k])).values()].map(k => chip('brand', k.brandEn, lang === 'en' ? k.brandEn : k.brand)).join('')}</div></div>`;
   const idx = models.map(k => ({ id:k.id, words:words(k), names:(k.usb || []).filter(u => u.productName && !u.shared && !u.maybe).map(u => u.productName), maybe:(k.usb || []).filter(u => u.maybe).map(u => u.productName), usb:(k.usb || []).filter(u => u.vid).map(({ vid, pid, brand, shared, mode }) => ({ vid, pid, brand, shared, mode })) }));
   const h1 = lang === 'en' ? 'See every shortcut your keyboard has' : '看看你的键盘有哪些快捷键';
   const title = lang === 'en' ? 'Keyboard Shortcut Finder: Fn Keys for Your Exact Keyboard' : '键盘快捷键查询：识别外接键盘，查背光、蓝牙和 Fn 组合键';
@@ -77,6 +83,7 @@ for (const lang of ['zh', 'en']) {
 <section id="start"><h1 id="ask">${h1}</h1>
 <div class="acts"><button class="go" id="go" type="button" hidden>${icon('keyboard')}${lang === 'en' ? 'Identify my keyboard' : '识别键盘'}</button><label class="find">${icon('search')}<input id="find" type="search" autocomplete="off" spellcheck="false" placeholder="${lang === 'en' ? 'Search for a model' : '搜型号'}" aria-label="${lang === 'en' ? 'Search for a model' : '搜型号'}"></label><button class="alt" id="all" type="button" hidden>${lang === 'en' ? 'Not in the list? Show every device' : '没看到我的键盘，列出全部设备'}</button><button class="txt" id="generic" type="button">${lang === 'en' ? 'App shortcuts' : '只查软件快捷键'}${icon('arrow')}</button></div>
 <p id="nobody" hidden>${lang === 'en' ? 'We do not have this model yet' : '还没有这个型号'}</p>
+${sift}
 <nav class="models" id="models-list" aria-label="${lang === 'en' ? 'Keyboards' : '键盘型号'}">${cards}</nav></section>
 ${view({ lang, h:'', hidden:true })}
 </main><script type="application/json" id="models">${data(idx)}</script>`;
@@ -95,7 +102,7 @@ ${view({ lang, h:'', hidden:true })}
     out(path + 'index.html', shell({ lang, path, other:`${PATH[other]}${k.id}/`, page:'model', id:k.id, indexed,
       title:lang === 'en' ? `${name} Shortcuts: ${topics.slice(0, 3).join(', ')}` : `${name} 快捷键：${topics.slice(0, 3).join('、')}`,
       description:lang === 'en' ? `Shortcuts of the ${name}, on a picture of the keyboard: ${topics.join(', ')}.` : `${name} 的快捷键，标在键盘图上：${topics.join('、')}。按一下键就能看到它的功能。`,
-      body:`<main>${view({ lang, h:name + (lang === 'en' ? ' shortcuts' : ' 快捷键'), ratio:layout.cols / layout.rows, boardHtml:board({ skin:SKINS[k.id], layout:shown, marks:kbMarks(combos, lang, layout.cols) }), filter:kbFilter(combos, '', lang), list:kbList(combos, shown, lang, os), source })}</main><script type="application/json" id="kb">${data(page)}</script>` }));
+      body:`<main>${view({ lang, h:name + (lang === 'en' ? ' shortcuts' : ' 快捷键'), ratio:layout.cols / layout.rows, boardHtml:board({ skin:SKINS[k.id], layout:shown, held:fnKeys(combos), marks:kbMarks(combos, lang, layout.cols) }), filter:kbFilter(combos, '', lang), list:kbList(combos, shown, lang, os), source })}</main><script type="application/json" id="kb">${data(page)}</script>` }));
     if (indexed) urls.push(path);
   }
 }

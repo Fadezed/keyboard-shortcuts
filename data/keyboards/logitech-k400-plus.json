@@ -1,0 +1,540 @@
+{
+ "id": "logitech-k400-plus",
+ "brand": "罗技",
+ "brandEn": "Logitech",
+ "name": "罗技 K400 Plus",
+ "nameEn": "Logitech K400 Plus",
+ "aliases": [
+  "K400 Plus",
+  "Logitech K400 Plus"
+ ],
+ "type": "membrane",
+ "layout": "75",
+ "keys": 79,
+ "knob": false,
+ "rows": [
+  [
+   ["Esc",1,"Escape"],
+   ["F1",1,"F1"],
+   ["F2",1,"F2"],
+   ["F3",1,"F3"],
+   ["F4",1,"F4"],
+   ["F5",1,"F5"],
+   ["F6",1,"F6"],
+   ["F7",1,"F7"],
+   ["F8",1,"F8"],
+   ["F9",1,"F9"],
+   ["F10",1,"F10"],
+   ["F11",1,"F11"],
+   ["F12",1,"F12"],
+   ["Ins",1,"Insert"],
+   ["Del",1,"Delete"]
+  ],
+  [
+   ["`",1,"Backquote"],
+   ["1",1,"Digit1"],
+   ["2",1,"Digit2"],
+   ["3",1,"Digit3"],
+   ["4",1,"Digit4"],
+   ["5",1,"Digit5"],
+   ["6",1,"Digit6"],
+   ["7",1,"Digit7"],
+   ["8",1,"Digit8"],
+   ["9",1,"Digit9"],
+   ["0",1,"Digit0"],
+   ["-",1,"Minus"],
+   ["=",1,"Equal"],
+   ["Back",2,"Backspace"]
+  ],
+  [
+   ["Tab",1.5,"Tab"],
+   ["Q",1,"KeyQ"],
+   ["W",1,"KeyW"],
+   ["E",1,"KeyE"],
+   ["R",1,"KeyR"],
+   ["T",1,"KeyT"],
+   ["Y",1,"KeyY"],
+   ["U",1,"KeyU"],
+   ["I",1,"KeyI"],
+   ["O",1,"KeyO"],
+   ["P",1,"KeyP"],
+   ["[",1,"BracketLeft"],
+   ["]",1,"BracketRight"],
+   ["\\",1.5,"Backslash"]
+  ],
+  [
+   ["Caps Lock",1.75,"CapsLock"],
+   ["A",1,"KeyA"],
+   ["S",1,"KeyS"],
+   ["D",1,"KeyD"],
+   ["F",1,"KeyF"],
+   ["G",1,"KeyG"],
+   ["H",1,"KeyH"],
+   ["J",1,"KeyJ"],
+   ["K",1,"KeyK"],
+   ["L",1,"KeyL"],
+   [";",1,"Semicolon"],
+   ["'",1,"Quote"],
+   ["Enter",2.25,"Enter"]
+  ],
+  [
+   ["Shift",2.25,"ShiftLeft"],
+   ["Z",1,"KeyZ"],
+   ["X",1,"KeyX"],
+   ["C",1,"KeyC"],
+   ["V",1,"KeyV"],
+   ["B",1,"KeyB"],
+   ["N",1,"KeyN"],
+   ["M",1,"KeyM"],
+   [",",1,"Comma"],
+   [".",1,"Period"],
+   ["/",1,"Slash"],
+   ["Shift",2.75,"ShiftRight"]
+  ],
+  [
+   ["Ctrl",1.25,"ControlLeft"],
+   ["Fn",1,"Fn"],
+   ["Win",1.25,"MetaLeft"],
+   ["Alt",1.25,"AltLeft"],
+   ["Space",5.25,"Space"],
+   ["Alt",1,"AltRight"],
+   ["Ctrl",1,"ControlRight"],
+   ["◄",1,"ArrowLeft"],
+   ["▲",0.5,"ArrowUp"],
+   ["▼",0.5,"ArrowDown"],
+   ["►",1,"ArrowRight"]
+  ]
+ ],
+ "usb": [
+  {
+   "vid": 1133,
+   "pid": null,
+   "productName": null,
+   "via": "2.4g",
+   "brand": true,
+   "shared": true,
+   "source": "046D is Logitech's own vendor id; the receiver does not say which keyboard is behind it"
+  }
+ ],
+ "modes": [
+  {
+   "id": "win",
+   "label": "Windows"
+  }
+ ],
+ "variants": "本文件是带触摸板的 K400 Plus（型号 Y-R0055，美式键位）。触摸板上方的静音、音量减、音量加是独立按钮，左上角黄色键是鼠标左键，都没画进键盘。F 键行默认是导航和媒体功能，装罗技软件可改成默认 F1–F12。初代 K400、K400r 不适用。",
+ "combos": [
+  {
+   "k": [
+    "F1"
+   ],
+   "fn": false,
+   "hold": 0,
+   "g": "other",
+   "t": "后退",
+   "tEn": "Back",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F2"
+   ],
+   "fn": false,
+   "hold": 0,
+   "g": "other",
+   "t": "主页",
+   "tEn": "Home",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F3"
+   ],
+   "fn": false,
+   "hold": 0,
+   "g": "other",
+   "t": "切换应用",
+   "tEn": "App switcher",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F4"
+   ],
+   "fn": false,
+   "hold": 0,
+   "g": "other",
+   "t": "菜单键",
+   "tEn": "Menu",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F5"
+   ],
+   "fn": false,
+   "hold": 0,
+   "g": "other",
+   "t": "搜索",
+   "tEn": "Search",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F6"
+   ],
+   "fn": false,
+   "hold": 0,
+   "g": "other",
+   "t": "显示/隐藏桌面",
+   "tEn": "Show/hide desktop",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F7"
+   ],
+   "fn": false,
+   "hold": 0,
+   "g": "other",
+   "t": "最大化窗口",
+   "tEn": "Maximize window",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F8"
+   ],
+   "fn": false,
+   "hold": 0,
+   "g": "other",
+   "t": "切换显示屏幕",
+   "tEn": "Switch screen",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F9"
+   ],
+   "fn": false,
+   "hold": 0,
+   "g": "media",
+   "t": "打开媒体播放器",
+   "tEn": "Media",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F10"
+   ],
+   "fn": false,
+   "hold": 0,
+   "g": "media",
+   "t": "上一曲",
+   "tEn": "Previous track",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F11"
+   ],
+   "fn": false,
+   "hold": 0,
+   "g": "media",
+   "t": "播放/暂停",
+   "tEn": "Play / pause",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F12"
+   ],
+   "fn": false,
+   "hold": 0,
+   "g": "media",
+   "t": "下一曲",
+   "tEn": "Next track",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8",
+    "F9",
+    "F10",
+    "F11",
+    "F12"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 F1–F12",
+   "tEn": "Use F1–F12",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual",
+   "each": true
+  },
+  {
+   "k": [
+    "Insert"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "sys",
+   "t": "让电脑睡眠",
+   "tEn": "PC sleep",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Backspace"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "screen",
+   "t": "截图",
+   "tEn": "Print screen",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "CapsLock"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "Scroll Lock",
+   "tEn": "Scroll Lock",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ArrowLeft"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "Home",
+   "tEn": "Home",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ArrowRight"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "End",
+   "tEn": "End",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ArrowUp"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "上翻页",
+   "tEn": "Page up",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ArrowDown"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "下翻页",
+   "tEn": "Page down",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://support.logi.com/hc/en-us/articles/360023264334",
+   "kind": "official-page",
+   "note": "快捷键与功能键表：各图标功能、Fn 组合、按住 Fn 用 F 键"
+  },
+  {
+   "url": "https://resource.logitech.com/content/dam/logitech/en/products/keyboards/k400-plus/gallery/k400-plus-black-gallery-1-uk.png",
+   "kind": "official-page",
+   "note": "官方产品图（英式）：F1–F12 上的图标顺序"
+  },
+  {
+   "url": "https://support.logi.com/hc/en-us/articles/360023263714",
+   "kind": "official-page",
+   "note": "F 键默认导航/媒体，软件里可改"
+  },
+  {
+   "url": "https://support.logi.com/hc/en-us/articles/360023464113",
+   "kind": "official-page",
+   "note": "规格页：Unifying 2.4G、两节 AA、型号 Y-R0055"
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "官方规格页没写按键结构，type 按薄膜记",
+  "F 键图标与功能的对应是按官方表的顺序和产品图判读",
+  "连接只有 2.4G 接收器加机身开关，没有快捷键"
+ ]
+}

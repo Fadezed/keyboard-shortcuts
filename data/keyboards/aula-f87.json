@@ -8,6 +8,7 @@
     "Aula F87",
     "AULA WIND F87"
   ],
+  "type": "mechanical",
   "layout": "tkl",
   "keys": 87,
   "knob": false,

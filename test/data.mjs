@@ -7,6 +7,7 @@ for (const [f, k] of load('data/keyboards')) {
   const e = m => err.push(`${f}: ${m}`), w = m => warn.push(`${f}: ${m}`);
   if (f !== k.id + '.json') e('id is not the file name');
   for (const p of ['name', 'nameEn', 'rows', 'combos', 'sources']) if (!k[p]?.length) e('no ' + p);
+  if (!['mechanical', 'magnetic', 'membrane', 'scissor', 'capacitive'].includes(k.type)) e('type ' + k.type); if (!k.brand || !k.brandEn) e('no brand');
   if (!/^[a-z0-9-]+$/.test(k.id)) e('id'); k.sources.forEach(s => /^https?:\/\//.test(s.url) || e('source url ' + s.url));
   const L = flow(k.rows), codes = L.keys.map(x => x.code), dup = codes.filter((c, i) => codes.indexOf(c) !== i && c !== 'Fn'); // some boards have two Fn keys
   if (dup.length) e('key twice: ' + dup); if (!codes.includes('Fn') && k.combos.some(c => c.fn !== false)) e('no Fn key');
@@ -18,7 +19,7 @@ for (const [f, k] of load('data/keyboards')) {
     c.k.forEach(x => codes.includes(x) || e(`combo ${i} ${c.t}: ${x} is not on the board`)); if (!c.src?.length || c.src.some(s => !k.sources[s])) e(`combo ${i} source`);
     if (c.sure === 'manual' && !c.src.some(s => /^official|^scan/.test(k.sources[s]?.kind))) e(`combo ${i} ${c.t}: "manual" without an official source`);
     if (/出厂|清除(?!键)/.test(c.t) && !c.danger) e(`combo ${i} ${c.t}: not marked danger`);
-    for (const m of c.modes?.length ? c.modes : (k.modes || [{ id:'win' }]).map(m => m.id)) { const id = [m, c.fn !== false, !!c.hold, ...(c.each ? ['each'] : []), ...c.k].join(); if (seen.has(id)) e(`combo ${i} ${c.t} same keys as ${seen.get(id)}`); seen.set(id, c.t); }
+    for (const m of c.modes?.length ? c.modes : (k.modes || [{ id:'win' }]).map(m => m.id)) { const id = [m, c.fn !== false && (c.via || 'Fn'), !!c.hold, ...(c.each ? ['each'] : []), ...c.k].join(); if (seen.has(id)) e(`combo ${i} ${c.t} same keys as ${seen.get(id)}`); seen.set(id, c.t); }
   });
   (k.usb || []).forEach(u => {
     if ((u.vid && !Number.isInteger(u.vid)) || (u.pid && !Number.isInteger(u.pid))) e('vid or pid is not a number');

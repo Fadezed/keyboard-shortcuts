@@ -11,6 +11,7 @@
   "魔导士",
   "M601"
  ],
+ "type": "mechanical",
  "layout": "65",
  "keys": 68,
  "knob": false,

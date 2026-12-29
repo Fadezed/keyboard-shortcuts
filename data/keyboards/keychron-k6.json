@@ -1,0 +1,53 @@
+{
+ "id": "keychron-k6",
+ "brand": "Keychron",
+ "brandEn": "Keychron",
+ "name": "Keychron K6",
+ "nameEn": "Keychron K6",
+ "aliases": ["K6"],
+ "type": "mechanical",
+ "layout": "65",
+ "keys": 68,
+ "knob": false,
+ "rows": [
+  [["Esc", 1, "Escape"], ["1", 1, "Digit1"], ["2", 1, "Digit2"], ["3", 1, "Digit3"], ["4", 1, "Digit4"], ["5", 1, "Digit5"], ["6", 1, "Digit6"], ["7", 1, "Digit7"], ["8", 1, "Digit8"], ["9", 1, "Digit9"], ["0", 1, "Digit0"], ["-", 1, "Minus"], ["=", 1, "Equal"], ["Backspace", 2, "Backspace"], ["灯效", 1, "LightKey"]],
+  [["Tab", 1.5, "Tab"], ["Q", 1, "KeyQ"], ["W", 1, "KeyW"], ["E", 1, "KeyE"], ["R", 1, "KeyR"], ["T", 1, "KeyT"], ["Y", 1, "KeyY"], ["U", 1, "KeyU"], ["I", 1, "KeyI"], ["O", 1, "KeyO"], ["P", 1, "KeyP"], ["[", 1, "BracketLeft"], ["]", 1, "BracketRight"], ["\\", 1.5, "Backslash"], ["Home", 1, "Home"]],
+  [["Caps", 1.75, "CapsLock"], ["A", 1, "KeyA"], ["S", 1, "KeyS"], ["D", 1, "KeyD"], ["F", 1, "KeyF"], ["G", 1, "KeyG"], ["H", 1, "KeyH"], ["J", 1, "KeyJ"], ["K", 1, "KeyK"], ["L", 1, "KeyL"], [";", 1, "Semicolon"], ["'", 1, "Quote"], ["Enter", 2.25, "Enter"], ["PgUp", 1, "PageUp"]],
+  [["Shift", 2.25, "ShiftLeft"], ["Z", 1, "KeyZ"], ["X", 1, "KeyX"], ["C", 1, "KeyC"], ["V", 1, "KeyV"], ["B", 1, "KeyB"], ["N", 1, "KeyN"], ["M", 1, "KeyM"], [",", 1, "Comma"], [".", 1, "Period"], ["/", 1, "Slash"], ["Shift", 1.75, "ShiftRight"], ["↑", 1, "ArrowUp"], ["PgDn", 1, "PageDown"]],
+  [["Ctrl", 1.25, "ControlLeft"], ["Option", 1.25, "AltLeft"], ["Command", 1.25, "MetaLeft"], ["Space", 6.25, "Space"], ["Command", 1, "MetaRight"], ["Fn1", 1, "Fn"], ["Fn2", 1, "Fn2"], ["←", 1, "ArrowLeft"], ["↓", 1, "ArrowDown"], ["→", 1, "ArrowRight"]]
+ ],
+ "usb": [],
+ "modes": [{"id": "win", "label": "Windows/Android"}, {"id": "mac", "label": "Mac/iOS"}],
+ "variants": "本文件是初代 K6（蓝牙+有线，有 fn1、fn2 两个 Fn 键）。表里写“Fn”的组合指 fn1（左边那个）。K6 Pro、K6 Max、K6 HE 是不同键盘，不要套用。数字排默认出数字：fn1+数字排出屏幕/媒体功能，fn2+数字排出 F1–F12。Windows 档空格右边第一个键默认是右 Ctrl，可换成右 Alt。",
+ "combos": [
+  {"k": ["KeyQ", "KeyW", "KeyE"], "fn": true, "hold": 0, "g": "link", "t": "切换蓝牙设备", "tEn": "Switch device", "modes": ["win", "mac"], "danger": false, "src": [0, 1], "sure": "manual", "each": true, "via": "Fn1"},
+  {"k": ["KeyQ", "KeyW", "KeyE"], "fn": true, "hold": 4, "g": "link", "t": "进入蓝牙配对", "tEn": "Pair this channel", "modes": ["win", "mac"], "danger": false, "src": [0], "sure": "manual", "each": true, "via": "Fn1"},
+  {"k": ["LightKey"], "fn": false, "hold": 0, "g": "light", "t": "切换灯效", "tEn": "Next light effect", "modes": ["win", "mac"], "danger": false, "src": [0, 1], "sure": "manual"},
+  {"k": ["LightKey"], "fn": true, "hold": 0, "g": "light", "t": "开关背光", "tEn": "Toggle backlight", "modes": ["win", "mac"], "danger": false, "src": [0], "sure": "manual", "via": "Fn1"},
+  {"k": ["ArrowLeft", "ArrowRight"], "fn": true, "hold": 0, "g": "light", "t": "换灯光颜色(RGB)", "tEn": "Change color (RGB)", "modes": ["win", "mac"], "danger": false, "src": [0, 1], "sure": "manual", "each": true, "via": "Fn1"},
+  {"k": ["KeyL", "LightKey"], "fn": true, "hold": 4, "g": "light", "t": "锁定/解锁灯效", "tEn": "Lock light effect", "modes": ["win", "mac"], "danger": false, "src": [0], "sure": "manual", "via": "Fn1"},
+  {"k": ["KeyS", "KeyO"], "fn": true, "hold": 4, "g": "sys", "t": "开关自动休眠", "tEn": "Toggle auto sleep", "modes": ["win", "mac"], "danger": false, "src": [0, 1], "sure": "manual", "via": "Fn1"},
+  {"k": ["KeyK", "KeyR"], "fn": true, "hold": 4, "g": "sys", "t": "右Ctrl与右Alt互换", "tEn": "Swap right Ctrl/Alt", "modes": ["win"], "danger": false, "src": [0, 1], "sure": "manual", "via": "Fn1"},
+  {"k": ["MetaRight"], "fn": true, "hold": 0, "g": "other", "t": "另一个右Ctrl/Alt", "tEn": "The other of Ctrl/Alt", "modes": ["win"], "danger": false, "src": [0], "sure": "manual", "via": "Fn1"},
+  {"k": ["KeyJ", "KeyZ"], "fn": true, "hold": 4, "g": "sys", "t": "恢复出厂设置", "tEn": "Factory reset", "modes": ["win", "mac"], "danger": true, "src": [0], "sure": "manual", "via": "Fn1"},
+  {"k": ["Digit1"], "fn": true, "hold": 0, "g": "screen", "t": "屏幕调暗", "tEn": "Screen dimmer", "modes": ["win", "mac"], "danger": false, "src": [0], "sure": "manual", "via": "Fn1"},
+  {"k": ["Digit2"], "fn": true, "hold": 0, "g": "screen", "t": "屏幕调亮", "tEn": "Screen brighter", "modes": ["win", "mac"], "danger": false, "src": [0], "sure": "manual", "via": "Fn1"},
+  {"k": ["Digit3"], "fn": true, "hold": 0, "g": "other", "t": "调度中心", "tEn": "Mission Control", "modes": ["mac"], "danger": false, "src": [0], "sure": "manual", "via": "Fn1"},
+  {"k": ["Digit4"], "fn": true, "hold": 0, "g": "other", "t": "启动台", "tEn": "Launchpad", "modes": ["mac"], "danger": false, "src": [0], "sure": "manual", "via": "Fn1"},
+  {"k": ["Digit5"], "fn": true, "hold": 0, "g": "light", "t": "背光调暗", "tEn": "Backlight down", "modes": ["win", "mac"], "danger": false, "src": [0], "sure": "manual", "via": "Fn1"},
+  {"k": ["Digit6"], "fn": true, "hold": 0, "g": "light", "t": "背光调亮", "tEn": "Backlight up", "modes": ["win", "mac"], "danger": false, "src": [0], "sure": "manual", "via": "Fn1"},
+  {"k": ["Digit7"], "fn": true, "hold": 0, "g": "media", "t": "上一曲", "tEn": "Previous track", "modes": ["win", "mac"], "danger": false, "src": [0], "sure": "manual", "via": "Fn1"},
+  {"k": ["Digit8"], "fn": true, "hold": 0, "g": "media", "t": "播放/暂停", "tEn": "Play / pause", "modes": ["win", "mac"], "danger": false, "src": [0], "sure": "manual", "via": "Fn1"},
+  {"k": ["Digit9"], "fn": true, "hold": 0, "g": "media", "t": "下一曲", "tEn": "Next track", "modes": ["win", "mac"], "danger": false, "src": [0], "sure": "manual", "via": "Fn1"},
+  {"k": ["Digit0"], "fn": true, "hold": 0, "g": "media", "t": "静音", "tEn": "Mute", "modes": ["win", "mac"], "danger": false, "src": [0], "sure": "manual", "via": "Fn1"},
+  {"k": ["Minus"], "fn": true, "hold": 0, "g": "media", "t": "音量减", "tEn": "Volume down", "modes": ["win", "mac"], "danger": false, "src": [0], "sure": "manual", "via": "Fn1"},
+  {"k": ["Equal"], "fn": true, "hold": 0, "g": "media", "t": "音量加", "tEn": "Volume up", "modes": ["win", "mac"], "danger": false, "src": [0], "sure": "manual", "via": "Fn1"},
+  {"k": ["Digit1", "Digit2", "Digit3", "Digit4", "Digit5", "Digit6", "Digit7", "Digit8", "Digit9", "Digit0", "Minus", "Equal"], "fn": true, "hold": 0, "g": "other", "t": "输出 F1–F12", "tEn": "F1–F12", "modes": ["win", "mac"], "danger": false, "src": [0], "sure": "manual", "via": "Fn2", "each": true}
+ ],
+ "sources": [
+  {"url": "https://cdn.shopify.com/s/files/1/0059/0630/1017/files/k6_user_manual_english_version-compressed.pdf?v=1609225495", "kind": "official-manual", "note": "Keychron 官方 K6 说明书"},
+  {"url": "https://www.keychron.com/pages/k6-quick-start-guide", "kind": "official-page", "note": "Keychron 官方 K6 快速指南"}
+ ],
+ "conflicts": [],
+ "unknown": ["Windows 下 Fn1+3、Fn1+4 起什么作用，说明书没写，只说部分多媒体键可能不起作用", "Esc 键帽上印的 ` ~ 怎么打出来，说明书没写", "键帽侧面印的 Insert/Del/End 组合，说明书没写", "没有查到可靠的 VID/PID"]
+}

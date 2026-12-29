@@ -4,6 +4,8 @@ import { launch } from './browser.mjs';
 import { serve } from './serve.mjs';
 // PART=1/3 runs every third job, so parts can run side by side.
 const [PART, PARTS] = (process.env.PART || '1/1').split('/').map(Number);
+// The models are checked in groups, so that no single job holds a part up.
+const EXTRA = (process.env.EXTRA || '').split(',').filter(Boolean), GROUPS = Array.from({ length:Math.max(1, Math.ceil(EXTRA.length / 14)) }, (_, i) => EXTRA.slice(i * 14, i * 14 + 14));
 const PORT = 4180 + PART - 1, U = `http://localhost:${PORT}`, SHOTS = process.env.SHOTS || '/tmp/kbs-shots'; mkdirSync(SHOTS, { recursive:true });
 const mock=(o)=>`(()=>{const o=${JSON.stringify(o)};const R=6,C=15,z=()=>Array.from({length:R},()=>Array(C).fill(0));
 const B=[[41,...Array.from({length:12},(_,i)=>58+i),76,0],[53,30,31,32,33,34,35,36,37,38,39,45,46,42,74],[43,20,26,8,21,23,28,24,12,18,19,47,48,49,75],[57,4,22,7,9,10,11,13,14,15,51,52,0,40,78],[225,0,29,27,6,25,5,17,16,54,55,56,0,229,82],[224,227,226,0,0,0,44,0,0,230,'MO','X',80,81,79]];
@@ -36,7 +38,16 @@ const jobs = [
     await p.ev(`document.querySelector('[data-model="melgeek-o2"]').click()`); await wait(700); check('picked model is remembered', await p.ev(`location.pathname.endsWith('/melgeek-o2/')&&localStorage.getItem('kb:14420:769:MG-Dongle')==='"melgeek-o2"'`)); },
   async () => { const [, s] = await find({ vid:0x3854, pid:0x301, name:'MelGeek O2 BT1', label:'by name' }); check('named over Bluetooth: straight to the model', s.path.endsWith('/melgeek-o2/') && s.rows > 20, JSON.stringify(s)); },
   async () => { const [, s] = await find({ vid:1, name:'MCHOSE X75 V2' }); check('a newer version is not taken for the old one', !s.view && /还没有 MCHOSE X75 V2/.test(s.h1) && s.cards === 1, JSON.stringify(s)); },
-  async () => { const [, s] = await find({ vid:1, name:'AULA-F87 Pro 5.0' }); check('a name two boards share is asked about', !s.view && /是这把吗/.test(s.h1) && s.cards === 1, JSON.stringify(s)); },
+  async () => { const [, s] = await find({ vid:1, name:'AULA-F87 Pro 5.0' }); check('a name two boards share is asked about', !s.view && /是哪|是这把吗|哪一/.test(s.h1) && s.cards === 2, JSON.stringify(s)); },
+  async () => { const p = await b.page(); await p.size(1440, 900); await p.go(U + '/zh/keyboard-shortcuts/');
+    const left = () => p.ev(`[...document.querySelectorAll('[data-model]:not([hidden])')].map(m=>m.dataset.type+'/'+m.dataset.brand)`), tap = id => p.ev(`document.querySelector('#sift [data-id="${id}"]').click()`), all = (await left()).length;
+    await tap('magnetic'); let l = await left(); check('sift: one type', l.length && l.length < all && l.every(x => x.startsWith('magnetic/')), l.join());
+    await tap('MCHOSE'); l = await left(); check('sift: type and brand', l.length && l.every(x => x === 'magnetic/MCHOSE'), l.join());
+    check('sift: a brand without that type is not offered', await p.ev(`document.querySelector('#sift [data-id="HHKB"]').hidden`));
+    await tap('MCHOSE'); await tap('magnetic'); check('sift: a second tap takes it off', (await left()).length === all);
+    await tap('AULA'); await p.ev(`document.querySelector('#sift [data-id=""]').click()`); check('sift: all', (await left()).length === all);
+    await p.ev(`(()=>{const f=document.getElementById('find');f.value='f87';f.oninput()})()`); l = await left(); check('sift: with a search', l.length && l.length < all && await p.ev(`!document.getElementById('sift').hidden`), l.join());
+    check('no page errors: sift', !p.errs.length, p.errs.join()); },
   async () => { const [, s] = await find({ vid:1, name:'x', cancel:1 }); check('cancelled: offers every device', s.all && !s.view, JSON.stringify(s)); },
   async () => { const p = await b.page(); await p.size(1440, 900); await p.go(U + '/zh/keyboard-shortcuts/melgeek-o2/');
     const before = await p.ev('document.querySelectorAll(".row").length');
@@ -96,13 +107,13 @@ const jobs = [
     const cut = JSON.parse(await p.ev(`(()=>{const out=new Set();const all=()=>document.querySelectorAll('.key .f').forEach(f=>{const r=f.getBoundingClientRect(),u=f.parentElement.getBoundingClientRect(),l=f.previousElementSibling.getBoundingClientRect();if(f.scrollWidth>f.clientWidth+1||r.bottom>u.bottom+1||r.top<l.bottom-2.5||l.top<u.top-1.5)out.add(f.textContent)});
       document.querySelectorAll('#tabs button').forEach((_,t)=>{document.querySelectorAll('#tabs button')[t].click();document.querySelectorAll('#seg button').forEach((_,o)=>{document.querySelectorAll('#seg button')[o].click();all();const seen=new Set();document.querySelectorAll('.row').forEach((_,i)=>{const r=document.querySelectorAll('.row')[i],m=[...r.querySelectorAll('kbd')].slice(0,-1).map(k=>k.textContent).join();if(!seen.has(m)){seen.add(m);r.click();all()}})})});return JSON.stringify([...out])})()`));
     check(`${size} ${path} every app layer fits its keys`, !cut.length, JSON.stringify(cut)); check(`no page errors: layers ${size}`, !p.errs.length, p.errs.join()); })),
-  ...['390x844', '820x1180', '1180x820', '1440x900', '1512x982', '1920x1080'].map(size => async () => {
+  ...['390x844', '820x1180', '1180x820', '1440x900', '1512x982', '1920x1080'].flatMap(size => GROUPS.map((group, g) => async () => {
     const [w, h] = size.split('x').map(Number), p = await b.page(); await p.size(w, h, w < 900);
-    for (const [n, path] of [['hub', '/zh/keyboard-shortcuts/'], ['o2', '/zh/keyboard-shortcuts/melgeek-o2/'], ['app', '/zh/keyboard-shortcuts/melgeek-o2/#photoshop'], ['en', '/keyboard-shortcuts/melgeek-o2/'], ...(process.env.EXTRA || '').split(',').filter(Boolean).map(id => [id, `/zh/keyboard-shortcuts/${id}/`])]) {
-      await p.go('about:blank'); await p.go(U + path); const x = JSON.parse(await p.ev(`JSON.stringify({over:document.documentElement.scrollWidth-innerWidth,h:document.documentElement.scrollHeight,cut:[...document.querySelectorAll('.key .f')].filter(f=>f.offsetParent&&(f.scrollWidth>f.clientWidth+1||f.getBoundingClientRect().bottom>f.parentElement.getBoundingClientRect().bottom+1||f.getBoundingClientRect().top<f.previousElementSibling.getBoundingClientRect().bottom-2||f.previousElementSibling.getBoundingClientRect().top<f.parentElement.getBoundingClientRect().top-1)).map(f=>f.textContent).slice(0,6),spill:[...document.querySelectorAll('kbd')].filter(k=>k.offsetParent&&k.scrollWidth>k.clientWidth+1).map(k=>k.textContent).slice(0,6)})`));
+    for (const [n, path] of [...(g ? [] : [['hub', '/zh/keyboard-shortcuts/'], ['o2', '/zh/keyboard-shortcuts/melgeek-o2/'], ['app', '/zh/keyboard-shortcuts/melgeek-o2/#photoshop'], ['en', '/keyboard-shortcuts/melgeek-o2/']]), ...group.map(id => [id, `/zh/keyboard-shortcuts/${id}/`])]) {
+      await p.go('about:blank'); await p.go(U + path); const x = JSON.parse(await p.ev(`JSON.stringify({over:document.documentElement.scrollWidth-innerWidth,h:document.documentElement.scrollHeight,cut:(()=>{const bad=()=>[...document.querySelectorAll('.key .f')].filter(f=>f.offsetParent&&(f.scrollWidth>f.clientWidth+1||f.getBoundingClientRect().bottom>f.parentElement.getBoundingClientRect().bottom+1||f.getBoundingClientRect().top<f.previousElementSibling.getBoundingClientRect().bottom-2||f.previousElementSibling.getBoundingClientRect().top<f.parentElement.getBoundingClientRect().top-1)).map(f=>f.textContent),all=bad();for(const g of [...document.querySelectorAll('#filter [data-g]')].map(b=>b.dataset.g)){const press=()=>document.querySelector('#filter [data-g="'+g+'"]').click();press();all.push(...bad().map(t=>g+': '+t));press()}return all.slice(0,8)})(),spill:[...document.querySelectorAll('kbd')].filter(k=>k.offsetParent&&k.scrollWidth>k.clientWidth+1).map(k=>k.textContent).slice(0,6)})`));
       check(`${size} ${n} fits the width (height ${x.h})`, x.over <= 0, JSON.stringify(x)); check(`${size} ${n} no text cut`, !x.cut.length && !x.spill.length, JSON.stringify([x.cut, x.spill])); await p.shot(`${SHOTS}/${w}-${n}.png`);
     }
-    check(`no page errors: ${size}`, !p.errs.length, p.errs.join()); }),
+    check(`no page errors: ${size}`, !p.errs.length, p.errs.join()); })),
 ].filter((_, i) => i % PARTS === PART - 1);
 // Four pages at a time over all parts: quick, without loading the Mac.
 await Promise.all(Array.from({ length:Math.max(1, Math.ceil(4 / PARTS)) }).map(async () => { while (jobs.length) { const j = jobs.shift(); try { await j(); } catch (e) { check('job', false, e.stack); } } }));

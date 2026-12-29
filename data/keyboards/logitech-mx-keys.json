@@ -8,6 +8,7 @@
     "MX Keys",
     "Logitech MX Keys"
   ],
+  "type": "scissor",
   "layout": "100",
   "keys": 108,
   "knob": false,

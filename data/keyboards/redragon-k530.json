@@ -1,0 +1,53 @@
+{
+ "id": "redragon-k530",
+ "brand": "红龙",
+ "brandEn": "Redragon",
+ "name": "红龙 K530 Draconic",
+ "nameEn": "Redragon K530 Draconic",
+ "aliases": ["Redragon K530", "K530 Draconic", "Draconic K530"],
+ "type": "mechanical",
+ "layout": "60",
+ "keys": 61,
+ "knob": false,
+ "rows": [
+  [["Esc", 1, "Escape"], ["1", 1, "Digit1"], ["2", 1, "Digit2"], ["3", 1, "Digit3"], ["4", 1, "Digit4"], ["5", 1, "Digit5"], ["6", 1, "Digit6"], ["7", 1, "Digit7"], ["8", 1, "Digit8"], ["9", 1, "Digit9"], ["0", 1, "Digit0"], ["-", 1, "Minus"], ["=", 1, "Equal"], ["Backspace", 2, "Backspace"]],
+  [["Tab", 1.5, "Tab"], ["Q", 1, "KeyQ"], ["W", 1, "KeyW"], ["E", 1, "KeyE"], ["R", 1, "KeyR"], ["T", 1, "KeyT"], ["Y", 1, "KeyY"], ["U", 1, "KeyU"], ["I", 1, "KeyI"], ["O", 1, "KeyO"], ["P", 1, "KeyP"], ["[", 1, "BracketLeft"], ["]", 1, "BracketRight"], ["\\", 1.5, "Backslash"]],
+  [["Caps", 1.75, "CapsLock"], ["A", 1, "KeyA"], ["S", 1, "KeyS"], ["D", 1, "KeyD"], ["F", 1, "KeyF"], ["G", 1, "KeyG"], ["H", 1, "KeyH"], ["J", 1, "KeyJ"], ["K", 1, "KeyK"], ["L", 1, "KeyL"], [";", 1, "Semicolon"], ["'", 1, "Quote"], ["Enter", 2.25, "Enter"]],
+  [["Shift", 2.25, "ShiftLeft"], ["Z", 1, "KeyZ"], ["X", 1, "KeyX"], ["C", 1, "KeyC"], ["V", 1, "KeyV"], ["B", 1, "KeyB"], ["N", 1, "KeyN"], ["M", 1, "KeyM"], [",", 1, "Comma"], [".", 1, "Period"], ["/", 1, "Slash"], ["Shift", 2.75, "ShiftRight"]],
+  [["Ctrl", 1.25, "ControlLeft"], ["Win", 1.25, "MetaLeft"], ["Alt", 1.25, "AltLeft"], ["Space", 6.25, "Space"], ["Alt", 1.25, "AltRight"], ["Fn1", 1.25, "Fn"], ["Fn2", 1.25, "Fn2"], ["Ctrl", 1.25, "ControlRight"]]
+ ],
+ "usb": [],
+ "variants": "本文件是初版 K530 Draconic（蓝牙 5.0 + 有线，RGB，说明书里的两个功能键是 Fn1 和 Fn2，Fn2 在右下角菜单键位置）。K530 Pro（有线 / 2.4G / 蓝牙三模，Draconic Pro）组合键不同，不适用。蓝牙设备 B1/B2/B3、电源开关是机身拨杆；灯光开关键位见下。",
+ "combos": [
+  {"k": ["Digit1", "Digit2", "Digit3", "Digit4", "Digit5", "Digit6", "Digit7", "Digit8", "Digit9", "Digit0", "Minus", "Equal"], "fn": true, "hold": 0, "g": "other", "t": "输出 F1–F12", "tEn": "F1–F12", "danger": false, "src": [0], "sure": "manual", "each": true, "via": "Fn1"},
+  {"k": ["Escape"], "fn": true, "hold": 0, "g": "other", "t": "输出 ` ~", "tEn": "` ~", "danger": false, "src": [0], "sure": "manual", "via": "Fn1"},
+  {"k": ["KeyA"], "fn": true, "hold": 0, "g": "other", "t": "左方向键", "tEn": "Left arrow", "danger": false, "src": [0], "sure": "manual", "via": "Fn1"},
+  {"k": ["KeyS"], "fn": true, "hold": 0, "g": "other", "t": "下方向键", "tEn": "Down arrow", "danger": false, "src": [0], "sure": "manual", "via": "Fn1"},
+  {"k": ["KeyD"], "fn": true, "hold": 0, "g": "other", "t": "右方向键", "tEn": "Right arrow", "danger": false, "src": [0], "sure": "manual", "via": "Fn1"},
+  {"k": ["KeyW"], "fn": true, "hold": 0, "g": "other", "t": "上方向键", "tEn": "Up arrow", "danger": false, "src": [0], "sure": "manual", "via": "Fn1"},
+  {"k": ["KeyP"], "fn": true, "hold": 0, "g": "other", "t": "输出 PrtSc", "tEn": "Print Screen", "danger": false, "src": [0], "sure": "manual", "via": "Fn1"},
+  {"k": ["BracketLeft"], "fn": true, "hold": 0, "g": "other", "t": "输出 Home", "tEn": "Home", "danger": false, "src": [0], "sure": "manual", "via": "Fn1"},
+  {"k": ["BracketRight"], "fn": true, "hold": 0, "g": "other", "t": "输出 End", "tEn": "End", "danger": false, "src": [0], "sure": "manual", "via": "Fn1"},
+  {"k": ["Semicolon"], "fn": true, "hold": 0, "g": "other", "t": "输出 PgUp", "tEn": "Page Up", "danger": false, "src": [0], "sure": "manual", "via": "Fn1"},
+  {"k": ["Quote"], "fn": true, "hold": 0, "g": "other", "t": "输出 PgDn", "tEn": "Page Down", "danger": false, "src": [0], "sure": "manual", "via": "Fn1"},
+  {"k": ["Period"], "fn": true, "hold": 0, "g": "other", "t": "输出 Insert", "tEn": "Insert", "danger": false, "src": [0], "sure": "manual", "via": "Fn1"},
+  {"k": ["Slash"], "fn": true, "hold": 0, "g": "other", "t": "输出 Delete", "tEn": "Delete", "danger": false, "src": [0], "sure": "manual", "via": "Fn1"},
+  {"k": ["MetaLeft"], "fn": true, "hold": 0, "g": "sys", "t": "锁定Win键", "tEn": "Win key lock", "danger": false, "src": [0], "sure": "manual", "via": "Fn1"},
+  {"k": ["Escape"], "fn": true, "hold": 3, "g": "sys", "t": "恢复出厂设置", "tEn": "Factory reset", "danger": true, "src": [0], "sure": "manual", "via": "Fn1"},
+  {"k": ["Digit9"], "fn": true, "hold": 0, "g": "light", "t": "切换背光灯效", "tEn": "Next effect", "danger": false, "src": [0], "sure": "manual", "via": "Fn2"},
+  {"k": ["Digit0"], "fn": true, "hold": 0, "g": "light", "t": "关闭背光", "tEn": "Backlight off", "danger": false, "src": [0], "sure": "manual", "via": "Fn2"},
+  {"k": ["Minus"], "fn": true, "hold": 0, "g": "light", "t": "背光调暗", "tEn": "Backlight dimmer", "danger": false, "src": [0], "sure": "manual", "via": "Fn2"},
+  {"k": ["Equal"], "fn": true, "hold": 0, "g": "light", "t": "背光调亮", "tEn": "Backlight brighter", "danger": false, "src": [0], "sure": "manual", "via": "Fn2"},
+  {"k": ["Backspace"], "fn": true, "hold": 0, "g": "light", "t": "录制按键灯光", "tEn": "Record key lighting", "danger": false, "src": [0], "sure": "manual", "via": "Fn2"},
+  {"k": ["Digit7"], "fn": true, "hold": 0, "g": "other", "t": "开始录制宏", "tEn": "Start macro recording", "danger": false, "src": [0], "sure": "manual", "via": "Fn2"},
+  {"k": ["Digit1", "Digit2", "Digit3", "Digit4", "Digit5", "Digit6"], "fn": true, "hold": 0, "g": "other", "t": "选宏键录制", "tEn": "Pick macro slot", "danger": false, "src": [0], "sure": "manual", "each": true, "via": "Fn2"},
+  {"k": ["Digit8"], "fn": true, "hold": 5, "g": "other", "t": "删除全部宏", "tEn": "Delete all macros", "danger": true, "src": [0], "sure": "manual", "via": "Fn2"},
+  {"k": ["Escape"], "fn": true, "hold": 3, "g": "link", "t": "开启广播功能", "tEn": "Broadcast function", "danger": false, "src": [0], "sure": "manual", "via": "Fn2"},
+  {"k": ["CapsLock"], "fn": false, "hold": true, "g": "other", "t": "开 Magic Fn（无线）", "tEn": "Magic Fn (wireless)", "danger": false, "src": [0], "sure": "manual"}
+ ],
+ "sources": [
+  {"url": "https://cdn.shopify.com/s/files/1/0012/4957/4961/files/K530RGB_User_Manual_bc7d4317-3a8f-4ebf-b9a7-53fbd933f9b3.pdf?v=1615172210", "kind": "official-manual", "note": "红龙官方店说明书（Draconic 蓝牙 5.0 RGB 版），英文第 3–5 页"}
+ ],
+ "conflicts": ["说明书把 Fn1+Win 列在 Fn2 那一组下面，但文字写的是 FN1+WIN，按文字记"],
+ "unknown": ["蓝牙配对没有组合键（靠机身 B1/B2/B3 拨杆）", "广播功能具体指什么说明书没解释", "USB VID/PID 没找到可靠出处"]
+}

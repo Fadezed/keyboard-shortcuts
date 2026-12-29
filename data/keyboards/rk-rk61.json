@@ -1,0 +1,885 @@
+{
+ "id": "rk-rk61",
+ "brand": "RK",
+ "brandEn": "Royal Kludge",
+ "name": "RK61",
+ "nameEn": "RK61",
+ "aliases": [
+  "RK61",
+  "Royal Kludge RK61",
+  "RK 61"
+ ],
+ "type": "mechanical",
+ "layout": "60",
+ "keys": 61,
+ "knob": false,
+ "rows": [
+  [
+   [
+    "Esc",
+    1,
+    "Escape"
+   ],
+   [
+    "1",
+    1,
+    "Digit1"
+   ],
+   [
+    "2",
+    1,
+    "Digit2"
+   ],
+   [
+    "3",
+    1,
+    "Digit3"
+   ],
+   [
+    "4",
+    1,
+    "Digit4"
+   ],
+   [
+    "5",
+    1,
+    "Digit5"
+   ],
+   [
+    "6",
+    1,
+    "Digit6"
+   ],
+   [
+    "7",
+    1,
+    "Digit7"
+   ],
+   [
+    "8",
+    1,
+    "Digit8"
+   ],
+   [
+    "9",
+    1,
+    "Digit9"
+   ],
+   [
+    "0",
+    1,
+    "Digit0"
+   ],
+   [
+    "-",
+    1,
+    "Minus"
+   ],
+   [
+    "=",
+    1,
+    "Equal"
+   ],
+   [
+    "Backspace",
+    2,
+    "Backspace"
+   ]
+  ],
+  [
+   [
+    "Tab",
+    1.5,
+    "Tab"
+   ],
+   [
+    "Q",
+    1,
+    "KeyQ"
+   ],
+   [
+    "W",
+    1,
+    "KeyW"
+   ],
+   [
+    "E",
+    1,
+    "KeyE"
+   ],
+   [
+    "R",
+    1,
+    "KeyR"
+   ],
+   [
+    "T",
+    1,
+    "KeyT"
+   ],
+   [
+    "Y",
+    1,
+    "KeyY"
+   ],
+   [
+    "U",
+    1,
+    "KeyU"
+   ],
+   [
+    "I",
+    1,
+    "KeyI"
+   ],
+   [
+    "O",
+    1,
+    "KeyO"
+   ],
+   [
+    "P",
+    1,
+    "KeyP"
+   ],
+   [
+    "[",
+    1,
+    "BracketLeft"
+   ],
+   [
+    "]",
+    1,
+    "BracketRight"
+   ],
+   [
+    "\\",
+    1.5,
+    "Backslash"
+   ]
+  ],
+  [
+   [
+    "Caps",
+    1.75,
+    "CapsLock"
+   ],
+   [
+    "A",
+    1,
+    "KeyA"
+   ],
+   [
+    "S",
+    1,
+    "KeyS"
+   ],
+   [
+    "D",
+    1,
+    "KeyD"
+   ],
+   [
+    "F",
+    1,
+    "KeyF"
+   ],
+   [
+    "G",
+    1,
+    "KeyG"
+   ],
+   [
+    "H",
+    1,
+    "KeyH"
+   ],
+   [
+    "J",
+    1,
+    "KeyJ"
+   ],
+   [
+    "K",
+    1,
+    "KeyK"
+   ],
+   [
+    "L",
+    1,
+    "KeyL"
+   ],
+   [
+    ";",
+    1,
+    "Semicolon"
+   ],
+   [
+    "'",
+    1,
+    "Quote"
+   ],
+   [
+    "Enter",
+    2.25,
+    "Enter"
+   ]
+  ],
+  [
+   [
+    "Shift",
+    2.25,
+    "ShiftLeft"
+   ],
+   [
+    "Z",
+    1,
+    "KeyZ"
+   ],
+   [
+    "X",
+    1,
+    "KeyX"
+   ],
+   [
+    "C",
+    1,
+    "KeyC"
+   ],
+   [
+    "V",
+    1,
+    "KeyV"
+   ],
+   [
+    "B",
+    1,
+    "KeyB"
+   ],
+   [
+    "N",
+    1,
+    "KeyN"
+   ],
+   [
+    "M",
+    1,
+    "KeyM"
+   ],
+   [
+    ",",
+    1,
+    "Comma"
+   ],
+   [
+    ".",
+    1,
+    "Period"
+   ],
+   [
+    "/",
+    1,
+    "Slash"
+   ],
+   [
+    "Shift",
+    2.75,
+    "ShiftRight"
+   ]
+  ],
+  [
+   [
+    "Ctrl",
+    1.25,
+    "ControlLeft"
+   ],
+   [
+    "Win",
+    1.25,
+    "MetaLeft"
+   ],
+   [
+    "Alt",
+    1.25,
+    "AltLeft"
+   ],
+   [
+    "Space",
+    6.25,
+    "Space"
+   ],
+   [
+    "Alt",
+    1.25,
+    "AltRight"
+   ],
+   [
+    "Menu",
+    1.25,
+    "ContextMenu"
+   ],
+   [
+    "Ctrl",
+    1.25,
+    "ControlRight"
+   ],
+   [
+    "Fn",
+    1.25,
+    "Fn"
+   ]
+  ]
+ ],
+ "usb": [],
+ "modes": [
+  {
+   "id": "win",
+   "label": "Windows"
+  },
+  {
+   "id": "mac",
+   "label": "Mac"
+  }
+ ],
+ "variants": "本文件是 RK61（61 键，有线 / 蓝牙 / 2.4G 三模，单色和 RGB 版）。RK61 Plus、RK61 Pro 是另外的说明书，不适用。有线 / 无线用机身拨杆（关 = 有线），蓝牙 / 2.4G 用另一个拨杆。",
+ "combos": [
+  {
+   "k": [
+    "Backslash"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "切换背光灯效",
+   "tEn": "Next effect",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "Period"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "换背光颜色（RGB版）",
+   "tEn": "Light color (RGB)",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "BracketRight"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "背光调亮",
+   "tEn": "Backlight brighter",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "BracketLeft"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "背光调暗",
+   "tEn": "Backlight dimmer",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "Quote"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "灯效加快",
+   "tEn": "Effect faster",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "Semicolon"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "灯效减慢",
+   "tEn": "Effect slower",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "KeyY"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 PrtSc",
+   "tEn": "Print Screen",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "KeyU"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 ScrLk",
+   "tEn": "Scroll Lock",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "KeyI"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 Pause",
+   "tEn": "Pause",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "KeyH"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 Insert",
+   "tEn": "Insert",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "KeyJ"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 Home",
+   "tEn": "Home",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "KeyK"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 PgUp",
+   "tEn": "Page Up",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "KeyN"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 Delete",
+   "tEn": "Delete",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "KeyM"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 End",
+   "tEn": "End",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "Comma"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 PgDn",
+   "tEn": "Page Down",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "Backspace"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 Delete",
+   "tEn": "Delete",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "Digit1",
+    "Digit2",
+    "Digit3",
+    "Digit4",
+    "Digit5",
+    "Digit6",
+    "Digit7",
+    "Digit8",
+    "Digit9",
+    "Digit0",
+    "Minus",
+    "Equal"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 F1–F12",
+   "tEn": "F1–F12",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual",
+   "each": true,
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "Enter"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "开/关方向键层",
+   "tEn": "Toggle arrow keys",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "KeyQ",
+    "KeyW",
+    "KeyE"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "link",
+   "t": "切换蓝牙设备1-3",
+   "tEn": "Switch Bluetooth 1-3",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual",
+   "each": true,
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "KeyQ",
+    "KeyW",
+    "KeyE"
+   ],
+   "fn": true,
+   "hold": true,
+   "g": "link",
+   "t": "蓝牙配对",
+   "tEn": "Bluetooth pairing",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual",
+   "each": true,
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "KeyA"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "sys",
+   "t": "切到Windows",
+   "tEn": "Windows mode",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "KeyS"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "sys",
+   "t": "切到Mac",
+   "tEn": "Mac mode",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "ControlLeft"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "sys",
+   "t": "主功能与第二功能互换",
+   "tEn": "Swap primary/secondary keys",
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "MetaLeft"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "sys",
+   "t": "锁定Win键",
+   "tEn": "Win key lock",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "Space"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "sys",
+   "t": "恢复出厂设置",
+   "tEn": "Factory reset",
+   "danger": true,
+   "src": [
+    0
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.rkgaming.com/media/files/20260727/20260727110551_6813.pdf",
+   "kind": "official-manual",
+   "note": "RK 官网中文说明书（RK61，版号 166-83002-19）"
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0646/3471/6413/files/RK61.pdf",
+   "kind": "official-manual",
+   "note": "英文版 RK61 说明书（版号 166-83002-21），经销商 Ozo Keyboards 的副本"
+  }
+ ],
+ "conflicts": [
+  "中文官网版列了 Fn+Win 锁 Win、Fn+空格恢复出厂，英文副本没有这两条",
+  "说明书多媒体键页写的是 Fn+F1–F12，但 61 键没有 F 键（Fn+数字本身就是 F1–F12），实际按法说明书没讲清，这些媒体功能没收"
+ ],
+ "unknown": [
+  "Fn+空格恢复出厂要按几秒：说明书没写，照原样记成按一下",
+  "多媒体功能的实际按法",
+  "Esc 键帽上印有 ` ~，说明书没写组合，没收",
+  "USB VID/PID 没找到可靠出处"
+ ]
+}

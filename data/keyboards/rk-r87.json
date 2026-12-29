@@ -9,6 +9,7 @@
   "RK-R87",
   "Royal Kludge R87"
  ],
+ "type": "mechanical",
  "layout": "tkl",
  "keys": 87,
  "knob": false,

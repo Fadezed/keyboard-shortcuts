@@ -8,6 +8,7 @@
   "VGN S99",
   "VGN S99 Pro"
  ],
+ "type": "mechanical",
  "layout": "98",
  "keys": 99,
  "knob": false,

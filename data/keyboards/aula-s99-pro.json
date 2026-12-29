@@ -10,6 +10,7 @@
     "AULA-S99pro 5.2",
     "S99 Pro"
   ],
+  "type": "membrane",
   "layout": "99",
   "keys": 99,
   "knob": true,

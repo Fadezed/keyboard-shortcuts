@@ -1,0 +1,1177 @@
+{
+ "id": "vgn-v108",
+ "brand": "VGN",
+ "brandEn": "VGN",
+ "name": "VGN V108",
+ "nameEn": "VGN V108",
+ "aliases": [
+  "VGN V108",
+  "VGN V108 三模"
+ ],
+ "layout": "full",
+ "keys": 104,
+ "knob": true,
+ "type": "mechanical",
+ "rows": [
+  [
+   [
+    "Esc",
+    1,
+    "Escape"
+   ],
+   [
+    "",
+    1
+   ],
+   [
+    "F1",
+    1,
+    "F1"
+   ],
+   [
+    "F2",
+    1,
+    "F2"
+   ],
+   [
+    "F3",
+    1,
+    "F3"
+   ],
+   [
+    "F4",
+    1,
+    "F4"
+   ],
+   [
+    "",
+    0.5
+   ],
+   [
+    "F5",
+    1,
+    "F5"
+   ],
+   [
+    "F6",
+    1,
+    "F6"
+   ],
+   [
+    "F7",
+    1,
+    "F7"
+   ],
+   [
+    "F8",
+    1,
+    "F8"
+   ],
+   [
+    "",
+    0.5
+   ],
+   [
+    "F9",
+    1,
+    "F9"
+   ],
+   [
+    "F10",
+    1,
+    "F10"
+   ],
+   [
+    "F11",
+    1,
+    "F11"
+   ],
+   [
+    "F12",
+    1,
+    "F12"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "PrtSc",
+    1,
+    "PrintScreen"
+   ],
+   [
+    "ScrLk",
+    1,
+    "ScrollLock"
+   ],
+   [
+    "Pause",
+    1,
+    "Pause"
+   ],
+   [
+    "",
+    4.25
+   ]
+  ],
+  [
+   [
+    "`",
+    1,
+    "Backquote"
+   ],
+   [
+    "1",
+    1,
+    "Digit1"
+   ],
+   [
+    "2",
+    1,
+    "Digit2"
+   ],
+   [
+    "3",
+    1,
+    "Digit3"
+   ],
+   [
+    "4",
+    1,
+    "Digit4"
+   ],
+   [
+    "5",
+    1,
+    "Digit5"
+   ],
+   [
+    "6",
+    1,
+    "Digit6"
+   ],
+   [
+    "7",
+    1,
+    "Digit7"
+   ],
+   [
+    "8",
+    1,
+    "Digit8"
+   ],
+   [
+    "9",
+    1,
+    "Digit9"
+   ],
+   [
+    "0",
+    1,
+    "Digit0"
+   ],
+   [
+    "-",
+    1,
+    "Minus"
+   ],
+   [
+    "=",
+    1,
+    "Equal"
+   ],
+   [
+    "Back",
+    2,
+    "Backspace"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "Ins",
+    1,
+    "Insert"
+   ],
+   [
+    "Home",
+    1,
+    "Home"
+   ],
+   [
+    "PgUp",
+    1,
+    "PageUp"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "Num",
+    1,
+    "NumLock"
+   ],
+   [
+    "/",
+    1,
+    "NumpadDivide"
+   ],
+   [
+    "*",
+    1,
+    "NumpadMultiply"
+   ],
+   [
+    "-",
+    1,
+    "NumpadSubtract"
+   ]
+  ],
+  [
+   [
+    "Tab",
+    1.5,
+    "Tab"
+   ],
+   [
+    "Q",
+    1,
+    "KeyQ"
+   ],
+   [
+    "W",
+    1,
+    "KeyW"
+   ],
+   [
+    "E",
+    1,
+    "KeyE"
+   ],
+   [
+    "R",
+    1,
+    "KeyR"
+   ],
+   [
+    "T",
+    1,
+    "KeyT"
+   ],
+   [
+    "Y",
+    1,
+    "KeyY"
+   ],
+   [
+    "U",
+    1,
+    "KeyU"
+   ],
+   [
+    "I",
+    1,
+    "KeyI"
+   ],
+   [
+    "O",
+    1,
+    "KeyO"
+   ],
+   [
+    "P",
+    1,
+    "KeyP"
+   ],
+   [
+    "[",
+    1,
+    "BracketLeft"
+   ],
+   [
+    "]",
+    1,
+    "BracketRight"
+   ],
+   [
+    "\\",
+    1.5,
+    "Backslash"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "Del",
+    1,
+    "Delete"
+   ],
+   [
+    "End",
+    1,
+    "End"
+   ],
+   [
+    "PgDn",
+    1,
+    "PageDown"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "7",
+    1,
+    "Numpad7"
+   ],
+   [
+    "8",
+    1,
+    "Numpad8"
+   ],
+   [
+    "9",
+    1,
+    "Numpad9"
+   ],
+   [
+    "+",
+    1,
+    "NumpadAdd"
+   ]
+  ],
+  [
+   [
+    "Caps",
+    1.75,
+    "CapsLock"
+   ],
+   [
+    "A",
+    1,
+    "KeyA"
+   ],
+   [
+    "S",
+    1,
+    "KeyS"
+   ],
+   [
+    "D",
+    1,
+    "KeyD"
+   ],
+   [
+    "F",
+    1,
+    "KeyF"
+   ],
+   [
+    "G",
+    1,
+    "KeyG"
+   ],
+   [
+    "H",
+    1,
+    "KeyH"
+   ],
+   [
+    "J",
+    1,
+    "KeyJ"
+   ],
+   [
+    "K",
+    1,
+    "KeyK"
+   ],
+   [
+    "L",
+    1,
+    "KeyL"
+   ],
+   [
+    ";",
+    1,
+    "Semicolon"
+   ],
+   [
+    "'",
+    1,
+    "Quote"
+   ],
+   [
+    "Enter",
+    2.25,
+    "Enter"
+   ],
+   [
+    "",
+    3.5
+   ],
+   [
+    "4",
+    1,
+    "Numpad4"
+   ],
+   [
+    "5",
+    1,
+    "Numpad5"
+   ],
+   [
+    "6",
+    1,
+    "Numpad6"
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  [
+   [
+    "Shift",
+    2.25,
+    "ShiftLeft"
+   ],
+   [
+    "Z",
+    1,
+    "KeyZ"
+   ],
+   [
+    "X",
+    1,
+    "KeyX"
+   ],
+   [
+    "C",
+    1,
+    "KeyC"
+   ],
+   [
+    "V",
+    1,
+    "KeyV"
+   ],
+   [
+    "B",
+    1,
+    "KeyB"
+   ],
+   [
+    "N",
+    1,
+    "KeyN"
+   ],
+   [
+    "M",
+    1,
+    "KeyM"
+   ],
+   [
+    ",",
+    1,
+    "Comma"
+   ],
+   [
+    ".",
+    1,
+    "Period"
+   ],
+   [
+    "/",
+    1,
+    "Slash"
+   ],
+   [
+    "Shift",
+    2.75,
+    "ShiftRight"
+   ],
+   [
+    "",
+    1.25
+   ],
+   [
+    "↑",
+    1,
+    "ArrowUp"
+   ],
+   [
+    "",
+    1.25
+   ],
+   [
+    "1",
+    1,
+    "Numpad1"
+   ],
+   [
+    "2",
+    1,
+    "Numpad2"
+   ],
+   [
+    "3",
+    1,
+    "Numpad3"
+   ],
+   [
+    "Enter",
+    1,
+    "NumpadEnter"
+   ]
+  ],
+  [
+   [
+    "Ctrl",
+    1.25,
+    "ControlLeft"
+   ],
+   [
+    "Win",
+    1.25,
+    "MetaLeft"
+   ],
+   [
+    "Alt",
+    1.25,
+    "AltLeft"
+   ],
+   [
+    "Space",
+    6.25,
+    "Space"
+   ],
+   [
+    "Alt",
+    1.25,
+    "AltRight"
+   ],
+   [
+    "Fn",
+    1.25,
+    "Fn"
+   ],
+   [
+    "Menu",
+    1.25,
+    "ContextMenu"
+   ],
+   [
+    "Ctrl",
+    1.25,
+    "ControlRight"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "←",
+    1,
+    "ArrowLeft"
+   ],
+   [
+    "↓",
+    1,
+    "ArrowDown"
+   ],
+   [
+    "→",
+    1,
+    "ArrowRight"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "0",
+    2,
+    "Numpad0"
+   ],
+   [
+    ".",
+    1,
+    "NumpadDecimal"
+   ],
+   [
+    "",
+    1
+   ]
+  ]
+ ],
+ "usb": [],
+ "modes": [
+  {
+   "id": "win",
+   "label": "Windows"
+  },
+  {
+   "id": "mac",
+   "label": "Mac"
+  }
+ ],
+ "variants": "本文件按三模版写。右上角三个音量键是独立按键、旋钮按下换背光模式、转动调亮度，都没画进键位。背面有 Win/Mac 拨杆和连接拨杆（2.4G / 有线 / 蓝牙）。单有线版的 Fn 组合相同，但没有 Fn+Q/W/E/R 和查电量，另有背光开关拨杆。",
+ "combos": [
+  {
+   "k": [
+    "Escape"
+   ],
+   "fn": true,
+   "hold": 3,
+   "g": "sys",
+   "t": "恢复出厂设置",
+   "tEn": "Factory reset",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": true,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "MetaLeft"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "sys",
+   "t": "锁定或解锁 Win",
+   "tEn": "Lock / unlock Win key",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Enter"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "sys",
+   "t": "查看电量",
+   "tEn": "Show battery level",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyQ"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "link",
+   "t": "切到 2.4G",
+   "tEn": "2.4G mode",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyQ"
+   ],
+   "fn": true,
+   "hold": true,
+   "g": "link",
+   "t": "2.4G 配对",
+   "tEn": "2.4G pairing",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyW",
+    "KeyE",
+    "KeyR"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "link",
+   "t": "切换蓝牙设备",
+   "tEn": "Switch Bluetooth device",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual",
+   "each": true
+  },
+  {
+   "k": [
+    "KeyW",
+    "KeyE",
+    "KeyR"
+   ],
+   "fn": true,
+   "hold": 3,
+   "g": "link",
+   "t": "蓝牙配对",
+   "tEn": "Bluetooth pairing",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual",
+   "each": true
+  },
+  {
+   "k": [
+    "Delete"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "换背光颜色",
+   "tEn": "Switch light color",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Home"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "side",
+   "t": "换侧灯灯效",
+   "tEn": "Side light effect",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "End"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "side",
+   "t": "换侧灯颜色",
+   "tEn": "Side light color",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ArrowUp"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "背光调亮",
+   "tEn": "Brightness up",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ArrowDown"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "背光调暗",
+   "tEn": "Brightness down",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ArrowRight"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "灯效变快",
+   "tEn": "Effect faster",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ArrowLeft"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "灯效变慢",
+   "tEn": "Effect slower",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F1"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "screen",
+   "t": "屏幕调暗",
+   "tEn": "Screen dimmer",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F2"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "screen",
+   "t": "屏幕调亮",
+   "tEn": "Screen brighter",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F3"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "打开任务视图",
+   "tEn": "Task View",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F3"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "打开调度中心",
+   "tEn": "Mission Control",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F4"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "打开我的电脑",
+   "tEn": "My Computer",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F4"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "打开启动台",
+   "tEn": "Launchpad",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F5"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "打开搜索",
+   "tEn": "Search",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F6"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "截图",
+   "tEn": "Screenshot",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F7"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "上一首",
+   "tEn": "Previous track",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F8"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "播放或暂停",
+   "tEn": "Play / pause",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F9"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "下一首",
+   "tEn": "Next track",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F10"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "静音",
+   "tEn": "Mute",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F11"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "音量减小",
+   "tEn": "Volume down",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F12"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "音量增大",
+   "tEn": "Volume up",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://vgnlab.com/blogs/guides/user-manual-for-vgn-v108-wireless-mechanical-gaming-keyboard",
+   "kind": "official-manual",
+   "note": "VGN 国际站 V108 说明书，三模版和有线版分节，含 Fn 组合表和键位图"
+  },
+  {
+   "url": "https://vgnlab.com/products/vgn-v108-wireless-mechanical-gaming-keyboard",
+   "kind": "official-page",
+   "note": "产品页主图，核对键位和配色"
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "USB VID/PID",
+  "Mac 下长按 Fn+F5 唤起 Siri（说明书表格写了，未单列）"
+ ]
+}

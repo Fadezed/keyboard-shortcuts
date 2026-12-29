@@ -10,6 +10,7 @@
   "Crush80 Reboot",
   "KEEBMONKEY Crush 80"
  ],
+ "type": "mechanical",
  "layout": "80",
  "keys": 88,
  "knob": false,

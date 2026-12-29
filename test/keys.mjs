@@ -1,6 +1,6 @@
 // A keyboard's own shortcut must sit on the same physical key in every mode, and a key that clears a pairing must not say it pairs.
 import { readFileSync, readdirSync } from 'node:fs';
-import { flow, boardFor, kbCombos, kbMarks, chips } from '../src/render.js';
+import { flow, boardFor, kbCombos, kbMarks, fnKeys, chips } from '../src/render.js';
 import { tidy } from '../src/tidy.js';
 let bad = 0, n = 0; const check = (name, ok, got = '') => { n++; if (!ok) { bad++; console.log(`✗ ${name} ${got}`); } };
 for (const f of readdirSync('data/keyboards')) {
@@ -9,8 +9,11 @@ for (const f of readdirSync('data/keyboards')) {
     const shown = boardFor({ ...kb, layout }, id), was = kb.combos.filter(c => !c.modes?.length || c.modes.includes(id)), now = kbCombos(kb, id, shown);
     was.forEach((c, i) => c.k.forEach((k, j) => check(`${kb.id} ${id} ${c.t}: ${k} stays put`, at(layout, k) === at(shown, now[i].k[j]), `${at(layout, k)} -> ${at(shown, now[i].k[j])}`)));
     const marks = kbMarks(now, 'zh', layout.cols);
-    now.filter(c => c.hold && /^清除/.test(c.t)).forEach(c => c.k.forEach(k => check(`${kb.id} ${k} does not claim to pair`, !marks.get(k).text.join('').includes('配对') || /清除/.test(marks.get(k).text.join('')), marks.get(k).text)));
+    now.filter(c => c.hold && /^清除/.test(c.t)).forEach(c => c.k.filter(k => marks.has(k)).forEach(k => check(`${kb.id} ${k} does not claim to pair`, !marks.get(k).text.join('').includes('配对') || /清除/.test(marks.get(k).text.join('')), marks.get(k).text)));
     if (kb.id === 'hhkb-hybrid') check(`HHKB ${id}: Alt outside, ◇ inside`, shown.keys.find(k => k.code === 'AltLeft').x < shown.keys.find(k => k.code === 'MetaLeft').x && shown.keys.find(k => k.code === 'AltRight').x > shown.keys.find(k => k.code === 'MetaRight').x);
   }
 }
+{ const kb = tidy(JSON.parse(readFileSync('data/keyboards/anne-pro-2.json', 'utf8'))), marks = kbMarks(kbCombos(kb, 'win'), 'zh', 15); check('Fn2 pairing is not shown on Fn + 1', !/配对/.test(marks.get('Digit1').text.join('')), marks.get('Digit1').text);
+  const red = tidy(JSON.parse(readFileSync('data/keyboards/redragon-k530.json', 'utf8'))), back = kbMarks(kbCombos(red, 'win'), 'zh', 15).get('Backspace'); check('a key only Fn2 uses says so', back.text[0] === 'Fn2 +' && !back.fn, JSON.stringify(back));
+  const link = kbCombos(red, 'win').filter(c => c.g === 'link'), esc = kbMarks(link, 'zh', 15).get('Escape'); check('Bluetooth on the K530 is held with Fn2, and the board shows that one', [...fnKeys(link)].join() === 'Fn2', [...fnKeys(link)]); check('a long press with Fn2 says it is long', /长按/.test(esc.text[0]), esc.text); }
 console.log(`${n} checks, ${bad} failed`); process.exit(bad ? 1 : 0);

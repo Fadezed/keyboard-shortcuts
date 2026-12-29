@@ -9,6 +9,7 @@
     "AULA WIND F75",
     "EPOMAKER x AULA F75"
   ],
+  "type": "mechanical",
   "layout": "75",
   "keys": 80,
   "knob": true,

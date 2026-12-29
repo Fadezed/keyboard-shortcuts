@@ -10,6 +10,7 @@
   "SKN QingLong 3.0",
   "SKN-QingLong 3.0"
  ],
+ "type": "mechanical",
  "layout": "99",
  "keys": 99,
  "knob": true,
@@ -1008,10 +1009,7 @@
    "g": "other",
    "t": "打开资源管理器",
    "tEn": "File explorer",
-   "modes": [
-    "win",
-    "mac"
-   ],
+   "modes": ["win"],
    "danger": false,
    "src": [
     0

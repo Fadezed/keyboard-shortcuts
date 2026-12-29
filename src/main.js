@@ -1,4 +1,4 @@
-import { T, tx, esc, boardFor, flow, board, kbCombos, kbMarks, kbList, kbSay, kbFilter, modKeys, appItems, appMarks, appList, bestHeld, itemChips, isMod, plainMod, keyName, same } from './render.js';
+import { T, tx, esc, boardFor, flow, board, kbCombos, kbMarks, fnKeys, kbList, kbSay, kbFilter, modKeys, appItems, appMarks, appList, bestHeld, itemChips, isMod, plainMod, keyName, same } from './render.js';
 import { VIA, isVia, readVia, FULL_ROWS } from './hid.js';
 import { match } from './match.js';
 import { SKINS, PLAIN } from './skins.js';
@@ -56,10 +56,10 @@ function draw() {
 }
 const now = () => peek || phys || held;
 function paint() {
-  const a = app(), on = now();
+  const a = app(), on = now(), shown = a || !group ? combos : combos.filter(c => c.g === group);
   $('board').innerHTML = board(a
     ? { skin, layout, marks:appMarks(combos, on, lang), mods:true, held:new Set(on.flatMap(m => [m, m.replace('Left', 'Right')])) }
-    : { skin, layout, marks:kbMarks(group ? combos.filter(c => c.g === group) : combos, lang, layout.cols) });
+    : { skin, layout, held:fnKeys(shown), marks:kbMarks(shown, lang, layout.cols) });
   // Keep the buttons that are there: one of them may have the focus.
   const mods = a && modKeys(combos, os), there = [...$('filter').querySelectorAll('[data-m]')];
   if (a && there.length && there.map(b => b.dataset.m + b.textContent).join() === mods.map(m => m + keyName(m, layout, lang, os)).join()) there.forEach(b => b.setAttribute('aria-pressed', on.includes(b.dataset.m)));
@@ -121,7 +121,7 @@ if ($('view')) {
   const row = e => e.target.closest('[data-i]'), key = e => e.target.closest('[data-k]');
   $('groups').onclick = e => row(e) && pickRow(+row(e).dataset.i, true);
   $('groups').onfocusin = e => row(e) && e.target.matches(':focus-visible') && pickRow(+row(e).dataset.i, true);
-  $('board').onclick = e => { const k = key(e); if (!k) return; if (app() && isMod(k.dataset.k)) return toggle(k.dataset.k); if (k.dataset.k !== 'Fn') { pickKey(k.dataset.k, true); showRow(); } };
+  $('board').onclick = e => { const k = key(e); if (!k) return; if (app() && isMod(k.dataset.k)) return toggle(k.dataset.k); if (!/^Fn2?$/.test(k.dataset.k)) { pickKey(k.dataset.k, true); showRow(); } };
   if (hover) {
     $('groups').onmouseover = e => row(e) && pickRow(+row(e).dataset.i);
     $('board').onmouseover = e => { const k = key(e); if (k?.classList.contains('on')) pickKey(k.dataset.k); };
@@ -163,12 +163,22 @@ function ask(title, { list = true, go = true, all = false, lost = false } = {}) 
   $('start').classList.toggle('lost', lost); $('go').lastChild.textContent = lost ? L('重新识别', 'Try again') : L('识别键盘', 'Identify my keyboard'); $('find').value = '';
   $('start').hidden = false; $('view').hidden = true; kb = null;
   $('ask').textContent = title; $('go').hidden = !go || !navigator.hid; $('all').hidden = !all || !navigator.hid;
-  $('find').parentNode.hidden = !list; $('models-list').hidden = !list;
+  $('find').parentNode.hidden = !list; $('models-list').hidden = !list; if (!list) $('sift').hidden = true;
 }
-function only(ids) {
-  let n = 0;
-  document.querySelectorAll('[data-model]').forEach(m => { const show = !ids || ids.includes(m.dataset.model); m.hidden = !show; n += show; });
-  $('nobody').hidden = n > 0;
+const sift = { type:'', brand:'' };
+/* The cards to choose from. ids: what a search or a connected device leaves; a device's own short list is not sifted further. */
+let among = null;
+function only(ids, searching) { among = ids; $('sift').hidden = !!ids && !searching; if (!searching) sift.type = sift.brand = '';
+  // A search looks everywhere when the picked brand or type has nothing for it.
+  if (ids?.length && !document.querySelector(ids.map(id => `[data-model="${id}"]${sift.type && `[data-type="${sift.type}"]`}${sift.brand && `[data-brand="${sift.brand}"]`}`).join())) sift.type = sift.brand = '';
+  show(); }
+function show() {
+  const cards = [...document.querySelectorAll('[data-model]')].map(el => ({ el, ...el.dataset })), left = cards.filter(c => !among || among.includes(c.model));
+  const fits = (c, by) => !sift[by] || c[by] === sift[by];
+  cards.forEach(c => { c.el.hidden = !(left.includes(c) && fits(c, 'type') && fits(c, 'brand')); });
+  // A choice that would leave nothing is not offered.
+  $('sift').querySelectorAll('button').forEach(b => { const { by, id } = b.dataset, other = by === 'type' ? 'brand' : 'type'; b.setAttribute('aria-pressed', by ? sift[by] === id : !sift.type && !sift.brand); b.hidden = !!by && sift[by] !== id && !left.some(c => c[by] === id && fits(c, other)); });
+  $('nobody').hidden = cards.some(c => !c.el.hidden);
 }
 async function choose(every) {
   const vendors = [...new Set(MODELS.flatMap(m => m.usb.map(u => u.vid)).filter(Boolean))];
@@ -211,7 +221,8 @@ if (page === 'hub') {
   const lost = e => { console.warn(e); only(null); ask(L('没认出来，搜一下型号', 'Not one we recognise. Search for the model'), { lost:true }); };
   $('go').onclick = () => choose(false).catch(lost); $('all').onclick = () => choose(true).catch(lost);
   const text = s => s.toLowerCase().replace(/[\s_·-]+/g, '');
-  $('find').oninput = () => { const q = text($('find').value); only(q ? MODELS.filter(m => m.words.some(w => text(w).includes(q))).map(m => m.id) : null); };
+  $('find').oninput = () => { const q = text($('find').value); only(q ? MODELS.filter(m => m.words.some(w => text(w).includes(q))).map(m => m.id) : null, true); };
+  $('sift').onclick = e => { const b = e.target.closest('button'); if (!b) return; const { by, id } = b.dataset; if (by) sift[by] = sift[by] === id ? '' : id; else sift.type = sift.brand = ''; show(); };
   $('find').onkeydown = e => { const hits = [...document.querySelectorAll('[data-model]:not([hidden])')]; if (e.key === 'Enter' && hits.length === 1) hits[0].click(); };
   $('models-list').onclick = e => { const m = e.target.closest('[data-model]'); if (m && pickFor) { store.set(pickFor, m.dataset.model); store.set('kb:last', { key:pickFor, id:m.dataset.model }); } };
   $('swap').onclick = e => { e.preventDefault(); pickFor = null; only(null); ask(L('看看你的键盘有哪些快捷键', 'See every shortcut your keyboard has')); history.replaceState(null, '', '#pick'); };

@@ -1,0 +1,882 @@
+{
+ "id": "razer-huntsman-mini",
+ "brand": "雷蛇",
+ "brandEn": "Razer",
+ "name": "雷蛇 Huntsman Mini",
+ "nameEn": "Razer Huntsman Mini",
+ "aliases": [
+  "Huntsman Mini",
+  "Razer Huntsman Mini"
+ ],
+ "type": "mechanical",
+ "layout": "60",
+ "keys": 61,
+ "knob": false,
+ "rows": [
+  [
+   [
+    "Esc",
+    1,
+    "Escape"
+   ],
+   [
+    "1",
+    1,
+    "Digit1"
+   ],
+   [
+    "2",
+    1,
+    "Digit2"
+   ],
+   [
+    "3",
+    1,
+    "Digit3"
+   ],
+   [
+    "4",
+    1,
+    "Digit4"
+   ],
+   [
+    "5",
+    1,
+    "Digit5"
+   ],
+   [
+    "6",
+    1,
+    "Digit6"
+   ],
+   [
+    "7",
+    1,
+    "Digit7"
+   ],
+   [
+    "8",
+    1,
+    "Digit8"
+   ],
+   [
+    "9",
+    1,
+    "Digit9"
+   ],
+   [
+    "0",
+    1,
+    "Digit0"
+   ],
+   [
+    "-",
+    1,
+    "Minus"
+   ],
+   [
+    "=",
+    1,
+    "Equal"
+   ],
+   [
+    "Backspace",
+    2,
+    "Backspace"
+   ]
+  ],
+  [
+   [
+    "Tab",
+    1.5,
+    "Tab"
+   ],
+   [
+    "Q",
+    1,
+    "KeyQ"
+   ],
+   [
+    "W",
+    1,
+    "KeyW"
+   ],
+   [
+    "E",
+    1,
+    "KeyE"
+   ],
+   [
+    "R",
+    1,
+    "KeyR"
+   ],
+   [
+    "T",
+    1,
+    "KeyT"
+   ],
+   [
+    "Y",
+    1,
+    "KeyY"
+   ],
+   [
+    "U",
+    1,
+    "KeyU"
+   ],
+   [
+    "I",
+    1,
+    "KeyI"
+   ],
+   [
+    "O",
+    1,
+    "KeyO"
+   ],
+   [
+    "P",
+    1,
+    "KeyP"
+   ],
+   [
+    "[",
+    1,
+    "BracketLeft"
+   ],
+   [
+    "]",
+    1,
+    "BracketRight"
+   ],
+   [
+    "\\",
+    1.5,
+    "Backslash"
+   ]
+  ],
+  [
+   [
+    "Caps",
+    1.75,
+    "CapsLock"
+   ],
+   [
+    "A",
+    1,
+    "KeyA"
+   ],
+   [
+    "S",
+    1,
+    "KeyS"
+   ],
+   [
+    "D",
+    1,
+    "KeyD"
+   ],
+   [
+    "F",
+    1,
+    "KeyF"
+   ],
+   [
+    "G",
+    1,
+    "KeyG"
+   ],
+   [
+    "H",
+    1,
+    "KeyH"
+   ],
+   [
+    "J",
+    1,
+    "KeyJ"
+   ],
+   [
+    "K",
+    1,
+    "KeyK"
+   ],
+   [
+    "L",
+    1,
+    "KeyL"
+   ],
+   [
+    ";",
+    1,
+    "Semicolon"
+   ],
+   [
+    "'",
+    1,
+    "Quote"
+   ],
+   [
+    "Enter",
+    2.25,
+    "Enter"
+   ]
+  ],
+  [
+   [
+    "Shift",
+    2.25,
+    "ShiftLeft"
+   ],
+   [
+    "Z",
+    1,
+    "KeyZ"
+   ],
+   [
+    "X",
+    1,
+    "KeyX"
+   ],
+   [
+    "C",
+    1,
+    "KeyC"
+   ],
+   [
+    "V",
+    1,
+    "KeyV"
+   ],
+   [
+    "B",
+    1,
+    "KeyB"
+   ],
+   [
+    "N",
+    1,
+    "KeyN"
+   ],
+   [
+    "M",
+    1,
+    "KeyM"
+   ],
+   [
+    ",",
+    1,
+    "Comma"
+   ],
+   [
+    ".",
+    1,
+    "Period"
+   ],
+   [
+    "/",
+    1,
+    "Slash"
+   ],
+   [
+    "Shift",
+    2.75,
+    "ShiftRight"
+   ]
+  ],
+  [
+   [
+    "Ctrl",
+    1.25,
+    "ControlLeft"
+   ],
+   [
+    "Win",
+    1.25,
+    "MetaLeft"
+   ],
+   [
+    "Alt",
+    1.25,
+    "AltLeft"
+   ],
+   [
+    "Space",
+    6.25,
+    "Space"
+   ],
+   [
+    "Alt",
+    1.25,
+    "AltRight"
+   ],
+   [
+    "Fn",
+    1.25,
+    "Fn"
+   ],
+   [
+    "Menu",
+    1.25,
+    "ContextMenu"
+   ],
+   [
+    "Ctrl",
+    1.25,
+    "ControlRight"
+   ]
+  ]
+ ],
+ "usb": [
+  {
+   "vid": 5426,
+   "pid": 599,
+   "productName": null,
+   "via": "usb",
+   "source": "https://github.com/openrazer/openrazer/blob/master/daemon/openrazer_daemon/hardware/keyboards.py"
+  }
+ ],
+ "variants": "本文件是有线 60% Huntsman Mini（光轴，RZ03-0339，按美式布局画）。Huntsman Mini Analog、Huntsman V2、V3 Pro Mini 不适用。按键的第二功能印在键帽正面。改键请用 Razer Synapse，改过就和这里不一样。预设灯效在 Synapse 没运行时用。",
+ "combos": [
+  {
+   "k": [
+    "Digit1",
+    "Digit2",
+    "Digit3",
+    "Digit4",
+    "Digit5",
+    "Digit6",
+    "Digit7",
+    "Digit8",
+    "Digit9",
+    "Digit0",
+    "Minus",
+    "Equal"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出F1–F12",
+   "tEn": "F1-F12",
+   "each": true,
+   "danger": false,
+   "src": [
+    1,
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Escape"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "打出 ` 和 ~",
+   "tEn": "` / ~",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Backspace"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "向后删除（Del）",
+   "tEn": "Delete",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyI"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "上方向键",
+   "tEn": "Up arrow",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyJ"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "左方向键",
+   "tEn": "Left arrow",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyK"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "下方向键",
+   "tEn": "Down arrow",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyL"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "右方向键",
+   "tEn": "Right arrow",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "BracketLeft"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "Page Up",
+   "tEn": "Page Up",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "BracketRight"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "Home 键",
+   "tEn": "Home",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Semicolon"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "Page Down",
+   "tEn": "Page Down",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Quote"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "End 键",
+   "tEn": "End",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Slash"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "Insert 键",
+   "tEn": "Insert",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Period"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "Pause 键",
+   "tEn": "Pause/Break",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyO"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "Scroll Lock",
+   "tEn": "Scroll Lock",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyP"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "screen",
+   "t": "截图（PrtSc）",
+   "tEn": "Print Screen",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Tab"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "静音",
+   "tEn": "Mute",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyQ"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "音量减",
+   "tEn": "Volume down",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyW"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "音量加",
+   "tEn": "Volume up",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyE"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "上一曲",
+   "tEn": "Previous track",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyR"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "播放/暂停",
+   "tEn": "Play/pause",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyT"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "下一曲",
+   "tEn": "Next track",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyG"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "背光调暗",
+   "tEn": "Backlight dimmer",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyH"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "背光调亮",
+   "tEn": "Backlight brighter",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyZ"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "sys",
+   "t": "电脑睡眠",
+   "tEn": "Sleep",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyY"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "开始/结束录宏",
+   "tEn": "Start/stop macro record",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyU"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "sys",
+   "t": "游戏模式开关",
+   "tEn": "Gaming mode on/off",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ControlLeft",
+    "Digit1"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "关闭背光",
+   "tEn": "Lighting off",
+   "danger": false,
+   "src": [
+    1
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ControlLeft",
+    "Digit2"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "常亮灯效",
+   "tEn": "Static effect",
+   "danger": false,
+   "src": [
+    1
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ControlLeft",
+    "Digit3"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "呼吸灯效",
+   "tEn": "Breathing effect",
+   "danger": false,
+   "src": [
+    1
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ControlLeft",
+    "Digit4"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "光谱循环",
+   "tEn": "Spectrum cycling",
+   "danger": false,
+   "src": [
+    1
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ControlLeft",
+    "Digit5"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "波浪灯效",
+   "tEn": "Wave effect",
+   "danger": false,
+   "src": [
+    1
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ControlLeft",
+    "Digit6"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "按键反应灯效",
+   "tEn": "Reactive effect",
+   "danger": false,
+   "src": [
+    1
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ControlLeft",
+    "Digit7"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "星光灯效",
+   "tEn": "Starlight effect",
+   "danger": false,
+   "src": [
+    1
+   ],
+   "sure": "manual"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://dl.razerzone.com/master-guides/RazerSynapse3/HUNTSMANMINI-00000599-en.pdf",
+   "kind": "official-manual",
+   "note": "Huntsman Mini 说明书：Fn 功能表、录宏、游戏模式；键位图上能看到键帽正面的字"
+  },
+  {
+   "url": "https://www.razer.com/gaming-keyboards/razer-huntsman-mini",
+   "kind": "official-page",
+   "note": "Fn+数字出 F 键；Fn+Ctrl+1–7 预设灯效表"
+  },
+  {
+   "url": "https://keybindr.app/templates/razer-huntsman-mini",
+   "kind": "third-party",
+   "note": "Fn 层键位旁证"
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "方向键、翻页区等按说明书键位图上键帽正面的小字判读，说明书正文没列表",
+  "Fn+Ctrl 用左右哪个 Ctrl 官网没写（图上按左 Ctrl 画）",
+  "板载配置怎么用按键切换，官方没写"
+ ]
+}

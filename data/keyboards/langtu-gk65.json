@@ -8,6 +8,7 @@
   "狼途GK65",
   "LANGTU GK65"
  ],
+ "type": "mechanical",
  "layout": "65",
  "keys": 65,
  "knob": false,

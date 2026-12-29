@@ -10,6 +10,7 @@
   "FILCO Convertible 3",
   "CV3"
  ],
+ "type": "mechanical",
  "layout": "100",
  "keys": 104,
  "knob": false,

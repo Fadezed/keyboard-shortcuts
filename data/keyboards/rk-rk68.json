@@ -1,0 +1,796 @@
+{
+ "id": "rk-rk68",
+ "brand": "RK",
+ "brandEn": "Royal Kludge",
+ "name": "RK68",
+ "nameEn": "RK68",
+ "aliases": [
+  "RK68",
+  "Royal Kludge RK68",
+  "RK855"
+ ],
+ "type": "mechanical",
+ "layout": "65",
+ "keys": 68,
+ "knob": false,
+ "rows": [
+  [
+   [
+    "Esc",
+    1,
+    "Escape"
+   ],
+   [
+    "1",
+    1,
+    "Digit1"
+   ],
+   [
+    "2",
+    1,
+    "Digit2"
+   ],
+   [
+    "3",
+    1,
+    "Digit3"
+   ],
+   [
+    "4",
+    1,
+    "Digit4"
+   ],
+   [
+    "5",
+    1,
+    "Digit5"
+   ],
+   [
+    "6",
+    1,
+    "Digit6"
+   ],
+   [
+    "7",
+    1,
+    "Digit7"
+   ],
+   [
+    "8",
+    1,
+    "Digit8"
+   ],
+   [
+    "9",
+    1,
+    "Digit9"
+   ],
+   [
+    "0",
+    1,
+    "Digit0"
+   ],
+   [
+    "-",
+    1,
+    "Minus"
+   ],
+   [
+    "=",
+    1,
+    "Equal"
+   ],
+   [
+    "Backspace",
+    2,
+    "Backspace"
+   ],
+   [
+    "`",
+    1,
+    "Backquote"
+   ]
+  ],
+  [
+   [
+    "Tab",
+    1.5,
+    "Tab"
+   ],
+   [
+    "Q",
+    1,
+    "KeyQ"
+   ],
+   [
+    "W",
+    1,
+    "KeyW"
+   ],
+   [
+    "E",
+    1,
+    "KeyE"
+   ],
+   [
+    "R",
+    1,
+    "KeyR"
+   ],
+   [
+    "T",
+    1,
+    "KeyT"
+   ],
+   [
+    "Y",
+    1,
+    "KeyY"
+   ],
+   [
+    "U",
+    1,
+    "KeyU"
+   ],
+   [
+    "I",
+    1,
+    "KeyI"
+   ],
+   [
+    "O",
+    1,
+    "KeyO"
+   ],
+   [
+    "P",
+    1,
+    "KeyP"
+   ],
+   [
+    "[",
+    1,
+    "BracketLeft"
+   ],
+   [
+    "]",
+    1,
+    "BracketRight"
+   ],
+   [
+    "\\",
+    1.5,
+    "Backslash"
+   ],
+   [
+    "Del",
+    1,
+    "Delete"
+   ]
+  ],
+  [
+   [
+    "Caps",
+    1.75,
+    "CapsLock"
+   ],
+   [
+    "A",
+    1,
+    "KeyA"
+   ],
+   [
+    "S",
+    1,
+    "KeyS"
+   ],
+   [
+    "D",
+    1,
+    "KeyD"
+   ],
+   [
+    "F",
+    1,
+    "KeyF"
+   ],
+   [
+    "G",
+    1,
+    "KeyG"
+   ],
+   [
+    "H",
+    1,
+    "KeyH"
+   ],
+   [
+    "J",
+    1,
+    "KeyJ"
+   ],
+   [
+    "K",
+    1,
+    "KeyK"
+   ],
+   [
+    "L",
+    1,
+    "KeyL"
+   ],
+   [
+    ";",
+    1,
+    "Semicolon"
+   ],
+   [
+    "'",
+    1,
+    "Quote"
+   ],
+   [
+    "Enter",
+    2.25,
+    "Enter"
+   ],
+   [
+    "PgUp",
+    1,
+    "PageUp"
+   ]
+  ],
+  [
+   [
+    "Shift",
+    2.25,
+    "ShiftLeft"
+   ],
+   [
+    "Z",
+    1,
+    "KeyZ"
+   ],
+   [
+    "X",
+    1,
+    "KeyX"
+   ],
+   [
+    "C",
+    1,
+    "KeyC"
+   ],
+   [
+    "V",
+    1,
+    "KeyV"
+   ],
+   [
+    "B",
+    1,
+    "KeyB"
+   ],
+   [
+    "N",
+    1,
+    "KeyN"
+   ],
+   [
+    "M",
+    1,
+    "KeyM"
+   ],
+   [
+    ",",
+    1,
+    "Comma"
+   ],
+   [
+    ".",
+    1,
+    "Period"
+   ],
+   [
+    "/",
+    1,
+    "Slash"
+   ],
+   [
+    "Shift",
+    1.75,
+    "ShiftRight"
+   ],
+   [
+    "↑",
+    1,
+    "ArrowUp"
+   ],
+   [
+    "PgDn",
+    1,
+    "PageDown"
+   ]
+  ],
+  [
+   [
+    "Ctrl",
+    1.25,
+    "ControlLeft"
+   ],
+   [
+    "Win",
+    1.25,
+    "MetaLeft"
+   ],
+   [
+    "Alt",
+    1.25,
+    "AltLeft"
+   ],
+   [
+    "Space",
+    6.25,
+    "Space"
+   ],
+   [
+    "Alt",
+    1,
+    "AltRight"
+   ],
+   [
+    "Fn",
+    1,
+    "Fn"
+   ],
+   [
+    "Ctrl",
+    1,
+    "ControlRight"
+   ],
+   [
+    "←",
+    1,
+    "ArrowLeft"
+   ],
+   [
+    "↓",
+    1,
+    "ArrowDown"
+   ],
+   [
+    "→",
+    1,
+    "ArrowRight"
+   ]
+  ]
+ ],
+ "usb": [],
+ "modes": [
+  {
+   "id": "win",
+   "label": "Windows"
+  },
+  {
+   "id": "mac",
+   "label": "Mac"
+  }
+ ],
+ "variants": "本文件是 RK 官方店 RK68（68 键，有线 / 蓝牙说明书版）。RK68 Plus、RK68 Pro、RK68 HE 以及别家贴牌的 RK68 组合键可能不同，不适用。无线版的电源开关在机身上。",
+ "combos": [
+  {
+   "k": [
+    "Backslash"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "切换背光灯效",
+   "tEn": "Next effect",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "Period"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "换背光颜色",
+   "tEn": "Switch light color",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "ArrowUp"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "背光调亮",
+   "tEn": "Backlight brighter",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "ArrowDown"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "背光调暗",
+   "tEn": "Backlight dimmer",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "ArrowRight"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "灯效加快",
+   "tEn": "Effect faster",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "ArrowLeft"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "灯效减慢",
+   "tEn": "Effect slower",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "Backquote"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 PrtSc",
+   "tEn": "Print Screen",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "Delete"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 Insert",
+   "tEn": "Insert",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "PageUp"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 Pause",
+   "tEn": "Pause",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "PageDown"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 ScrLk",
+   "tEn": "Scroll Lock",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "BracketLeft"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 Home",
+   "tEn": "Home",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "BracketRight"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 End",
+   "tEn": "End",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "Digit1",
+    "Digit2",
+    "Digit3",
+    "Digit4",
+    "Digit5",
+    "Digit6",
+    "Digit7",
+    "Digit8",
+    "Digit9",
+    "Digit0",
+    "Minus",
+    "Equal"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输出 F1–F12",
+   "tEn": "F1–F12",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual",
+   "each": true,
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "KeyQ",
+    "KeyW",
+    "KeyE"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "link",
+   "t": "切换蓝牙设备1-3",
+   "tEn": "Switch Bluetooth 1-3",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual",
+   "each": true,
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "KeyQ",
+    "KeyW",
+    "KeyE"
+   ],
+   "fn": true,
+   "hold": true,
+   "g": "link",
+   "t": "蓝牙配对",
+   "tEn": "Bluetooth pairing",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual",
+   "each": true,
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "KeyA"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "sys",
+   "t": "切到Windows",
+   "tEn": "Windows mode",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "KeyS"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "sys",
+   "t": "切到Mac",
+   "tEn": "Mac mode",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "ControlLeft"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "sys",
+   "t": "主功能与第二功能互换",
+   "tEn": "Swap primary/secondary keys",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "MetaLeft"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "sys",
+   "t": "锁定Win键",
+   "tEn": "Win key lock",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  },
+  {
+   "k": [
+    "Space"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "sys",
+   "t": "恢复出厂设置",
+   "tEn": "Factory reset",
+   "danger": true,
+   "src": [
+    0
+   ],
+   "sure": "manual",
+   "modes": [
+    "win",
+    "mac"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0510/7866/0274/files/RK68_User_Manual.pdf?v=1631951597",
+   "kind": "official-manual",
+   "note": "RK 官方店产品页下载的 RK68 说明书；锁 Win 只在键位图上以锁形图标标出"
+  }
+ ],
+ "conflicts": [
+  "说明书多媒体键页写的是 Fn+F1–F12，但本配列没有独立 F 键（Fn+数字本身就是 F1–F12），实际按法没讲清，这些媒体功能没收",
+  "这版说明书只写了蓝牙和有线，没有 2.4G；带接收器的三模 RK68 不保证一致"
+ ],
+ "unknown": [
+  "Fn+空格恢复出厂要按几秒：说明书没写",
+  "多媒体功能的实际按法",
+  "USB VID/PID 没找到可靠出处"
+ ]
+}

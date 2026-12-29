@@ -9,6 +9,7 @@
   "EPOMAKER x LEOBOG Hi75",
   "Hi75"
  ],
+ "type": "mechanical",
  "layout": "75",
  "keys": 81,
  "knob": true,

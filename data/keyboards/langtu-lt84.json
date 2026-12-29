@@ -10,6 +10,7 @@
     "狼途 LT104",
     "LANGTU LT104"
   ],
+  "type": "mechanical",
   "layout": "tkl",
   "keys": 84,
   "knob": true,

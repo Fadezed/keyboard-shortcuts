@@ -12,6 +12,7 @@
   "G80-3874",
   "G80-3872"
  ],
+ "type": "mechanical",
  "layout": "100",
  "keys": 109,
  "knob": false,

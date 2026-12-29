@@ -10,6 +10,7 @@
   "HHKB Professional HYBRID Type-S",
   "PD-KB800"
  ],
+ "type": "capacitive",
  "layout": "60",
  "keys": 60,
  "knob": false,

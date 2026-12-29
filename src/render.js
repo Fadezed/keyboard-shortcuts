@@ -100,19 +100,23 @@ export function board({ layout, marks = new Map(), held = new Set(['Fn']), mods 
 export const inMode = (c, os) => !c.modes || !c.modes.length || c.modes.includes(os);
 // A keyboard's own shortcut stays on its physical key when Alt and Win trade places. sent: the codes are already what this mode sends.
 export function kbCombos(kb, os, { moved = {} } = {}) { return kb.combos.filter(c => inMode(c, os)).map(c => kb.sent || !c.k.some(k => moved[k]) ? c : { ...c, k:c.k.map(k => moved[k] || k) }); }
+// The Fn keys to draw as pressed: with a second one, whichever the shortcuts on show are held with.
+export const fnKeys = combos => new Set([...(combos.length && combos.every(c => c.alt) ? [] : ['Fn']), ...(combos.some(c => c.alt) ? ['Fn2'] : [])]);
 export function kbMarks(combos, lang, cols = 0) {
   const marks = new Map(), seen = combos.filter(c => !c.quiet);
   // Fn + Ctrl + 1 goes on the 1, and only when nothing simpler is there.
   const modsIn = c => c.k.length > 1 && !c.each ? c.k.filter(isMod) : [];
-  const rank = c => (modsIn(c).length ? 8 : 0) + (c.danger ? 4 : 0) + (c.hold ? 2 : 0) + (c.k.length > 1 && !c.each ? 1 : 0);
-  const word = (c, i) => c.frow ? `F${i + 1}` : lang === 'en' ? (c.num ? `BT ${i + 1}` : c.sEn || tx(c, lang)) : (cols > 20 && c.hold && /^恢复出厂/.test(c.s || c.t) ? '重置' : c.s || c.t) + (c.num ? ` ${i + 1}` : '');
+  const rank = c => (modsIn(c).length || c.alt ? 8 : 0) + (c.danger ? 4 : 0) + (c.hold ? 2 : 0) + (c.k.length > 1 && !c.each ? 1 : 0);
+  // Keys that share a line in the list say their own part on the keycap: "Profile 1–5" is 1 on the first, W A S D are ↑ ← ↓ →.
+  const own = (t, c, i) => !c.each ? t : /^(方向键|Arrow keys|Arrows)$/.test(t) && /^(KeyW,KeyA,KeyS,KeyD|KeyI,KeyJ,KeyK,KeyL)$/.test(c.k.join()) ? '↑←↓→'[i] : t.replace(/(\d) ?[-–\/] ?(\d)$/, (m, a, b) => b - a + 1 === c.k.length ? +a + i : m);
+  const word = (c, i) => own(full(c, i), c, i), full = (c, i) => c.frow ? `F${i + 1}` : lang === 'en' ? (c.num ? `BT ${i + 1}` : c.sEn || tx(c, lang)) : (cols > 20 && c.hold && /^恢复出厂/.test(c.s || c.t) ? '重置' : c.s || c.t) + (c.num ? ` ${i + 1}` : '');
   [...seen].sort((a, b) => rank(a) - rank(b)).forEach(c => c.k.forEach((k, i) => {
     const extra = modsIn(c); if (marks.has(k) || extra.includes(k)) return;
-    const pair = lang === 'zh' && cols <= 20 && !c.hold && seen.find(o => o.hold && o.k.length === 1 + (o.each ? o.k.length - 1 : 0) && o.k.includes(k) && (o.fn === false) === (c.fn === false) && /配对/.test(o.t));
-    const text = pair ? [word(c, i), /^清除/.test(pair.t) ? '长按清除' : T[lang].pair] : c.hold && !/^(长按|hold)/i.test(word(c, i)) ? [T[lang].hold, word(c, i)] : extra.length ? [extra.map(m => m.startsWith('Control') ? 'Ctrl' : m.replace(/Left|Right/, '')).join(' ') + ' +', word(c, i)] : [word(c, i)];
+    const pair = lang === 'zh' && cols <= 20 && !c.hold && seen.find(o => o.hold && o.k.length === 1 + (o.each ? o.k.length - 1 : 0) && o.k.includes(k) && (o.fn === false) === (c.fn === false) && !o.alt === !c.alt && /配对/.test(o.t));
+    const text = c.alt ? [c.via + (c.hold || pair ? ' + ' : ' +') + (c.hold ? T[lang].hold : ''), word(c, i), ...(pair ? [T[lang].pair] : [])].map(s => s.trim()) : pair ? [word(c, i), /^清除/.test(pair.t) ? '长按清除' : T[lang].pair] : c.hold && !/^(长按|hold)/i.test(word(c, i)) ? [T[lang].hold, word(c, i)] : extra.length ? [extra.map(m => m.startsWith('Control') ? 'Ctrl' : m.replace(/Left|Right/, '')).join(' ') + ' +', word(c, i)] : [word(c, i)];
     // On a full-size board four characters do not fit on a line: break in the middle, not after the third.
     if (cols > 20 && text.length === 1 && /^[\u4e00-\u9fff]{4}$/.test(text[0])) text.splice(0, 1, text[0].slice(0, 2), text[0].slice(2));
-    marks.set(k, { text, fn:c.fn !== false });
+    marks.set(k, { text, fn:c.fn !== false && !c.alt });
   }));
   return marks;
 }

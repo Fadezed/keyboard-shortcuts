@@ -10,6 +10,7 @@
   "MX 8.2",
   "G80-3882"
  ],
+ "type": "mechanical",
  "layout": "80",
  "keys": 87,
  "knob": false,
