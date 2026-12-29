@@ -31,6 +31,7 @@ One UTF-8 JSON file per model. `t` is the Chinese text and `tEn` the English one
 - When there is one key for Alt and Win/Cmd right of the space bar, the page writes it as Cmd on a Mac and Alt on Windows. If it is something else on Windows, add `"rightWin": "ControlRight"`. Write a cap that carries two words as printed, such as `opt|ctrl`; the page shows one of them, by system.
 - `fixed: true`: a board whose Alt and Win/Cmd do not change places with the system (such as the HHKB).
 - `g`: light (backlight) | side (side lights, light bars, logo) | link (Bluetooth, 2.4 GHz, pairing, wired) | sys (Win/Mac switch, Win lock, factory reset, battery, F-row mode) | screen | media | other.
+- `lights`: only on a keyboard whose lights a page can change over VIA: a link to the maker's definition or firmware that lists the QMK light controls. `src/tidy.js` turns the words of its light keys into what is sent.
 - `sure`: `manual` the official manual or page says so; `two` two independent third parties agree; `one` a single third party. What sources disagree on goes in `conflicts`, not in `combos`.
 - Factory reset and clearing a pairing get `danger: true`.
 - `t` and `tEn` are short and in your own words, not copied from the source.

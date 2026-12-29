@@ -230,5 +230,49 @@
  "The keyboard did not answer": [
   "キーボードが応答しません",
   "키보드가 응답하지 않습니다"
+ ],
+ "Click a key with a light on it: your keyboard does it": [
+  "光る点のあるキーをクリックすると、キーボードも変わる",
+  "불빛 점이 있는 키를 클릭하면 키보드도 바뀝니다"
+ ],
+ "Its lights can be controlled in Chrome or Edge on a computer": [
+  "パソコンの Chrome か Edge でライトを操作できます",
+  "컴퓨터의 Chrome이나 Edge에서 조명을 조작할 수 있습니다"
+ ],
+ "For looking up only. Press them on the keyboard": [
+  "表示だけです。操作はキーボードで",
+  "보기 전용입니다. 키보드에서 누르세요"
+ ],
+ "Connect to control its lights": [
+  "接続してライトを操作",
+  "연결해서 조명 조작"
+ ],
+ "Press this one on the keyboard": [
+  "このキーはキーボードで押してください",
+  "이 키는 키보드에서 누르세요"
+ ],
+ "Not listed? Plug in the cable and try again": [
+  "出てこないときは、ケーブルをつないでもう一度",
+  "목록에 없나요? 케이블을 꽂고 다시 시도하세요"
+ ],
+ "No answer. Plug in the cable and try again": [
+  "応答がありません。ケーブルをつないでもう一度",
+  "응답이 없습니다. 케이블을 꽂고 다시 시도하세요"
+ ],
+ "Lights you can control": [
+  "ライトを操作できる",
+  "조명 조작 가능"
+ ],
+ "Contact": [
+  "連絡先",
+  "연락처"
+ ],
+ "Email": [
+  "メール",
+  "이메일"
+ ],
+ "Your keyboard does it": [
+  "キーボードも変わる",
+  "키보드도 바뀝니다"
  ]
 }

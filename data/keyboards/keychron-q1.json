@@ -12,6 +12,7 @@
  "layout": "75",
  "keys": 82,
  "knob": false,
+ "lights": "https://github.com/the-via/keyboards/blob/master/v3/keychron/q1/v1/ansi.json",
  "rows": [
   [
    [

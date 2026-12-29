@@ -12,6 +12,7 @@
  "layout": "tkl",
  "keys": 87,
  "knob": false,
+ "lights": "https://github.com/Keychron/qmk_firmware/blob/wireless_playground/keyboards/keychron/k8_pro/via_json/k8_pro_ansi_rgb.json",
  "rows": [
   [
    [

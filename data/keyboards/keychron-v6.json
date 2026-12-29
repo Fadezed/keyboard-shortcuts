@@ -11,6 +11,7 @@
  "layout": "100",
  "keys": 108,
  "knob": true,
+ "lights": "https://github.com/the-via/keyboards/blob/master/v3/keychron/v6/ansi.json",
  "rows": [
   [
    [

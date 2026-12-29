@@ -12,6 +12,7 @@
  "layout": "75",
  "keys": 84,
  "knob": false,
+ "lights": "https://github.com/nuphy-src/qmk_firmware/tree/nuphy-keyboards",
  "rows": [
   [
    [

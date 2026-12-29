@@ -20,9 +20,10 @@ a{color:inherit;text-decoration:none}
 svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}
 main,.top{max-width:1304px;margin:0 auto;padding-inline:32px}
 main{padding-bottom:64px}
-.top{display:flex;justify-content:space-between;align-items:center;height:68px}
+.top{display:flex;align-items:center;gap:26px;height:68px}
 .top a{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:14px;font-weight:650}
 .top>a{font-size:23px;font-weight:800;letter-spacing:-.04em}
+.top .repo{margin-left:auto;font-size:14px;font-weight:650;letter-spacing:0}.solid{fill:currentColor;stroke:none}
 .lang{position:relative;font-size:14px;font-weight:650}
 .lang summary{display:flex;align-items:center;gap:8px;min-height:44px;cursor:pointer;list-style:none}.lang summary::-webkit-details-marker{display:none}
 .lang div{position:absolute;z-index:5;right:-10px;top:42px;display:grid;min-width:132px;padding:6px;border-radius:12px;background:#fff;box-shadow:0 0 0 1px #1a232b14,0 14px 34px -10px #1a232b4d}
@@ -33,7 +34,7 @@ main{padding-bottom:64px}
 h1,h2{margin:0}
 
 /* Finding the keyboard */
-#start>h1{text-align:center;font-size:clamp(28px,4vw,56px);line-height:1.2;font-weight:750;letter-spacing:-.04em;text-wrap:balance;padding-top:clamp(28px,7vh,64px)}
+#start>h1{text-align:center;font-size:clamp(28px,4vw,56px);line-height:1.2;font-weight:750;letter-spacing:-.04em;text-wrap:balance;padding-top:clamp(24px,5vh,48px)}
 /* What there is to do sits on a piece of keyboard, drawn like the boards: low caps with soft edges. */
 .acts{display:flex;justify-content:center;padding:36px 0 clamp(20px,4vh,40px)}
 .deck{
@@ -113,6 +114,10 @@ h1,h2{margin:0}
 .model:hover b{color:var(--link)}
 .model b{font-weight:650;word-break:keep-all;line-height:1.3;text-wrap:balance}
 .model b span{white-space:nowrap}
+/* The end of the page: three keys of the same deck. */
+.foot{border-top:1px solid var(--line);background:color-mix(in srgb,var(--paper) 94%,#1a232b)}
+.foot>div{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:22px;max-width:1304px;margin:0 auto;padding:34px 32px 38px}
+.word{font-size:34px;font-weight:800;letter-spacing:-.05em}.foot .deck{flex-wrap:nowrap}.foot .cap{height:58px;font-size:15px}.foot .cap span{padding-inline:20px}.foot .cap svg{width:19px;height:19px}
 #nobody{font-size:19px;font-weight:650;text-align:center;margin:44px 0 0}
 
 /* Around the board */
@@ -139,6 +144,12 @@ h1,h2{margin:0}
 /* After a click, pressing a key to look it up is not moving around the page: the frame comes back with Tab. */
 .clicked #view :focus-visible:not(input){outline-color:#0000}
 .filter{gap:7px;min-height:76px}
+.tools{display:flex;align-items:center;gap:0 24px}.tools .filter{flex:1;min-width:0}
+/* What a click on the page can do to the keyboard. */
+.reach{flex:none;display:flex;align-items:center;min-height:44px;font-size:14px;font-weight:600;color:var(--muted)}
+.live .reach,.reach.note{color:var(--ink)}.live .reach::before{content:"";width:8px;height:8px;margin-right:9px;border-radius:50%;background:#1fae62;box-shadow:0 0 0 3px #1fae6233}
+#link{display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:0 17px;border-radius:12px;background:var(--ink);color:#fff;font-weight:650;transition:transform .16s,background .16s}#link svg{width:17px}#link:active{transform:scale(.97)}
+@media(hover:hover){#link:hover{background:color-mix(in srgb,var(--ink) 86%,#fff)}}
 .filter button{flex:none;display:inline-flex;align-items:center;gap:7px;min-height:38px;padding:0 17px;border-radius:24px;font-size:14px;font-weight:600;color:var(--muted)}
 .filter svg{width:17px}
 .filter button:hover{background:var(--wash)}
@@ -213,6 +224,10 @@ h1,h2{margin:0}
 .round u{justify-content:center;gap:4%;padding-bottom:3%}.round .one-unit .f{max-width:78%}
 .key.none .l{color:var(--dim);font-weight:600}
 .key.fn .f{color:var(--fn)}
+/* A small lamp on the caps that a click here works for: dark until the keyboard is connected. */
+.key.act u::after,.row.act .t::after{content:"";width:max(5px,calc(var(--u,60px)*.085));height:max(5px,calc(var(--u,60px)*.085));border-radius:50%;background:#7d878e;box-shadow:0 0 0 1px #ffffffb3}
+.key.act u::after{position:absolute;top:9%;right:9%}.row.act .t::after{display:inline-block;margin-left:9px;vertical-align:.12em}
+.live .key.act u::after,.live .row.act .t::after{background:#1fae62;box-shadow:0 0 0 1px #ffffffd9,0 0 6px 1px #1fae62b3}
 /* New words fade in; the old ones are gone at once, so nothing is ever read through something else. */
 :lang(ja) .key .f{font-size:clamp(9px,.85cqw,11.4px);letter-spacing:-.05em}:lang(ja) .wide .f{font-size:clamp(8.8px,.78cqw,11px)}
 .key .f{transition:opacity .15s}@starting-style{.key .f{opacity:0}}
@@ -265,12 +280,14 @@ kbd.fn{background:var(--wash);border-color:color-mix(in srgb,var(--accent) 30%,#
 
 /* The bar has no room for the answer next to the name: it gets a line of its own. */
 @media(min-width:761px) and (max-width:1100px){.bar{flex-wrap:wrap}#name{flex:1}.say{order:1;flex:1 0 100%;justify-content:flex-start;min-height:36px}}
+@media(max-width:1240px){.tools{display:block}.reach{margin:-10px 0 10px}}
+@media(max-width:760px){.reach{margin:0 0 12px}}
 @media(max-width:1000px){
   .key .f{display:none}.key .l{font-size:calc(var(--u)*.26)}.key .long{font-size:calc(var(--u)*.2)}.key.on.fn .l{color:var(--fn)}
   .models{grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 5%}.row{min-height:44px}
 }
 @media(max-width:760px){
-  main,.top{padding-inline:20px}.top{height:56px}.top>a{font-size:20px}
+  main,.top{padding-inline:20px}.top{height:56px;gap:20px}.foot>div{padding:26px 20px 30px}.foot .deck{flex:1 0 auto}.foot .cap{flex:1}.foot .cap span{padding-inline:12px}.top>a{font-size:20px}
   .models{grid-template-columns:1fr 1fr;gap:28px 6%;padding-top:28px}.model{gap:10px;font-size:14px}.model>span{height:84px}.model :is(svg,img){max-height:84px}
   .sift{gap:0;padding-top:12px}.sift .filter{flex-wrap:nowrap;justify-content:flex-start;min-height:52px}
   #brands{-webkit-mask:linear-gradient(90deg,#000 calc(100% - 56px),#0000);mask:linear-gradient(90deg,#000 calc(100% - 56px),#0000)}#brands .rest:not([hidden]){display:inline-flex!important}#brands #more{display:none}
@@ -279,6 +296,7 @@ kbd.fn{background:var(--wash);border-color:color-mix(in srgb,var(--accent) 30%,#
   .tabs{gap:0;padding-inline:8px;background-size:100% 1px}.filter{padding-inline:20px}.tabs,.filter{margin-inline:-20px}.filter{gap:4px;min-height:66px}.filter button{min-height:44px;padding-inline:12px}
   .groups{margin-top:26px}.row{font-size:15px;scroll-margin:220px 0 80px}kbd{font-size:13px;padding:4px 7px}
 }
+@media(max-width:400px){.foot .deck{gap:6px;padding:9px 9px 12px}.foot .cap span{gap:6px;padding-inline:6px}.top .repo{font-size:0;gap:0}.top .repo svg{width:22px;height:22px}}
 @media(max-width:560px){
   .acts{padding-top:26px}.deck{width:100%;padding:11px 11px 14px;border-radius:21px}.cap,.find{height:60px}.cap{flex:1}.cap span{padding-inline:10px}#all{height:auto;min-height:60px;white-space:normal}#all span{min-height:60px}.find{flex:1 0 100%}#find{width:100%}
   /* Too small for every legend: only the keys that do something keep theirs. */

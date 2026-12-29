@@ -5,7 +5,11 @@ const SET = 0x07, GET = 0x08, ALLOWED = new Set([SET, GET]), clamp = v => Math.m
 // What the keycodes ask for, in the order they are numbered. lamps: whose key it is, the first that answers. 0x7806, breathing, is left out: the firmware saves that one by itself.
 const HUES = 'next prev hue+ hue- sat+ sat- val+ val- speed+ speed-'.split(' '), RGB = { v:1, e:2, s:3, c:4 };
 const RANGES = [[0x7800, ['on', 'off', 'toggle', 'val-', 'val+', 'step'], ['back', 'white']], [0x7810, 'on off toggle next prev val+ val- speed+ speed-'.split(' '), ['white']], [0x7820, ['toggle', ...HUES, 'plain'], ['vial', 'strip', 'keys']], [0x7840, ['on', 'off', 'toggle', ...HUES], ['vial', 'keys']]];
-export const lightAct = k => { for (const [from, acts, lamps] of RANGES) if (acts[k - from]) return { act:acts[k - from], lamps }; return null; };
+// On the page of a known model a key says what it does, not which keycode it has. Before protocol 11 the light under the keys answers where a strip would.
+const ANY = ['vial', 'keys', 'white', 'strip', 'back'];
+export const lightAct = k => { if (typeof k === 'string') return { act:k, lamps:ANY }; for (const [from, acts, lamps] of RANGES) if (acts[k - from]) return { act:acts[k - from], lamps }; return null; };
+
+const VALUE = { hue:'c', sat:'c', col:'c', val:'v', spe:'s', ste:'v', nex:'e', pre:'e', pla:'e' }, HAS = { back:'v', white:'ves' };
 
 /* One kind of light: read a value, write a value. ids: which number each value has. */
 const lamp = (send, ids, ...channel) => ({
@@ -47,7 +51,8 @@ export async function lights(d, proto) {
       return act === 'next' ? await move('e', () => [clamp(cur + 1)]) || move('e', () => [1]) : cur > 1 ? move('e', () => [cur - 1]) : move('e', () => [255]);
     }
     if (act === 'plain') { const to = l.effects ? (await l.effects()).find(i => i === 2) : 1; return !!to && ((await now('e'))?.[0] === to || move('e', () => [to])); }
-    const n = { hue:'c', sat:'c', val:'v', spe:'s', ste:'v' }[act.slice(0, 3)], up = act.at(-1) === '-' ? -1 : 1;
+    if (act === 'colour') return l.has('c') && move('c', ([h, s]) => [h + 32 & 255, s || 255]);
+    const n = VALUE[act.slice(0, 3)], up = act.at(-1) === '-' ? -1 : 1;
     if (!l.has(n)) return false;
     if (n === 'c') return move('c', ([h, s]) => act.startsWith('hue') ? [h + 8 * up & 255, s] : [h, clamp(s + 16 * up)]);
     const [at] = await now(n) || []; if (at == null) return false;
@@ -59,7 +64,7 @@ export async function lights(d, proto) {
     return up > 0 ? at > full - by : at < by;   // already there, give or take the rounding
   }
   if (!Object.keys(found).length) return null;
-  const lampFor = a => a.lamps.find(n => found[n]);
-  return { can:k => { const a = lightAct(k); return !!a && !!lampFor(a); },
+  const lampFor = a => a.lamps.find(n => found[n] && !(a.lamps === ANY && n === 'strip' && proto > 10) && (HAS[n] || 'vesc').includes(VALUE[a.act.slice(0, 3)] || 'v'));
+  return { of:x => x === d, can:k => { const a = lightAct(k); return !!a && !!lampFor(a); },
     press:k => talk(async send => { const a = lightAct(k), all = lampsOf(send), n = lampFor(a); return one(all[n], n, a.act); }) };
 }

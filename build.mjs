@@ -4,7 +4,7 @@ import { FULL_ROWS } from './src/hid.js';
 import { build } from 'esbuild';
 import { createHash } from 'node:crypto';
 import { copyFileSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
-import { WORDS, esc, flow, boardFor, board, kbCombos, kbMarks, fnKeys, kbList, kbFilter, icon, T } from './src/render.js';
+import { WORDS, esc, flow, boardFor, board, kbCombos, kbMarks, fnKeys, kbList, kbFilter, icon, solid, T } from './src/render.js';
 import { mini } from './src/mini.js';
 import { SKINS } from './src/skins.js';
 import { PLAIN, look, pageVars } from './src/look.js';
@@ -59,6 +59,10 @@ const nameOf = (k, lang) => lang === 'zh' ? k.name : k.nameEn;
 // Devices often leave the maker out: "MX Mechanical Mini". A bare word like "Edge" would be too little to go by.
 const words = k => { const w = [k.name, k.nameEn, ...(k.aliases || [])], bare = (k.usb || []).some(u => u.maybe) ? '' : k.nameEn.replace(k.brandEn + ' ', ''); return [...new Set([...w, ...(bare.length > 3 && /\d| /.test(bare) && !w.some(x => x.toLowerCase() === bare.toLowerCase()) ? [bare] : [])])]; };
 
+// Who makes this and where to write. The comments keep Cloudflare from putting its own script around the address.
+const REPO = 'https://github.com/Fadezed/keyboard-shortcuts', ME = [['GitHub', 'https://github.com/Fadezed', solid('github')], ['X', 'https://x.com/FadeZed', solid('x')], ['Email', 'mailto:zed@fadezed.com', icon('mail')]];
+const foot = lang => `<footer class="foot"><div><a class="word" href="${PATH[lang]}">fnkeys</a><nav class="deck" aria-label="${say(lang, '联系方式', 'Contact')}"><!--email_off-->${ME.map(([name, url, mark]) => `<a class="cap" href="${url}" rel="me noopener"><span>${mark}${name === 'Email' ? say(lang, '邮箱', name) : name}</span></a>`).join('')}<!--/email_off--></nav></div></footer>`;
+
 function shell({ lang, at = '', title, description, body, page, indexed = true, ld, id }) {
   const skin = SKINS[id] || PLAIN, url = SITE + PATH[lang] + at;
   return `<!doctype html>
@@ -77,17 +81,18 @@ ${indexed === 'both' ? `<link rel="alternate" hreflang="en" href="${SITE}${PATH.
 ${ld ? `<script type="application/ld+json">${data(ld)}</script>` : ''}
 </head>
 <body data-lang="${lang}" data-page="${page}" data-base="${PATH[lang]}"${id ? ` data-id="${id}"` : ''} style="${pageVars(skin)}">
-<header class="top"><a href="${PATH[lang]}">fnkeys</a><details class="lang"><summary>${icon('globe')}${LANGS[lang][1]}</summary><div>${Object.entries(LANGS).map(([l, [code, name]]) => `<a href="${PATH[l]}${at}" hreflang="${code}" lang="${code}" data-lang="${l}"${l === lang ? ' aria-current="true"' : ''}>${name}</a>`).join('')}</div></details><script>document.querySelector('.lang').onclick = e => { const l = e.target.dataset.lang; if (l) document.cookie = 'fnlang=' + l + ';path=/;max-age=31536000;samesite=lax;secure'; }</script></header>
+<header class="top"><a href="${PATH[lang]}">fnkeys</a><a class="repo" href="${REPO}" rel="noopener" aria-label="GitHub">${solid('github')}GitHub</a><details class="lang"><summary>${icon('globe')}${LANGS[lang][1]}</summary><div>${Object.entries(LANGS).map(([l, [code, name]]) => `<a href="${PATH[l]}${at}" hreflang="${code}" lang="${code}" data-lang="${l}"${l === lang ? ' aria-current="true"' : ''}>${name}</a>`).join('')}</div></details><script>document.querySelector('.lang').onclick = e => { const l = e.target.dataset.lang; if (l) document.cookie = 'fnlang=' + l + ';path=/;max-age=31536000;samesite=lax;secure'; }</script></header>
 ${body}
+${foot(lang)}
 ${page === 'none' ? '' : `<script src="${JS[lang]}" defer></script>
 `}</body>
 </html>
 `;
 }
-const view = ({ lang, h, boardHtml = '', filter = '', list = '', source = '', hidden, ratio }) => `<section id="view"${hidden ? ' hidden' : ''}>
+const view = ({ lang, h, boardHtml = '', filter = '', list = '', source = '', hidden, ratio, lit }) => `<section id="view"${hidden ? ' hidden' : ''}>
 <div class="bar">${h ? `<h1 id="name">${esc(h)}</h1>` : '<h2 id="name" role="heading" aria-level="1"></h2>'}<div class="say idle" id="say" aria-live="polite">${boardHtml ? esc(T[lang].fnHint) : ''}</div><div class="seg" id="seg" hidden></div><a class="txt" id="swap" href="${PATH[lang]}#pick">${icon('swap')}${say(lang, '换键盘', 'Change keyboard')}</a></div>
 <div class="tabs" id="tabs"></div>
-<div class="filter" id="filter">${filter}</div>
+<div class="tools"><div class="filter" id="filter">${filter}</div><div class="reach" id="reach" aria-live="polite">${hidden ? '' : lit ? say(lang, '在电脑的 Chrome 或 Edge 里能控制灯光', 'Its lights can be controlled in Chrome or Edge on a computer') : say(lang, '只能查看，要在键盘上按', 'For looking up only. Press them on the keyboard')}</div></div>
 <div class="kb" id="board" aria-hidden="true"${ratio ? ` style="--ratio:${ratio.toFixed(2)}"` : ''}>${boardHtml}</div>
 <div class="groups" id="groups">${list}</div>
 ${source}</section>`;
@@ -110,12 +115,12 @@ for (const lang of ['zh', 'en', 'ja', 'ko']) {
   const n = models.length;
   // The first ones are part of the page, the rest are fetched as they scroll into sight.
   const small = (k, i) => { const svg = mini(k.id, flow(k.rows)); return i < 12 ? svg : `<img src="${hashed('m/' + k.id, 'svg', svg)}" ${/width="\d+" height="\d+"/.exec(svg)[0]} alt="" loading="lazy">`; };
-  const cardList = models.map((k, i) => `<a class="model" href="${PATH[lang]}${k.id}/" data-model="${k.id}" data-brand="${esc(k.brandEn)}" data-type="${typeOf(k)}"><span>${small(k, i)}</span><b>${esc(nameOf(k, lang)).replace(/\S+-\S+/g, '<span>$&</span>')}</b></a>`);
+  const cardList = models.map((k, i) => `<a class="model" href="${PATH[lang]}${k.id}/" data-model="${k.id}" data-brand="${esc(k.brandEn)}" data-type="${typeOf(k)}"${k.lights ? ' data-lit="1"' : ''}><span>${small(k, i)}</span><b>${esc(nameOf(k, lang)).replace(/\S+-\S+/g, '<span>$&</span>')}</b></a>`);
   // Boards people put together themselves: nothing to look up, the page reads them.
   const own67 = `<button class="model" id="diy" type="button" hidden><span>${mini('diy', DIY(FULL_ROWS))}</span><b>${say(lang, '自己组装的键盘', 'Custom-built')} <span>VIA / Vial</span></b></button><script>navigator.hid&&(document.getElementById('diy').hidden=false)</script>`;
   const chip = (by, id, text, rest) => `<button type="button"${rest ? ' class="rest"' : ''} data-by="${by}" data-id="${esc(id)}" aria-pressed="${!id}">${esc(text)}</button>`;
   const count = b => models.filter(k => k.brandEn === b).length, brands = [...new Map(models.map(k => [k.brandEn, k])).values()].sort((a, b) => count(b.brandEn) - count(a.brandEn));
-  const sift = `<div class="sift" id="sift"><div class="filter" role="group" aria-label="${say(lang, '类型', 'Type')}">${chip('', '', T[lang].all)}${TYPES.filter(([t]) => models.some(k => typeOf(k) === t)).map(([t, zh, en]) => chip('type', t, say(lang, zh, en))).join('')}</div><div class="filter" role="group" aria-label="${say(lang, '品牌', 'Brand')}" id="brands">${brands.map((k, i) => chip('brand', k.brandEn, lang === 'zh' ? k.brand : k.brandEn, i > 14)).join('')}<button type="button" id="more">${say(lang, '更多', 'More')}${icon('down')}</button></div></div>`;
+  const sift = `<div class="sift" id="sift"><div class="filter" role="group" aria-label="${say(lang, '类型', 'Type')}">${chip('', '', T[lang].all)}${TYPES.filter(([t]) => models.some(k => typeOf(k) === t)).map(([t, zh, en]) => chip('type', t, say(lang, zh, en))).join('')}${chip('lit', '1', say(lang, '能控制灯光', 'Lights you can control')).replace('<button', '<button id="lit" hidden')}<script>navigator.hid&&(document.getElementById('lit').hidden=false)</script></div><div class="filter" role="group" aria-label="${say(lang, '品牌', 'Brand')}" id="brands">${brands.map((k, i) => chip('brand', k.brandEn, lang === 'zh' ? k.brand : k.brandEn, i > 14)).join('')}<button type="button" id="more">${say(lang, '更多', 'More')}${icon('down')}</button></div></div>`;
   const idx = models.map(k => ({ id:k.id, words:words(k), names:(k.usb || []).filter(u => u.productName && !u.shared && !u.maybe).map(u => u.productName), maybe:(k.usb || []).filter(u => u.maybe).map(u => u.productName), usb:(k.usb || []).filter(u => u.vid).map(({ vid, pid, brand, shared, mode }) => ({ vid, pid, brand, shared, mode })) }));
   const h1 = say(lang, '看看你的键盘有哪些快捷键', 'See every shortcut your keyboard has');
   const title = say(lang, '键盘快捷键查询：识别外接键盘，查背光、蓝牙和 Fn 组合键', 'Keyboard Shortcut Finder: Fn Keys for Your Exact Keyboard');
@@ -140,11 +145,11 @@ ${view({ lang, h:'', hidden:true })}
     const official = k.sources.find(s => s.kind === 'official-manual') || k.sources.find(s => s.kind === 'official-page');
     const source = official ? `<p id="source"><a class="txt" href="${esc(official.url)}" rel="noopener">${official.kind === 'official-manual' ? say(lang, '官方说明书', 'Official manual') : say(lang, '官方说明', 'Official guide')}</a></p>` : '';
     const path = `${PATH[lang]}${k.id}/`, indexed = lang === 'zh' && index.includes(k.id);
-    const page = { name:k.name, nameEn:k.nameEn, layout, modes, combos:k.combos, fixed:k.fixed, rightWin:k.rightWin, skin:SKINS[k.id] };
+    const page = { name:k.name, nameEn:k.nameEn, layout, modes, combos:k.combos, fixed:k.fixed, rightWin:k.rightWin, skin:SKINS[k.id], ...(k.lights && { lights:true, usb:(k.usb || []).filter(u => u.vid).map(u => u.vid + ':' + u.pid) }) };
     out(path + 'index.html', shell({ lang, at:`${k.id}/`, page:'model', id:k.id, indexed,
       title:say(lang, '{name} 快捷键：{list}', '{name} Shortcuts: {list}').replace('{name}', name).replace('{list}', topics.slice(0, 3).join(COMMA[lang])),
       description:say(lang, '{name} 的快捷键，标在键盘图上：{list}。按一下键就能看到它的功能。', 'Shortcuts of the {name}, on a picture of the keyboard: {list}.').replace('{name}', name).replace('{list}', topics.join(COMMA[lang])),
-      body:`<main>${view({ lang, h:name + say(lang, ' 快捷键', ' shortcuts'), ratio:layout.cols / layout.rows, boardHtml:board({ skin:SKINS[k.id], layout:shown, held:fnKeys(combos), marks:kbMarks(combos, lang, layout.cols, os) }), filter:kbFilter(combos, '', lang), list:kbList(combos, shown, lang, os), source })}</main><script type="application/json" id="kb">${data(page)}</script>` }));
+      body:`<main>${view({ lang, lit:!!k.lights, h:name + say(lang, ' 快捷键', ' shortcuts'), ratio:layout.cols / layout.rows, boardHtml:board({ skin:SKINS[k.id], layout:shown, held:fnKeys(combos), marks:kbMarks(combos, lang, layout.cols, os) }), filter:kbFilter(combos, '', lang), list:kbList(combos, shown, lang, os), source })}</main><script type="application/json" id="kb">${data(page)}</script>` }));
     if (indexed) urls.push(path);
   }
 }

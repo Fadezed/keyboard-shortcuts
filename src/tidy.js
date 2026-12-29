@@ -24,11 +24,15 @@ const CAPS_EN = [[/^Onboard profile (\d ?[–-] ?\d)$/, 'Profile $1'], [/^Start 
 const WORDS_EN = [[/^(Change|Switch|Cycle|Toggle) (?=\S+ )/, ''], [/lighting/gi, 'light'], [/Backlight/g, 'Light'], [/backlight/g, 'light'], [/^(Light|Screen|Volume|Brightness|Side light brightness|Saturation) (?:brighter|up)$/, '$1 +'], [/^(Light|Screen|Volume|Brightness|Saturation) (?:dimmer|darker|down)$/, '$1 −'], [/^Volume/, 'Vol'], [/^Brightness/, 'Light'], [/brightness/g, 'level'], [/saturation/gi, 'Vivid'], [/Previous/g, 'Prev'], [/Bluetooth/g, 'BT'], [/ambient/i, 'Side'], [/^Side light bar/, 'Side bar'], [/^Bottom light/, 'Base'], [/^Badge light/, 'Badge'], [/^(Next|Prev) (?:back)?light effect$/, '$1 effect'], [/^Side light (?!bar)/, 'Side '], [/^Light (?:strip|bar) /, 'Strip '],
   [/ ?on ?\/ ?off$/, ' on / off'], [/direction/, 'way'], [/Calculator/, 'Calc'], [/Launchpad/, 'Apps'], [/Screenshot/, 'Screen shot'], [/Dictation/, 'Voice'], [/Backspace/, 'Bksp'], [/^Play ?\/ ?pause$/i, 'Play / pause']];
 const capWordEn = t => { for (const [re, to] of CAPS_EN) if (re.test(t)) { t = t.replace(re, to); break; } for (const [re, to] of WORDS_EN) t = t.replace(re, to); return t && t[0].toUpperCase() + t.slice(1); };
+// What a light key asks of a keyboard that takes it from a page (src/lights.js). "All lights" is more than the page can reach.
+const ACTS = [[/全部/, null], [/开关|开\/关/, 'toggle'], [/上一个/, 'prev'], [/颜色/, 'colour'], [/调亮/, 'val+'], [/调暗/, 'val-'], [/加速|加快|变快/, 'speed+'], [/减速|减慢|变慢/, 'speed-'], [/色[调相]增/, 'hue+'], [/色[调相]减/, 'hue-'], [/饱和度增|更饱和/, 'sat+'], [/饱和度[减降]|更淡/, 'sat-'], [/灯效/, 'next']];
+export const actOf = t => (ACTS.find(([re]) => re.test(t)) || [])[1];
 const EDITIONS = { wired:['有线版', 'Wired'], wireless:['无线版', 'Wireless'], hhk:['HHK', 'HHK'] };
 export function tidy(k) {
   // Cherry sells one name in two editions with different keys, HHKB leaves the factory in a mode of its own: those get their own place in the switch.
   const own = (k.modes || []).filter(m => EDITIONS[m.id]).map(m => m.id), twoWay = k.modes?.length ? null : k.combos.some(c => /^切.*Mac.*Win|^切.*Win.*Mac/.test(c.t)), has = OS.filter(o => twoWay ?? k.modes?.some(m => m.id === o)), ids = own.length || has.length ? [...own, ...has] : ['win'];
   let combos = k.combos.map(({ src, ...c }) => ({ ...c, modes:c.modes?.length ? ids.filter(o => c.modes.includes(o)) : ids })).filter(c => c.modes.length);
+  if (k.lights) combos = combos.map(c => c.g === 'light' && actOf(c.t) ? { ...c, act:actOf(c.t) } : c);
   // A second Fn key: its shortcuts belong to it, not to the Fn drawn as pressed.
   const main = k.rows.flat().find(x => x[2] === 'Fn')?.[0];
   // It goes by what is printed on it: the manual's "Fn2" may be the key marked Menu.

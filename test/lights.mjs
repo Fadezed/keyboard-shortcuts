@@ -45,6 +45,8 @@ async function run(kind, proto) {
   check(`${kind}: nothing saved, closed after use`, d.sent.every(r => r[0] !== 9) && !d.opened);
 }
 await run('keys', 12); await run('vial', 9); await run('old', 9);
+for (const kind of ['keys', 'old', 'vial']) { const d = new Board(kind), l = await lights(d, kind === 'keys' ? 12 : 9), v = d.l.v; check(kind + ' by name', l.can('val-') && l.can('colour') && await l.press('val-') && d.l.v < v && await l.press('colour') && d.l.h === 32 && await l.press('toggle') && !d.l.on, d.l); }
+{ const l = await lights(new Board('back'), 12); check('backlight by name: only what it has', l.can('val+') && l.can('toggle') && !l.can('next') && !l.can('hue+') && !l.can('speed+')); }
 { const d = new Board('back'), l = await lights(d, 12); check('backlight: can', l.can(0x7804) && !l.can(0x7823) && !l.can(0x7793), 0);
   check('backlight: brighter by a whole step', await l.press(0x7804) && d.l.level === 3, d.l); check('backlight: off', await l.press(0x7802) && d.l.level === 0, d.l); check('backlight: on as it was', await l.press(0x7802) && d.l.level === 3, d.l);
   check('backlight: on when on', await l.press(0x7800) && d.l.level === 3, d.l); check('backlight: off when off', await l.press(0x7801) && await l.press(0x7801) && d.l.level === 0, d.l); }

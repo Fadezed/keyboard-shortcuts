@@ -17,6 +17,7 @@ export function link(d, allowed = READ_ONLY, most = 20000) {
     d.addEventListener('inputreport', on); d.sendReport(0, out).catch(done(bad));
   });
 }
+export async function protoOf(d) { if (!d.opened) await d.open(); try { const b = await link(d)(0x01); return b[1] << 8 | b[2]; } finally { await d.close(); } }
 export async function readVia(d, lang, isMac) {
   if (!d.opened) await d.open();
   try {

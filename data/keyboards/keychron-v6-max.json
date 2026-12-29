@@ -11,6 +11,7 @@
  "layout": "100",
  "keys": 108,
  "knob": true,
+ "lights": "https://github.com/Keychron/qmk_firmware/blob/wireless_playground/keyboards/keychron/v6_max/via_json/v6_max_ansi_encoder.json",
  "rows": [
   [
    [

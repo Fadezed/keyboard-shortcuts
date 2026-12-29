@@ -21,14 +21,17 @@ const ICONS = {
   sys:'M4 4h16q2 0 2 2v9q0 2-2 2H4q-2 0-2-2V6q0-2 2-2M12 17v4m-4 0h8', screen:'M3 5h18v14H3zM7 12a5 5 0 0 0 10 0z',
   media:'M3 9h4l5-4v14l-5-4H3zM16 9q3 3 0 6m3-9q6 6 0 12', other:'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z',
   danger:'M12 3 2 20h20zM12 9v4m0 3v.2', down:'m6 9 6 6 6-6', globe:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M2 12h20M12 2c-6 5-6 15 0 20 6-5 6-15 0-20', swap:'M3 8h17l-4-4M21 16H4l4 4',
-  keyboard:'M4 5h16q2 0 2 2v10q0 2-2 2H4q-2 0-2-2V7q0-2 2-2M6 9h.2m3.8 0h.2m3.8 0h.2m3.8 0h.2M6 12h.2m3.8 0h.2m3.8 0h.2m3.8 0h.2M8 15h8', search:'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6', arrow:'M5 12h14m-6-6 6 6-6 6', check:'M5 12.5l4.5 4.5L19 7.5', cross:'M7 7l10 10M17 7 7 17',
+  mail:'M4 5h16q2 0 2 2v10q0 2-2 2H4q-2 0-2-2V7q0-2 2-2M2.5 7l9.5 7 9.5-7', keyboard:'M4 5h16q2 0 2 2v10q0 2-2 2H4q-2 0-2-2V7q0-2 2-2M6 9h.2m3.8 0h.2m3.8 0h.2m3.8 0h.2M6 12h.2m3.8 0h.2m3.8 0h.2m3.8 0h.2M8 15h8', search:'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6', arrow:'M5 12h14m-6-6 6 6-6 6', check:'M5 12.5l4.5 4.5L19 7.5', cross:'M7 7l10 10M17 7 7 17',
 };
+/* The marks of GitHub and X are filled shapes, not lines. */
+const SOLID = { github:'M12 .8a11.4 11.4 0 0 0-3.6 22.2c.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.5-.3-5.2-1.3-5.2-5.6 0-1.3.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.1 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.1-1.2 3.1-1.2.6 1.6.2 2.8.1 3.1.7.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.2 5.6.4.4.8 1.1.8 2.2v3.1c0 .3.2.7.8.6A11.4 11.4 0 0 0 12 .8z', x:'M18.2 2.3h3.4l-7.4 8.4 8.7 11.5h-6.8l-5.3-7-6.1 7H1.3l7.9-9L.8 2.3h7l4.8 6.3zm-1.2 17.9h1.9L6.9 4.2h-2z' };
+export const solid = id => `<svg class="solid" viewBox="0 0 24 24" aria-hidden="true"><path d="${SOLID[id]}"/></svg>`;
 export const icon = id => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ICONS[id]}"/></svg>`;
 export const T = {
-  zh: { fnHint:'按单键，查 Fn 组合', live:'点灯光键，键盘跟着变', all:'全部', none:'没有快捷功能', hold:'长按', pair:'长按配对', sec:' 秒', space:'空格', check:'待核实', own:'键盘', danger:'' },
-  en: { fnHint:'Press one key to see its Fn combo', live:'Click a light key: your keyboard does it', all:'All', none:'has no shortcut', hold:'hold', pair:'hold: pair', sec:' s', space:'Space', check:'unconfirmed', own:'Keyboard', danger:'' },
-  ja: { fnHint:'キーを押すと Fn の組み合わせを表示', live:'ライトのキーをクリックすると、キーボードも変わる', all:'すべて', none:'ショートカットなし', hold:'長押', press:'長押し', pair:'長押 ペア設定', sec:' 秒', space:'スペース', check:'未確認', own:'キーボード', danger:'' },
-  ko: { fnHint:'키를 누르면 Fn 조합이 표시됩니다', live:'조명 키를 클릭하면 키보드도 바뀝니다', all:'전체', none:'단축키 없음', hold:'길게', pair:'길게 페어링', sec:'초', space:'스페이스', check:'미확인', own:'키보드', danger:'' },
+  zh: { fnHint:'按单键，查 Fn 组合', all:'全部', none:'没有快捷功能', hold:'长按', pair:'长按配对', sec:' 秒', space:'空格', check:'待核实', own:'键盘', danger:'' },
+  en: { fnHint:'Press one key to see its Fn combo', all:'All', none:'has no shortcut', hold:'hold', pair:'hold: pair', sec:' s', space:'Space', check:'unconfirmed', own:'Keyboard', danger:'' },
+  ja: { fnHint:'キーを押すと Fn の組み合わせを表示', all:'すべて', none:'ショートカットなし', hold:'長押', press:'長押し', pair:'長押 ペア設定', sec:' 秒', space:'スペース', check:'未確認', own:'キーボード', danger:'' },
+  ko: { fnHint:'키를 누르면 Fn 조합이 표시됩니다', all:'전체', none:'단축키 없음', hold:'길게', pair:'길게 페어링', sec:'초', space:'스페이스', check:'미확인', own:'키보드', danger:'' },
 };
 /* tEn holds the words of whatever language the page is in, unless that is Chinese. */
 export const tx = (o, lang) => lang === 'zh' ? o.t : o.tEn || o.t;
@@ -104,11 +107,12 @@ export function chips(c, layout, lang, os, code) {
 }
 
 /* marks: Map code -> { text, fn }, held: Set of codes drawn as pressed */
-export function board({ layout, marks = new Map(), held = new Set(['Fn']), mods = false, skin = PLAIN }) {
+/* can: whether a click on the page does what a cap says. */
+export function board({ layout, marks = new Map(), held = new Set(['Fn']), mods = false, skin = PLAIN, can = () => false }) {
   const at = (x, y, w, h) => `--x:${+x.toFixed(3)};--y:${y}${w === 1 ? '' : `;--w:${w}`}${h === 1 ? '' : `;--h:${h}`}`;
   const keys = layout.keys.map(k => {
     const m = marks.get(k.code), on = held.has(k.code), slim = k.w < .7; // no room for more than its own symbol
-    const cls = `${on ? 'hold' : m ? 'on' : mods && isMod(k.code) ? 'mod' : 'none'} c${capOf(skin, k.at || k.code)}${k.w === 1 && k.h === 1 ? ' one-unit' : ''}${m?.fn ? ' fn' : ''}`;
+    const cls = `${on ? 'hold' : m ? 'on' : mods && isMod(k.code) ? 'mod' : 'none'} c${capOf(skin, k.at || k.code)}${k.w === 1 && k.h === 1 ? ' one-unit' : ''}${m?.fn ? ' fn' : ''}${m?.act != null && !on && can(m.act) ? ' act' : ''}`;
     const text = m && !on && !slim ? [].concat(m.text) : [], own = text.join('') === k.l;
     return `<div class="key ${cls}" data-k="${esc(k.code)}" style="${at(k.x, k.y, k.w, k.h)}"><i><u><span class="l${k.l.length > k.w * 4 ? ' long' : ''}"${k.l.length > 3 ? ` data-s="${esc(k.w < 1.7 ? k.l === 'Ctrl' ? 'Ctl' : k.l.slice(0, 3) : k.l)}"` : ''}>${esc(k.l)}</span>${text.length && !own ? `<span class="f">${text.map(esc).join('<br>')}</span>` : ''}</u></i></div>`;
   }).join('');
@@ -137,7 +141,7 @@ export function kbMarks(combos, lang, cols = 0, os = 'win') {
     const text = c.alt ? [c.via.replace(/^Fn \+ /, '') + (c.hold || pair ? ' + ' : ' +') + (c.hold ? T[lang].hold : ''), word(c, i), ...(pair ? [T[lang].pair] : [])].map(s => s.trim()) : pair ? [word(c, i), /^清除/.test(pair.t) ? '长按清除' : T[lang].pair] : extra.length ? [extra.map(m => m.startsWith('Control') ? 'Ctrl' : m.startsWith('Shift') ? 'Shift' : keyName(m, null, lang, os)).join(' ') + (c.hold && extra.length > 1 ? '' : ' +') + (c.hold && extra.length < 2 && cols <= 20 ? ' ' + T[lang].hold : ''), word(c, i)] : c.hold && !/^(长按|hold|長押|길게)/i.test(word(c, i)) ? [T[lang].hold, word(c, i)] : [word(c, i)];
     // On a full-size board four characters do not fit on a line: break in the middle, not after the third.
     if (cols > 20 && text.length === 1 && /^[\u4e00-\u9fff]{4}$/.test(text[0])) text.splice(0, 1, text[0].slice(0, 2), text[0].slice(2));
-    marks.set(k, { text, fn:c.fn !== false && !second(c) });
+    marks.set(k, { text, fn:c.fn !== false && !second(c), act:c.act, g:c.g });
   }));
   return marks;
 }

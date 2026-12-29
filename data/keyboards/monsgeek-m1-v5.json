@@ -13,6 +13,7 @@
  "layout": "75",
  "keys": 82,
  "knob": true,
+ "lights": "https://file.monsgeek.com/M1_V5_VIA_V3_ANSI_json.zip",
  "rows": [
   [
    ["Esc",1,"Escape"],
@@ -121,7 +122,7 @@
    ["",0.25]
   ]
  ],
- "usb": [],
+ "usb": [{"vid": 13357, "pid": 58565, "productName": null, "via": "usb", "source": "https://file.monsgeek.com/M1_V5_VIA_V3_ANSI_json.zip"}],
  "modes": [
   {
    "id": "win",

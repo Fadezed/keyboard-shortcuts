@@ -2,6 +2,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { flow, GROUPS, isMod } from '../src/render.js';
 import { untold } from '../src/keys-en.js';
+import { actOf } from '../src/tidy.js';
 const err = [], warn = [], load = d => readdirSync(d).filter(f => f.endsWith('.json')).map(f => [f, JSON.parse(readFileSync(`${d}/${f}`, 'utf8'))]);
 const ids = new Map(), plain = s => s.toLowerCase().replace(/[\s_·-]+/g, '');
 for (const [f, k] of load('data/keyboards')) {
@@ -29,6 +30,7 @@ for (const [f, k] of load('data/keyboards')) {
     const id = u.vid && `${u.vid}:${u.pid}`; if (!id || u.shared) return;
     if (ids.has(id) && ids.get(id) !== k.id) e(`usb id ${id} is also on ${ids.get(id)}: mark both shared`); ids.set(id, k.id);
   });
+  if (k.lights) { if (!/^https:\/\//.test(k.lights)) e('lights is not a link'); k.combos.filter(c => c.g === 'light' && actOf(c.t) === undefined).forEach(c => e(`light key "${c.t}": tidy.js does not know what it does`)); }
   const n = s => k.combos.filter(c => c.sure === s).length;
   console.log(`${k.id.padEnd(22)} ${String(codes.length).padStart(3)} keys  ${String(k.combos.length).padStart(3)} combos  manual ${n('manual')} two ${n('two')} one ${n('one')}  conflicts ${k.conflicts?.length || 0}  usb ${k.usb?.filter(u => u.vid).length || 0}`);
 }

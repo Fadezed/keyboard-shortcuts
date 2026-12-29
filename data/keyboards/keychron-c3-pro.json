@@ -11,6 +11,7 @@
  "layout": "80",
  "keys": 87,
  "knob": false,
+ "lights": "https://github.com/the-via/keyboards/blob/master/v3/keychron/c3_pro/c3_pro_ansi_rgb.json",
  "rows": [
   [
    [

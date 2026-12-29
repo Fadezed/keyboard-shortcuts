@@ -11,6 +11,7 @@
  "layout": "75",
  "keys": 84,
  "knob": false,
+ "lights": "https://github.com/Keychron/qmk_firmware/blob/wireless_playground/keyboards/keychron/k2_pro/via_json/k2_pro_ansi_rgb.json",
  "rows": [
   [
    [

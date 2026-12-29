@@ -1,5 +1,5 @@
-import { T, WORDS, word, tx, esc, boardFor, flow, board, kbCombos, kbMarks, fnKeys, kbList, kbSay, kbFilter, modKeys, appItems, appMarks, appList, bestHeld, itemChips, isMod, plainMod, keyName, same } from './render.js';
-import { VIA, isVia, readVia, FULL_ROWS } from './hid.js';
+import { T, WORDS, word, tx, esc, icon, boardFor, flow, board, kbCombos, kbMarks, fnKeys, kbList, kbSay, kbFilter, modKeys, appItems, appMarks, appList, bestHeld, itemChips, isMod, plainMod, keyName, same } from './render.js';
+import { VIA, isVia, protoOf, readVia, FULL_ROWS } from './hid.js';
 import { lights } from './lights.js';
 import { match } from './match.js';
 import { PLAIN } from './look.js';
@@ -96,21 +96,23 @@ function put(html) {
   });
 }
 function paint() {
-  const a = app(), on = now(), shown = a || !group ? combos : combos.filter(c => c.g === group);
+  const a = app(), on = now(), can = act => act != null && (lamps ? lamps.can(act) : !!kb.lights && !!navigator.hid && !asked), shown = a || !group ? combos : combos.filter(c => c.g === group);
   put(board(a
     ? { skin, layout, marks:appMarks(combos, on, lang), mods:true, held:new Set(on.flatMap(m => [m, m.replace('Left', 'Right')])) }
-    : { skin, layout, held:fnKeys(shown), marks:kbMarks(shown, lang, layout.cols, os) }));
+    : { skin, layout, held:fnKeys(shown), marks:caught = kbMarks(shown, lang, layout.cols, os), can }));
   fill($('filter'), a ? modKeys(combos, os).map(m => `<button type="button" class="mod" data-m="${m}" aria-pressed="${on.includes(m)}">${esc(keyName(m, layout, lang, os))}</button>`).join('') : kbFilter(combos, group, lang));
+  if (!a) $('groups').querySelectorAll('[data-i]').forEach(r => { const on = can(combos[r.dataset.i].act); r.classList.toggle('act', on); on ? r.setAttribute('aria-description', L('点了键盘跟着变', 'Your keyboard does it')) : r.removeAttribute('aria-description'); });
   $('groups').classList.toggle('one-group', !!group);
   $('groups').querySelectorAll('[data-g]').forEach(g => { g.hidden = !!group && g.dataset.g !== group; });
 }
 
 /* ---------- Picking a key or a row ---------- */
 function idle() {
+  reach();
   document.querySelectorAll('.hit').forEach(n => n.classList.remove('hit'));
   const a = app(); $('view').classList.remove('soft');
   $('say').className = 'say idle';
-  $('say').innerHTML = a ? '' : esc(live() ? T[lang].live : T[lang].fnHint);
+  $('say').innerHTML = a ? '' : esc(T[lang].fnHint);
 }
 /* soft: only looking, nothing picked */
 function light(codes, idx, html, soft) {
@@ -144,15 +146,39 @@ function pickKey(code, keep, soft) {
   light([code], hits.map(h => h[1]), hits.length ? hits.map(([c]) => kbSay(c, layout, lang, os, code)).join('') : none, soft);
 }
 function restore() { if (peek) { peek = null; paint(); } if (pin && !phys) pin(); else idle(); }
-/* The keyboard on the desk does it too, when it is one that lets a page change its lights. */
-let lamps = null; const live = () => !!lamps && !app() && combos.some(c => c.act && lamps.can(c.act));
-async function press(hits) {
-  // Only a cap that stands for one thing, and that a light.
-  const [c] = hits; if (app() || hits.length !== 1 || !c.act || !lamps?.can(c.act)) return;
-  let done = false; try { done = await lamps.press(c.act); } catch (e) { console.warn(e); }
-  if (!done) $('say').textContent = L('键盘没有回应', 'The keyboard did not answer');
+/* The keyboard on the desk does it too, when it is one that lets a page change its lights. What a click can do is said next to the board. */
+let lamps = null, asked = false, caught = new Map();   // caught: what each cap says now
+const live = () => !!lamps && combos.some(c => c.act != null && lamps.can(c.act));
+function reach(note) {
+  const n = $('reach'), by = live() ? 'live' : kb.lights && navigator.hid && !asked ? 'link' : '';
+  n.hidden = !!app() || !!kb.proto && !asked; n.classList.toggle('note', !!note); $('view').classList.toggle('live', live());
+  const words = note || (by === 'live' ? L('点带亮点的键，键盘跟着变', 'Click a key with a light on it: your keyboard does it') : kb.lights && !navigator.hid ? L('在电脑的 Chrome 或 Edge 里能控制灯光', 'Its lights can be controlled in Chrome or Edge on a computer') : L('只能查看，要在键盘上按', 'For looking up only. Press them on the keyboard'));
+  if (by !== 'link') return n.textContent !== words && (n.textContent = words);
+  if (!$('link')) { n.innerHTML = `<button type="button" id="link">${icon('light')}<span></span></button>`; $('link').onclick = connect; }
+  const label = note || L('连接键盘控制灯光', 'Connect to control its lights'), at = $('link').lastChild; if (at.textContent !== label) at.textContent = label;
 }
-async function wire(d, proto) { try { lamps = await lights(d, proto); } catch (e) { console.warn(e); } if (lamps && $('say').classList.contains('idle')) idle(); }
+const nudge = () => { $('reach').classList.add('note'); return still.matches || $('reach').animate([{}, { transform:'translateX(-5px)' }, { transform:'translateX(4px)' }, {}], { duration:260, easing:'ease-out' }); };
+/* c: what was clicked. A cap does the one thing it says. */
+async function press(c) {
+  if (app() || !c) return;
+  if (!lamps || !lamps.can(c.act)) { if (live()) reach(L('这个键要在键盘上按', 'Press this one on the keyboard')); else if (['light', 'side'].includes(c.g) && !$('reach').hidden) nudge(); return; }
+  reach();
+  const at = lamps; let done = false; try { done = await at.press(c.act); } catch (e) { console.warn(e); }
+  if (!done && lamps === at) reach(L('键盘没有回应', 'The keyboard did not answer'));
+}
+async function wire(d, proto) { const own = kb; let got = null; try { got = await lights(d, proto); } catch (e) { if (own.lights) throw e; console.warn(e); } if (kb !== own) return; lamps = got; asked = true; paint(); if (pin) pin(); reach(); }   // meanwhile another keyboard may have been asked for
+/* One keyboard shows up as several devices at once, and there is a button too: whoever comes second waits for the first. */
+let meeting = null;
+const greet = async d => { while (meeting) await meeting.catch(() => {}); if (lamps?.of(d)) return; meeting = (async () => wire(d, await protoOf(d)))(); try { await meeting; } finally { meeting = null; } };
+/* From the page of a model: the browser's window lists only what a page can talk to like this. */
+async function connect() {
+  let list = []; try { list = await navigator.hid.requestDevice({ filters:[VIA] }); } catch (e) { console.warn(e); }
+  const d = list.find(isVia); if (!d) return reach(L('没看到键盘？插上数据线再连', 'Not listed? Plug in the cable and try again'));
+  try { await greet(d); } catch (e) { console.warn(e); return reach(L('没有回应，插上数据线再连', 'No answer. Plug in the cable and try again')); }
+  if (live()) sweep();
+}
+async function again() { const d = kb.lights && !lamps && (await navigator.hid.getDevices()).find(d => isVia(d) && kb.usb.includes(d.vendorId + ':' + d.productId)); if (d) await greet(d); }
+navigator.hid?.addEventListener('disconnect', e => { if (kb && lamps && lamps.of(e.device)) { lamps = null; asked = !kb.lights; paint(); idle(); } });
 /* On a phone the board stays on top and the answer is the row itself. */
 const showRow = () => { if (innerWidth <= 760) $('groups').querySelector('.row.hit')?.scrollIntoView({ block:'center', behavior:matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); };
 const toggle = code => { const m = plainMod(code), was = now(); phys = peek = pin = null; held = was.includes(m) ? was.filter(x => x !== m) : [...was, m]; paint(); idle(); };
@@ -169,9 +195,9 @@ if ($('view')) {
   addEventListener('resize', () => ['tabs', 'filter'].forEach(id => edges($(id))));
   const hover = matchMedia('(hover:hover)').matches;
   const row = e => e.target.closest('[data-i]'), key = e => e.target.closest('[data-k]');
-  $('groups').onclick = e => { if (row(e)) { const i = +row(e).dataset.i; pickRow(i, true); press([combos[i]]); } };
+  $('groups').onclick = e => { if (row(e)) { const i = +row(e).dataset.i; pickRow(i, true); press(combos[i]); } };
   $('groups').onfocusin = e => row(e) && e.target.matches(':focus-visible') && pickRow(+row(e).dataset.i, true);
-  $('board').onclick = e => { const k = key(e); if (!k) return; if (app() && isMod(k.dataset.k)) return toggle(k.dataset.k); if (!/^Fn2?$/.test(k.dataset.k)) { const hits = combos.filter(c => c.k?.includes(k.dataset.k) && (!group || c.g === group)); pickKey(k.dataset.k, true); showRow(); press(hits); } };
+  $('board').onclick = e => { const k = key(e); if (!k) return; if (app() && isMod(k.dataset.k)) return toggle(k.dataset.k); if (!/^Fn2?$/.test(k.dataset.k)) { const says = !app() && caught.get(k.dataset.k); pickKey(k.dataset.k, true); showRow(); press(says); } };
   if (hover) {
     $('groups').onmouseover = e => row(e) && pickRow(+row(e).dataset.i, false, true);
     $('board').onmouseover = e => { const k = key(e); if (k?.classList.contains('on')) pickKey(k.dataset.k, false, true); };
@@ -231,22 +257,23 @@ function ask(title, { list = true, go = true, all = false, lost = false, picks =
   $('ask').textContent = title; $('go').hidden = !go || !navigator.hid; $('all').hidden = !all || !navigator.hid;
   $('find').parentNode.hidden = !list; $('models-list').hidden = !list; if (!list) $('sift').hidden = true;
 }
-const sift = { type:'', brand:'' };
+const sift = { type:'', brand:'', lit:'' };
 /* The cards to choose from. ids: what a search or a connected device leaves; a device's own short list is not sifted further. */
+const unsift = () => Object.keys(sift).forEach(by => sift[by] = '');
 let among = null, wide = false;
 const OWN = /diy|via\b|vial|qmk|custom|kit|gh60|组装|自组|客制|套件|自己|自作|カスタム|キット|커스텀|조립|\b(60|65|66|67|68|75|80|87|96|98|100|104|108)\b/i;
-function only(ids, searching) { among = ids; $('sift').hidden = !!ids && !searching; if (!searching) sift.type = sift.brand = '';
+function only(ids, searching) { among = ids; $('sift').hidden = !!ids && !searching; if (!searching) unsift();
   // A search looks everywhere when the picked brand or type has nothing for it.
-  if (ids?.length && !document.querySelector(ids.map(id => `[data-model="${id}"]${sift.type && `[data-type="${sift.type}"]`}${sift.brand && `[data-brand="${sift.brand}"]`}`).join())) sift.type = sift.brand = '';
+  if (ids?.length && !document.querySelector(ids.map(id => `[data-model="${id}"]${sift.type && `[data-type="${sift.type}"]`}${sift.brand && `[data-brand="${sift.brand}"]`}${sift.lit && '[data-lit="1"]'}`).join())) unsift();
   show(); }
 function show() {
   const cards = [...document.querySelectorAll('[data-model]')].map(el => ({ el, ...el.dataset })), left = cards.filter(c => !among || among.includes(c.model));
   const fits = (c, by) => !sift[by] || c[by] === sift[by];
-  cards.forEach(c => { c.el.hidden = !(left.includes(c) && fits(c, 'type') && fits(c, 'brand')); });
+  cards.forEach(c => { c.el.hidden = !(left.includes(c) && Object.keys(sift).every(by => fits(c, by))); });
   // A choice that would leave nothing is not offered.
-  $('sift').querySelectorAll('[data-by]').forEach(b => { const { by, id } = b.dataset, other = by === 'type' ? 'brand' : 'type'; b.setAttribute('aria-pressed', by ? sift[by] === id : !sift.type && !sift.brand); b.hidden = !!by && sift[by] !== id && !left.some(c => c[by] === id && fits(c, other)); });
+  $('sift').querySelectorAll('[data-by]').forEach(b => { const { by, id } = b.dataset, others = Object.keys(sift).filter(o => o !== by); b.setAttribute('aria-pressed', by ? sift[by] === id : others.every(o => !sift[o])); b.hidden = by === 'lit' && !navigator.hid || !!by && sift[by] !== id && !left.some(c => c[by] === id && others.every(o => fits(c, o))); });
   // Only the brands with the most models at first; a type or a search leaves few enough to see them all.
-  $('brands').classList.toggle('open', wide || !!sift.type || !!among);
+  $('brands').classList.toggle('open', wide || !!sift.type || !!sift.lit || !!among);
   $('nobody').hidden = cards.some(c => !c.el.hidden);
   // A board someone built has no model to find: offered up front, to a search for one, and when a search finds nothing.
   $('diy').hidden = !navigator.hid || !!sift.type || !!sift.brand || !(!among || $('find').value && (OWN.test($('find').value) || !$('nobody').hidden));
@@ -277,7 +304,7 @@ async function identify(list, quiet) {
   let failed = '';
   if (via) {
     if (!quiet) ask(L('正在读取 ', 'Reading ') + name, { list:false, go:false });
-    try { const own = await readVia(via, lang, isMac); lamps = null; open(own); wire(via, own.proto); if (!quiet || tab('kb:lit') !== 'via') sweep(); $('name').textContent = name; document.title = name; return; }
+    try { const own = await readVia(via, lang, isMac); lamps = null; asked = false; open(own); wire(via, own.proto); if (!quiet || tab('kb:lit') !== 'via') sweep(); $('name').textContent = name; document.title = name; return; }
     catch (e) { console.warn(e); failed = e.message === 'empty' ? L('没读到 {name} 的 Fn 组合键，搜一下型号', '{name} has no Fn combos we can read. Search for the model', name) : L('{name} 没有回应，插上数据线再试', '{name} did not answer. Plug in the cable and try again', name); }
   }
   // A VIA board that stays silent (often: on Bluetooth) may still be one we know by name.
@@ -304,7 +331,7 @@ if (page === 'hub') {
   $('find').oninput = () => { const q = text($('find').value); only(q ? MODELS.filter(m => m.words.some(w => text(w).includes(q))).map(m => m.id) : null, true); };
   $('diy').onclick = () => $('go').click();
   $('more').onclick = () => { wide = true; show(); document.querySelector('#brands .rest:not([hidden])').focus(); };
-  $('sift').onclick = e => { const b = e.target.closest('[data-by]'); if (!b) return; const { by, id } = b.dataset; if (by) sift[by] = sift[by] === id ? '' : id; else sift.type = sift.brand = ''; show(); };
+  $('sift').onclick = e => { const b = e.target.closest('[data-by]'); if (!b) return; const { by, id } = b.dataset; if (by) sift[by] = sift[by] === id ? '' : id; else unsift(); show(); };
   $('find').onkeydown = e => { const hits = [...document.querySelectorAll('[data-model]:not([hidden])')]; if (e.key === 'Enter' && hits.length === 1) hits[0].click(); };
   $('models-list').onclick = e => { const m = e.target.closest('[data-model]'); if (m && pickFor) { store.set(pickFor, m.dataset.model); store.set('kb:last', { key:pickFor, id:m.dataset.model }); } };
   $('swap').onclick = e => { e.preventDefault(); pickFor = null; only(null); ask(L('看看你的键盘有哪些快捷键', 'See every shortcut your keyboard has')); history.replaceState(null, '', '#pick'); };
@@ -325,7 +352,7 @@ if (page === 'hub') {
     navigator.hid.addEventListener('connect', async e => { if (kb || $('find').value || location.hash) return; const l = (await granted()).find(l => l.includes(e.device)); if (l) identify(l, true).catch(console.warn); });
   }
   if (APPS.some(a => '#' + a.id === location.hash)) $('generic').onclick();
-} else { open(json('kb')); if (tab('kb:found') === KB_ID) { tab('kb:found', ''); sweep(); } }
+} else { open(json('kb')); if (tab('kb:found') === KB_ID) { tab('kb:found', ''); sweep(); } if (navigator.hid) { const back = () => again().catch(console.warn); back(); navigator.hid.addEventListener('connect', back); } }
 
 /* ---------- From a picture on the start page to the board, and back ---------- */
 /* The browser moves one into the other where it can (see @view-transition in style.css); it only has to know which picture. */
