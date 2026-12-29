@@ -47,6 +47,7 @@ const jobs = [
   async () => { const [, s] = await find({ vid:1, name:'AULA-F87 Pro 5.0' }); check('a name two boards share is asked about', !s.view && /是哪|是这把吗|哪一/.test(s.h1) && s.cards === 2, JSON.stringify(s)); },
   async () => { const p = await b.page(); await p.size(1440, 900); await p.go(U + '/zh/keyboard-shortcuts/');
     const left = () => p.ev(`[...document.querySelectorAll('[data-model]:not([hidden])')].map(m=>m.dataset.type+'/'+m.dataset.brand)`), tap = id => p.ev(`document.querySelector('#sift [data-id="${id}"]').click()`), all = (await left()).length;
+    check('sift: the choice can be seen', await p.ev(`getComputedStyle(document.querySelector('#sift [aria-pressed=true]')).backgroundColor`) === 'rgb(74, 81, 87)');
     const brands = () => p.ev(`[...document.querySelectorAll('#brands [data-by]')].filter(b=>b.offsetParent).length`), few = await brands(); await p.ev(`document.getElementById('more').click()`);
     check('sift: more brands on request', few < 20 && await brands() > 40 && await p.ev(`document.activeElement.classList.contains('rest')&&!document.getElementById('more').offsetParent`), few);
     await tap('magnetic'); let l = await left(); check('sift: one type', l.length && l.length < all && l.every(x => x.startsWith('magnetic/')), l.join());
@@ -104,6 +105,21 @@ const jobs = [
   async () => { const [p, s] = await find({ vid:0x46A, pid:227, name:'Cherry Xtrfy MX 3.0s Wireless MX2A' }); const mode = () => p.ev(`document.querySelector('#seg [aria-pressed=true]').textContent`);
     check('Cherry 3.0S Wireless opens on the wireless edition', s.path.endsWith('/cherry-mx-3-0s/') && await mode() === '无线版', JSON.stringify(s) + await mode());
     await p.ev(`document.querySelector('[data-src=excel]').click()`); await p.ev(`document.querySelector('[data-src=kb]').click()`); check('and is still there after looking at an app', await mode() === '无线版'); },
+  async () => { const p = await b.page(); await p.size(1440, 900); await p.go(U + '/zh/keyboard-shortcuts/keychron-q1-max/'); await wait(200);
+    const key = (type, code, key) => p.s('Input.dispatchKeyEvent', { type, code, key }), cls = code => p.ev(`document.querySelector('[data-k=${code}]').className`), down = async code => / down/.test(await cls(code));
+    const click = async q => { const [x, y] = await p.ev(`(r=>[r.x+r.width/2,r.y+r.height/2])(document.querySelector('${q}').getBoundingClientRect())`); for (const type of ['mouseMoved', 'mousePressed', 'mouseReleased']) await p.s('Input.dispatchMouseEvent', { type, x, y, button:type === 'mouseMoved' ? 'none' : 'left', clickCount:1 }); await wait(60); };
+    await p.ev(`window.w=document.querySelector('[data-k=KeyW]')`);
+    await key('keyDown', 'KeyW', 'w'); check('a real key: down, and picked', await down('KeyW') && / hit/.test(await cls('KeyW')), await cls('KeyW'));
+    await key('keyUp', 'KeyW', 'w'); check('a real key: up again, still picked', !await down('KeyW') && / hit/.test(await cls('KeyW')), await cls('KeyW'));
+    await key('keyDown', 'KeyY', 'y'); check('a key without a shortcut goes down too', await down('KeyY')); await key('keyUp', 'KeyY', 'y');
+    await click('#tabs [data-src=vscode]'); check('a clicked tab: no focus ring', await p.ev(`document.activeElement.dataset.src==='vscode'&&!document.activeElement.matches(':focus-visible')`));
+    await click('#filter [data-m=ShiftLeft]'); check('a clicked modifier: held, no focus ring', /hold/.test(await cls('ShiftLeft')) && await p.ev(`!document.activeElement.matches(':focus-visible')`));
+    check('the caps stay the same ones', await p.ev(`w===document.querySelector('[data-k=KeyW]')`));
+    await key('keyDown', 'MetaLeft', 'Meta'); await key('keyDown', 'KeyB', 'b'); await key('keyUp', 'MetaLeft', 'Meta'); check('Cmd let go: nothing is left down', await p.ev(`!document.querySelector('.key.down')`));
+    await click('#tabs [data-src=kb]'); const [x, y] = await p.ev(`(r=>[r.x+r.width/2,r.y+r.height/2])(document.querySelector('[data-k=KeyE]').getBoundingClientRect())`); await p.s('Input.dispatchMouseEvent', { type:'mouseMoved', x, y }); await wait(200);
+    const cap = () => p.ev(`getComputedStyle(document.querySelector('[data-k=KeyE]')).getPropertyValue('--cap')`), over = await cap(); await p.s('Input.dispatchMouseEvent', { type:'mousePressed', x, y, button:'left', clickCount:1 }); await wait(120); check('under the mouse: down', await p.ev(`new DOMMatrix(getComputedStyle(document.querySelector('[data-k=KeyE] i')).transform).f>1`)); await p.s('Input.dispatchMouseEvent', { type:'mouseReleased', x, y, button:'left', clickCount:1 }); await wait(300); check('and up again', !await down('KeyE')); const picked = await cap(); check('passing over keeps the colour, a click changes it', over !== picked && await p.ev(`!document.getElementById('view').classList.contains('soft')`), over + picked);
+    await p.size(820, 1180); await wait(100); check('tablet: the answer is on one line', await p.ev(`document.querySelector('#say .one').offsetHeight<40&&document.getElementById('name').offsetHeight<60`));
+    check('no page errors: keys', !p.errs.length, p.errs.join()); },
   async () => { const p = await b.page(); await p.size(1440, 900); await p.go(U + '/zh/keyboard-shortcuts/aula-f87/'); const hidden = () => p.ev(`!!document.querySelector('.row.hit')?.closest('[hidden]')`);
     await p.ev(`document.querySelector('#filter [data-g=light]').click()`); await p.ev(`document.querySelector('.key[data-k=KeyZ]').click()`); await wait(50);
     check('a key of another group: its row is shown', await p.ev(`!!document.querySelector('.row.hit')`) && !(await hidden()));

@@ -11,6 +11,27 @@ const isMac = /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent);
 const store = { get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
 const json = id => { const n = $(id); return n && JSON.parse(n.textContent); };
 
+/* ---------- Moving from one choice to the next ---------- */
+const still = matchMedia('(prefers-reduced-motion:reduce)');
+/* What marks the choice (a line, a pill, the switch's thumb) is the pressed button's ::after: let it travel from the button pressed before. */
+function slide(box, change) {
+  const at = () => { const b = box.querySelector('[aria-pressed=true]:not(.mod)'); return b && { b, x:b.offsetLeft, w:b.offsetWidth }; }, was = at();
+  change();
+  const is = at();
+  if (was && is && was.x !== is.x && !still.matches) is.b.animate([{ left:was.x - is.x + 'px', width:was.w + 'px' }, { left:0, width:is.w + 'px' }], { duration:240, easing:'cubic-bezier(.3,.85,.25,1)', pseudoElement:'::after' });
+}
+/* Buttons that are still the right ones stay: one of them may have the focus. */
+function fill(box, html) {
+  const next = document.createElement('template'); next.innerHTML = html;
+  const bare = n => n.outerHTML.replace(/ aria-pressed="\w+"/, ''), old = [...box.children], now = [...next.content.children];
+  if (old.length && old.length === now.length && old.every((b, i) => bare(b) === bare(now[i]))) slide(box, () => old.forEach((b, i) => b.setAttribute('aria-pressed', now[i].getAttribute('aria-pressed'))));
+  else box.replaceChildren(next.content);
+  edges(box);
+}
+/* A row that goes on past the edge of a phone fades out there. */
+const edges = box => [['--l', box.scrollLeft], ['--r', box.scrollWidth - box.clientWidth - box.scrollLeft]].forEach(([side, more]) => { const v = more > 2 ? '28px' : '0px'; if (box.style.getPropertyValue(side) !== v) box.style.setProperty(side, v); });
+const appear = el => still.matches || el.animate([{ opacity:0, transform:'translateY(5px)' }, {}], { duration:200, easing:'cubic-bezier(.2,.8,.3,1)' });
+
 /* ---------- The board ---------- */
 let kb = null, src = 'kb', os = isMac ? 'mac' : 'win', combos = [], layout = null, group = '', pin = null;
 let kbOs = '', appOsNow = os;                    // the keyboard's own switch and the apps' system are two choices
@@ -26,6 +47,7 @@ function open(next) {
   kb = next; src = 'kb';
   const has = id => kb.modes.some(m => m.id === id), saved = ownModes() && KB_ID && store.get('mode:' + KB_ID);
   kbOs = has(saved) ? saved : has('hhk') ? 'hhk' : has(os) ? os : kb.modes[0].id; os = kbOs;
+  if ($('view').hidden) appear($('view'));
   $('view').hidden = false; if ($('start')) $('start').hidden = true;
   const want = location.hash.slice(1);
   if (APPS.some(a => a.id === want) || !kb.combos.length) return setSource(APPS.some(a => a.id === want) ? want : isMac ? 'macos' : 'windows');
@@ -33,6 +55,7 @@ function open(next) {
 }
 function setSource(id) {
   src = id; phys = peek = pin = null; group = '';
+  $('board').classList.remove('found');
   const a = app();
   if (a) { const can = appOs(a); os = can.includes(appOsNow) ? appOsNow : can[0]; held = bestHeld(appItems(a, os)); }
   else os = kbOs;
@@ -43,10 +66,10 @@ function draw() {
   const a = app();
   const modes = a ? appOs(a).map(id => ({ id, label:id === 'mac' ? 'Mac' : 'Windows' })) : kb.modes;
   $('seg').hidden = modes.length < 2;
-  $('seg').innerHTML = modes.map(m => `<button type="button" data-os="${esc(m.id)}" aria-pressed="${m.id === os}">${esc(lang === 'en' && m.labelEn || m.label)}</button>`).join('');
+  fill($('seg'), modes.map(m => `<button type="button" data-os="${esc(m.id)}" aria-pressed="${m.id === os}">${esc(lang === 'en' && m.labelEn || m.label)}</button>`).join(''));
   const list = kb.combos.length ? [{ id:'kb', name:T[lang].own }, ...TABS] : TABS;
-  $('tabs').innerHTML = list.map(s => `<button type="button" data-src="${s.id}" aria-pressed="${s.id === src}">${esc(lang === 'en' ? s.nameEn || (s.id === 'kb' ? T.en.own : s.name) : s.name)}</button>`).join('');
-  const tab = $('tabs').querySelector('[aria-pressed=true]'); if (tab) $('tabs').scrollLeft = tab.offsetLeft - ($('tabs').clientWidth - tab.offsetWidth) / 2;
+  fill($('tabs'), list.map(s => `<button type="button" data-src="${s.id}" aria-pressed="${s.id === src}">${esc(lang === 'en' ? s.nameEn || (s.id === 'kb' ? T.en.own : s.name) : s.name)}</button>`).join(''));
+  const tab = $('tabs').querySelector('[aria-pressed=true]'); if (tab) $('tabs').scrollTo({ left:tab.offsetLeft - ($('tabs').clientWidth - tab.offsetWidth) / 2, behavior:still.matches || !layout ? 'auto' : 'smooth' }); edges($('tabs'));
   layout = boardFor(kb, os);
   combos = a ? appItems(a, os) : kbCombos(kb, os, layout);
   $('groups').innerHTML = a ? appList(a, combos, layout, lang, os) : kbList(combos, layout, lang, os);
@@ -55,16 +78,25 @@ function draw() {
   paint(); idle();
 }
 const now = () => peek || phys || held;
+/* The same keys stay where they are and only change what they say, so a cap can go down, come up and change colour. */
+function put(html) {
+  const next = document.createElement('template'); next.innerHTML = html;
+  const old = [...$('board').querySelectorAll('.key')], keys = [...next.content.querySelectorAll('.key')];
+  if (old.length !== keys.length || old.some((k, i) => k.getAttribute('style') !== keys[i].getAttribute('style'))) return $('board').replaceChildren(next.content);
+  const down = new Set(old.filter(k => k.classList.contains('down')).map(k => k.dataset.k));   // by name: Alt and Win can trade places
+  old.forEach((k, i) => {
+    const n = keys[i], cls = n.className + (down.has(n.dataset.k) ? ' down' : ''), a = k.querySelector('u'), b = n.querySelector('u');
+    if (k.className !== cls) k.className = cls;
+    k.dataset.k = n.dataset.k;
+    if (a.innerHTML !== b.innerHTML) a.replaceChildren(...b.childNodes);
+  });
+}
 function paint() {
-  $('board').classList.remove('found');
   const a = app(), on = now(), shown = a || !group ? combos : combos.filter(c => c.g === group);
-  $('board').innerHTML = board(a
+  put(board(a
     ? { skin, layout, marks:appMarks(combos, on, lang), mods:true, held:new Set(on.flatMap(m => [m, m.replace('Left', 'Right')])) }
-    : { skin, layout, held:fnKeys(shown), marks:kbMarks(shown, lang, layout.cols) });
-  // Keep the buttons that are there: one of them may have the focus.
-  const mods = a && modKeys(combos, os), there = [...$('filter').querySelectorAll('[data-m]')];
-  if (a && there.length && there.map(b => b.dataset.m + b.textContent).join() === mods.map(m => m + keyName(m, layout, lang, os)).join()) there.forEach(b => b.setAttribute('aria-pressed', on.includes(b.dataset.m)));
-  else $('filter').innerHTML = a ? mods.map(m => `<button type="button" class="mod" data-m="${m}" aria-pressed="${on.includes(m)}">${esc(keyName(m, layout, lang, os))}</button>`).join('') : kbFilter(combos, group, lang);
+    : { skin, layout, held:fnKeys(shown), marks:kbMarks(shown, lang, layout.cols) }));
+  fill($('filter'), a ? modKeys(combos, os).map(m => `<button type="button" class="mod" data-m="${m}" aria-pressed="${on.includes(m)}">${esc(keyName(m, layout, lang, os))}</button>`).join('') : kbFilter(combos, group, lang));
   $('groups').classList.toggle('one-group', !!group);
   $('groups').querySelectorAll('[data-g]').forEach(g => { g.hidden = !!group && g.dataset.g !== group; });
 }
@@ -72,26 +104,28 @@ function paint() {
 /* ---------- Picking a key or a row ---------- */
 function idle() {
   document.querySelectorAll('.hit').forEach(n => n.classList.remove('hit'));
-  const a = app();
+  const a = app(); $('view').classList.remove('soft');
   $('say').className = 'say idle';
   $('say').innerHTML = a ? '' : esc(T[lang].fnHint);
 }
-function light(codes, idx, html) {
+/* soft: only looking, nothing picked */
+function light(codes, idx, html, soft) {
   document.querySelectorAll('.hit').forEach(n => n.classList.remove('hit'));
+  $('view').classList.toggle('soft', !!soft);
   codes.forEach(k => $('board').querySelectorAll(`[data-k="${CSS.escape(k)}"]`).forEach(n => n.classList.add('hit')));
   idx.forEach(i => $('groups').querySelector(`[data-i="${i}"]`)?.classList.add('hit'));
   $('say').className = 'say' + (idx.length ? '' : ' idle'); $('say').innerHTML = html;
 }
 /* Hovering previews; a click or a real key press stays until the next one, or Esc. */
-function pickRow(i, keep) {
+function pickRow(i, keep, soft) {
   const c = combos[i];
   if (keep) pin = () => pickRow(i);
-  if (!app()) return light(c.k, [i], kbSay(c, layout, lang, os));
+  if (!app()) return light(c.k, [i], kbSay(c, layout, lang, os), soft);
   const s = c.seq[0];
   if (keep) { held = s.mods; phys = peek = null; paint(); } else if (!same(s.mods, now())) { peek = s.mods; paint(); }
-  light(c.seq.flatMap(q => q.keys), [i], `<span class="one">${itemChips(c, layout, lang, os)}<span>${esc(tx(c, lang))}</span></span>`);
+  light(c.seq.flatMap(q => q.keys), [i], `<span class="one">${itemChips(c, layout, lang, os)}<span>${esc(tx(c, lang))}</span></span>`, soft);
 }
-function pickKey(code, keep) {
+function pickKey(code, keep, soft) {
   if (keep) {
     const mods = held = now(); phys = peek = null;
     pin = () => { if (app() && !same(held, mods)) { held = mods; paint(); } pickKey(code); };
@@ -99,11 +133,11 @@ function pickKey(code, keep) {
   const none = `${esc(keyName(code, layout, lang, os))} ${T[lang].none}`;
   if (app()) {
     const hits = combos.map((c, i) => [c, i]).filter(([c]) => c.seq.length === 1 && c.seq[0].keys.includes(code) && same(c.seq[0].mods, now()));
-    return light([code], hits.map(h => h[1]), hits.length ? hits.map(([c]) => `<span class="one">${itemChips(c, layout, lang, os)}<span>${esc(tx(c, lang))}</span></span>`).join('') : none);
+    return light([code], hits.map(h => h[1]), hits.length ? hits.map(([c]) => `<span class="one">${itemChips(c, layout, lang, os)}<span>${esc(tx(c, lang))}</span></span>`).join('') : none, soft);
   }
   const hits = combos.map((c, i) => [c, i]).filter(([c]) => c.k.includes(code));
   if (group && hits.length && !hits.some(([c]) => c.g === group)) { group = ''; paint(); }
-  light([code], hits.map(h => h[1]), hits.length ? hits.map(([c]) => kbSay(c, layout, lang, os, code)).join('') : none);
+  light([code], hits.map(h => h[1]), hits.length ? hits.map(([c]) => kbSay(c, layout, lang, os, code)).join('') : none, soft);
 }
 function restore() { if (peek) { peek = null; paint(); } if (pin && !phys) pin(); else idle(); }
 /* On a phone the board stays on top and the answer is the row itself. */
@@ -111,21 +145,23 @@ const showRow = () => { if (innerWidth <= 760) $('groups').querySelector('.row.h
 const toggle = code => { const m = plainMod(code), was = now(); phys = peek = pin = null; held = was.includes(m) ? was.filter(x => x !== m) : [...was, m]; paint(); idle(); };
 
 if ($('view')) {
-  $('tabs').onclick = e => { const b = e.target.closest('[data-src]'); if (b) { const at = b.dataset.src; setSource(at); $('tabs').querySelector(`[data-src="${at}"]`).focus({ preventScroll:true }); } };
-  $('seg').onclick = e => { const b = e.target.closest('[data-os]'); if (b) { os = b.dataset.os; phys = peek = pin = null; if (app()) { appOsNow = os; held = bestHeld(appItems(app(), os)); } else { kbOs = os; if (KB_ID && ownModes()) store.set('mode:' + KB_ID, os); } draw(); $('seg').querySelector('[aria-pressed=true]').focus({ preventScroll:true }); } };
+  $('tabs').onclick = e => { const b = e.target.closest('[data-src]'); if (b) { const at = b.dataset.src; if (at === src) return; setSource(at); appear($('groups')); $('tabs').querySelector(`[data-src="${at}"]`).focus({ preventScroll:true }); } };
+  $('seg').onclick = e => { const b = e.target.closest('[data-os]'); if (b) { os = b.dataset.os; phys = peek = pin = null; if (app()) { appOsNow = os; held = bestHeld(appItems(app(), os)); } else { kbOs = os; if (KB_ID && ownModes()) store.set('mode:' + KB_ID, os); } draw(); appear($('groups')); $('seg').querySelector('[aria-pressed=true]').focus({ preventScroll:true }); } };
   $('filter').onclick = e => {
     const b = e.target.closest('button'); if (!b) return;
     if (b.dataset.m) { toggle(b.dataset.m); $('filter').querySelector(`[data-m="${b.dataset.m}"]`).focus({ preventScroll:true }); return; }
-    group = group === b.dataset.g ? '' : b.dataset.g; pin = null; paint(); idle(); $('filter').querySelector(`[data-g="${group}"]`).focus({ preventScroll:true });
+    group = group === b.dataset.g ? '' : b.dataset.g; pin = null; paint(); idle(); appear($('groups')); $('filter').querySelector(`[data-g="${group}"]`).focus({ preventScroll:true });
   };
+  ['tabs', 'filter'].forEach(id => $(id).addEventListener('scroll', () => edges($(id)), { passive:true }));
+  addEventListener('resize', () => ['tabs', 'filter'].forEach(id => edges($(id))));
   const hover = matchMedia('(hover:hover)').matches;
   const row = e => e.target.closest('[data-i]'), key = e => e.target.closest('[data-k]');
   $('groups').onclick = e => row(e) && pickRow(+row(e).dataset.i, true);
   $('groups').onfocusin = e => row(e) && e.target.matches(':focus-visible') && pickRow(+row(e).dataset.i, true);
   $('board').onclick = e => { const k = key(e); if (!k) return; if (app() && isMod(k.dataset.k)) return toggle(k.dataset.k); if (!/^Fn2?$/.test(k.dataset.k)) { pickKey(k.dataset.k, true); showRow(); } };
   if (hover) {
-    $('groups').onmouseover = e => row(e) && pickRow(+row(e).dataset.i);
-    $('board').onmouseover = e => { const k = key(e); if (k?.classList.contains('on')) pickKey(k.dataset.k); };
+    $('groups').onmouseover = e => row(e) && pickRow(+row(e).dataset.i, false, true);
+    $('board').onmouseover = e => { const k = key(e); if (k?.classList.contains('on')) pickKey(k.dataset.k, false, true); };
     $('groups').onmouseleave = $('board').onmouseleave = restore;
   }
 }
@@ -133,6 +169,15 @@ if ($('view')) {
 /* ---------- The real keyboard ---------- */
 const keep = new Set(['KeyF', 'KeyR', 'KeyC', 'KeyV', 'KeyX', 'KeyA', 'KeyL', 'Minus', 'Equal', 'Digit0', 'Tab', 'Enter', 'Space', 'Escape']);
 const modsOf = e => [e.metaKey && 'MetaLeft', e.ctrlKey && 'ControlLeft', e.altKey && 'AltLeft', e.shiftKey && 'ShiftLeft'].filter(Boolean);
+/* The cap goes down with the finger and stays there until it lets go. */
+const caps = code => $('board').querySelectorAll(`[data-k="${CSS.escape(code)}"]`);
+const allUp = () => document.querySelectorAll('.key.down').forEach(k => k.classList.remove('down'));
+addEventListener('keydown', e => { if (kb && !e.repeat && !e.target.matches('input')) caps(e.code).forEach(k => k.classList.add('down')); });
+// macOS never says that a letter came up while Cmd was held.
+addEventListener('keyup', e => { e.key === 'Meta' ? allUp() : caps(e.code).forEach(k => k.classList.remove('down')); });
+addEventListener('blur', allUp);
+$('board')?.addEventListener('pointerdown', e => { if (!e.button) e.target.closest('.key')?.classList.add('down'); });
+['pointerup', 'pointercancel'].forEach(on => addEventListener(on, allUp));
 addEventListener('keydown', e => {
   if (!kb || $('view').hidden || e.target.matches('input')) return;
   if (e.key === 'Escape' && (pin || group || peek) && !modsOf(e).length) { pin = peek = phys = null; group = ''; if (app()) held = bestHeld(combos); paint(); idle(); return; }
@@ -162,11 +207,12 @@ let pickFor = null;      // the connected device a picked model is remembered fo
 const url = id => `${base}${id}/`;
 /* The keyboard was just recognised: its lights run across it once. On its own, only the first time in this tab. */
 const tab = (k, v) => { try { return v === undefined ? sessionStorage.getItem(k) : sessionStorage.setItem(k, v); } catch { return null; } };
-function sweep() { tab('kb:lit', KB_ID || 'via'); $('board').classList.add('found'); }
+let dark = 0;
+function sweep() { clearTimeout(dark); tab('kb:lit', KB_ID || 'via'); $('board').classList.add('found'); dark = setTimeout(() => $('board').classList.remove('found'), 1600); }
 function ask(title, { list = true, go = true, all = false, lost = false, picks = false } = {}) {
   $('picks').hidden = !picks;
   $('start').classList.toggle('lost', lost); $('go')[lost ? 'before' : 'after']($('find').parentNode); $('go').querySelector('b').textContent = lost ? L('重新识别', 'Try again') : L('识别键盘', 'Identify my keyboard'); $('find').value = '';
-  $('start').hidden = false; $('view').hidden = true; kb = null;
+  $('start').hidden = false; $('view').hidden = true; kb = null; allUp();
   $('ask').textContent = title; $('go').hidden = !go || !navigator.hid; $('all').hidden = !all || !navigator.hid;
   $('find').parentNode.hidden = !list; $('models-list').hidden = !list; if (!list) $('sift').hidden = true;
 }
@@ -261,3 +307,13 @@ if (page === 'hub') {
   }
   if (APPS.some(a => '#' + a.id === location.hash)) $('generic').onclick();
 } else { open(json('kb')); if (tab('kb:found') === KB_ID) { tab('kb:found', ''); sweep(); } }
+
+/* ---------- From a picture on the start page to the board, and back ---------- */
+/* The browser moves one into the other where it can (see @view-transition in style.css); it only has to know which picture. */
+const card = to => { const id = to && /\/keyboard-shortcuts\/([^/]+)\/$/.exec(new URL(to).pathname)?.[1], c = id && document.querySelector(`[data-model="${CSS.escape(id)}"]:not([hidden]) :is(svg,img)`), r = c?.getBoundingClientRect(); return r && r.bottom > 0 && r.top < innerHeight ? c : null; };
+const plain = () => document.querySelectorAll('#models-list [style*=view-transition]').forEach(c => { c.style.viewTransitionName = ''; });
+let last = null;         // a page brought back as it was left may still carry the name from its way out
+const pair = (e, to) => { plain(); const v = last = e.viewTransition, c = v && $('models-list') && card(to); if (!c) return; c.style.viewTransitionName = 'board'; v.finished.catch(() => {}).then(() => { if (last === v) plain(); }); };
+addEventListener('pageswap', e => pair(e, e.activation?.entry?.url));
+addEventListener('pagereveal', e => pair(e, window.navigation?.activation?.from?.url || tab('kb:at')));
+if (KB_ID) tab('kb:at', location.href);   // Safari does not say where it came from
