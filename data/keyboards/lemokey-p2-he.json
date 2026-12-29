@@ -1,0 +1,63 @@
+{
+ "id": "lemokey-p2-he",
+ "brand": "Keychron",
+ "brandEn": "Keychron",
+ "name": "Lemokey P2 HE",
+ "nameEn": "Lemokey P2 HE",
+ "aliases": ["P2 HE","Keychron Lemokey P2 HE"],
+ "type": "magnetic",
+ "layout": "65",
+ "keys": 65,
+ "knob": true,
+ "rows": [
+  [["Esc",1,"Escape"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["",1]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["PgUp",1,"PageUp"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["PgDn",1,"PageDown"]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",1.75,"ShiftRight"],["↑",1,"ArrowUp"],["",1.0]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1.25,"AltRight"],["Fn",1.25,"Fn"],["",0.5],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"]]
+ ],
+ "usb": [
+  {"vid":13869,"pid":1568,"productName":"Lemokey P2 HE","via":"usb","source":"https://raw.githubusercontent.com/Keychron/qmk_firmware/2025q3/keyboards/lemokey/p2_he/ansi/keyboard.json"}
+ ],
+ "modes": [{"id":"win","label":"Windows"}],
+ "fixed": true,
+ "variants": "本文件是 P2 HE 美式配列（带旋钮，2.4G+蓝牙+有线）的出厂默认键位。旋钮：转动调音量，按下静音，按住 Fn 转动调背光亮度，按住 Fn 按下开关背光（出厂默认）。用 VIA 或 Keychron Launcher 改过键的以实际为准。",
+ "combos": [
+  {"k":["KeyQ","KeyW","KeyE"],"fn":true,"hold":0,"g":"link","t":"切换蓝牙设备","tEn":"Switch device","modes":["win"],"danger":false,"src":[1],"sure":"manual","each":true},
+  {"k":["KeyQ","KeyW","KeyE"],"fn":true,"hold":3,"g":"link","t":"进入蓝牙配对","tEn":"Pair this channel","modes":["win"],"danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["Digit1","Digit2","Digit3","Digit4","Digit5","Digit6","Digit7","Digit8","Digit9","Digit0","Minus","Equal"],"fn":true,"hold":0,"g":"other","t":"输出 F1–F12","tEn":"Type F1–F12","modes":["win"],"danger":false,"src":[1],"sure":"manual","each":true},
+  {"k":["Escape"],"fn":true,"hold":0,"g":"other","t":"输入 `","tEn":"Type `","modes":["win"],"danger":false,"src":[1],"sure":"manual"},
+  {"k":["Backspace"],"fn":true,"hold":0,"g":"other","t":"Delete 键","tEn":"Delete","modes":["win"],"danger":false,"src":[1],"sure":"manual"},
+  {"k":["KeyR"],"fn":true,"hold":0,"g":"link","t":"连接 2.4G 接收器","tEn":"Use the 2.4G receiver","modes":["win"],"danger":false,"src":[1],"sure":"manual"},
+  {"k":["KeyR"],"fn":true,"hold":4,"g":"link","t":"强制配对 2.4G","tEn":"Force 2.4G pairing","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["PageUp"],"fn":true,"hold":0,"g":"other","t":"Home 键","tEn":"Home","modes":["win"],"danger":false,"src":[1],"sure":"manual"},
+  {"k":["CapsLock"],"fn":true,"hold":0,"g":"light","t":"开关背光","tEn":"Toggle backlight","modes":["win"],"danger":false,"src":[0,1],"sure":"manual"},
+  {"k":["KeyA"],"fn":true,"hold":0,"g":"light","t":"下一个灯效","tEn":"Next light effect","modes":["win"],"danger":false,"src":[0,1],"sure":"manual"},
+  {"k":["KeyS"],"fn":true,"hold":0,"g":"light","t":"背光调亮","tEn":"Backlight up","modes":["win"],"danger":false,"src":[0,1],"sure":"manual"},
+  {"k":["KeyD"],"fn":true,"hold":0,"g":"light","t":"色调增加","tEn":"Hue up","modes":["win"],"danger":false,"src":[1],"sure":"manual"},
+  {"k":["KeyF"],"fn":true,"hold":0,"g":"light","t":"饱和度增加","tEn":"Saturation up","modes":["win"],"danger":false,"src":[1],"sure":"manual"},
+  {"k":["KeyG"],"fn":true,"hold":0,"g":"light","t":"灯效加速","tEn":"Effect faster","modes":["win"],"danger":false,"src":[0,1],"sure":"manual"},
+  {"k":["PageDown"],"fn":true,"hold":0,"g":"other","t":"End 键","tEn":"End","modes":["win"],"danger":false,"src":[1],"sure":"manual"},
+  {"k":["KeyZ"],"fn":true,"hold":0,"g":"light","t":"上一个灯效","tEn":"Previous effect","modes":["win"],"danger":false,"src":[1],"sure":"manual"},
+  {"k":["KeyX"],"fn":true,"hold":0,"g":"light","t":"背光调暗","tEn":"Backlight down","modes":["win"],"danger":false,"src":[0,1],"sure":"manual"},
+  {"k":["KeyC"],"fn":true,"hold":0,"g":"light","t":"色调减少","tEn":"Hue down","modes":["win"],"danger":false,"src":[1],"sure":"manual"},
+  {"k":["KeyV"],"fn":true,"hold":0,"g":"light","t":"饱和度减少","tEn":"Saturation down","modes":["win"],"danger":false,"src":[1],"sure":"manual"},
+  {"k":["KeyB"],"fn":true,"hold":0,"g":"light","t":"灯效减速","tEn":"Effect slower","modes":["win"],"danger":false,"src":[0,1],"sure":"manual"},
+  {"k":["MetaLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定/解锁 Win 键","tEn":"Lock/unlock Win key","modes":["win"],"danger":false,"src":[1],"sure":"manual"},
+  {"k":["Space"],"fn":true,"hold":0,"g":"sys","t":"查看电量","tEn":"Show battery level","modes":["win"],"danger":false,"src":[1],"sure":"manual"},
+  {"k":["KeyP","KeyZ"],"fn":true,"hold":0,"g":"other","t":"切换磁轴配置 1","tEn":"Magnetic profile 1","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyP","KeyX"],"fn":true,"hold":0,"g":"other","t":"切换磁轴配置 2","tEn":"Magnetic profile 2","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyP","KeyC"],"fn":true,"hold":0,"g":"other","t":"切换磁轴配置 3","tEn":"Magnetic profile 3","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyN"],"fn":true,"hold":0,"g":"sys","t":"开关全键无冲","tEn":"Toggle NKRO","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyJ","KeyZ"],"fn":true,"hold":3,"g":"sys","t":"恢复出厂设置","tEn":"Factory reset","modes":["win"],"danger":true,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://cdn.shopify.com/s/files/1/0059/0630/1017/files/Lemokey_P2_HE_User_Manual.pdf","kind":"official-manual","note":"Lemokey 官方 P2 HE 说明书"},
+  {"url":"https://raw.githubusercontent.com/Keychron/qmk_firmware/2025q3/keyboards/lemokey/p2_he/ansi/keymaps/default/keymap.c","kind":"official-page","note":"Keychron 官方固件默认键位（P2 HE，2025q3 分支）"},
+  {"url":"https://raw.githubusercontent.com/Keychron/qmk_firmware/2025q3/keyboards/lemokey/p2_he/ansi/keyboard.json","kind":"official-page","note":"官方固件里的键盘排布和 PID"},
+  {"url":"https://raw.githubusercontent.com/Keychron/qmk_firmware/2025q3/keyboards/lemokey/p2_he/info.json","kind":"official-page","note":"官方固件里的 VID 和型号名"},
+  {"url":"https://raw.githubusercontent.com/Keychron/qmk_firmware/2025q3/keyboards/keychron/common/wireless/keychron_wireless_common.c","kind":"official-page","note":"Keychron 官方固件无线部分：Fn 加数字键按住约 2 秒开始配对"}
+ ],
+ "conflicts": ["蓝牙配对长按时间：说明书写 3 秒，官方固件代码里约 2 秒就开始（按 3 秒一定够）","强制配对 2.4G 按多久：说明书快速上手写 3 秒，疑难解答写 4 秒，这里取长的","Fn+N 开关全键无冲：说明书的层图上有，官方固件默认键位里没列，这里按说明书"],
+ "unknown": ["查电量后灯光怎么表示电量，本站还没核实"]
+}

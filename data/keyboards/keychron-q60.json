@@ -1,0 +1,48 @@
+{
+ "id": "keychron-q60",
+ "brand": "Keychron",
+ "brandEn": "Keychron",
+ "name": "Keychron Q60",
+ "nameEn": "Keychron Q60",
+ "aliases": ["Q60"],
+ "type": "mechanical",
+ "layout": "60",
+ "keys": 60,
+ "knob": false,
+ "lights": "https://github.com/Keychron/qmk_firmware/blob/2025q3/keyboards/keychron/q60/via_json/q60_ansi.json",
+ "rows": [
+  [["Esc",1,"Escape"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["\\",1,"Backslash"],["`",1,"Backquote"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["Del",1.5,"Delete"]],
+  [["Ctrl",1.75,"ControlLeft"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",1.75,"ShiftRight"],["Fn",1,"Fn"]],
+  [["",1.5],["Option",1,"AltLeft"],["Command",1.5,"MetaLeft"],["Space",7,"Space"],["Command",1.5,"MetaRight"],["Option",1,"AltRight"],["",1.5]]
+ ],
+ "usb": [
+  {"vid":13364,"pid":448,"productName":"Keychron Q60","via":"usb","source":"https://raw.githubusercontent.com/Keychron/qmk_firmware/2025q3/keyboards/keychron/q60/ansi/keyboard.json"}
+ ],
+ "modes": [{"id":"win","label":"Windows"},{"id":"mac","label":"Mac"}],
+ "variants": "本文件是 Q60 美式配列（有线）的出厂默认键位。用 VIA 或 Keychron Launcher 改过键的以实际为准。",
+ "combos": [
+  {"k":["Digit1","Digit2","Digit3","Digit4","Digit5","Digit6","Digit7","Digit8","Digit9","Digit0","Minus","Equal"],"fn":true,"hold":0,"g":"other","t":"输出 F1–F12","tEn":"Type F1–F12","modes":["win","mac"],"danger":false,"src":[1],"sure":"manual","each":true},
+  {"k":["Tab"],"fn":true,"hold":0,"g":"light","t":"开关背光","tEn":"Toggle backlight","modes":["win","mac"],"danger":false,"src":[0,1],"sure":"manual"},
+  {"k":["KeyQ"],"fn":true,"hold":0,"g":"light","t":"下一个灯效","tEn":"Next light effect","modes":["win","mac"],"danger":false,"src":[0,1],"sure":"manual"},
+  {"k":["KeyW"],"fn":true,"hold":0,"g":"light","t":"背光调亮","tEn":"Backlight up","modes":["win","mac"],"danger":false,"src":[0,1],"sure":"manual"},
+  {"k":["KeyE"],"fn":true,"hold":0,"g":"light","t":"色调增加","tEn":"Hue up","modes":["win","mac"],"danger":false,"src":[1],"sure":"manual"},
+  {"k":["KeyR"],"fn":true,"hold":0,"g":"light","t":"饱和度增加","tEn":"Saturation up","modes":["win","mac"],"danger":false,"src":[1],"sure":"manual"},
+  {"k":["KeyT"],"fn":true,"hold":0,"g":"light","t":"灯效加速","tEn":"Effect faster","modes":["win","mac"],"danger":false,"src":[0,1],"sure":"manual"},
+  {"k":["KeyA"],"fn":true,"hold":0,"g":"light","t":"上一个灯效","tEn":"Previous effect","modes":["win","mac"],"danger":false,"src":[1],"sure":"manual"},
+  {"k":["KeyS"],"fn":true,"hold":0,"g":"light","t":"背光调暗","tEn":"Backlight down","modes":["win","mac"],"danger":false,"src":[0,1],"sure":"manual"},
+  {"k":["KeyD"],"fn":true,"hold":0,"g":"light","t":"色调减少","tEn":"Hue down","modes":["win","mac"],"danger":false,"src":[1],"sure":"manual"},
+  {"k":["KeyF"],"fn":true,"hold":0,"g":"light","t":"饱和度减少","tEn":"Saturation down","modes":["win","mac"],"danger":false,"src":[1],"sure":"manual"},
+  {"k":["KeyG"],"fn":true,"hold":0,"g":"light","t":"灯效减速","tEn":"Effect slower","modes":["win","mac"],"danger":false,"src":[0,1],"sure":"manual"},
+  {"k":["KeyJ","KeyZ"],"fn":true,"hold":4,"g":"sys","t":"恢复出厂设置","tEn":"Factory reset","modes":["win","mac"],"danger":true,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://cdn.shopify.com/s/files/1/0059/0630/1017/files/Keychron_Q60_User_Manual.pdf","kind":"official-manual","note":"Keychron 官方 Q60 说明书"},
+  {"url":"https://raw.githubusercontent.com/Keychron/qmk_firmware/2025q3/keyboards/keychron/q60/ansi/keymaps/default/keymap.c","kind":"official-page","note":"Keychron 官方固件默认键位（Q60，2025q3 分支）"},
+  {"url":"https://raw.githubusercontent.com/Keychron/qmk_firmware/2025q3/keyboards/keychron/q60/ansi/keyboard.json","kind":"official-page","note":"官方固件里的键盘排布和 PID"},
+  {"url":"https://raw.githubusercontent.com/Keychron/qmk_firmware/2025q3/keyboards/keychron/q60/info.json","kind":"official-page","note":"官方固件里的 VID 和型号名"}
+ ],
+ "conflicts": [],
+ "unknown": []
+}

@@ -1,5 +1,5 @@
 // Drives the built site in headless Chromium: every way a keyboard can be identified, the app view, and the layout on each screen.
-import { mkdirSync, readdirSync } from 'node:fs';
+import { mkdirSync, readdirSync, readFileSync } from 'node:fs';
 import { launch } from './browser.mjs';
 import { serve } from './serve.mjs';
 // PART=1/3 runs every third job, so parts can run side by side.
@@ -93,7 +93,7 @@ const jobs = [
     await tap('MCHOSE'); l = await left(); check('sift: type and brand', l.length && l.every(x => x === 'magnetic/MCHOSE'), l.join());
     check('sift: a brand without that type is not offered', await p.ev(`document.querySelector('#sift [data-id="HHKB"]').hidden`));
     await tap('MCHOSE'); await tap('magnetic'); check('sift: a second tap takes it off', (await left()).length === hot);
-    check('sift: lights only where a page can reach them', await p.ev(`document.getElementById('lit').hidden === !navigator.hid`)); await p.ev(`document.querySelector('#sift [data-by=lit]').click()`); l = await left(); check('sift: lights a page can control', l.length === 27 && l.every(x => /Keychron|NuPhy|WOB|MonsGeek/.test(x)), l.length); await p.ev(`document.querySelector('#sift [data-by=lit]').click()`);
+    check('sift: lights only where a page can reach them', await p.ev(`document.getElementById('lit').hidden === !navigator.hid`)); await p.ev(`document.querySelector('#sift [data-by=lit]').click()`); l = await left(); check('sift: lights a page can control', l.length === readdirSync('data/keyboards').filter(f => JSON.parse(readFileSync('data/keyboards/' + f, 'utf8')).lights).length && l.every(x => /Keychron|NuPhy|WOB|MonsGeek/.test(x)), l.length); await p.ev(`document.querySelector('#sift [data-by=lit]').click()`);
     await tap('AULA'); await p.ev(`document.querySelector('#sift [data-id=""]').click()`); check('sift: all', (await left()).length === all);
     await p.ev(`(()=>{const f=document.getElementById('find');f.value='f87';f.oninput()})()`); l = await left(); check('sift: with a search', l.length && l.length < all && await p.ev(`!document.getElementById('sift').hidden`), l.join());
     check('sift: a search is not everything', await p.ev(`!document.querySelector('#sift [data-id=""][aria-pressed=true]')`));
