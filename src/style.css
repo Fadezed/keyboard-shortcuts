@@ -27,7 +27,7 @@ main{padding-bottom:64px}[data-page=hub] main{padding-bottom:30px}
 .top>a:first-child{font-size:23px;font-weight:800;letter-spacing:-.04em}
 /* The mark is the key on the site's icon. */
 .top>a:first-child{gap:.2em;line-height:1}.top i{display:grid;place-items:center;height:1.42em;padding:0 .36em .1em;border-radius:.36em;font-style:normal;letter-spacing:-.03em;color:#23282c;background:linear-gradient(#ffdc5c,#f4c62c);box-shadow:inset 0 .05em 0 #fff8,inset 0 -.1em .04em #c8960a,0 .07em .1em #0005}.top>a:first-child:active i{transform:translateY(1px)}
-.foot nav{display:flex;gap:4px;margin-right:-12px}.foot nav a{justify-content:center;width:44px}.foot nav svg{width:20px;height:20px}.solid{fill:currentColor;stroke:none}
+.foot nav{margin-left:auto;display:flex;gap:4px;margin-right:-12px}.foot nav a{justify-content:center;width:44px}.foot nav svg{width:20px;height:20px}.solid{fill:currentColor;stroke:none}
 #mine{margin-left:auto;white-space:nowrap}#mine[aria-current]{color:var(--link)}
 @media(max-width:380.98px){#mine span{display:none}}
 .lang{position:relative;font-size:14px;font-weight:650}

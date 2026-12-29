@@ -72,7 +72,7 @@ const words = k => { const w = [k.name, k.nameEn, ...(k.aliases || [])], bare = 
 // Who makes this and where to write. The comments keep Cloudflare from putting its own script around the address.
 const ME = [['GitHub', 'https://github.com/Fadezed/keyboard-shortcuts', solid('github')], ['X', 'https://x.com/FadeZed', solid('x')], ['Email', 'mailto:zed@fadezed.com', icon('mail')]];
 const logo = lang => `<a href="${PATH[lang]}" aria-label="fnkeys"><i>fn</i>keys</a>`;
-const foot = lang => `<footer class="top foot">${logo(lang)}<nav aria-label="${say(lang, '联系方式', 'Contact')}"><!--email_off-->${ME.map(([name, url, mark]) => `<a href="${url}"${url.startsWith('http') ? ' target="_blank"' : ''} rel="${name === 'GitHub' ? '' : 'me '}noopener"${(n => ` aria-label="${n}" title="${n}"`)(name === 'Email' ? say(lang, '邮箱', name) : name)}>${mark}</a>`).join('')}<!--/email_off--></nav></footer>`;
+const foot = lang => `<footer class="top foot"><nav aria-label="${say(lang, '联系方式', 'Contact')}"><!--email_off-->${ME.map(([name, url, mark]) => `<a href="${url}"${url.startsWith('http') ? ' target="_blank"' : ''} rel="${name === 'GitHub' ? '' : 'me '}noopener"${(n => ` aria-label="${n}" title="${n}"`)(name === 'Email' ? say(lang, '邮箱', name) : name)}>${mark}</a>`).join('')}<!--/email_off--></nav></footer>`;
 
 function shell({ lang, at = '', title, description, body, page, indexed = true, ld, id }) {
   const skin = SKINS[id] || PLAIN, url = SITE + PATH[lang] + at;
