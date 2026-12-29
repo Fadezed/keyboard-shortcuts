@@ -128,7 +128,7 @@ export const SKINS = {
   'vgn-v98pro-v4':{ shape:'tall', case:['#f6a577', '#e08350'], plate:'#7c6478', caps:{ base:['#f68c56', '#ffffff'] }, on:{  }, accent:'#c4531c', parts:[['screen', 15.2, 2.2, 1.2, 1.2]] },
 };
 /* For apps alone, and for a keyboard we only know from its own memory. */
-export const PLAIN = { shape:'tall', case:['#eef2f1', '#c8d1ce'], plate:'#8d9b97', caps:{ base:['#f8faf9', '#20302f'], soft:['#d5e0dc', '#1c2d2b'] }, on:{ soft:'esc big mid nav ops' }, accent:'#006e62' };
+export const PLAIN = { shape:'tall', case:['#eceff0', '#b9c0c4'], plate:'#2a2e32', caps:{ base:['#f5f6f5', '#262b2f'], dark:['#4a5157', W] }, on:{ dark:'esc big mid nav ops' }, accent:'#f5c62c' };
 
 const rgb = h => h.slice(1).match(/../g).map(x => parseInt(x, 16));
 export const mix = (a, b, t) => { const x = rgb(a), y = rgb(b); return '#' + x.map((v, i) => Math.round(v + (y[i] - v) * t).toString(16).padStart(2, '0')).join(''); };

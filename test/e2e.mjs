@@ -15,7 +15,7 @@ const L=[1,3].flatMap(n=>{const a=B.map(r=>r.map(k=>k==='MO'?MO(n):k==='X'?MO(n)
 window.sent=[];class D extends EventTarget{opened=false;vendorId=o.vid;productId=o.pid||1;productName=o.name;collections=o.via?[{usagePage:1,usage:6},{usagePage:0xFF60,usage:0x61}]:[{usagePage:1,usage:6}];
 async open(){this.opened=true}async close(){this.opened=false}async sendReport(id,u){sent.push(u[0]);if(o.mute)return;const r=new Uint8Array(u);if(u[0]===1){r[1]=0;r[2]=o.proto}if(u[0]===17)r[1]=4;if(u[0]===4&&!(o.blank&&u[1])){const k=(L[u[1]]?.[u[2]]?.[u[3]])||0;r[4]=k>>8;r[5]=k&255}
 setTimeout(()=>{const e=new Event('inputreport');e.data=new DataView(r.buffer);this.dispatchEvent(e)},1)}}
-const d=new D();const h=new EventTarget();const two=o.second&&Object.assign(new D(),{productName:o.second,vendorId:2});h.getDevices=async()=>o.known?[d,...(two?[two]:[])]:[];h.requestDevice=async()=>o.cancel?[]:[d];Object.defineProperty(navigator,'hid',{value:h,configurable:true})})()`;
+const d=new D();const h=new EventTarget();const two=o.second&&Object.assign(new D(),{productName:o.second,vendorId:2});h.getDevices=async()=>o.known?[d,...(two?[two]:[])]:[];h.requestDevice=async()=>o.hang?new Promise(r=>{window.shut=()=>r([])}):o.cancel?[]:[d];Object.defineProperty(navigator,'hid',{value:h,configurable:true})})()`;
 
 const wait = ms => new Promise(r => setTimeout(r, ms));
 const server = await serve(PORT), b = await launch(false);
@@ -36,7 +36,11 @@ const jobs = [
   async () => { const [p, s] = await find({ vid:9999, name:'USB Keyboard' }); check('unknown: search shown', !s.view && /没认出/.test(s.h1) && s.cards > 0, JSON.stringify(s)); await p.shot(`${SHOTS}/unknown.png`); },
   async () => { const [p, s] = await find({ vid:0x3854, pid:0x301, name:'MG-Dongle' }); check('MelGeek receiver: two boards to pick from', !s.view && s.cards === 2, JSON.stringify(s));
     await p.ev(`document.querySelector('[data-model="melgeek-o2"]').click()`); await wait(700); check('picked model is remembered', await p.ev(`location.pathname.endsWith('/melgeek-o2/')&&localStorage.getItem('kb:14420:769:MG-Dongle')==='"melgeek-o2"'`)); },
-  async () => { const [, s] = await find({ vid:0x3854, pid:0x301, name:'MelGeek O2 BT1', label:'by name' }); check('named over Bluetooth: straight to the model', s.path.endsWith('/melgeek-o2/') && s.rows > 20, JSON.stringify(s)); },
+  async () => { const [p, s] = await find({ vid:0x3854, pid:0x301, name:'MelGeek O2 BT1', label:'by name' }); check('named over Bluetooth: straight to the model', s.path.endsWith('/melgeek-o2/') && s.rows > 20, JSON.stringify(s));
+    const found = () => p.ev(`document.getElementById('board').classList.contains('found')`); check('recognised: the board lights up', await found());
+    await p.ev(`document.querySelector('#tabs [data-src=macos]').click()`); check('recognised: gone with the next choice', !await found());
+    await p.go('about:blank'); await p.go(U + '/zh/keyboard-shortcuts/melgeek-o2/'); await wait(200); check('recognised: not again on a later visit', !await found());
+    await p.s('Emulation.setEmulatedMedia', { features:[{ name:'prefers-reduced-motion', value:'reduce' }] }); await p.ev(`document.getElementById('board').classList.add('found')`); check('reduced motion: nothing moves', await p.ev(`document.getAnimations().length`) === 0); },
   async () => { const [, s] = await find({ vid:1, name:'MCHOSE X75 V2' }); check('a newer version is not taken for the old one', !s.view && /还没有 MCHOSE X75 V2/.test(s.h1) && s.cards === 1, JSON.stringify(s)); },
   async () => { const [, s] = await find({ vid:1, name:'AULA-F87 Pro 5.0' }); check('a name two boards share is asked about', !s.view && /是哪|是这把吗|哪一/.test(s.h1) && s.cards === 2, JSON.stringify(s)); },
   async () => { const p = await b.page(); await p.size(1440, 900); await p.go(U + '/zh/keyboard-shortcuts/');
@@ -48,9 +52,12 @@ const jobs = [
     await tap('AULA'); await p.ev(`document.querySelector('#sift [data-id=""]').click()`); check('sift: all', (await left()).length === all);
     await p.ev(`(()=>{const f=document.getElementById('find');f.value='f87';f.oninput()})()`); l = await left(); check('sift: with a search', l.length && l.length < all && await p.ev(`!document.getElementById('sift').hidden`), l.join());
     check('no page errors: sift', !p.errs.length, p.errs.join()); },
-  async () => { const p = await b.page(); await p.size(1440, 900); await p.s('Page.addScriptToEvaluateOnNewDocument', { source:mock({ vid:1, name:'x', cancel:1 }) }); await p.go(U + '/zh/keyboard-shortcuts/');
+  async () => { const p = await b.page(); await p.size(1440, 900); await p.s('Page.addScriptToEvaluateOnNewDocument', { source:mock({ vid:1, name:'x', hang:1 }) }); await p.go(U + '/zh/keyboard-shortcuts/');
     const shown = () => p.ev(`!document.getElementById('picks').hidden`); check('which one to pick: not before asking', !await shown());
-    await p.ev('document.getElementById("go").click()', true); await wait(200); check('which one to pick: shown with the window, stays when cancelled', await shown()); await p.shot(`${SHOTS}/picks.png`);
+    await p.ev('document.getElementById("go").click()', true); await wait(200); check('which one to pick: shown while the window is open, the key stays down', await shown() && await p.ev(`document.getElementById('start').classList.contains('picking')`)); await p.shot(`${SHOTS}/picks.png`);
+    for (const w of [1440, 700, 390]) { await p.size(w, 860); check(`which one to pick: fits at ${w}`, await p.ev(`document.documentElement.scrollWidth<=innerWidth&&[...document.querySelectorAll('#picks *,.deck *')].every(n=>{const r=n.getBoundingClientRect(),o=n.closest('#picks,.deck').getBoundingClientRect();return !r.width||n.closest('svg')&&n.tagName!=='svg'||r.left>=o.left-1&&r.right<=o.right+1})`)); } await p.size(1440, 900);
+    await p.ev('document.getElementById("go").click()', true); check('which one to pick: a second click does not disturb the first', await shown());
+    await p.ev('shut()'); await wait(100); check('which one to pick: gone with the window, every device on offer', !await shown() && await p.ev(`!document.getElementById('all').hidden&&!document.querySelector('.picking')`));
     await p.ev('document.getElementById("swap").click()'); check('which one to pick: gone on starting over', !await shown()); },
   async () => { const [p, s] = await find({ vid:0x046d, name:'MX Vertical Advanced Ergonomic Mouse' }); check('a mouse: says so, asks again', !s.view && /不是键盘/.test(s.h1) && s.all && s.cards > 100 && await p.ev(`!document.getElementById('picks').hidden`), JSON.stringify(s)); },
   async () => { const [, s] = await find({ vid:0x05ac, name:'Apple Internal Keyboard / Trackpad' }); check('the built-in keyboard: says so', !s.view && /自带/.test(s.h1), JSON.stringify(s)); },

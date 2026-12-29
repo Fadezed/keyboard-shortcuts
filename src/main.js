@@ -56,6 +56,7 @@ function draw() {
 }
 const now = () => peek || phys || held;
 function paint() {
+  $('board').classList.remove('found');
   const a = app(), on = now(), shown = a || !group ? combos : combos.filter(c => c.g === group);
   $('board').innerHTML = board(a
     ? { skin, layout, marks:appMarks(combos, on, lang), mods:true, held:new Set(on.flatMap(m => [m, m.replace('Left', 'Right')])) }
@@ -106,7 +107,7 @@ function pickKey(code, keep) {
 }
 function restore() { if (peek) { peek = null; paint(); } if (pin && !phys) pin(); else idle(); }
 /* On a phone the board stays on top and the answer is the row itself. */
-const showRow = () => { if (innerWidth <= 760) $('groups').querySelector('.row.hit')?.scrollIntoView({ block:'center', behavior:'smooth' }); };
+const showRow = () => { if (innerWidth <= 760) $('groups').querySelector('.row.hit')?.scrollIntoView({ block:'center', behavior:matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); };
 const toggle = code => { const m = plainMod(code), was = now(); phys = peek = pin = null; held = was.includes(m) ? was.filter(x => x !== m) : [...was, m]; paint(); idle(); };
 
 if ($('view')) {
@@ -159,9 +160,12 @@ addEventListener('blur', () => { if (kb && !$('view').hidden) letGo(); });
 const MODELS = json('models') || [];
 let pickFor = null;      // the connected device a picked model is remembered for
 const url = id => `${base}${id}/`;
+/* The keyboard was just recognised: its lights run across it once. On its own, only the first time in this tab. */
+const tab = (k, v) => { try { return v === undefined ? sessionStorage.getItem(k) : sessionStorage.setItem(k, v); } catch { return null; } };
+function sweep() { tab('kb:lit', KB_ID || 'via'); $('board').classList.add('found'); }
 function ask(title, { list = true, go = true, all = false, lost = false, picks = false } = {}) {
   $('picks').hidden = !picks;
-  $('start').classList.toggle('lost', lost); $('go').lastChild.textContent = lost ? L('重新识别', 'Try again') : L('识别键盘', 'Identify my keyboard'); $('find').value = '';
+  $('start').classList.toggle('lost', lost); $('go')[lost ? 'before' : 'after']($('find').parentNode); $('go').querySelector('b').textContent = lost ? L('重新识别', 'Try again') : L('识别键盘', 'Identify my keyboard'); $('find').value = '';
   $('start').hidden = false; $('view').hidden = true; kb = null;
   $('ask').textContent = title; $('go').hidden = !go || !navigator.hid; $('all').hidden = !all || !navigator.hid;
   $('find').parentNode.hidden = !list; $('models-list').hidden = !list; if (!list) $('sift').hidden = true;
@@ -183,9 +187,11 @@ function show() {
 }
 /* Every keyboard reports the keyboard usage, so asking for that keeps most mice and headsets out of the browser's window. */
 async function choose(every) {
+  if ($('start').classList.contains('picking')) return;
   let list = [];
-  $('picks').hidden = false;
+  $('picks').hidden = false; $('start').classList.add('picking');
   try { list = await navigator.hid.requestDevice({ filters:every ? [] : [{ usagePage:1, usage:6 }, VIA] }); } catch (e) { console.warn(e); }
+  $('picks').hidden = true; $('start').classList.remove('picking');
   if (!list.length) { $('all').hidden = false; return; }
   await identify(list);
 }
@@ -205,14 +211,14 @@ async function identify(list, quiet) {
   let failed = '';
   if (via) {
     if (!quiet) ask(L('正在读取 ', 'Reading ') + name, { list:false, go:false });
-    try { open(await readVia(via, lang, isMac)); $('name').textContent = name; document.title = name; return; }
+    try { open(await readVia(via, lang, isMac)); if (!quiet || tab('kb:lit') !== 'via') sweep(); $('name').textContent = name; document.title = name; return; }
     catch (e) { console.warn(e); failed = e.message === 'empty' ? L(`没读到 ${name} 的 Fn 组合键，搜一下型号`, `${name} has no Fn combos we can read. Search for the model`) : L(`${name} 没有回应，插上数据线再试`, `${name} did not answer. Plug in the cable and try again`); }
   }
   // A VIA board that stays silent (often: on Bluetooth) may still be one we know by name.
   const { id, ids, near, mode } = known(d, !quiet && location.hash === '#pick');   // "change keyboard", then identify: start over
   if (quiet && !id) return;
   pickFor = keyOf(d);
-  if (id) { store.set('kb:last', { key:pickFor, id }); if (mode) store.set('mode:' + id, mode); location[quiet ? 'replace' : 'assign'](url(id)); return; }
+  if (id) { store.set('kb:last', { key:pickFor, id }); if (!quiet || tab('kb:lit') !== id) tab('kb:found', id); if (mode) store.set('mode:' + id, mode); location[quiet ? 'replace' : 'assign'](url(id)); return; }
   only(ids.length ? ids : null);
   if (near) ask(L(`还没有 ${name}，最接近的是`, `We do not have ${name} yet. The closest is`), { lost:true });
   else if (ids.length) ask(ids.length > 1 ? L(`${name}，是哪一把？`, `${name}: which one is it?`) : L(`${name}，是这把吗？`, `${name}: is it this one?`), { lost:true });
@@ -224,6 +230,8 @@ if (page === 'hub') {
   if (!navigator.hid) $('ask').textContent = L('选你的键盘', 'Pick your keyboard');
   $('go').hidden = !navigator.hid;
   if (!isMac) document.querySelector('[data-only=mac]').hidden = true;
+  // After a wrong pick the sheet stays, until the next thing done on the page.
+  for (const on of ['pointerdown', 'focusin', 'keydown']) document.addEventListener(on, e => { if (!$('start').classList.contains('picking') && (on === 'keydown' ? e.key === 'Escape' : !e.target.closest('#picks,#go,#all'))) $('picks').hidden = true; });
   const lost = e => { console.warn(e); only(null); ask(L('没认出来，搜一下型号', 'Not one we recognise. Search for the model'), { lost:true }); };
   $('go').onclick = () => choose(false).catch(lost); $('all').onclick = () => choose(true).catch(lost);
   const text = s => s.toLowerCase().replace(/[\s_·-]+/g, '');
@@ -249,4 +257,4 @@ if (page === 'hub') {
     navigator.hid.addEventListener('connect', async e => { if (kb || $('find').value || location.hash) return; const l = (await granted()).find(l => l.includes(e.device)); if (l) identify(l, true).catch(console.warn); });
   }
   if (APPS.some(a => '#' + a.id === location.hash)) $('generic').onclick();
-} else open(json('kb'));
+} else { open(json('kb')); if (tab('kb:found') === KB_ID) { tab('kb:found', ''); sweep(); } }
