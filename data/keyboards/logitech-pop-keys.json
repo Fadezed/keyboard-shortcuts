@@ -17,9 +17,9 @@
   [["Shift", 2.25, "ShiftLeft"], ["Z", 1, "KeyZ"], ["X", 1, "KeyX"], ["C", 1, "KeyC"], ["V", 1, "KeyV"], ["B", 1, "KeyB"], ["N", 1, "KeyN"], ["M", 1, "KeyM"], [",", 1, "Comma"], [".", 1, "Period"], ["/", 1, "Slash"], ["Shift", 1.75, "ShiftRight"], ["▲", 1, "ArrowUp"], ["表情5", 1, "Emoji5"]],
   [["Ctrl", 1, "ControlLeft"], ["Fn", 1, "Fn"], ["opt|start", 1, "MetaLeft"], ["cmd|alt", 1, "AltLeft"], ["Space", 6, "Space"], ["cmd|alt", 1, "AltRight"], ["opt|start", 1, "MetaRight"], ["Ctrl", 1, "ControlRight"], ["◄", 1, "ArrowLeft"], ["▼", 1, "ArrowDown"], ["►", 1, "ArrowRight"]]
  ],
- "usb": [{"vid": 1133, "pid": null, "productName": null, "via": "2.4g", "brand": true, "shared": true, "source": "046D is Logitech's own vendor id; the receiver does not say which keyboard is behind it"}],
+ "usb": [{"vid": 1133, "pid": null, "productName": null, "via": "2.4g", "brand": true, "shared": true, "source": "046D is Logitech's own vendor id; the receiver does not say which keyboard is behind it"}, {"vid": 1133, "pid": 45925, "productName": "Logi POP Keys", "via": "bt", "source": "https://github.com/pwr-Solaar/Solaar/tree/master/docs/devices"}],
  "modes": [{"id": "win", "label": "Windows"}, {"id": "mac", "label": "macOS"}, {"id": "ios", "label": "iPad/iPhone"}],
- "variants": "本文件是圆键帽、右侧一列表情键的机械键盘 POP Keys。POP Icon Keys 是另一款薄膜键盘，F 键排列不同。右侧 5 个表情键发什么表情要在 Logi Options+ 里设。",
+ "variants": "本文件是圆键帽、右侧一列表情键的机械键盘 POP Keys。POP Icon Keys 是另一款薄膜键盘，单独一份。右侧 5 个表情键发什么表情要在 Logi Options+ 里设。",
  "combos": [
   {"k": ["F1", "F2", "F3"], "fn": false, "hold": 0, "g": "link", "t": "切换已配对设备", "tEn": "Switch device", "danger": false, "src": [1], "sure": "manual", "each": true},
   {"k": ["F1", "F2", "F3"], "fn": false, "hold": 3, "g": "link", "t": "进入蓝牙配对", "tEn": "Pair this channel", "danger": false, "src": [1], "sure": "manual", "each": true},
@@ -43,5 +43,5 @@
   {"url": "https://resource.logitech.com/w_3000,c_limit,q_85,f_jpg,b_white,dpr_1.0/content/dam/logitech/en/products/keyboards/pop-keys-wireless-mechanical/gallery/pop-keys-gallery-heartbreak-1.png", "kind": "official-page", "note": "官方产品图，读键帽图标"}
  ],
  "conflicts": [],
- "unknown": ["F4–F12 和听写键按官方产品图的图标判读", "Esc 上印着 Fn 锁图标、Delete 上印着 ins 小字，但没找到这款写明按法的官方文字，未收录", "没有官方 VID/PID"]
+ "unknown": ["F4–F12 和听写键按官方产品图的图标判读", "Esc 上印着 Fn 锁图标、Delete 上印着 ins 小字，但没找到这款写明按法的官方文字，未收录"]
 }

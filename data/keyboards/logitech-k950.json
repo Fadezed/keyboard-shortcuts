@@ -4,7 +4,7 @@
  "brandEn": "Logitech",
  "name": "罗技 Signature Slim K950",
  "nameEn": "Logitech Signature Slim K950",
- "aliases": ["K950", "MK955 键盘", "Logitech K950"],
+ "aliases": ["K950", "MK955 键盘", "Logitech K950", "MK955", "MK950", "Signature Slim K950", "Signature Slim Combo MK950", "Y-R0099"],
  "type": "scissor",
  "layout": "100",
  "keys": 108,
@@ -19,7 +19,7 @@
  ],
  "usb": [{"vid": 1133, "pid": null, "productName": null, "via": "2.4g", "brand": true, "shared": true, "source": "046D is Logitech's own vendor id; the receiver does not say which keyboard is behind it"}],
  "modes": [{"id": "win", "label": "Windows"}, {"id": "mac", "label": "macOS"}],
- "variants": "本文件是 Signature Slim K950，也是 MK955 键鼠套装里的键盘。Signature Slim Solar+ K980 是太阳能款，F7 之后的键不一样，不能混用。",
+ "variants": "本文件是 Signature Slim K950，也是 MK950 / MK955 键鼠套装里的键盘。Signature Slim Solar+ K980 是太阳能款，F7 之后的键不一样，不能混用。",
  "combos": [
   {"k": ["F1"], "fn": false, "hold": 0, "g": "screen", "t": "屏幕调暗", "tEn": "Screen dimmer", "danger": false, "src": [1], "sure": "manual"},
   {"k": ["F2"], "fn": false, "hold": 0, "g": "screen", "t": "屏幕调亮", "tEn": "Screen brighter", "danger": false, "src": [1], "sure": "manual"},

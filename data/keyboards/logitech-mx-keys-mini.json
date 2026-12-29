@@ -5,9 +5,12 @@
  "name": "罗技 MX Keys Mini",
  "nameEn": "Logitech MX Keys Mini",
  "aliases": [
-  "MX Keys Mini",
-  "Logitech MX Keys Mini"
- ],
+    "MX Keys Mini",
+    "Logitech MX Keys Mini",
+    "MX Keys Mini for Business",
+    "MX Keys Mini Combo",
+    "Y-R0084"
+  ],
  "type": "scissor",
  "layout": "75",
  "keys": 79,
@@ -106,16 +109,9 @@
   ]
  ],
  "usb": [
-  {
-   "vid": 1133,
-   "pid": null,
-   "productName": null,
-   "via": "2.4g",
-   "brand": true,
-   "shared": true,
-   "source": "046D is Logitech's own vendor id; the receiver does not say which keyboard is behind it"
-  }
- ],
+    {"vid": 1133, "pid": null, "productName": null, "via": "2.4g", "brand": true, "shared": true, "source": "046D is Logitech's own vendor id; the receiver does not say which keyboard is behind it"},
+    {"vid": 1133, "pid": 45929, "productName": "MX Keys Mini", "via": "bt", "source": "https://github.com/pwr-Solaar/Solaar/tree/master/docs/devices"}
+  ],
  "modes": [
   {
    "id": "win",
@@ -126,7 +122,7 @@
    "label": "Mac"
   }
  ],
- "variants": "本文件是 MX Keys Mini（型号 Y-R0084，含 for Business，多系统键帽）。MX Keys Mini for Mac 键帽和连接方式不同；MX Mechanical Mini 是另一款；全尺寸 MX Keys / MX Keys S 的 F 键位置不同。F1–F3 默认就是切换设备。",
+ "variants": "本文件是 MX Keys Mini（型号 Y-R0084，含 for Business，多系统键帽）。MX Keys Mini for Mac 单独一份；MX Mechanical Mini 是另一款；全尺寸 MX Keys / MX Keys S 的 F 键位置不同。F1–F3 默认就是切换设备。",
  "combos": [
   {
    "k": [
@@ -432,8 +428,8 @@
  ],
  "conflicts": [],
  "unknown": [
-  "背光、截图、播放、静音、音量按官方产品图图标判读",
-  "Del 键下方印的锁形图标按法没有官方文字，未收录",
-  "Fn 加字母切换 PC/Mac 布局：官方组合键文章没点名 Mini，未收录"
- ]
+    "背光、截图、播放、静音、音量按官方产品图图标判读",
+    "Del 键下方印的锁形图标按法没有官方文字，未收录",
+    "Fn 加字母切换 PC/Mac 布局：官方组合键文章没点名 Mini，未收录"
+  ]
 }

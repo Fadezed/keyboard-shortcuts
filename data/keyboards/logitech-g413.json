@@ -163,7 +163,7 @@
    "label": "Windows"
   }
  ],
- "variants": "本文件是 G413 Carbon / Silver（型号 Y-U0032，全尺寸，有线，单色背光：Carbon 红、Silver 白）。G413 SE 和 G413 TKL SE 是另外的型号，快捷键不能混用。用 Logitech Gaming Software 可反转 Fn 层或改游戏模式禁用的键。游戏模式会禁用 Win、菜单和 Fn 键（官方原文）。",
+ "variants": "本文件是 G413 Carbon / Silver（型号 Y-U0032，全尺寸，有线，单色背光：Carbon 红、Silver 白）。G413 SE 和 G413 TKL SE 各有一份，快捷键不能混用。用 Logitech Gaming Software 可反转 Fn 层或改游戏模式禁用的键。游戏模式会禁用 Win、菜单和 Fn 键（官方原文）。",
  "combos": [
   {
    "k": [

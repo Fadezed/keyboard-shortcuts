@@ -1,0 +1,50 @@
+{
+ "id": "logitech-k250",
+ "brand": "罗技",
+ "brandEn": "Logitech",
+ "name": "罗技 K250（2025）",
+ "nameEn": "Logitech K250 (2025)",
+ "aliases": ["Logitech Wireless Keyboard K250 (2025)","K251","罗技K251","Logi K251","MK250","MK251","YR0107"],
+ "type": "membrane",
+ "layout": "98",
+ "keys": 99,
+ "knob": false,
+ "rows": [
+  [["Esc",1,"Escape"],["F1",1.04,"F1"],["F2",1.04,"F2"],["F3",1.04,"F3"],["F4",1.04,"F4"],["F5",1.04,"F5"],["F6",1.04,"F6"],["F7",1.04,"F7"],["F8",1.04,"F8"],["F9",1.04,"F9"],["F10",1.04,"F10"],["F11",1.04,"F11"],["F12",1.03,"F12"],["Del",1.03,"Delete"],["",0.25],["Home",1,"Home"],["End",1,"End"],["PgUp",1,"PageUp"],["PgDn",1,"PageDown"]],
+  [["`",1,"Backquote"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",1.5,"Backspace"],["",0.25],["Num",1,"NumLock"],["/",1,"NumpadDivide"],["*",1,"NumpadMultiply"],["-",1,"NumpadSubtract"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1,"Backslash"],["",0.25],["7",1,"Numpad7"],["8",1,"Numpad8"],["9",1,"Numpad9"],["+",1,"NumpadAdd"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",1.75,"Enter"],["",0.25],["4",1,"Numpad4"],["5",1,"Numpad5"],["6",1,"Numpad6"],["",1]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",2.25,"ShiftRight"],["",0.25],["1",1,"Numpad1"],["2",1,"Numpad2"],["3",1,"Numpad3"],["Ent",1,"NumpadEnter"]],
+  [["ctrl",1,"ControlLeft"],["Fn",1,"Fn"],["start|opt",1.25,"MetaLeft"],["alt|cmd",1,"AltLeft"],["Space",5,"Space"],["alt|cmd",1,"AltRight"],["ctrl|opt",1.25,"ControlRight"],["◄",1,"ArrowLeft"],["▲",0.5,"ArrowUp"],["▼",0.5,"ArrowDown"],["►",1,"ArrowRight"],["",0.25],["0",2,"Numpad0"],[".",1,"NumpadDecimal"],["",1]]
+ ],
+ "usb": [
+  {"vid":1133,"pid":null,"productName":null,"via":"bt","shared":true,"source":"046D 是罗技自己的厂商编号；接收器编号不能说明是哪款键盘"}
+ ],
+ "modes": [{"id":"win","label":"Windows"},{"id":"mac","label":"Mac"}],
+ "variants": "本文件是 2025 年的蓝牙款 K250（国行叫 K251，型号 YR0107），MK250 / MK251 套装里也是它。2010 年前后带蓝色 FN 键的老款 K250 是另一个文件。",
+ "combos": [
+  {"k":["F1"],"fn":false,"hold":0,"g":"screen","t":"屏幕调暗","tEn":"Screen dimmer","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F2"],"fn":false,"hold":0,"g":"screen","t":"屏幕调亮","tEn":"Screen brighter","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F3"],"fn":false,"hold":0,"g":"other","t":"任务视图","tEn":"Task view","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F4"],"fn":false,"hold":0,"g":"other","t":"计算器","tEn":"Calculator","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F5"],"fn":false,"hold":0,"g":"screen","t":"截图","tEn":"Screenshot","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F6"],"fn":false,"hold":0,"g":"media","t":"上一曲","tEn":"Previous track","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F7"],"fn":false,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play / pause","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F8"],"fn":false,"hold":0,"g":"media","t":"下一曲","tEn":"Next track","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F9"],"fn":false,"hold":0,"g":"media","t":"静音","tEn":"Mute","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F10"],"fn":false,"hold":0,"g":"media","t":"音量减","tEn":"Volume down","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F11"],"fn":false,"hold":0,"g":"media","t":"音量加","tEn":"Volume up","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F12"],"fn":false,"hold":0,"g":"other","t":"输出 Insert","tEn":"Insert","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Home"],"fn":true,"hold":0,"g":"other","t":"滚动锁定","tEn":"Scroll Lock","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["End"],"fn":true,"hold":0,"g":"other","t":"右键菜单","tEn":"Context menu","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Escape"],"fn":true,"hold":0,"g":"sys","t":"切换F键/媒体键","tEn":"Toggle F-keys/media","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://support.logi.com/hc/en-us/articles/30221144234647","kind":"official-page","note":"K250 入门：每个键的说明"},
+  {"url":"https://support.logi.com/hc/zh-cn/articles/30444392567959","kind":"official-page","note":"K251 入门：每个键的说明"},
+  {"url":"https://support.logi.com/hc/zh-cn/articles/31312000706327","kind":"official-page","note":"Fn+Esc 切换"},
+  {"url":"https://www.logitech.com/zh-cn/shop/p/k251","kind":"official-page","note":"官网产品图"}
+ ],
+ "conflicts": [],
+ "unknown": ["蓝牙配对按键盘底部的按钮 3 秒，不是组合键"]
+}

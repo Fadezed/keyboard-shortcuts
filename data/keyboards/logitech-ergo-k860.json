@@ -4,7 +4,7 @@
  "brandEn": "Logitech",
  "name": "罗技 ERGO K860",
  "nameEn": "Logitech ERGO K860",
- "aliases": ["K860", "Logitech ERGO K860", "罗技 K860"],
+ "aliases": ["K860", "Logitech ERGO K860", "罗技 K860", "ERGO K860 for Business", "Y-R0072"],
  "type": "scissor",
  "layout": "100",
  "keys": 109,
@@ -19,7 +19,7 @@
  ],
  "usb": [{"vid": 1133, "pid": null, "productName": null, "via": "2.4g", "brand": true, "shared": true, "source": "046D is Logitech's own vendor id; the receiver does not say which keyboard is behind it"}],
  "modes": [{"id": "win", "label": "Windows"}, {"id": "mac", "label": "macOS"}],
- "variants": "本文件是分体弧形的 ERGO K860。商用版 ERGO K860 for Business 没有单独核对。Wave Keys 是另一款，F 键排列完全不同。两半空格键在图里合成一个。",
+ "variants": "本文件是分体弧形的 ERGO K860。ERGO K860 for Business 是商用版。Wave Keys 是另一款，F 键排列完全不同。两半空格键在图里合成一个。",
  "combos": [
   {"k": ["F1"], "fn": false, "hold": 0, "g": "screen", "t": "屏幕调暗", "tEn": "Screen dimmer", "danger": false, "src": [1], "sure": "manual"},
   {"k": ["F2"], "fn": false, "hold": 0, "g": "screen", "t": "屏幕调亮", "tEn": "Screen brighter", "danger": false, "src": [1], "sure": "manual"},

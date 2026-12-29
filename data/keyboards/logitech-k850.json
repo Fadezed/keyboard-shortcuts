@@ -1,0 +1,57 @@
+{
+ "id": "logitech-k850",
+ "brand": "罗技",
+ "brandEn": "Logitech",
+ "name": "罗技 K850",
+ "nameEn": "Logitech K850",
+ "aliases": ["MK850","MK850 键盘","Keyboard K850","K825","MK825","K875","MK875","罗技MK850"],
+ "type": "membrane",
+ "layout": "100",
+ "keys": 104,
+ "knob": false,
+ "rows": [
+  [["Esc",1.2,"Escape"],["F1",1.15,"F1"],["F2",1.15,"F2"],["F3",1.15,"F3"],["F4",1.15,"F4"],["F5",1.15,"F5"],["F6",1.15,"F6"],["F7",1.15,"F7"],["F8",1.15,"F8"],["F9",1.15,"F9"],["F10",1.15,"F10"],["F11",1.15,"F11"],["F12",1.15,"F12"],["",0.25],["1",1,"EasySwitch1"],["2",1,"EasySwitch2"],["3",1,"EasySwitch3"],["",4.25]],
+  [["`",1,"Backquote"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["",0.25],["Ins",1,"Insert"],["Home",1,"Home"],["PgUp",1,"PageUp"],["",0.25],["Num",1,"NumLock"],["/",1,"NumpadDivide"],["*",1,"NumpadMultiply"],["-",1,"NumpadSubtract"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["",0.25],["Del",1,"Delete"],["End",1,"End"],["PgDn",1,"PageDown"],["",0.25],["7",1,"Numpad7"],["8",1,"Numpad8"],["9",1,"Numpad9"],["+",1,"NumpadAdd"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["",0.25],["",3],["",0.25],["4",1,"Numpad4"],["5",1,"Numpad5"],["6",1,"Numpad6"],["",1]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",2.75,"ShiftRight"],["",0.25],["",1],["▲",1,"ArrowUp"],["",1],["",0.25],["1",1,"Numpad1"],["2",1,"Numpad2"],["3",1,"Numpad3"],["Ent",1,"NumpadEnter"]],
+  [["ctrl",1,"ControlLeft"],["Fn",1,"Fn"],["start|opt",1,"MetaLeft"],["alt|cmd",1,"AltLeft"],["Space",5.75,"Space"],["alt|cmd",1.25,"AltRight"],["Fn",2.25,"Fn"],["ctrl|opt",1.75,"ControlRight"],["",0.25],["◄",1,"ArrowLeft"],["▼",1,"ArrowDown"],["►",1,"ArrowRight"],["",0.25],["0",2,"Numpad0"],[".",1,"NumpadDecimal"],["",1]]
+ ],
+ "usb": [
+  {"vid":1133,"pid":45901,"productName":"Keyboard K850","via":"bt","source":"https://github.com/pwr-Solaar/Solaar/tree/master/docs/devices"},
+  {"vid":1133,"pid":null,"productName":null,"via":"2.4g","shared":true,"source":"046D 是罗技自己的厂商编号；接收器编号不能说明是哪款键盘"}
+ ],
+ "modes": [{"id":"win","label":"Windows"},{"id":"mac","label":"Mac"}],
+ "variants": "本文件是 MK850 套装里的键盘 K850。MK825、MK875 套装里的键盘键位相同。",
+ "combos": [
+  {"k":["F1"],"fn":true,"hold":0,"g":"other","t":"打开浏览器主页","tEn":"Browser home","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F2"],"fn":true,"hold":0,"g":"other","t":"右键菜单","tEn":"Context menu","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F3"],"fn":true,"hold":0,"g":"other","t":"后退","tEn":"Back","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F4"],"fn":true,"hold":0,"g":"other","t":"搜索","tEn":"Search","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F5"],"fn":true,"hold":0,"g":"media","t":"上一曲","tEn":"Previous track","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F6"],"fn":true,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play / pause","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F7"],"fn":true,"hold":0,"g":"media","t":"下一曲","tEn":"Next track","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F8"],"fn":true,"hold":0,"g":"media","t":"静音","tEn":"Mute","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F9"],"fn":true,"hold":0,"g":"media","t":"音量减","tEn":"Volume down","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F10"],"fn":true,"hold":0,"g":"media","t":"音量加","tEn":"Volume up","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F11"],"fn":true,"hold":0,"g":"sys","t":"锁定电脑屏幕","tEn":"Lock screen","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F12"],"fn":true,"hold":0,"g":"other","t":"切换输入语言","tEn":"Switch language","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Insert"],"fn":true,"hold":0,"g":"screen","t":"截图","tEn":"Screenshot","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Home"],"fn":true,"hold":0,"g":"other","t":"滚动锁定","tEn":"Scroll Lock","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["PageUp"],"fn":true,"hold":0,"g":"other","t":"计算器","tEn":"Calculator","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["EasySwitch1","EasySwitch2","EasySwitch3"],"fn":false,"hold":0,"g":"link","t":"切换已配对设备","tEn":"Switch device","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["EasySwitch1","EasySwitch2","EasySwitch3"],"fn":false,"hold":3,"g":"link","t":"进入蓝牙配对","tEn":"Pair this channel","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["KeyP"],"fn":true,"hold":3,"g":"sys","t":"切到 Windows 布局","tEn":"Windows layout","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyO"],"fn":true,"hold":3,"g":"sys","t":"切到 macOS 布局","tEn":"macOS layout","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Escape"],"fn":true,"hold":0,"g":"sys","t":"切换F键/媒体键","tEn":"Toggle F-keys/media","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://support.logi.com/hc/en-us/articles/360023300114","kind":"official-page","note":"MK850 入门：连接、切换系统"},
+  {"url":"https://support.logi.com/hc/en-us/articles/360041797433","kind":"official-page","note":"MK825 入门"},
+  {"url":"https://www.logitech.com/assets/65231/mk875web-621-000900.pdf","kind":"official-manual","note":"MK875 说明书"},
+  {"url":"https://www.logitech.com/en-us/shop/p/mk850-wireless-keyboard-mouse","kind":"official-page","note":"官网产品图：每个键的图标"},
+  {"url":"https://github.com/pwr-Solaar/Solaar/tree/master/docs/devices","kind":"third-party","note":"蓝牙编号 046D:B34D（只核对编号）"}
+ ],
+ "conflicts": [],
+ "unknown": ["快捷键的作用按官方产品图上的键帽图标判读，官方没有逐键文字表"]
+}

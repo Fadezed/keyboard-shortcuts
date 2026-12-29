@@ -19,7 +19,7 @@
  ],
  "usb": [{"vid": 1133, "pid": 49980, "productName": null, "via": "usb", "source": "https://support.logi.com/hc/en-us/articles/360023463013"}],
  "modes": [{"id": "win", "label": "Windows"}],
- "variants": "本文件是全尺寸有线的 G512。G513 多了掌托，官方规格页上两款的 USB 编号一样。G512 X 75 / G512 X 98 是另外的新产品，没有核对，不能混用。",
+ "variants": "本文件是全尺寸有线的 G512。G513 多了掌托，官方规格页上两款的 USB 编号一样。G512 X 75 / G512 X 98 是另外的新产品，各有一份。",
  "combos": [
   {"k": ["F5"], "fn": true, "hold": 0, "g": "light", "t": "换灯效（7 种）", "tEn": "Next effect", "danger": false, "src": [0], "sure": "manual"},
   {"k": ["F6"], "fn": true, "hold": 0, "g": "light", "t": "载入自定义灯光", "tEn": "Load custom lighting", "danger": false, "src": [0], "sure": "manual"},

@@ -19,7 +19,7 @@
  "usb": [
   {"vid":1133,"pid":null,"productName":null,"via":"usb","brand":true,"shared":true,"source":"046D is Logitech's own vendor id; no product id found for this model"}
  ],
- "variants": "本文件对应 G316（M/N YU0100，98% 配列有线 8K）。G316 X 98、G316 X 75 各有自己的指南，组合不同，不套用。右上角的游戏模式开关和音量滚轮是单独的部件，不在键盘图里。",
+ "variants": "本文件对应 G316（M/N YU0100，98% 配列有线 8K）。G316 X 98、G316 X 75 各有一份，组合不同，不套用。右上角的游戏模式开关和音量滚轮是单独的部件，不在键盘图里。",
  "combos": [
   {"k":["F1"],"fn":true,"hold":0,"g":"other","t":"自定义快捷键开关","tEn":"FKC hotkey","danger":false,"src":[0],"sure":"manual"},
   {"k":["F2"],"fn":true,"hold":0,"g":"sys","t":"1K / 8K 回报率","tEn":"1k / 8k report rate","danger":false,"src":[0],"sure":"manual"},

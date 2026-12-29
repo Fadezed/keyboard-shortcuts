@@ -4918,5 +4918,145 @@
 "F9–F12 as media keys": [
 "F9–F12를 미디어 키로 사용",
 "F9–F12 미디어"
+],
+"Next solid colour": [
+"단색 바꾸기",
+"단색 전환"
+],
+"G-key set 1–3": [
+"G키 세트 1–3 전환",
+"G키 세트"
+],
+"Macro": [
+"매크로 녹화 시작/끝",
+"매크로"
+],
+"Backlight": [
+"백라이트 조절",
+"백라이트"
+],
+"Knob mode select": [
+"노브 모드 선택",
+"노브 모드"
+],
+"Effect options": [
+"조명 효과 옵션 조절",
+"효과 옵션"
+],
+"WASD light": [
+"WASD·방향키 밝기 전환",
+"WASD 밝기"
+],
+"Other keys light": [
+"나머지 키 밝기 전환",
+"나머지 밝기"
+],
+"2.4G / Bluetooth": [
+"2.4G/블루투스 전환",
+"2.4G/BT"
+],
+"Gadgets / settings": [
+"가젯/설정 열기",
+"가젯/설정"
+],
+"Photo gallery": [
+"사진 갤러리 열기",
+"사진"
+],
+"Media Center": [
+"Media Center 열기",
+"미디어 센터"
+],
+"Docs app": [
+"문서 앱 열기",
+"문서"
+],
+"Sheets app": [
+"스프레드시트 앱 열기",
+"표 계산"
+],
+"Calendar": [
+"캘린더 열기",
+"캘린더"
+],
+"Open preset": [
+"저장한 앱·사이트 열기",
+"즐겨찾기"
+],
+"Save preset": [
+"현재 앱·사이트 저장",
+"즐겨찾기 저장"
+],
+"Chat app": [
+"메신저 열기",
+"메신저"
+],
+"Restore window": [
+"창 복원",
+"창 복원"
+],
+"Plain F1–F12": [
+"일반 F1–F12로 사용",
+"F1–F12"
+],
+"Home / Task view": [
+"홈 화면/작업 보기",
+"홈/작업 보기"
+],
+"Share": [
+"공유 메뉴 열기",
+"공유"
+],
+"Devices": [
+"장치 메뉴 열기",
+"장치"
+],
+"Insert / language": [
+"Insert/입력 언어 전환",
+"Ins/언어"
+],
+"New tab": [
+"새 탭 열기",
+"새 탭"
+],
+"Check the light level": [
+"빛이 충분한지 확인",
+"빛 확인"
+],
+"Eject / on-screen keyboard": [
+"디스크 꺼내기/화면 키보드",
+"꺼내기/화면 키보드"
+],
+"On-screen keyboard": [
+"화면 키보드 켜기/끄기",
+"화면 키보드"
+],
+"Android layout": [
+"안드로이드 배열로 전환",
+"안드로이드 배열"
+],
+"Windows / Android layout": [
+"Windows/안드로이드 배열로 전환",
+"Win/안드로이드"
+],
+"Power dialog": [
+"시스템 종료 대화상자 열기",
+"종료 창"
+],
+"Restart the Mac": [
+"Mac 재시동",
+"재시동"
+],
+"Shut down the Mac": [
+"Mac 끄기",
+"Mac 끄기"
+],
+"Display off, Mac awake": [
+"Mac은 켜 둔 채 화면만 끄기",
+"화면 끄기"
+],
+"Plain F1–F3": [
+"일반 F1~F3으로 사용",
+"F1~F3"
 ]
 }

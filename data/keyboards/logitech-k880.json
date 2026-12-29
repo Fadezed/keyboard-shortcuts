@@ -1,0 +1,59 @@
+{
+ "id": "logitech-k880",
+ "brand": "罗技",
+ "brandEn": "Logitech",
+ "name": "罗技 MK880 键盘",
+ "nameEn": "Logitech Signature Comfort Plus K880",
+ "aliases": ["K880","MK880","Signature Comfort Plus MK880","Signature Comfort Plus K880","YR0112"],
+ "type": "membrane",
+ "layout": "100",
+ "keys": 109,
+ "knob": false,
+ "rows": [
+  [["Esc",1.2,"Escape"],["F1",1.15,"F1"],["F2",1.15,"F2"],["F3",1.15,"F3"],["F4",1.15,"F4"],["F5",1.15,"F5"],["F6",1.15,"F6"],["F7",1.15,"F7"],["F8",1.15,"F8"],["F9",1.15,"F9"],["F10",1.15,"F10"],["F11",1.15,"F11"],["F12",1.15,"F12"],["",0.25],["1",1,"EasySwitch1"],["2",1,"EasySwitch2"],["3",1,"EasySwitch3"],["",0.25],["○",1,"Action1"],["麦克风",1,"MicMute"],["摄像头",1,"CameraToggle"],["锁屏",1,"LockScreen"]],
+  [["`",1,"Backquote"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["",0.25],["Ins",1,"Insert"],["Home",1,"Home"],["PgUp",1,"PageUp"],["",0.25],["Num",1,"NumLock"],["/",1,"NumpadDivide"],["*",1,"NumpadMultiply"],["-",1,"NumpadSubtract"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["",0.25],["Del",1,"Delete"],["End",1,"End"],["PgDn",1,"PageDown"],["",0.25],["7",1,"Numpad7"],["8",1,"Numpad8"],["9",1,"Numpad9"],["+",1,"NumpadAdd"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["",0.25],["",3],["",0.25],["4",1,"Numpad4"],["5",1,"Numpad5"],["6",1,"Numpad6"],["",1]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",2.75,"ShiftRight"],["",0.25],["",1],["▲",1,"ArrowUp"],["",1],["",0.25],["1",1,"Numpad1"],["2",1,"Numpad2"],["3",1,"Numpad3"],["Ent",1,"NumpadEnter"]],
+  [["ctrl",1.25,"ControlLeft"],["Fn",1,"Fn"],["start|opt",1,"MetaLeft"],["alt|cmd",1.25,"AltLeft"],["Space",5.5,"Space"],["alt|cmd",1.25,"AltRight"],["start|opt",1.25,"MetaRight"],["AI",1.25,"LaunchAssistant"],["ctrl",1.25,"ControlRight"],["",0.25],["◄",1,"ArrowLeft"],["▼",1,"ArrowDown"],["►",1,"ArrowRight"],["",0.25],["0",2,"Numpad0"],[".",1,"NumpadDecimal"],["",1]]
+ ],
+ "usb": [
+  {"vid":1133,"pid":null,"productName":null,"via":"bt","shared":true,"source":"046D 是罗技自己的厂商编号；接收器编号不能说明是哪款键盘"},
+  {"vid":1133,"pid":null,"productName":null,"via":"2.4g","shared":true,"source":"046D 是罗技自己的厂商编号；接收器编号不能说明是哪款键盘"}
+ ],
+ "modes": [{"id":"win","label":"Windows"},{"id":"mac","label":"Mac"}],
+ "variants": "本文件是 Signature Comfort Plus MK880 套装里的键盘（型号 YR0112），有弧形和软掌托。",
+ "combos": [
+  {"k":["F1"],"fn":false,"hold":0,"g":"screen","t":"屏幕调暗","tEn":"Screen dimmer","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F2"],"fn":false,"hold":0,"g":"screen","t":"屏幕调亮","tEn":"Screen brighter","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F3"],"fn":false,"hold":0,"g":"other","t":"任务视图","tEn":"Task view","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F4"],"fn":false,"hold":0,"g":"other","t":"语音听写","tEn":"Dictation","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F5"],"fn":false,"hold":0,"g":"other","t":"打开表情面板","tEn":"Emoji panel","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F6"],"fn":false,"hold":0,"g":"screen","t":"截图","tEn":"Screenshot","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F7"],"fn":false,"hold":0,"g":"media","t":"上一曲","tEn":"Previous track","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F8"],"fn":false,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play / pause","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F9"],"fn":false,"hold":0,"g":"media","t":"下一曲","tEn":"Next track","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F10"],"fn":false,"hold":0,"g":"media","t":"静音","tEn":"Mute","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F11"],"fn":false,"hold":0,"g":"media","t":"音量减","tEn":"Volume down","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F12"],"fn":false,"hold":0,"g":"media","t":"音量加","tEn":"Volume up","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["EasySwitch1","EasySwitch2","EasySwitch3"],"fn":false,"hold":0,"g":"link","t":"切换已配对设备","tEn":"Switch device","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["EasySwitch1","EasySwitch2","EasySwitch3"],"fn":false,"hold":3,"g":"link","t":"进入蓝牙配对","tEn":"Pair this channel","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["MicMute"],"fn":false,"hold":0,"g":"media","t":"麦克风静音","tEn":"Mute microphone","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["CameraToggle"],"fn":false,"hold":0,"g":"media","t":"开/关摄像头","tEn":"Video on / off","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["LockScreen"],"fn":false,"hold":0,"g":"sys","t":"锁定电脑屏幕","tEn":"Lock screen","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["LaunchAssistant"],"fn":false,"hold":0,"g":"other","t":"打开系统的 AI 助手","tEn":"Open AI assistant","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Action1"],"fn":true,"hold":0,"g":"other","t":"计算器","tEn":"Calculator","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Home"],"fn":true,"hold":0,"g":"other","t":"滚动锁定","tEn":"Scroll Lock","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["PageUp"],"fn":true,"hold":0,"g":"other","t":"右键菜单","tEn":"Context menu","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Escape"],"fn":true,"hold":0,"g":"sys","t":"切换F键/媒体键","tEn":"Toggle F-keys/media","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://support.logi.com/hc/en-us/articles/39622699741847","kind":"official-page","note":"MK880 入门：每个键的说明"},
+  {"url":"https://support.logi.com/hc/en-us/articles/39880620869015","kind":"official-page","note":"MK880：Easy-Switch 按 3 秒配对"},
+  {"url":"https://support.logi.com/hc/en-us/articles/39881462799511","kind":"official-page","note":"MK880：Fn+Esc"},
+  {"url":"https://www.logitech.com/content/dam/support/combos/signature-comfort-plus-mk880/signature-comfort-plus-mk880-ww.pdf","kind":"official-manual","note":"MK880 说明书第 8 页：键位图"},
+  {"url":"https://www.logitech.com/en-us/shop/p/signature-comfort-plus-mk880","kind":"official-page","note":"官网产品图"}
+ ],
+ "conflicts": [],
+ "unknown": ["Fn+Home、Fn+PgUp 按键帽上的图标判读","○ 键单按、麦克风和摄像头键的作用由 Logi Options+ 决定"]
+}

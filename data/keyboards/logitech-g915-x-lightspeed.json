@@ -20,7 +20,7 @@
  ],
  "usb": [{"vid": 1133, "pid": null, "productName": null, "via": "2.4g", "brand": true, "shared": true, "source": "046D is Logitech's own vendor id; the receiver does not say which keyboard is behind it"}],
  "modes": [{"id": "win", "label": "Windows"}],
- "variants": "本文件是全尺寸无线版 G915 X LIGHTSPEED（左侧 G1–G5、顶部 G6–G9）。G915 X LIGHTSPEED TKL 没有数字区和 G 键，官方说明书里灯效和 Fn 组合一样。有线版 G915 X、初代 G915 / G915 TKL 是另外的型号，初代的灯效数字对应不同，不能混用。右上角另有音量滚轮，不在键盘图里。",
+ "variants": "本文件是全尺寸无线版 G915 X LIGHTSPEED（左侧 G1–G5、顶部 G6–G9）。G915 X LIGHTSPEED TKL 没有数字区和 G 键。TKL、有线版 G915 X、初代 G915 / G915 TKL 各有一份，初代的灯效数字对应不同，不能混用。右上角另有音量滚轮，不在键盘图里。",
  "combos": [
   {"k": ["LightKey"], "fn": false, "hold": 0, "g": "light", "t": "循环切换亮度", "tEn": "Cycle brightness", "danger": false, "src": [0], "sure": "manual"},
   {"k": ["LightKey", "Digit1"], "fn": false, "hold": 0, "g": "light", "t": "常亮，再按换颜色", "tEn": "Fixed colour", "danger": false, "src": [0], "sure": "manual"},

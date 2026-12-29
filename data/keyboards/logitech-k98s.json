@@ -20,7 +20,7 @@
   {"vid":1133,"pid":null,"productName":null,"via":"usb","brand":true,"shared":true,"source":"046D is Logitech's own vendor id; no product id found for this model"}
  ],
  "modes": [{"id": "win", "label": "Windows"}, {"id": "mac", "label": "Mac"}],
- "variants": "本文件对应 Alto Keys K98S（蓝牙 + Logi Bolt）。K98S Plus 是另外的型号，有自己的说明页，不套用。F 行默认就是图标功能，按 Fn 才是 F1–F12。",
+ "variants": "本文件对应 Alto Keys K98S（蓝牙 + Logi Bolt）。K98S Plus 和 K98M Plus 同一份，不套用。F 行默认就是图标功能，按 Fn 才是 F1–F12。",
  "combos": [
   {"k":["F1","F2","F3"],"fn":false,"hold":0,"g":"link","t":"切换已配对设备","tEn":"Switch device","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual","each":true},
   {"k":["F1","F2","F3"],"fn":false,"hold":3,"g":"link","t":"进入蓝牙配对","tEn":"Pair this channel","modes":["win","mac"],"danger":false,"src":[1,0],"sure":"manual","each":true},

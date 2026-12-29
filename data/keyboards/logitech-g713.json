@@ -20,7 +20,7 @@
  ],
  "usb": [{"vid": 1133, "pid": null, "productName": null, "via": "usb", "brand": true, "shared": true, "source": "046D is Logitech's own vendor id; no product id found for this model"}],
  "modes": [{"id": "win", "label": "Windows"}],
- "variants": "本文件是有线的 G713。G715 是同款无线版，顶部多了 LIGHTSPEED 和蓝牙按钮，没有逐条核对。右上角另有音量滚轮，不在键盘图里。",
+ "variants": "本文件是有线的 G713。G715 是同款无线版，顶部多了 LIGHTSPEED 和蓝牙按钮，单独一份。右上角另有音量滚轮，不在键盘图里。",
  "combos": [
   {"k": ["LightKey"], "fn": false, "hold": 0, "g": "light", "t": "循环切换亮度", "tEn": "Cycle brightness", "danger": false, "src": [0], "sure": "manual"},
   {"k": ["LightKey", "Digit1"], "fn": false, "hold": 0, "g": "light", "t": "彩虹往右", "tEn": "Rainbow right", "danger": false, "src": [0], "sure": "manual"},

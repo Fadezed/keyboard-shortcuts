@@ -19,7 +19,7 @@
  ],
  "usb": [{"vid": 1133, "pid": null, "productName": null, "via": "usb", "brand": true, "shared": true, "source": "046D is Logitech's own vendor id; no product id found for this model"}],
  "modes": [{"id": "win", "label": "Windows"}],
- "variants": "本文件是有线机械轴的 G515 TKL。G515 LIGHTSPEED TKL（无线）和 G515 RAPID TKL（磁轴）是另外的型号，按键没有逐条核对，不能混用。左上角的游戏模式按钮单独在顶部横条上，不在键盘图里：按一下锁住 Win 和菜单键。",
+ "variants": "本文件是有线机械轴的 G515 TKL。G515 LIGHTSPEED TKL（无线）和 G515 RAPID TKL（磁轴）各有一份，不能混用。左上角的游戏模式按钮单独在顶部横条上，不在键盘图里：按一下锁住 Win 和菜单键。",
  "combos": [
   {"k": ["F8"], "fn": true, "hold": 0, "g": "light", "t": "循环切换亮度", "tEn": "Cycle brightness", "danger": false, "src": [0], "sure": "manual"},
   {"k": ["F9"], "fn": true, "hold": 0, "g": "media", "t": "播放/暂停", "tEn": "Play / pause", "danger": false, "src": [0], "sure": "manual"},

@@ -17,9 +17,9 @@
   [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1.25,"AltRight"],["Fn",1.25,"Fn"],["Menu",1.25,"ContextMenu"],["Ctrl",1.25,"ControlRight"],["",0.25],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"],["",0.25],["0",2,"Numpad0"],[".",1,"NumpadDecimal"],["",1]]
  ],
  "usb": [
-  {"vid":1133,"pid":null,"productName":null,"via":"usb","brand":true,"shared":true,"source":"046D is Logitech's own vendor id; no product id found for this model"}
- ],
- "variants": "本文件对应有线背光机械键盘 K845（全尺寸）。京东上写 K828、K848 的是官网单列的另外型号，不按本文件算。",
+    {"vid": 1133, "pid": 49985, "productName": null, "via": "usb", "source": "https://github.com/pwr-Solaar/Solaar/blob/master/lib/logitech_receiver/descriptors.py"}
+  ],
+ "variants": "本文件对应有线背光机械键盘 K845（全尺寸）。K828、K848 各有一份。",
  "combos": [
   {"k":["F1"],"fn":true,"hold":0,"g":"light","t":"背光调暗","tEn":"Backlight dimmer","danger":false,"src":[0,2,3],"sure":"manual"},
   {"k":["F2"],"fn":true,"hold":0,"g":"light","t":"背光调亮","tEn":"Backlight brighter","danger":false,"src":[0,2,3],"sure":"manual"},
@@ -43,5 +43,5 @@
   {"url":"https://www.logitech.com/assets/65743/jilin-corded-k845-web-qsg.pdf","kind":"official-manual","note":"官方设置指南：第 3 页 F3–F11，第 4、6 页灯效速度"}
  ],
  "conflicts": ["灯效速度：官方设置指南写 Fn+↑ 加快、Fn+↓ 减慢，官方支持文章 360024704733 写 Fn+→/←，没有实物核对，先不收"],
- "unknown": ["Win 锁只按键帽图标判读，没有文字说明", "F3、F5 在不同系统里的实际效果", "USB PID"]
+ "unknown": ["Win 锁只按键帽图标判读，没有文字说明", "F3、F5 在不同系统里的实际效果"]
 }

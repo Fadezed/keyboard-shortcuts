@@ -7,7 +7,9 @@
   "aliases": [
     "K380",
     "Logitech K380",
-    "K380 Multi-Device"
+    "K380 Multi-Device",
+    "Keyboard K380",
+    "罗技 K380"
   ],
   "type": "scissor",
   "layout": "75",
@@ -431,6 +433,13 @@
       "brand": true,
       "shared": true,
       "source": "046D is Logitech's own vendor id; the receiver does not say which keyboard is behind it"
+    },
+    {
+      "vid": 1133,
+      "pid": 45890,
+      "productName": "Keyboard K380",
+      "via": "bt",
+      "source": "https://github.com/pwr-Solaar/Solaar/tree/master/docs/devices"
     }
   ],
   "modes": [
@@ -447,7 +456,7 @@
       "label": "iPad/iPhone"
     }
   ],
-  "variants": "本文件是初代 K380 多设备版（多系统键帽）。K380s（Pebble Keys 2 K380s）和 K380 for Mac（多了亮度键）是另外的型号，快捷键不能混用。",
+  "variants": "本文件是初代 K380 多设备版（多系统键帽）。K380s（Pebble Keys 2 K380s）和 K380 for Mac（多了亮度键）各有一份，快捷键不能混用。",
   "combos": [
     {
       "k": [
@@ -1012,7 +1021,6 @@
     "有没有 Fn+Esc 锁定，没查到",
     "macOS 下调度中心、启动台、Fn+Tab 锁屏等部分功能标了星号，需要装罗技软件",
     "Mac 下 Fn+↑/↓ 装软件后可能是调亮度",
-    "电量查看组合没查到",
-    "没有可靠出处的 VID/PID"
+    "电量查看组合没查到"
   ]
 }

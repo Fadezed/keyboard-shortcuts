@@ -4,7 +4,7 @@
  "brandEn": "Logitech",
  "name": "罗技 K868",
  "nameEn": "Logitech Signature K868",
- "aliases": ["Logi K868", "Signature Mechanical K868", "灵砚系列 K868", "YR0111"],
+ "aliases": ["Logi K868", "Signature Mechanical K868", "灵砚系列 K868", "YR0111", "K868S", "罗技 K868S", "Logi K868S"],
  "type": "mechanical",
  "layout": "98",
  "keys": 97,
@@ -20,7 +20,7 @@
   {"vid":1133,"pid":null,"productName":null,"via":"usb","brand":true,"shared":true,"source":"046D is Logitech's own vendor id; no product id found for this model"}
  ],
  "modes": [{"id": "win", "label": "Windows"}, {"id": "mac", "label": "Mac"}],
- "variants": "本文件对应 K868（M/N YR0111，蓝牙 + Logi Bolt + USB 有线）。K868S 是静音轴版本，官网单列；K848、K828 是有线的另外型号，都不按本文件算。F 行默认就是图标功能。",
+ "variants": "本文件对应 K868（M/N YR0111，蓝牙 + Logi Bolt + USB 有线）。K868S 是静音轴版本，同一个 M/N、同一张键位表。K848、K828 是有线的另外型号，各有一份。F 行默认就是图标功能。",
  "combos": [
   {"k":["F1","F2","F3"],"fn":false,"hold":0,"g":"link","t":"切换已配对设备","tEn":"Switch device","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual","each":true},
   {"k":["F4"],"fn":false,"hold":0,"g":"link","t":"切到有线模式","tEn":"Wired USB mode","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
@@ -37,8 +37,9 @@
   {"k":["KeyO"],"fn":true,"hold":3,"g":"sys","t":"切到 Mac 布局","tEn":"Mac layout","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://support.logi.com/hc/zh-cn/articles/33979327470743","kind":"official-page","note":"K868 入门指南：F 行功能表、Fn+O/P 长按 3 秒、Fn+Esc、三种连接"},
-  {"url":"https://support.logi.com/hc/en-us/articles/35025016512151","kind":"official-page","note":"背光 8 级，按 F5 循环"}
- ],
+    {"url": "https://support.logi.com/hc/zh-cn/articles/33979327470743", "kind": "official-page", "note": "K868 入门指南：F 行功能表、Fn+O/P 长按 3 秒、Fn+Esc、三种连接"},
+    {"url": "https://support.logi.com/hc/en-us/articles/35025016512151", "kind": "official-page", "note": "背光 8 级，按 F5 循环"},
+    {"url": "https://support.logi.com/hc/zh-cn/articles/38903278118423", "kind": "official-page", "note": "K868S 入门指南：同一张键位表"}
+  ],
  "unknown": ["长按 F1–F3 进入配对：K868 的页面没写", "PgUp、PgDn 两个操作键默认功能", "Fn+F 键是否直接出 F1–F12 没明写", "USB PID"]
 }

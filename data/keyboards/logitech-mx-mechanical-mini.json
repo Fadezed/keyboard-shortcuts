@@ -4,7 +4,7 @@
  "brandEn": "Logitech",
  "name": "罗技 MX Mechanical Mini",
  "nameEn": "Logitech MX Mechanical Mini",
- "aliases": ["MX机械键盘 Mini", "Logitech MX Mechanical Mini"],
+ "aliases": ["MX机械键盘 Mini", "Logitech MX Mechanical Mini", "MX Mechanical Mini for Business"],
  "type": "mechanical",
  "layout": "75",
  "keys": 84,
@@ -17,9 +17,9 @@
   [["Shift", 2.25, "ShiftLeft"], ["Z", 1, "KeyZ"], ["X", 1, "KeyX"], ["C", 1, "KeyC"], ["V", 1, "KeyV"], ["B", 1, "KeyB"], ["N", 1, "KeyN"], ["M", 1, "KeyM"], [",", 1, "Comma"], [".", 1, "Period"], ["/", 1, "Slash"], ["Shift", 1.75, "ShiftRight"], ["▲", 1, "ArrowUp"], ["PgDn", 1, "PageDown"]],
   [["Ctrl", 1.25, "ControlLeft"], ["opt|start", 1.25, "MetaLeft"], ["cmd|alt", 1.25, "AltLeft"], ["Space", 6.25, "Space"], ["cmd|alt", 1, "AltRight"], ["Fn", 1, "Fn"], ["opt|ctrl", 1, "ControlRight"], ["◄", 1, "ArrowLeft"], ["▼", 1, "ArrowDown"], ["►", 1, "ArrowRight"]]
  ],
- "usb": [{"vid": 1133, "pid": null, "productName": null, "via": "2.4g", "brand": true, "shared": true, "source": "046D is Logitech's own vendor id; the receiver does not say which keyboard is behind it"}],
+ "usb": [{"vid": 1133, "pid": null, "productName": null, "via": "2.4g", "brand": true, "shared": true, "source": "046D is Logitech's own vendor id; the receiver does not say which keyboard is behind it"}, {"vid": 1133, "pid": 45927, "productName": null, "via": "bt", "source": "https://github.com/pwr-Solaar/Solaar/tree/master/docs/devices"}],
  "modes": [{"id": "win", "label": "Windows"}, {"id": "mac", "label": "macOS"}],
- "variants": "本文件是紧凑版 MX Mechanical Mini（各系统通用键帽）。全尺寸 MX Mechanical 的 F1–F12 功能排列不同，MX Mechanical Mini for Mac 键帽不同，不能混用。",
+ "variants": "本文件是紧凑版 MX Mechanical Mini（各系统通用键帽）。全尺寸 MX Mechanical 的 F1–F12 功能排列不同，MX Mechanical Mini for Mac 单独一份，不能混用。",
  "combos": [
   {"k": ["F1", "F2", "F3"], "fn": false, "hold": 0, "g": "link", "t": "切换已配对设备", "tEn": "Switch device", "danger": false, "src": [0], "sure": "manual", "each": true},
   {"k": ["F1", "F2", "F3"], "fn": false, "hold": 3, "g": "link", "t": "进入蓝牙配对", "tEn": "Pair this channel", "danger": false, "src": [0], "sure": "manual", "each": true},
@@ -42,5 +42,5 @@
   {"url": "https://resource.logitech.com/w_3000,c_limit,q_85,f_jpg,b_white,dpr_1.0/content/dam/logitech/en/products/keyboards/mx-mechanical/gallery/mx-mechanical-mini/mx-mechanical-mini-mini-keyboard-top-view-graphite-us.png", "kind": "official-page", "note": "官方产品图，读键帽图标"}
  ],
  "conflicts": [],
- "unknown": ["F4–F12 和音量键按官方产品图的图标判读", "Del、Home、End、PgUp 上另印的锁、Scroll Lock、菜单、ins 小字没有官方文字说明，未收录", "没有官方 VID/PID"]
+ "unknown": ["F4–F12 和音量键按官方产品图的图标判读", "Del、Home、End、PgUp 上另印的锁、Scroll Lock、菜单、ins 小字没有官方文字说明，未收录"]
 }

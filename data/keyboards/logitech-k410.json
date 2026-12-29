@@ -1,0 +1,56 @@
+{
+ "id": "logitech-k410",
+ "brand": "罗技",
+ "brandEn": "Logitech",
+ "name": "罗技 K410",
+ "nameEn": "Logitech K410",
+ "aliases": ["Living-Room Keyboard K410","罗技K410"],
+ "type": "membrane",
+ "layout": "75",
+ "keys": 84,
+ "knob": false,
+ "rows": [
+  [["左键",1,"Action1"],["",10],["♫",1,"MediaSelect"],["⌂",1,"BrowserHome"],["锁屏",1,"LockScreen"],["☾",1,"Sleep"]],
+  [["Esc",1,"Escape"],["F1",1,"F1"],["F2",1,"F2"],["F3",1,"F3"],["F4",1,"F4"],["F5",1,"F5"],["F6",1,"F6"],["F7",1,"F7"],["F8",1,"F8"],["F9",1,"F9"],["F10",1,"F10"],["F11",1,"F11"],["F12",1,"F12"],["Ins",1,"Insert"],["Del",1,"Delete"]],
+  [["`",1,"Backquote"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",1.75,"ShiftRight"],["▲",1,"ArrowUp"]],
+  [["Ctrl",1.25,"ControlLeft"],["Fn",1,"Fn"],["Win",1,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",5.25,"Space"],["Alt",1.25,"AltRight"],["Ctrl",1,"ControlRight"],["◄",1,"ArrowLeft"],["▼",1,"ArrowDown"],["►",1,"ArrowRight"]]
+ ],
+ "usb": [
+  {"vid":1133,"pid":null,"productName":null,"via":"2.4g","shared":true,"source":"046D 是罗技自己的厂商编号；接收器编号不能说明是哪款键盘"}
+ ],
+ "modes": [{"id":"win","label":"Windows"}],
+ "variants": "本文件是带触摸板的 K410。",
+ "combos": [
+  {"k":["F1"],"fn":false,"hold":0,"g":"other","t":"回到桌面","tEn":"Show desktop","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F2"],"fn":false,"hold":0,"g":"other","t":"切换应用","tEn":"App switcher","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F3"],"fn":false,"hold":0,"g":"other","t":"搜索","tEn":"Search","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F4"],"fn":false,"hold":0,"g":"other","t":"系统分享","tEn":"Share","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F5"],"fn":false,"hold":0,"g":"other","t":"系统设备栏","tEn":"Devices","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F6"],"fn":false,"hold":0,"g":"other","t":"打开系统设置","tEn":"System settings","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F7"],"fn":false,"hold":0,"g":"media","t":"上一曲","tEn":"Previous track","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F8"],"fn":false,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play / pause","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F9"],"fn":false,"hold":0,"g":"media","t":"下一曲","tEn":"Next track","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F10"],"fn":false,"hold":0,"g":"media","t":"静音","tEn":"Mute","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F11"],"fn":false,"hold":0,"g":"media","t":"音量减","tEn":"Volume down","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F12"],"fn":false,"hold":0,"g":"media","t":"音量加","tEn":"Volume up","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["MediaSelect"],"fn":false,"hold":0,"g":"other","t":"打开播放器","tEn":"Media player","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["BrowserHome"],"fn":false,"hold":0,"g":"other","t":"打开浏览器主页","tEn":"Browser home","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["LockScreen"],"fn":false,"hold":0,"g":"sys","t":"锁定电脑屏幕","tEn":"Lock screen","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Sleep"],"fn":false,"hold":0,"g":"sys","t":"让电脑睡眠","tEn":"PC sleep","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Insert"],"fn":true,"hold":0,"g":"other","t":"滚动锁定","tEn":"Scroll Lock","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Delete"],"fn":true,"hold":0,"g":"other","t":"输出 PrtSc","tEn":"Print Screen","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlRight"],"fn":true,"hold":0,"g":"other","t":"右键菜单","tEn":"Context menu","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowLeft"],"fn":true,"hold":0,"g":"other","t":"Home","tEn":"Home","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowUp"],"fn":true,"hold":0,"g":"other","t":"上翻页","tEn":"Page up","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowDown"],"fn":true,"hold":0,"g":"other","t":"下翻页","tEn":"Page down","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowRight"],"fn":true,"hold":0,"g":"other","t":"End","tEn":"End","modes":["win"],"danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://www.logitech.com/assets/50873/living-room-keybard-k410-setup-guide.pdf","kind":"official-manual","note":"K410 说明书：键位图和说明"}
+ ],
+ "conflicts": [],
+ "unknown": ["切换应用、分享、设备、设置只在 Windows 8 上有用","左上角的按钮是鼠标左键；右侧触摸板没有画"]
+}

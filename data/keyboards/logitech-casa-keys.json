@@ -1,0 +1,48 @@
+{
+ "id": "logitech-casa-keys",
+ "brand": "罗技",
+ "brandEn": "Logitech",
+ "name": "罗技 Casa Keys",
+ "nameEn": "Logitech Casa Keys",
+ "aliases": ["CASA KEYS","Casa Pop-Up Desk","Casa Pop-Up Desk 键盘"],
+ "type": "scissor",
+ "layout": "75",
+ "keys": 79,
+ "knob": false,
+ "rows": [
+  [["Esc",1,"Escape"],["F1",1,"F1"],["F2",1,"F2"],["F3",1,"F3"],["F4",1,"F4"],["F5",1,"F5"],["F6",1,"F6"],["F7",1,"F7"],["F8",1,"F8"],["F9",1,"F9"],["F10",1,"F10"],["F11",1,"F11"],["F12",1,"F12"],["麦克风",1,"MicMute"],["Del",1,"Delete"]],
+  [["`",1,"Backquote"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",2.75,"ShiftRight"]],
+  [["ctrl",1,"ControlLeft"],["Fn",1,"Fn"],["start|opt",1,"MetaLeft"],["alt|cmd",1.25,"AltLeft"],["Space",5.5,"Space"],["alt|cmd",1.25,"AltRight"],["ctrl|opt",1,"ControlRight"],["◄",1,"ArrowLeft"],["▲",0.5,"ArrowUp"],["▼",0.5,"ArrowDown"],["►",1,"ArrowRight"]]
+ ],
+ "usb": [
+  {"vid":1133,"pid":null,"productName":null,"via":"bt","shared":true,"source":"046D 是罗技自己的厂商编号；接收器编号不能说明是哪款键盘"}
+ ],
+ "modes": [{"id":"win","label":"Windows"},{"id":"mac","label":"Mac"}],
+ "variants": "本文件是 Casa Pop-Up Desk 套装里的蓝牙键盘，设备名 CASA KEYS。",
+ "combos": [
+  {"k":["F1","F2","F3"],"fn":false,"hold":0,"g":"link","t":"切换已配对设备","tEn":"Switch device","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["F1","F2","F3"],"fn":false,"hold":3,"g":"link","t":"进入蓝牙配对","tEn":"Pair this channel","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["F4"],"fn":false,"hold":0,"g":"other","t":"打开表情面板","tEn":"Emoji panel","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F5"],"fn":false,"hold":0,"g":"other","t":"语音听写","tEn":"Dictation","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F6"],"fn":false,"hold":0,"g":"screen","t":"截图","tEn":"Screenshot","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F7"],"fn":false,"hold":0,"g":"media","t":"上一曲","tEn":"Previous track","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F8"],"fn":false,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play / pause","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F9"],"fn":false,"hold":0,"g":"media","t":"下一曲","tEn":"Next track","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F10"],"fn":false,"hold":0,"g":"media","t":"静音","tEn":"Mute","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F11"],"fn":false,"hold":0,"g":"media","t":"音量减","tEn":"Volume down","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F12"],"fn":false,"hold":0,"g":"media","t":"音量加","tEn":"Volume up","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["MicMute"],"fn":false,"hold":0,"g":"media","t":"麦克风静音","tEn":"Mute microphone","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["MicMute"],"fn":true,"hold":0,"g":"other","t":"输出 Insert","tEn":"Insert","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Delete"],"fn":true,"hold":0,"g":"sys","t":"锁定电脑屏幕","tEn":"Lock screen","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Escape"],"fn":true,"hold":0,"g":"sys","t":"切换F键/媒体键","tEn":"Toggle F-keys/media","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://support.logi.com/hc/en-us/articles/15640527592599","kind":"official-page","note":"Casa 入门：Easy-Switch 按 3 秒配对"},
+  {"url":"https://www.logitech.com/en-us/shop/p/casa-pop-up-desk","kind":"official-page","note":"官网产品图：每个键的图标"}
+ ],
+ "conflicts": [],
+ "unknown": ["快捷键的作用按官方产品图上的键帽图标判读，官方没有逐键文字表"]
+}

@@ -6,7 +6,11 @@
   "nameEn": "Logitech MX Keys",
   "aliases": [
     "MX Keys",
-    "Logitech MX Keys"
+    "Logitech MX Keys",
+    "MX Keys for Business",
+    "MX Keys Combo",
+    "MX Keys Plus",
+    "Y-R0073"
   ],
   "type": "scissor",
   "layout": "100",
@@ -631,6 +635,20 @@
       "brand": true,
       "shared": true,
       "source": "046D is Logitech's own vendor id; the receiver does not say which keyboard is behind it"
+    },
+    {
+      "vid": 1133,
+      "pid": 45915,
+      "productName": "MX Keys",
+      "via": "bt",
+      "source": "https://github.com/pwr-Solaar/Solaar/tree/master/docs/devices"
+    },
+    {
+      "vid": 1133,
+      "pid": 45923,
+      "productName": "MX Keys B",
+      "via": "bt",
+      "source": "https://github.com/pwr-Solaar/Solaar/tree/master/docs/devices"
     }
   ],
   "modes": [
@@ -643,7 +661,7 @@
       "label": "Mac"
     }
   ],
-  "variants": "本文件是初代 MX Keys（全尺寸）。MX Keys S 的 F 键图标不同（F3 起有听写、表情、麦克风静音等），不能套用本文件；MX Keys Mini 是另一款；MX Keys for Mac 键帽印刷不同。",
+  "variants": "本文件是初代 MX Keys（全尺寸）。MX Keys S 的 F 键图标不同（F3 起有听写、表情、麦克风静音等），不能套用本文件；MX Keys Mini 是另一款；MX Keys for Mac 单独一份。商用版 MX Keys for Business 是同款键位。",
   "combos": [
     {
       "k": [
@@ -1021,7 +1039,6 @@
   "unknown": [
     "F3、F4、F5（以及按图标看到的右上角菜单键）在各系统下的确切功能名称没查到官方文字",
     "F1、F2、F6–F12、音量加、计算器、截图、锁屏是按官方产品图的图标判读，不是官方文字表",
-    "没有可靠出处的 USB VID/PID（Unifying 接收器不代表型号，不写）",
     "Num 区与导航区各键宽度按产品图估计"
   ]
 }

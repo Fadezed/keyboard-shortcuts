@@ -4,7 +4,7 @@
  "brandEn": "Logitech",
  "name": "罗技 Wave Keys",
  "nameEn": "Logitech Wave Keys",
- "aliases": ["Logitech Wave Keys", "罗技 Wave Keys"],
+ "aliases": ["Logitech Wave Keys", "罗技 Wave Keys", "Wave Keys for Business", "MK670", "Wave Keys MK670"],
  "type": "membrane",
  "layout": "98",
  "keys": 99,
@@ -19,7 +19,7 @@
  ],
  "usb": [{"vid": 1133, "pid": null, "productName": null, "via": "2.4g", "brand": true, "shared": true, "source": "046D is Logitech's own vendor id; the receiver does not say which keyboard is behind it"}],
  "modes": [{"id": "win", "label": "Windows"}, {"id": "mac", "label": "macOS"}],
- "variants": "本文件是标准版 Wave Keys（各系统通用键帽）。Wave Keys for Mac 和商用版 Wave Keys for Business 没有单独核对，键帽可能不同。ERGO K860 是另一款。",
+ "variants": "本文件是标准版 Wave Keys（各系统通用键帽）。Wave Keys for Mac 单独一份。Wave Keys for Business 是商用版；MK670 是带鼠标的套装。ERGO K860 是另一款。",
  "combos": [
   {"k": ["F1", "F2", "F3"], "fn": false, "hold": 0, "g": "link", "t": "切换已配对设备", "tEn": "Switch device", "danger": false, "src": [0], "sure": "manual", "each": true},
   {"k": ["F1", "F2", "F3"], "fn": false, "hold": 3, "g": "link", "t": "进入蓝牙配对", "tEn": "Pair this channel", "danger": false, "src": [0], "sure": "manual", "each": true},

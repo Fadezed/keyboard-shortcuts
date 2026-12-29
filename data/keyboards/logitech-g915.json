@@ -1,0 +1,59 @@
+{
+ "id": "logitech-g915",
+ "brand": "罗技",
+ "brandEn": "Logitech",
+ "name": "罗技 G915 LIGHTSPEED",
+ "nameEn": "Logitech G915 LIGHTSPEED",
+ "aliases": ["G913","G913 LIGHTSPEED","G915 无线","G915 全尺寸","G915 WIRELESS RGB MECHANICAL GAMING KEYBOARD","G915 KEYBOARD","Y-R0068"],
+ "type": "mechanical",
+ "layout": "100",
+ "keys": 121,
+ "knob": false,
+ "rows": [
+  [["",3.25],["M1",1,"M1"],["M2",1,"M2"],["M3",1,"M3"],["MR",1,"MacroRecord"],["",0.5],["2.4G",1,"LightSpeedKey"],["蓝牙",1,"BluetoothKey"],["游戏",1,"WinLockKey"],["亮度",1,"LightKey"],["",11],["",1]],
+  [["",1.25],["Esc",1,"Escape"],["",1],["F1",1,"F1"],["F2",1,"F2"],["F3",1,"F3"],["F4",1,"F4"],["",0.5],["F5",1,"F5"],["F6",1,"F6"],["F7",1,"F7"],["F8",1,"F8"],["",0.5],["F9",1,"F9"],["F10",1,"F10"],["F11",1,"F11"],["F12",1,"F12"],["",0.25],["PrtSc",1,"PrintScreen"],["ScrLk",1,"ScrollLock"],["Pause",1,"Pause"],["",0.25],["上一曲",1,"MediaTrackPrevious"],["播放",1,"MediaPlayPause"],["下一曲",1,"MediaTrackNext"],["静音",1,"AudioVolumeMute"]],
+  [["G1",1,"G1"],["",0.25],["`",1,"Backquote"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["",0.25],["Ins",1,"Insert"],["Home",1,"Home"],["PgUp",1,"PageUp"],["",0.25],["Num",1,"NumLock"],["/",1,"NumpadDivide"],["*",1,"NumpadMultiply"],["-",1,"NumpadSubtract"]],
+  [["G2",1,"G2"],["",0.25],["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["",0.25],["Del",1,"Delete"],["End",1,"End"],["PgDn",1,"PageDown"],["",0.25],["7",1,"Numpad7"],["8",1,"Numpad8"],["9",1,"Numpad9"],["+",1,"NumpadAdd"]],
+  [["G3",1,"G3"],["",0.25],["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["",3.25],["",0.25],["4",1,"Numpad4"],["5",1,"Numpad5"],["6",1,"Numpad6"],["",1]],
+  [["G4",1,"G4"],["",0.25],["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",2.75,"ShiftRight"],["",1.25],["↑",1,"ArrowUp"],["",1],["",0.25],["1",1,"Numpad1"],["2",1,"Numpad2"],["3",1,"Numpad3"],["Ent",1,"NumpadEnter"]],
+  [["G5",1,"G5"],["",0.25],["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1.25,"AltRight"],["Win",1.25,"MetaRight"],["Menu",1.25,"ContextMenu"],["Ctrl",1.25,"ControlRight"],["",0.25],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"],["",0.25],["0",2,"Numpad0"],[".",1,"NumpadDecimal"],["",1]]
+ ],
+ "usb": [
+  {"vid":1133,"pid":49982,"productName":null,"via":"usb","source":"https://github.com/pwr-Solaar/Solaar/tree/master/docs/devices"},
+  {"vid":1133,"pid":45908,"productName":"G915 KEYBOARD","via":"bt","source":"https://github.com/pwr-Solaar/Solaar/tree/master/docs/devices"},
+  {"vid":1133,"pid":null,"productName":null,"via":"2.4g","shared":true,"source":"046D 是罗技自己的厂商编号；接收器编号不能说明是哪款键盘"}
+ ],
+ "modes": [{"id":"win","label":"Windows"}],
+ "variants": "本文件是初代全尺寸 G915 LIGHTSPEED（部分地区叫 G913），左侧有 G1–G5。G915 TKL 没有数字区和 G 键；G915 X 是新一代，灯效数字对应不同；G815 是同款有线版。右上角另有音量滚轮，不在键盘图里。",
+ "combos": [
+  {"k":["LightKey"],"fn":false,"hold":0,"g":"light","t":"循环切换亮度","tEn":"Cycle brightness","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["LightKey","Digit1"],"fn":false,"hold":0,"g":"light","t":"彩虹从左往右","tEn":"Colour wave right","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["LightKey","Digit2"],"fn":false,"hold":0,"g":"light","t":"彩虹从右往左","tEn":"Colour wave left","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["LightKey","Digit3"],"fn":false,"hold":0,"g":"light","t":"彩虹从中间往外","tEn":"Colour wave centre out","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["LightKey","Digit4"],"fn":false,"hold":0,"g":"light","t":"彩虹从下往上","tEn":"Colour wave upwards","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["LightKey","Digit5"],"fn":false,"hold":0,"g":"light","t":"颜色循环","tEn":"Colour cycle","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["LightKey","Digit6"],"fn":false,"hold":0,"g":"light","t":"按键涟漪","tEn":"Ripple","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["LightKey","Digit7"],"fn":false,"hold":0,"g":"light","t":"呼吸","tEn":"Breathing","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["LightKey","Digit8"],"fn":false,"hold":0,"g":"light","t":"自定义灯效 1","tEn":"Custom effect 1","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["LightKey","Digit9"],"fn":false,"hold":0,"g":"light","t":"自定义灯效 2","tEn":"Custom effect 2","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["LightKey","Digit0"],"fn":false,"hold":0,"g":"light","t":"常亮青蓝色","tEn":"Solid cyan","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["LightKey","Minus"],"fn":false,"hold":0,"g":"light","t":"灯效变慢","tEn":"Effect slower","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["LightKey","Equal"],"fn":false,"hold":0,"g":"light","t":"灯效变快","tEn":"Effect faster","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["WinLockKey"],"fn":false,"hold":0,"g":"sys","t":"锁/解锁 Win 和菜单键","tEn":"Lock Win + Menu","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["LightSpeedKey"],"fn":false,"hold":0,"g":"link","t":"切到 2.4G 接收器","tEn":"Use the receiver","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["BluetoothKey"],"fn":false,"hold":0,"g":"link","t":"切到蓝牙","tEn":"Use Bluetooth","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["BluetoothKey"],"fn":false,"hold":3,"g":"link","t":"进入蓝牙配对","tEn":"Bluetooth pairing","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["MediaTrackPrevious"],"fn":false,"hold":0,"g":"media","t":"上一曲","tEn":"Previous track","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["MediaPlayPause"],"fn":false,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play / pause","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["MediaTrackNext"],"fn":false,"hold":0,"g":"media","t":"下一曲","tEn":"Next track","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["AudioVolumeMute"],"fn":false,"hold":0,"g":"media","t":"静音","tEn":"Mute","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["M1","M2","M3"],"fn":false,"hold":0,"g":"sys","t":"切换板载配置 1–3","tEn":"Onboard profile 1–3","modes":["win"],"danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["MacroRecord"],"fn":false,"hold":0,"g":"other","t":"录制宏","tEn":"Macro","modes":["win"],"danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://www.logitech.com/assets/65840/3/g915-lightspeed-wireless-rgb-mechanical-gaming-keyboard-qsg.pdf","kind":"official-manual","note":"G915 说明书英文第 3–13 页：各按钮、灯效数字、M 键、蓝牙配对"},
+  {"url":"https://github.com/pwr-Solaar/Solaar/tree/master/docs/devices","kind":"third-party","note":"USB 编号（只核对编号）"}
+ ],
+ "conflicts": [],
+ "unknown": ["官方说明书没有写任何 Fn 组合","录好的宏存到哪个 G 键：按 MR 后先按 G 键再敲内容，最后再按 MR"]
+}

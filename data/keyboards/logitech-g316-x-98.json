@@ -1,0 +1,44 @@
+{
+ "id": "logitech-g316-x-98",
+ "brand": "罗技",
+ "brandEn": "Logitech",
+ "name": "罗技 G316 X 98",
+ "nameEn": "Logitech G316 X 98",
+ "aliases": ["G316 X 8K","YU0104","YU0092"],
+ "type": "mechanical",
+ "layout": "96",
+ "keys": 96,
+ "knob": true,
+ "rows": [
+  [["Esc",1,"Escape"],["",0.5],["F1",1,"F1"],["F2",1,"F2"],["F3",1,"F3"],["F4",1,"F4"],["",0.5],["F5",1,"F5"],["F6",1,"F6"],["F7",1,"F7"],["F8",1,"F8"],["",0.5],["F9",1,"F9"],["F10",1,"F10"],["F11",1,"F11"],["F12",1,"F12"],["",0.5],["Del",1,"Delete"],["",1.5],["旋钮",1,"Knob"],["",1]],
+  [["`",1,"Backquote"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["",0.5],["Num",1,"NumLock"],["/",1,"NumpadDivide"],["*",1,"NumpadMultiply"],["-",1,"NumpadSubtract"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["",0.5],["7",1,"Numpad7"],["8",1,"Numpad8"],["9",1,"Numpad9"],["+",1,"NumpadAdd"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["",0.5],["4",1,"Numpad4"],["5",1,"Numpad5"],["6",1,"Numpad6"],["",1]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",1.75,"ShiftRight"],["",0.25],["↑",1,"ArrowUp"],["",0.25],["1",1,"Numpad1"],["2",1,"Numpad2"],["3",1,"Numpad3"],["Ent",1,"NumpadEnter"]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1,"AltRight"],["Fn",1,"Fn"],["Ctrl",1,"ControlRight"],["",0.25],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"],["",0.25],["0",1,"Numpad0"],[".",1,"NumpadDecimal"],["",1]]
+ ],
+ "usb": [
+  {"vid":1133,"pid":null,"productName":null,"via":"usb","shared":true,"source":"046D 是罗技自己的厂商编号；没有找到可靠的产品编号"}
+ ],
+ "modes": [],
+ "variants": "本文件是 98 键的 G316 X 98；国行 G316 X（8K 有线）是同一布局、同一张键位表。G316（不带 X）和 75 键的 G316 X 75 各有一份。另有一个旋钮：转动调音量，长按 1.5 秒进入模式选择。",
+ "combos": [
+  {"k":["F1"],"fn":true,"hold":0,"g":"other","t":"自定义快捷键开关","tEn":"FKC hotkey","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F7"],"fn":true,"hold":0,"g":"other","t":"配置文件 1","tEn":"Profile 1","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F8"],"fn":true,"hold":0,"g":"other","t":"配置文件 2","tEn":"Profile 2","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F9"],"fn":true,"hold":0,"g":"other","t":"向上翻页","tEn":"Page Up","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F10"],"fn":true,"hold":0,"g":"other","t":"向下翻页","tEn":"Page Down","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F11"],"fn":true,"hold":0,"g":"other","t":"Insert","tEn":"Insert","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F12"],"fn":true,"hold":0,"g":"screen","t":"截图","tEn":"Screenshot","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Knob"],"fn":false,"hold":0,"g":"media","t":"静音","tEn":"Mute","danger":false,"src":[1],"sure":"manual"},
+  {"k":["Knob"],"fn":false,"hold":1.5,"g":"other","t":"选旋钮模式","tEn":"Knob mode select","danger":false,"src":[1],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://www.logitech.com/content/dam/support/g-keyboards/g316-x-98/g316-x-98-amr.pdf","kind":"official-manual","note":"G316 X 98 说明书：7 个 Fn 快捷键"},
+  {"url":"https://support.logi.com/hc/en-us/articles/33889312134039","kind":"official-page","note":"旋钮的四种模式"},
+  {"url":"https://support.logi.com/hc/zh-cn/articles/33764573566103","kind":"official-page","note":"国行 G316 X 入门指南：同一张 Fn 表"},
+  {"url":"https://support.logi.com/hc/en-us/articles/40743231059223","kind":"official-page","note":"恢复出厂的按键顺序"}
+ ],
+ "conflicts": [],
+ "unknown": ["恢复出厂：插着线依次按 Esc、O、Esc、O、Esc、B，再拔线重插；这是一串按键，不是组合键，所以没放进键位表。","游戏模式是屏幕旁的单独开关，不在键盘图里","没有可靠出处的产品编号"]
+}

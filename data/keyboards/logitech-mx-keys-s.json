@@ -5,9 +5,11 @@
  "name": "罗技 MX Keys S",
  "nameEn": "Logitech MX Keys S",
  "aliases": [
-  "MX Keys S",
-  "Logitech MX Keys S"
- ],
+    "MX Keys S",
+    "Logitech MX Keys S",
+    "MX Keys S for Business",
+    "MX Keys S Combo"
+  ],
  "type": "scissor",
  "layout": "100",
  "keys": 108,
@@ -149,16 +151,9 @@
   ]
  ],
  "usb": [
-  {
-   "vid": 1133,
-   "pid": null,
-   "productName": null,
-   "via": "2.4g",
-   "brand": true,
-   "shared": true,
-   "source": "046D is Logitech's own vendor id; the receiver does not say which keyboard is behind it"
-  }
- ],
+    {"vid": 1133, "pid": null, "productName": null, "via": "2.4g", "brand": true, "shared": true, "source": "046D is Logitech's own vendor id; the receiver does not say which keyboard is behind it"},
+    {"vid": 1133, "pid": 45944, "productName": "MX KEYS S", "via": "bt", "source": "https://github.com/pwr-Solaar/Solaar/tree/master/docs/devices"}
+  ],
  "modes": [
   {
    "id": "win",
@@ -169,7 +164,7 @@
    "label": "Mac"
   }
  ],
- "variants": "本文件是全尺寸 MX Keys S（型号 Y-R0073）。初代 MX Keys 的 F3 起图标不同；MX Keys S for Mac 键帽印刷不同；MX Keys Mini 是另一款。F 键行默认是媒体键。背光时长、自动亮度和自定义键要用 Logi Options+。",
+ "variants": "本文件是全尺寸 MX Keys S（型号 Y-R0073）。初代 MX Keys 的 F3 起图标不同；MX Keys S for Mac 单独一份；MX Keys Mini 是另一款。F 键行默认是媒体键。背光时长、自动亮度和自定义键要用 Logi Options+。",
  "combos": [
   {
    "k": [
@@ -577,8 +572,8 @@
  ],
  "conflicts": [],
  "unknown": [
-  "F 键行和右上角各键按官方产品图的图标判读，官方页没有文字表",
-  "菜单键上另印的小图标（像 Scroll Lock）按法没有官方文字，未收录",
-  "Fn 加字母切换 PC/Mac 布局：官方的组合键文章只点名初代 MX Keys 等，没写 S，未收录"
- ]
+    "F 键行和右上角各键按官方产品图的图标判读，官方页没有文字表",
+    "菜单键上另印的小图标（像 Scroll Lock）按法没有官方文字，未收录",
+    "Fn 加字母切换 PC/Mac 布局：官方的组合键文章只点名初代 MX Keys 等，没写 S，未收录"
+  ]
 }
