@@ -77,6 +77,7 @@ export function forOs(layout, os, swaps, { sent, rightWin = 'AltRight' } = {}) {
 /* fixed: this board never trades Alt and Win/Cmd. rightWin: what its one key right of the space bar is on Windows, when not Alt. */
 export const boardFor = (kb, os) => forOs(kb.layout, os, !kb.fixed && kb.modes.some(m => m.id === 'mac'), kb);
 
+const HAN = /[\u4e00-\u9fff]/;   // twice as wide as a letter
 const NAMES = { ArrowUp:'↑', ArrowDown:'↓', ArrowLeft:'←', ArrowRight:'→', Escape:'Esc', Backquote:'`', Minus:'-', Equal:'=', BracketLeft:'[', BracketRight:']', Backslash:'\\', Semicolon:';', Quote:"'", Comma:',', Period:'.', Slash:'/', PageUp:'PgUp', PageDown:'PgDn', Insert:'Ins', PrintScreen:'PrtSc', CapsLock:'Caps', ControlLeft:'Ctrl', ControlRight:'Ctrl', ShiftLeft:'Shift', ShiftRight:'Shift', ContextMenu:'Menu', NumpadAdd:'+', NumpadSubtract:'-', NumpadMultiply:'*', NumpadDivide:'/', NumpadEnter:'Enter', NumpadDecimal:'.' };
 /* own: use the words printed on this keyboard, for its own shortcuts */
 export function keyName(code, layout, lang = 'zh', os = 'win', own = false) {
@@ -114,7 +115,7 @@ export function board({ layout, marks = new Map(), held = new Set(['Fn']), mods 
     const m = marks.get(k.code), on = held.has(k.code), slim = k.w < .7; // no room for more than its own symbol
     const cls = `${on ? 'hold' : m ? 'on' : mods && isMod(k.code) ? 'mod' : 'none'} c${capOf(skin, k.at || k.code)}${k.w === 1 && k.h === 1 ? ' one-unit' : ''}${m?.fn ? ' fn' : ''}${m?.act != null && !on && can(m.act) ? ' act' : ''}`;
     const text = m && !on && !slim ? [].concat(m.text) : [], own = text.join('') === k.l;
-    return `<div class="key ${cls}" data-k="${esc(k.code)}" style="${at(k.x, k.y, k.w, k.h)}"><i><u><span class="l${k.l.length > k.w * 4 ? ' long' : ''}"${k.l.length > 3 ? ` data-s="${esc(k.w < 1.7 ? k.l === 'Ctrl' ? 'Ctl' : k.l.slice(0, 3) : k.l)}"` : ''}>${esc(k.l)}</span>${text.length && !own ? `<span class="f">${text.map(esc).join('<br>')}</span>` : ''}</u></i></div>`;
+    return `<div class="key ${cls}" data-k="${esc(k.code)}" style="${at(k.x, k.y, k.w, k.h)}"><i><u><span class="l${k.l.length > k.w * 4 ? ' long' : ''}"${k.l.length > (HAN.test(k.l) ? 2 : 3) ? ` data-s="${esc(k.w < 1.7 ? k.l === 'Ctrl' ? 'Ctl' : k.l.slice(0, HAN.test(k.l) ? 2 : 3) : k.l)}"` : ''}>${esc(k.l)}</span>${text.length && !own ? `<span class="f">${text.map(esc).join('<br>')}</span>` : ''}</u></i></div>`;
   }).join('');
   return `<div class="case ${skin.shape}${layout.cols > 20 ? ' wide' : ''}" style="${caseVars(skin)}"><div class="plate" style="--cols:${layout.cols};--rows:${layout.rows}">${(skin.parts || []).map(([kind, x, y, w, h, color]) => `<div class="part ${kind}" style="${at(x, y, w, h)}${color ? `;--part:${color}` : ''}"></div>`).join('')}${keys}</div></div>`;
 }

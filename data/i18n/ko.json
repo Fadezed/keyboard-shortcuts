@@ -4618,5 +4618,29 @@
 "Office / game mode": [
 "사무/게임 모드 전환",
 "모드 전환"
+],
+"Previous side effect": [
+"이전 측면 조명 효과",
+"측면 이전"
+],
+"Next side effect": [
+"다음 측면 조명 효과",
+"측면 다음"
+],
+"Apps": [
+"앱 보기",
+"앱"
+],
+"Mute / next effect": [
+"음소거/다음 조명 효과",
+"음소거 효과"
+],
+"Type F1–F9": [
+"F1–F9 입력",
+"F1–F9"
+],
+"Unlock Win key": [
+"Win 키 잠금 해제",
+"Win 해제"
 ]
 }

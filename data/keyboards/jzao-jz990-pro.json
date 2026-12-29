@@ -36,10 +36,11 @@
     {"k":["ArrowDown"],"fn":true,"hold":0,"g":"light","t":"背光调暗","tEn":"Backlight dimmer","modes":["win","mac"],"danger":false,"src":[0],"sure":"one"},
     {"k":["ArrowRight"],"fn":true,"hold":0,"g":"light","t":"灯效加快","tEn":"Effect faster","modes":["win","mac"],"danger":false,"src":[0],"sure":"one"},
     {"k":["ArrowLeft"],"fn":true,"hold":0,"g":"light","t":"灯效减慢","tEn":"Effect slower","modes":["win","mac"],"danger":false,"src":[0],"sure":"one"},
-    {"k":["ShiftRight"],"fn":true,"hold":0,"g":"side","t":"切换侧灯灯效","tEn":"Side light effect","modes":["win","mac"],"danger":false,"src":[0],"sure":"one"},
-    {"k":["Slash"],"fn":true,"hold":0,"g":"side","t":"切换侧灯颜色","tEn":"Side light color","modes":["win","mac"],"danger":false,"src":[0],"sure":"one"},
-    {"k":["AltRight"],"fn":true,"hold":0,"g":"side","t":"切换侧灯亮度","tEn":"Side light brightness","modes":["win","mac"],"danger":false,"src":[0],"sure":"one"},
+    {"k":["ShiftRight"],"fn":true,"hold":0,"g":"side","t":"切换侧灯灯效","tEn":"Side light effect","modes":["win","mac"],"danger":false,"src":[0,1],"sure":"manual"},
+    {"k":["Slash"],"fn":true,"hold":0,"g":"side","t":"切换侧灯颜色","tEn":"Side light color","modes":["win","mac"],"danger":false,"src":[0,1],"sure":"manual"},
+    {"k":["AltRight"],"fn":true,"hold":0,"g":"side","t":"切换侧灯亮度","tEn":"Side light brightness","modes":["win","mac"],"danger":false,"src":[0,1],"sure":"manual"},
     {"k":["Period"],"fn":true,"hold":0,"g":"side","t":"切换侧灯速度","tEn":"Side light speed","modes":["win","mac"],"danger":false,"src":[0],"sure":"one"},
+    {"k":["KeyB"],"fn":true,"hold":0,"g":"other","t":"查看电量","tEn":"Battery level","modes":["win","mac"],"danger":false,"src":[1],"sure":"manual"},
     {"k":["MetaLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定或解锁 Win","tEn":"Lock / unlock Win key","modes":["win","mac"],"danger":false,"src":[0],"sure":"one"},
     {"k":["KeyW"],"fn":true,"hold":0,"g":"sys","t":"切到 Windows","tEn":"Windows mode","modes":["win","mac"],"danger":false,"src":[0],"sure":"one"},
     {"k":["KeyE"],"fn":true,"hold":0,"g":"sys","t":"切到 Mac","tEn":"Mac mode","modes":["win","mac"],"danger":false,"src":[0],"sure":"one"},
@@ -80,11 +81,18 @@
       "url": "https://www.cnblogs.com/keythree/articles/19711452",
       "kind": "third-party",
       "note": "博客园用户整理的 JZ990 Pro 说明：接口、配对、灯效和全部组合键，附产品图"
+    },
+    {
+      "url": "https://item.jd.com/100255681024.html",
+      "kind": "official-page",
+      "note": "京东京造自营详情页：侧灯灯效、颜色、亮度和查电量的图文说明"
     }
   ],
-  "conflicts": [],
+  "conflicts": [
+    "切换侧灯速度：那份整理写 Fn+.，官方详情页的图上看着是 Fn+,，图太小没能再放大核对，这里先按整理"
+  ],
   "unknown": [
-    "只查到一份第三方整理，没找到京造官方说明书",
+    "官方详情页只写了侧灯和查电量，其余组合键只有一份第三方整理，没找到官方说明书",
     "恢复默认设置不会清掉已配对的蓝牙记录，这是那份整理写的，没有第二处能核对"
   ]
 }

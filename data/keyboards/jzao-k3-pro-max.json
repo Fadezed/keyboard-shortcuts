@@ -1,0 +1,83 @@
+{
+  "id": "jzao-k3-pro-max",
+  "brand": "京造",
+  "brandEn": "J.ZAO",
+  "name": "京造 K3 Pro Max",
+  "nameEn": "J.ZAO K3 Pro Max",
+  "aliases": [
+    "京东京造 K3 Pro Max",
+    "K3 Pro Max",
+    "K3 Pro Max 鎏砂白",
+    "K3 Pro Max 鎏金黑"
+  ],
+  "type": "mechanical",
+  "layout": "75",
+  "keys": 83,
+  "knob": true,
+  "rows": [
+    [["Esc",1,"Escape"],["F1",1,"F1"],["F2",1,"F2"],["F3",1,"F3"],["F4",1,"F4"],["F5",1,"F5"],["F6",1,"F6"],["F7",1,"F7"],["F8",1,"F8"],["F9",1,"F9"],["F10",1,"F10"],["F11",1,"F11"],["F12",1,"F12"],["Ins",1,"Insert"],["Del",1,"Delete"],["旋钮",1,"Knob"]],
+    [["`",1,"Backquote"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["Home",1,"Home"]],
+    [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["End",1,"End"]],
+    [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["截图",1,"PrintScreen"]],
+    [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",1.75,"ShiftRight"],["↑",1,"ArrowUp"],["",1]],
+    [["Ctrl",1.25,"ControlLeft"],["Option",1.25,"AltLeft"],["Command",1.25,"MetaLeft"],["Space",6.25,"Space"],["Command",1,"MetaRight"],["Fn",1,"Fn"],["Ctrl",1,"ControlRight"],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"]]
+  ],
+  "usb": [],
+  "modes": [{"id":"win","label":"Windows"},{"id":"mac","label":"Mac"}],
+  "variants": "82 键加一个旋钮的三模矮轴，鎏砂白和鎏金黑按键相同。旋钮转动调音量，按下静音。Mac 模式下 F1–F12 直接按就是多媒体功能，按住 Fn 才是 F1–F12。K3、K3 Max、K3 Ultra 是另外的型号，没有按本文件算。",
+  "combos": [
+    {"k":["Knob"],"fn":false,"hold":0,"g":"media","t":"静音","tEn":"Mute","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["Digit1","Digit2","Digit3"],"fn":true,"hold":4,"g":"link","t":"蓝牙配对","tEn":"Bluetooth pairing","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual","each":true},
+    {"k":["Digit1","Digit2","Digit3"],"fn":true,"hold":0,"g":"link","t":"切到蓝牙 1–3","tEn":"Bluetooth 1–3","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual","each":true},
+    {"k":["Digit4"],"fn":true,"hold":4,"g":"link","t":"2.4G 配对","tEn":"2.4G pairing","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["Digit4"],"fn":true,"hold":0,"g":"link","t":"切到 2.4G","tEn":"Switch to 2.4G","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["Tab"],"fn":true,"hold":0,"g":"light","t":"开关背光","tEn":"Backlight on/off","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["KeyQ"],"fn":true,"hold":0,"g":"light","t":"下一个灯效","tEn":"Next effect","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["KeyW"],"fn":true,"hold":0,"g":"light","t":"背光调亮","tEn":"Backlight brighter","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["KeyS"],"fn":true,"hold":0,"g":"light","t":"背光调暗","tEn":"Backlight dimmer","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["KeyT"],"fn":true,"hold":0,"g":"light","t":"灯效加快","tEn":"Effect faster","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["KeyG"],"fn":true,"hold":0,"g":"light","t":"灯效减慢","tEn":"Effect slower","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["F1"],"fn":true,"hold":0,"g":"screen","t":"屏幕调暗","tEn":"Screen dimmer","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["F2"],"fn":true,"hold":0,"g":"screen","t":"屏幕调亮","tEn":"Screen brighter","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["F3"],"fn":true,"hold":0,"g":"screen","t":"多屏显示","tEn":"Multiple displays","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["F4"],"fn":true,"hold":0,"g":"other","t":"打开资源管理器","tEn":"File Explorer","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["F5"],"fn":true,"hold":0,"g":"light","t":"背光调暗","tEn":"Backlight dimmer","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["F6"],"fn":true,"hold":0,"g":"light","t":"背光调亮","tEn":"Backlight brighter","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["F7"],"fn":true,"hold":0,"g":"media","t":"上一曲","tEn":"Previous track","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["F8"],"fn":true,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play / pause","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["F9"],"fn":true,"hold":0,"g":"media","t":"下一曲","tEn":"Next track","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["F10"],"fn":true,"hold":0,"g":"media","t":"静音","tEn":"Mute","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["F11"],"fn":true,"hold":0,"g":"media","t":"音量减","tEn":"Volume down","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["F12"],"fn":true,"hold":0,"g":"media","t":"音量加","tEn":"Volume up","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["F1"],"fn":false,"hold":0,"g":"screen","t":"屏幕调暗","tEn":"Screen dimmer","modes":["mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["F2"],"fn":false,"hold":0,"g":"screen","t":"屏幕调亮","tEn":"Screen brighter","modes":["mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["F3"],"fn":false,"hold":0,"g":"other","t":"切换窗口","tEn":"Switch windows","modes":["mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["F4"],"fn":false,"hold":0,"g":"other","t":"回到桌面","tEn":"Show desktop","modes":["mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["F5","F6"],"fn":false,"hold":0,"g":"light","t":"调背光亮度","tEn":"Backlight brightness","modes":["mac"],"danger":false,"src":[0],"sure":"manual","each":true},
+    {"k":["F7"],"fn":false,"hold":0,"g":"media","t":"上一曲","tEn":"Previous track","modes":["mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["F8"],"fn":false,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play / pause","modes":["mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["F9"],"fn":false,"hold":0,"g":"media","t":"下一曲","tEn":"Next track","modes":["mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["F10"],"fn":false,"hold":0,"g":"media","t":"静音","tEn":"Mute","modes":["mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["F11"],"fn":false,"hold":0,"g":"media","t":"音量减","tEn":"Volume down","modes":["mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["F12"],"fn":false,"hold":0,"g":"media","t":"音量加","tEn":"Volume up","modes":["mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["F1","F2","F3","F4","F5","F6","F7","F8","F9","F10","F11","F12"],"fn":true,"hold":0,"g":"other","t":"输出 F1–F12","tEn":"Type F1–F12","modes":["mac"],"danger":false,"src":[0],"sure":"manual","each":true}
+  ],
+  "sources": [
+    {
+      "url": "https://item.jd.com/100274690973.html",
+      "kind": "official-page",
+      "note": "京东京造自营详情页（鎏砂白）：Windows、Mac 和通用组合键的完整表格，也有正面图"
+    },
+    {
+      "url": "https://item.jd.com/100283943087.html",
+      "kind": "official-page",
+      "note": "同款鎏金黑的详情页"
+    }
+  ],
+  "conflicts": [
+    "详情页的 Mac 表写 F5 加亮、F6 减暗，Windows 表写 F5 减暗、F6 加亮，正好相反；Mac 这里只写“调背光亮度”"
+  ],
+  "unknown": [
+    "详情页没写恢复出厂设置"
+  ]
+}
