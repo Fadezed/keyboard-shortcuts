@@ -1,0 +1,752 @@
+{
+ "id": "lenovo-gk10l",
+ "brand": "联想",
+ "brandEn": "Lenovo",
+ "name": "联想极光 GK10L 机械键盘（87 键）",
+ "nameEn": "Lenovo GK10L",
+ "aliases": [
+  "极光 GK10L",
+  "联想 GK10L"
+ ],
+ "type": "mechanical",
+ "layout": "80",
+ "keys": 87,
+ "knob": false,
+ "rows": [
+  [
+   [
+    "Esc",
+    1,
+    "Escape"
+   ],
+   [
+    "",
+    1
+   ],
+   [
+    "F1",
+    1,
+    "F1"
+   ],
+   [
+    "F2",
+    1,
+    "F2"
+   ],
+   [
+    "F3",
+    1,
+    "F3"
+   ],
+   [
+    "F4",
+    1,
+    "F4"
+   ],
+   [
+    "",
+    0.5
+   ],
+   [
+    "F5",
+    1,
+    "F5"
+   ],
+   [
+    "F6",
+    1,
+    "F6"
+   ],
+   [
+    "F7",
+    1,
+    "F7"
+   ],
+   [
+    "F8",
+    1,
+    "F8"
+   ],
+   [
+    "",
+    0.5
+   ],
+   [
+    "F9",
+    1,
+    "F9"
+   ],
+   [
+    "F10",
+    1,
+    "F10"
+   ],
+   [
+    "F11",
+    1,
+    "F11"
+   ],
+   [
+    "F12",
+    1,
+    "F12"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "PrtSc",
+    1,
+    "PrintScreen"
+   ],
+   [
+    "ScrLk",
+    1,
+    "ScrollLock"
+   ],
+   [
+    "Pause",
+    1,
+    "Pause"
+   ]
+  ],
+  [
+   [
+    "`",
+    1,
+    "Backquote"
+   ],
+   [
+    "1",
+    1,
+    "Digit1"
+   ],
+   [
+    "2",
+    1,
+    "Digit2"
+   ],
+   [
+    "3",
+    1,
+    "Digit3"
+   ],
+   [
+    "4",
+    1,
+    "Digit4"
+   ],
+   [
+    "5",
+    1,
+    "Digit5"
+   ],
+   [
+    "6",
+    1,
+    "Digit6"
+   ],
+   [
+    "7",
+    1,
+    "Digit7"
+   ],
+   [
+    "8",
+    1,
+    "Digit8"
+   ],
+   [
+    "9",
+    1,
+    "Digit9"
+   ],
+   [
+    "0",
+    1,
+    "Digit0"
+   ],
+   [
+    "-",
+    1,
+    "Minus"
+   ],
+   [
+    "=",
+    1,
+    "Equal"
+   ],
+   [
+    "Backspace",
+    2,
+    "Backspace"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "Ins",
+    1,
+    "Insert"
+   ],
+   [
+    "Home",
+    1,
+    "Home"
+   ],
+   [
+    "PgUp",
+    1,
+    "PageUp"
+   ]
+  ],
+  [
+   [
+    "Tab",
+    1.5,
+    "Tab"
+   ],
+   [
+    "Q",
+    1,
+    "KeyQ"
+   ],
+   [
+    "W",
+    1,
+    "KeyW"
+   ],
+   [
+    "E",
+    1,
+    "KeyE"
+   ],
+   [
+    "R",
+    1,
+    "KeyR"
+   ],
+   [
+    "T",
+    1,
+    "KeyT"
+   ],
+   [
+    "Y",
+    1,
+    "KeyY"
+   ],
+   [
+    "U",
+    1,
+    "KeyU"
+   ],
+   [
+    "I",
+    1,
+    "KeyI"
+   ],
+   [
+    "O",
+    1,
+    "KeyO"
+   ],
+   [
+    "P",
+    1,
+    "KeyP"
+   ],
+   [
+    "[",
+    1,
+    "BracketLeft"
+   ],
+   [
+    "]",
+    1,
+    "BracketRight"
+   ],
+   [
+    "\\",
+    1.5,
+    "Backslash"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "Del",
+    1,
+    "Delete"
+   ],
+   [
+    "End",
+    1,
+    "End"
+   ],
+   [
+    "PgDn",
+    1,
+    "PageDown"
+   ]
+  ],
+  [
+   [
+    "Caps",
+    1.75,
+    "CapsLock"
+   ],
+   [
+    "A",
+    1,
+    "KeyA"
+   ],
+   [
+    "S",
+    1,
+    "KeyS"
+   ],
+   [
+    "D",
+    1,
+    "KeyD"
+   ],
+   [
+    "F",
+    1,
+    "KeyF"
+   ],
+   [
+    "G",
+    1,
+    "KeyG"
+   ],
+   [
+    "H",
+    1,
+    "KeyH"
+   ],
+   [
+    "J",
+    1,
+    "KeyJ"
+   ],
+   [
+    "K",
+    1,
+    "KeyK"
+   ],
+   [
+    "L",
+    1,
+    "KeyL"
+   ],
+   [
+    ";",
+    1,
+    "Semicolon"
+   ],
+   [
+    "'",
+    1,
+    "Quote"
+   ],
+   [
+    "Enter",
+    2.25,
+    "Enter"
+   ],
+   [
+    "",
+    3.25
+   ]
+  ],
+  [
+   [
+    "Shift",
+    2.25,
+    "ShiftLeft"
+   ],
+   [
+    "Z",
+    1,
+    "KeyZ"
+   ],
+   [
+    "X",
+    1,
+    "KeyX"
+   ],
+   [
+    "C",
+    1,
+    "KeyC"
+   ],
+   [
+    "V",
+    1,
+    "KeyV"
+   ],
+   [
+    "B",
+    1,
+    "KeyB"
+   ],
+   [
+    "N",
+    1,
+    "KeyN"
+   ],
+   [
+    "M",
+    1,
+    "KeyM"
+   ],
+   [
+    ",",
+    1,
+    "Comma"
+   ],
+   [
+    ".",
+    1,
+    "Period"
+   ],
+   [
+    "/",
+    1,
+    "Slash"
+   ],
+   [
+    "Shift",
+    2.75,
+    "ShiftRight"
+   ],
+   [
+    "",
+    1.25
+   ],
+   [
+    "↑",
+    1,
+    "ArrowUp"
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  [
+   [
+    "Ctrl",
+    1.25,
+    "ControlLeft"
+   ],
+   [
+    "Win",
+    1.25,
+    "MetaLeft"
+   ],
+   [
+    "Alt",
+    1.25,
+    "AltLeft"
+   ],
+   [
+    "Space",
+    6.25,
+    "Space"
+   ],
+   [
+    "Alt",
+    1.25,
+    "AltRight"
+   ],
+   [
+    "Fn",
+    1.25,
+    "Fn"
+   ],
+   [
+    "Menu",
+    1.25,
+    "ContextMenu"
+   ],
+   [
+    "Ctrl",
+    1.25,
+    "ControlRight"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "←",
+    1,
+    "ArrowLeft"
+   ],
+   [
+    "↓",
+    1,
+    "ArrowDown"
+   ],
+   [
+    "→",
+    1,
+    "ArrowRight"
+   ]
+  ]
+ ],
+ "usb": [],
+ "variants": "87 键有线款，右侧 Menu 键是一键服务键。104 键的 GK20L 另有一份。",
+ "combos": [
+  {
+   "k": [
+    "Escape"
+   ],
+   "fn": true,
+   "hold": 3,
+   "g": "sys",
+   "t": "恢复出厂设置",
+   "tEn": "Factory reset",
+   "danger": true,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Insert"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "切换背光灯效",
+   "tEn": "Next effect",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ArrowUp"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "背光调亮",
+   "tEn": "Backlight brighter",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ArrowDown"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "背光调暗",
+   "tEn": "Backlight dimmer",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ArrowLeft"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "灯效减慢",
+   "tEn": "Effect slower",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ArrowRight"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "灯效加快",
+   "tEn": "Effect faster",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F3"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "打开邮箱",
+   "tEn": "Mail",
+   "danger": false,
+   "src": [
+    1
+   ],
+   "sure": "one"
+  },
+  {
+   "k": [
+    "F4"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "打开计算器",
+   "tEn": "Calculator",
+   "danger": false,
+   "src": [
+    1
+   ],
+   "sure": "one"
+  },
+  {
+   "k": [
+    "F5"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "打开此电脑",
+   "tEn": "My computer",
+   "danger": false,
+   "src": [
+    1
+   ],
+   "sure": "one"
+  },
+  {
+   "k": [
+    "F6"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "打开播放器",
+   "tEn": "Media player",
+   "danger": false,
+   "src": [
+    1
+   ],
+   "sure": "one"
+  },
+  {
+   "k": [
+    "F7"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "上一首",
+   "tEn": "Previous track",
+   "danger": false,
+   "src": [
+    1
+   ],
+   "sure": "one"
+  },
+  {
+   "k": [
+    "F8"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "播放/暂停",
+   "tEn": "Play/Pause",
+   "danger": false,
+   "src": [
+    1
+   ],
+   "sure": "one"
+  },
+  {
+   "k": [
+    "F9"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "下一首",
+   "tEn": "Next track",
+   "danger": false,
+   "src": [
+    1
+   ],
+   "sure": "one"
+  },
+  {
+   "k": [
+    "F11"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "音量减",
+   "tEn": "Volume down",
+   "danger": false,
+   "src": [
+    1
+   ],
+   "sure": "one"
+  },
+  {
+   "k": [
+    "F12"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "音量加",
+   "tEn": "Volume up",
+   "danger": false,
+   "src": [
+    1
+   ],
+   "sure": "one"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://iknow.lenovo.com.cn/detail/424572",
+   "kind": "official-manual",
+   "note": "极光 GK10L 说明书 PDF"
+  },
+  {
+   "url": "https://iknow.lenovo.com.cn/detail/424572",
+   "kind": "official-manual",
+   "note": "说明书键位图：F3–F12 按键帽图标录，正文没有逐条写"
+  }
+ ],
+ "conflicts": [
+  "按键帽图标录：F3–F12 的多媒体功能，正文没有逐条写"
+ ],
+ "unknown": [
+  "F1、F2 印的亮度图标分不清哪个是调亮",
+  "F10 印的喇叭图标可能是静音，正文没有写"
+ ]
+}

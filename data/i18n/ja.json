@@ -5531,6 +5531,10 @@
 "プリセットライト 1–5",
 "プリセット"
 ],
+"Switch to 2.4G (CW200 set)": [
+"2.4G に切り替え（CW200 セット）",
+"2.4G"
+],
 "Wireless pairing": [
 "無線をペアリングし直す",
 "再ペア設定"
@@ -5542,5 +5546,457 @@
 "Volume / mute": [
 "回して音量、押してミュート",
 "音量/消音"
+],
+"Repeat rate 1x": [
+"キーリピート 1 倍速",
+"反復 1倍"
+],
+"Repeat rate 2x": [
+"キーリピート 2 倍速",
+"反復 2倍"
+],
+"Repeat rate 3x": [
+"キーリピート 3 倍速",
+"反復 3倍"
+],
+"Repeat rate 4x": [
+"キーリピート 4 倍速",
+"反復 4倍"
+],
+"Repeat rate 8x": [
+"キーリピート 8 倍速",
+"反復 8倍"
+],
+"Rapid fire": [
+"連射モード",
+"連射"
+],
+"Swap two keys": [
+"2つのキーを入れ替える",
+"キー入替"
+],
+"Exit swap / macro mode": [
+"キー入れ替え・マクロ記録を終了",
+"終了"
+],
+"Action Center": [
+"アクションセンターを開く",
+"通知"
+],
+"Connect wireless devices": [
+"ワイヤレスデバイスに接続",
+"接続"
+],
+"Matrix display brighter": [
+"ドットマトリクス表示を明るく",
+"表示 明るく"
+],
+"Matrix display dimmer": [
+"ドットマトリクス表示を暗く",
+"表示 暗く"
+],
+"Breathing light on/off": [
+"ブリージングライトのオン/オフ",
+"呼吸ライト"
+],
+"Enter macro mode": [
+"マクロ記録モードに入る",
+"マクロ記録"
+],
+"USB port on/off": [
+"USB パススルーのオン/オフ",
+"USBポート"
+],
+"Project screen": [
+"画面の映写モードを選ぶ",
+"映写"
+],
+"Game lighting 1–2": [
+"ゲーム用ライト 1–2",
+"ゲーム灯 1–2"
+],
+"FPS lighting": [
+"FPS 用ライト",
+"FPS 灯"
+],
+"CF lighting": [
+"CF 用ライト",
+"CF 灯"
+],
+"COD lighting": [
+"COD 用ライト",
+"COD 灯"
+],
+"RTS lighting": [
+"RTS 用ライト",
+"RTS 灯"
+],
+"LOL lighting": [
+"LOL 用ライト",
+"LOL 灯"
+],
+"Racing lighting": [
+"レース用ライト",
+"レース灯"
+],
+"NBA lighting": [
+"NBA 用ライト",
+"NBA 灯"
+],
+"Zone lighting": [
+"エリア別ライト",
+"エリア灯"
+],
+"Custom lighting 1–2": [
+"カスタムライト 1–2",
+"自作灯 1–2"
+],
+"Start recording lighting": [
+"カスタムライトの記録を開始",
+"灯の記録"
+],
+"Save lighting": [
+"カスタムライトを保存",
+"灯を保存"
+],
+"Hide desktop icons": [
+"デスクトップのアイコンを隠す",
+"アイコン 非表示"
+],
+"Stop loading page": [
+"ページの読み込みを中止",
+"読込中止"
+],
+"Lighting group": [
+"ライト効果のグループを切り替え",
+"灯グループ"
+],
+"Effect moves left": [
+"エフェクトを左向きに",
+"左へ流す"
+],
+"Effect moves right": [
+"エフェクトを右向きに",
+"右へ流す"
+],
+"SysRq": [
+"SysRq キー",
+"SysRq"
+],
+"Break": [
+"Break キー",
+"Break"
+],
+"Copilot": [
+"Copilot を開く",
+"Copilot"
+],
+"Screen left": [
+"画面の表示を左へ",
+"画面 左"
+],
+"Screen right": [
+"画面の表示を右へ",
+"画面 右"
+],
+"Screen confirm": [
+"画面で決定",
+"画面 決定"
+],
+"Switch Windows / Android / iOS": [
+"Windows / Android / iOS を切り替え",
+"OS 切替"
+],
+"Bluetooth settings": [
+"Bluetooth 設定を開く",
+"BT 設定"
+],
+"Keyboard settings": [
+"キーボード設定を開く",
+"キー設定"
+],
+"Custom action": [
+"自分で決めた機能",
+"カスタム"
+],
+"Unpair and pair again": [
+"ペアリングを解除してやり直す",
+"再ペア"
+],
+"Snap windows side by side": [
+"ウィンドウを左右に並べる",
+"左右 分割"
+],
+"Switch laptop power mode": [
+"ノート PC の性能モードを切り替え",
+"性能モード"
+],
+"Lenovo Hotkey app": [
+"Lenovo Hotkey を開く",
+"Hotkey"
+],
+"Knob: volume": [
+"ノブを音量調整に",
+"ノブ 音量"
+],
+"Knob: backlight": [
+"ノブを明るさ調整に",
+"ノブ 明るさ"
+],
+"Knob: media": [
+"ノブを再生操作に",
+"ノブ 再生"
+],
+"Knob: zoom": [
+"ノブを拡大縮小に",
+"ノブ 拡大"
+],
+"White test light": [
+"白色ライトでテスト",
+"白灯テスト"
+],
+"Lock Win and Menu": [
+"Win キーとメニューキーをロック",
+"Win ロック"
+],
+"Switch desktop": [
+"デスクトップを切り替え",
+"画面切替"
+],
+"Scroll Lock LED": [
+"Scroll Lock ランプのオン/オフ",
+"SCL ランプ"
+],
+"Office lighting": [
+"仕事用ライト配置",
+"仕事用"
+],
+"Lighting profile": [
+"ライト設定を切り替え",
+"ライト切替"
+],
+"Switch macro set": [
+"マクロセットを切り替え",
+"組切替"
+],
+"Lock media keys": [
+"メディアキーをロック",
+"メディア錠"
+],
+"Cycle 7 colors": [
+"7 色を自動で切り替え",
+"7色循環"
+],
+"Breathe faster": [
+"呼吸ライトを速く",
+"呼吸 速く"
+],
+"Breathe slower": [
+"呼吸ライトを遅く",
+"呼吸 遅く"
+],
+"Steady / breathing": [
+"常時点灯／呼吸を切り替え",
+"点灯/呼吸"
+],
+"Cycle 9 effects": [
+"9 種類のライト効果を切り替え",
+"9種切替"
+],
+"Record macro 1–3": [
+"マクロ 1–3 を記録",
+"記録"
+],
+"Game lighting 1–5": [
+"ゲーム用ライト 1–5",
+"ゲーム灯"
+],
+"Knob light effect": [
+"ノブのライト効果を切り替え",
+"ノブ灯"
+],
+"Screen menu": [
+"画面メニューを切り替え",
+"画面メニュー"
+],
+"Confirm on screen": [
+"画面の項目を決定",
+"決定"
+],
+"Lights off": [
+"ライトを消す",
+"消灯"
+],
+"Dot display mode": [
+"ドット表示のモード切替",
+"ドット切替"
+],
+"Key highlight effect": [
+"キー位置を示すライト",
+"位置ライト"
+],
+"Key repeat rate": [
+"キーリピート速度を切り替える",
+"連打速度"
+],
+"Game lighting 1": [
+"ゲーム用ライト 1",
+"ゲーム光1"
+],
+"Game lighting 2": [
+"ゲーム用ライト 2",
+"ゲーム光2"
+],
+"Game lighting 3": [
+"ゲーム用ライト 3",
+"ゲーム光3"
+],
+"Game lighting 4": [
+"ゲーム用ライト 4",
+"ゲーム光4"
+],
+"Game lighting 5": [
+"ゲーム用ライト 5",
+"ゲーム光5"
+],
+"Game lighting 6": [
+"ゲーム用ライト 6",
+"ゲーム光6"
+],
+"Game lighting 7": [
+"ゲーム用ライト 7",
+"ゲーム光7"
+],
+"Game lighting 8": [
+"ゲーム用ライト 8",
+"ゲーム光8"
+],
+"Touch bar on/off": [
+"タッチバーのオン/オフ",
+"タッチバー"
+],
+"Front light colour": [
+"前面ライトの色を切り替える",
+"前灯の色"
+],
+"Speaker quieter": [
+"内蔵スピーカーの音を小さくする",
+"音を小さく"
+],
+"Speaker louder": [
+"内蔵スピーカーの音を大きくする",
+"音を大きく"
+],
+"Key sound": [
+"キー音の種類を切り替える",
+"キー音切替"
+],
+"Charging light on/off": [
+"充電ランプのオン/オフ",
+"充電ランプ"
+],
+"Screen menu: confirm": [
+"画面メニューの決定",
+"画面 決定"
+],
+"Screen menu: previous": [
+"画面メニューの前の項目",
+"画面 前へ"
+],
+"Screen menu: next": [
+"画面メニューの次の項目",
+"画面 次へ"
+],
+"Screen home": [
+"画面のホームに戻る",
+"画面ホーム"
+],
+"Office mode M1": [
+"オフィスモード M1",
+"事務 M1"
+],
+"Game mode M2": [
+"ゲームモード M2",
+"ゲーム M2"
+],
+"Esports mode M3": [
+"eスポーツモード M3",
+"競技 M3"
+],
+"Custom mode M4": [
+"カスタムモード M4",
+"自作 M4"
+],
+"Auto-cycle effects": [
+"ライト効果を自動で順に切り替える",
+"自動切替"
+],
+"Switch key mode": [
+"キーモードを切り替える",
+"モード"
+],
+"Open official website": [
+"公式サイトを開く",
+"公式サイト"
+],
+"Lenovo service page": [
+"Lenovo のサービスページを開く",
+"サービス"
+],
+"Voice typing (Win+H)": [
+"音声入力を開く（Win+H）",
+"音声入力"
+],
+"Mic": [
+"マイク",
+"マイク"
+],
+"Custom effect 4": [
+"カスタム効果 4",
+"自作光4"
+],
+"Custom effect 5": [
+"カスタム効果 5",
+"自作光5"
+],
+"Effect group M1": [
+"ライト効果グループ M1",
+"光効果M1"
+],
+"Effect group M2": [
+"ライト効果グループ M2",
+"光効果M2"
+],
+"Effect group M3": [
+"ライト効果グループ M3",
+"光効果M3"
+],
+"Effect group M4": [
+"ライト効果グループ M4",
+"光効果M4"
+],
+"Effect group M5": [
+"ライト効果グループ M5",
+"光効果M5"
+],
+"Effect group M6": [
+"ライト効果グループ M6",
+"光効果M6"
+],
+"Lock Win and Menu keys": [
+"Win キーとメニューキーをロック",
+"Winロック"
+],
+"Flowing / spectrum": [
+"流光とスペクトラムを切り替え",
+"流光切替"
+],
+"Custom game lighting": [
+"カスタムのゲーム用ライト",
+"ゲーム光"
+],
+"LED test": [
+"LED テスト",
+"LED検査"
 ]
 }

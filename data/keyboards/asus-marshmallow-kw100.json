@@ -1,0 +1,53 @@
+{
+ "id": "asus-marshmallow-kw100",
+ "brand": "华硕",
+ "brandEn": "ASUS",
+ "name": "华硕 棉花糖键盘 KW100",
+ "nameEn": "ASUS Marshmallow Keyboard KW100",
+ "aliases": ["ASUS KW100","华硕 KW100","ASUS Marshmallow Combo CW200","ASUS CW200","华硕 棉花糖键鼠套装 CW200"],
+ "type": "scissor",
+ "layout": "75",
+ "keys": 80,
+ "knob": false,
+ "rows": [
+  [["Esc",0.89,"Escape"],["F1",0.89,"F1"],["F2",0.89,"F2"],["F3",0.89,"F3"],["F4",0.89,"F4"],["F5",0.89,"F5"],["F6",0.89,"F6"],["F7",0.89,"F7"],["F8",0.89,"F8"],["F9",0.89,"F9"],["F10",0.89,"F10"],["F11",0.89,"F11"],["F12",0.89,"F12"],["PrtSc",0.89,"PrintScreen"],["Ins",0.89,"Insert"],["Del",0.9,"Delete"]],
+  [["`",0.65,"Backquote"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",1.6,"Backspace"]],
+  [["Tab",1.2,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.05,"Backslash"]],
+  [["Caps",1.5,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",1.75,"Enter"]],
+  [["Shift",2,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",2.25,"ShiftRight"]],
+  [["Ctrl",1,"ControlLeft"],["Fn",1,"Fn"],["Win",1,"MetaLeft"],["Alt",1,"AltLeft"],["Space",5,"Space"],["Alt",1,"AltRight"],["Copilot",1,"LaunchAssistant"],["←",1,"ArrowLeft"],["↑",0.5,"ArrowUp"],["↓",0.5,"ArrowDown"],["→",1.25,"ArrowRight"]]
+ ],
+ "usb": [],
+ "modes": [{"id":"win","label":"Windows"},{"id":"mac","label":"Mac"}],
+ "variants": "本文件对应蓝牙小键盘 KW100，也适用于键鼠套装 CW200 里的键盘：配列和功能键相同，CW200 多一个 2.4G 频道（Fn+4）。F4、F5 在 Windows 上是切换应用和搜索，在 Mac 上是启动台和聚焦搜索。",
+ "combos": [
+  {"k":["Escape"],"fn":true,"hold":0,"g":"sys","t":"F 键锁定开关","tEn":"Toggle Fn lock","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F1"],"fn":true,"hold":0,"g":"media","t":"静音","tEn":"Mute","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F2"],"fn":true,"hold":0,"g":"media","t":"音量减","tEn":"Volume down","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F3"],"fn":true,"hold":0,"g":"media","t":"音量加","tEn":"Volume up","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F4"],"fn":true,"hold":0,"g":"other","t":"切换应用","tEn":"App switcher","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F4"],"fn":true,"hold":0,"g":"other","t":"启动台","tEn":"Launchpad","modes":["mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F5"],"fn":true,"hold":0,"g":"other","t":"搜索","tEn":"Search","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F7"],"fn":true,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play/Pause","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F6"],"fn":true,"hold":0,"g":"media","t":"上一首","tEn":"Previous track","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F8"],"fn":true,"hold":0,"g":"media","t":"下一首","tEn":"Next track","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F11"],"fn":true,"hold":0,"g":"sys","t":"切到 Windows 布局","tEn":"Windows layout","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F12"],"fn":true,"hold":0,"g":"sys","t":"切到 macOS 布局","tEn":"macOS layout","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F9"],"fn":true,"hold":0,"g":"other","t":"后退","tEn":"Back","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F10"],"fn":true,"hold":0,"g":"other","t":"前进","tEn":"Forward","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit1","Digit2","Digit3"],"fn":true,"hold":0,"g":"link","t":"切换蓝牙 1–3","tEn":"Switch Bluetooth 1–3","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["Digit1","Digit2","Digit3"],"fn":true,"hold":3,"g":"link","t":"蓝牙配对","tEn":"Bluetooth pairing","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["Digit4"],"fn":true,"hold":0,"g":"link","t":"切到 2.4G（CW200 套装）","tEn":"Switch to 2.4G (CW200 set)","modes":["win","mac"],"danger":false,"src":[1],"sure":"manual"},
+  {"k":["ArrowLeft"],"fn":true,"hold":0,"g":"other","t":"Home 键","tEn":"Home","modes":["win","mac"],"danger":false,"src":[2],"sure":"manual"},
+  {"k":["ArrowRight"],"fn":true,"hold":0,"g":"other","t":"End 键","tEn":"End","modes":["win","mac"],"danger":false,"src":[2],"sure":"manual"},
+  {"k":["ArrowUp"],"fn":true,"hold":0,"g":"other","t":"上翻页","tEn":"Page Up","modes":["win","mac"],"danger":false,"src":[2],"sure":"manual"},
+  {"k":["ArrowDown"],"fn":true,"hold":0,"g":"other","t":"下翻页","tEn":"Page Down","modes":["win","mac"],"danger":false,"src":[2],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://dlcdnets.asus.com/pub/ASUS/Accessory/Keyboard/ASUS_Mashmallow_Keyboard_KW100/Q27137_KW100_QSG_827x275mm_QSG_V6_WEB.pdf","kind":"official-manual","note":"快速使用指南 V6（KW100）：键盘快捷键、蓝牙配对"},
+  {"url":"https://dlcdnets.asus.com/pub/ASUS/Accessory/Keyboard_Mouse/CW200/Q28081_CW200_826X309mm_QSG_WEB.pdf","kind":"official-manual","note":"快速使用指南（CW200）：键盘快捷键、2.4G 频道"},
+  {"url":"https://www.asus.com/accessories/keyboards/asus-keyboard/asus-marshmallow-keyboard-kw100/","kind":"official-page","note":"产品图：方向键上印的 Home、End、PgUp、PgDn"}
+ ],
+ "conflicts": [],
+ "unknown": ["USB 编号","Fn+4 长按能否重新配对 2.4G"]
+}

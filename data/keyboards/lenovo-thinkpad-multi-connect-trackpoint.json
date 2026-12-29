@@ -1,0 +1,36 @@
+{
+ "id": "lenovo-thinkpad-multi-connect-trackpoint",
+ "brand": "联想",
+ "brandEn": "Lenovo",
+ "name": "ThinkPad 小红点多功能蓝牙键盘",
+ "nameEn": "ThinkPad Multi Connect Bluetooth Keyboard with TrackPoint",
+ "aliases": ["ThinkPad Multi Connect Bluetooth Keyboard","KT-1525","4X30K12182","小红点多功能蓝牙键盘"],
+ "type": "scissor",
+ "layout": "75",
+ "keys": 84,
+ "knob": false,
+ "rows": [
+  [["Esc",1.35,"Escape"],["静音",0.82,"AudioVolumeMute"],["音量−",0.82,"AudioVolumeDown"],["音量+",0.82,"AudioVolumeUp"],["上一曲",0.82,"MediaTrackPrevious"],["播放",0.82,"MediaPlayPause"],["下一曲",0.82,"MediaTrackNext"],["Back",0.82,"BrowserBack"],["Home",0.82,"BrowserHome"],["菜单",0.82,"ContextMenu"],["搜索",0.82,"BrowserSearch"],["⌨",0.82,"Action2"],["锁屏",0.82,"LockScreen"],["蓝牙1",0.82,"EasySwitch1"],["蓝牙2",0.82,"EasySwitch2"],["蓝牙3",0.82,"EasySwitch3"],["Del",1.35,"Delete"]],
+  [["`",1,"Backquote"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",2.75,"ShiftRight"]],
+  [["Fn",1,"Fn"],["Ctrl",1.25,"ControlLeft"],["Win",1,"MetaLeft"],["Alt",1,"AltLeft"],["Space",4.75,"Space"],["Alt",1,"AltRight"],["PrtSc",1,"PrintScreen"],["Ctrl",1,"ControlRight"],["PgUp",0.5,"PageUp"],["◄",0.5,"ArrowLeft"],["▲",0.5,"ArrowUp"],["▼",0.5,"ArrowDown"],["PgDn",0.5,"PageDown"],["►",0.5,"ArrowRight"]]
+ ],
+ "usb": [],
+ "variants": "能存三台蓝牙设备的 KT-1525。顶上一排没有 F1–F12 字样，默认就是多媒体功能。",
+ "combos": [
+  {"k":["EasySwitch1"],"fn":false,"hold":0,"g":"link","t":"切到蓝牙1","tEn":"Bluetooth 1","danger":false,"src":[0],"sure":"manual"},
+  {"k":["EasySwitch2"],"fn":false,"hold":0,"g":"link","t":"切到蓝牙2","tEn":"Bluetooth 2","danger":false,"src":[0],"sure":"manual"},
+  {"k":["EasySwitch3"],"fn":false,"hold":0,"g":"link","t":"切到蓝牙3","tEn":"Bluetooth 3","danger":false,"src":[0],"sure":"manual"},
+  {"k":["EasySwitch1"],"fn":false,"hold":3,"g":"link","t":"蓝牙1配对","tEn":"Pair Bluetooth 1","danger":false,"src":[0],"sure":"manual"},
+  {"k":["EasySwitch2"],"fn":false,"hold":3,"g":"link","t":"蓝牙2配对","tEn":"Pair Bluetooth 2","danger":false,"src":[0],"sure":"manual"},
+  {"k":["EasySwitch3"],"fn":false,"hold":3,"g":"link","t":"蓝牙3配对","tEn":"Pair Bluetooth 3","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Delete"],"fn":true,"hold":0,"g":"sys","t":"切换电脑/手机系统","tEn":"Switch Windows / Android / iOS","danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://iknow.lenovo.com.cn/detail/147372","kind":"official-manual","note":"小红点多功能蓝牙键盘使用说明"}
+ ],
+ "conflicts": [],
+ "unknown": ["顶排其他键的功能按图标标在键帽上，说明书没有逐条写"]
+}

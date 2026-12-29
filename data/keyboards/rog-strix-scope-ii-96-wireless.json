@@ -8,7 +8,12 @@
   "ROG 游侠 2 96",
   "游侠2 96",
   "ROG X901",
-  "Scope II 96"
+  "Scope II 96",
+  "ROG 游侠 2 98",
+  "游侠2 98",
+  "ROG Strix Scope II 96 RX Wireless",
+  "游侠2 RX 98 无线版",
+  "ROG X902"
  ],
  "type": "mechanical",
  "layout": "96",
@@ -134,8 +139,11 @@
    ["", 1]
   ]
  ],
- "usb": [],
- "variants": "本文件是三模 96% 的 ROG Strix Scope II 96 Wireless（型号 X901，机械轴，按美式布局画）。Scope II 96 RX Wireless、Scope II、Scope II RX 不适用。右上角的功能键和滚轮不用按 Fn，不在图上。",
+ "usb": [
+  {"vid": 2821, "pid": 6830, "productName": null, "via": "usb", "source": "https://gitlab.com/CalcProgrammer1/OpenRGB/-/raw/master/Controllers/AsusAuraUSBController/AsusAuraKeyboardController/AsusAuraKeyboardControllerDetect.cpp"},
+  {"vid": 2821, "pid": 7032, "productName": null, "via": "usb", "source": "https://gitlab.com/CalcProgrammer1/OpenRGB/-/raw/master/Controllers/AsusAuraUSBController/AsusAuraKeyboardController/AsusAuraKeyboardControllerDetect.cpp"}
+ ],
+ "variants": "本文件是三模 96% 的 ROG Strix Scope II 96 Wireless（型号 X901，机械轴，按美式布局画）；RX 光轴的 Scope II 96 RX Wireless（X902，USB 编号 0B05:1B78）说明书键表相同，也适用。Scope II、Scope II RX 是有线全尺寸，不适用。右上角的功能键和滚轮不用按 Fn，不在图上。",
  "combos": [
   {
    "k": [
@@ -588,7 +596,8 @@
    "url": "https://dlcdnets.asus.com/pub/ASUS/Accessory/Keyboard/ROG_Strix_Scope_II_96_Wireless/Q22452_ROG_STRIX_SCOPE_II_96_WIRELESS_QSG_V2_WEB.pdf",
    "kind": "official-manual",
    "note": "快速使用指南 V2：组合键表、F 区功能表、蓝牙配对、键位图"
-  }
+  },
+  {"url": "https://dlcdnets.asus.com/pub/ASUS/Accessory/Keyboard/ROG_Strix_Scope_II_96_RX_Wireless_Optical_Gaming_Keyboard/Q24224_X902_ROG_STRIX_SCOPE_II_96_RX_WIRELESS_QSG_V2_WEB.pdf", "kind": "official-manual", "note": "Scope II 96 RX Wireless（X902）快速使用指南：键表相同"}
  ],
  "conflicts": [],
  "unknown": [

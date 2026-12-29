@@ -1,0 +1,43 @@
+{
+ "id": "lenovo-xiaoxin-k1s",
+ "brand": "联想",
+ "brandEn": "Lenovo",
+ "name": "联想小新 K1S 机械键盘（68 键）",
+ "nameEn": "Lenovo Xiaoxin K1S",
+ "aliases": ["小新 K1S","小新 K1S 键鼠套装","Xiaoxin K1S"],
+ "type": "mechanical",
+ "layout": "65",
+ "keys": 68,
+ "knob": false,
+ "rows": [
+  [["Esc",1,"Escape"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["Del",1,"Delete"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["PrtSc",1,"PrintScreen"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["PgUp",1,"PageUp"]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",1.75,"ShiftRight"],["↑",1,"ArrowUp"],["PgDn",1,"PageDown"]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1,"AltRight"],["Fn",1,"Fn"],["Ctrl",1,"ControlRight"],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"]]
+ ],
+ "usb": [],
+ "variants": "68 键 2.4G 款。",
+ "combos": [
+  {"k":["Tab"],"fn":true,"hold":0,"g":"sys","t":"F 键锁定开关","tEn":"Toggle Fn lock","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Semicolon"],"fn":true,"hold":0,"g":"media","t":"静音","tEn":"Mute","danger":false,"src":[0],"sure":"manual"},
+  {"k":["BracketLeft"],"fn":true,"hold":0,"g":"media","t":"音量减","tEn":"Volume down","danger":false,"src":[0],"sure":"manual"},
+  {"k":["BracketRight"],"fn":true,"hold":0,"g":"media","t":"音量加","tEn":"Volume up","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Quote"],"fn":true,"hold":0,"g":"media","t":"麦克风静音","tEn":"Mute microphone","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyP"],"fn":true,"hold":0,"g":"screen","t":"切换投影模式","tEn":"Project screen","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyL"],"fn":true,"hold":0,"g":"sys","t":"锁定电脑屏幕","tEn":"Lock screen","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyO"],"fn":true,"hold":0,"g":"other","t":"窗口左右分屏","tEn":"Snap windows side by side","danger":false,"src":[0],"sure":"manual"},
+  {"k":["PageUp"],"fn":true,"hold":0,"g":"media","t":"上一首","tEn":"Previous track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["PageDown"],"fn":true,"hold":0,"g":"media","t":"下一首","tEn":"Next track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyQ"],"fn":true,"hold":0,"g":"sys","t":"切换电脑性能模式","tEn":"Switch laptop power mode","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Escape"],"fn":true,"hold":0,"g":"other","t":"波浪键 ~","tEn":"Tilde key","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyS"],"fn":true,"hold":0,"g":"other","t":"打开联想超级热键","tEn":"Lenovo Hotkey app","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit1","Digit2","Digit3","Digit4","Digit5","Digit6","Digit7","Digit8","Digit9","Digit0","Minus","Equal"],"fn":true,"hold":0,"g":"other","t":"输出 F1–F12","tEn":"Type F1–F12","danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["Escape","Equal"],"fn":false,"hold":true,"g":"link","t":"2.4G 配对","tEn":"2.4G pairing","danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://iknow.lenovo.com.cn/detail/421934","kind":"official-manual","note":"小新 K1S 套装说明书 PDF"}
+ ],
+ "conflicts": ["说明书文字写 Fn+Home 是剪贴板历史、Fn+End 是播放/暂停，但键位图和实物没有 Home、End 键；图上播放/暂停印在 PrtSc 上","键位图上 PgUp 印的像下一首、PgDn 像上一首，和文字相反，这里按文字"],
+ "unknown": ["I 键印有设置图标、K 键印有计算器图标，说明书没有写"]
+}

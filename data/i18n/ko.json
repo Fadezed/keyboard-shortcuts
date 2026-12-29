@@ -5531,6 +5531,10 @@
 "프리셋 조명 1–5",
 "프리셋"
 ],
+"Switch to 2.4G (CW200 set)": [
+"2.4G로 전환(CW200 세트)",
+"2.4G"
+],
 "Wireless pairing": [
 "무선 다시 페어링",
 "재페어링"
@@ -5542,5 +5546,457 @@
 "Volume / mute": [
 "돌리면 음량, 누르면 음소거",
 "음량/음소거"
+],
+"Repeat rate 1x": [
+"키 반복 1배속",
+"반복 1배"
+],
+"Repeat rate 2x": [
+"키 반복 2배속",
+"반복 2배"
+],
+"Repeat rate 3x": [
+"키 반복 3배속",
+"반복 3배"
+],
+"Repeat rate 4x": [
+"키 반복 4배속",
+"반복 4배"
+],
+"Repeat rate 8x": [
+"키 반복 8배속",
+"반복 8배"
+],
+"Rapid fire": [
+"연사 모드",
+"연사"
+],
+"Swap two keys": [
+"두 키 서로 바꾸기",
+"키 교환"
+],
+"Exit swap / macro mode": [
+"키 교환·매크로 모드 종료",
+"종료"
+],
+"Action Center": [
+"알림 센터 열기",
+"알림"
+],
+"Connect wireless devices": [
+"무선 장치 연결",
+"연결"
+],
+"Matrix display brighter": [
+"도트 매트릭스 밝게",
+"화면 밝게"
+],
+"Matrix display dimmer": [
+"도트 매트릭스 어둡게",
+"화면 어둡게"
+],
+"Breathing light on/off": [
+"숨쉬기 조명 켜기/끄기",
+"숨쉬기"
+],
+"Enter macro mode": [
+"매크로 기록 모드 시작",
+"매크로"
+],
+"USB port on/off": [
+"USB 패스스루 켜기/끄기",
+"USB 포트"
+],
+"Project screen": [
+"화면 투영 모드 선택",
+"화면 투영"
+],
+"Game lighting 1–2": [
+"게임 조명 1–2",
+"게임 조명 1–2"
+],
+"FPS lighting": [
+"FPS 조명",
+"FPS 조명"
+],
+"CF lighting": [
+"CF 조명",
+"CF 조명"
+],
+"COD lighting": [
+"COD 조명",
+"COD 조명"
+],
+"RTS lighting": [
+"RTS 조명",
+"RTS 조명"
+],
+"LOL lighting": [
+"LOL 조명",
+"LOL 조명"
+],
+"Racing lighting": [
+"레이싱 조명",
+"레이싱 조명"
+],
+"NBA lighting": [
+"NBA 조명",
+"NBA 조명"
+],
+"Zone lighting": [
+"구역 조명",
+"구역 조명"
+],
+"Custom lighting 1–2": [
+"사용자 조명 1–2",
+"사용자 1–2"
+],
+"Start recording lighting": [
+"사용자 조명 녹화 시작",
+"조명 녹화"
+],
+"Save lighting": [
+"사용자 조명 저장",
+"조명 저장"
+],
+"Hide desktop icons": [
+"바탕 화면 아이콘 숨기기",
+"아이콘 숨김"
+],
+"Stop loading page": [
+"페이지 로딩 중지",
+"로딩 중지"
+],
+"Lighting group": [
+"조명 효과 그룹 전환",
+"조명 그룹"
+],
+"Effect moves left": [
+"효과를 왼쪽으로",
+"왼쪽으로"
+],
+"Effect moves right": [
+"효과를 오른쪽으로",
+"오른쪽으로"
+],
+"SysRq": [
+"SysRq 키",
+"SysRq"
+],
+"Break": [
+"Break 키",
+"Break"
+],
+"Copilot": [
+"Copilot 열기",
+"Copilot"
+],
+"Screen left": [
+"화면 왼쪽으로",
+"화면 왼쪽"
+],
+"Screen right": [
+"화면 오른쪽으로",
+"화면 오른쪽"
+],
+"Screen confirm": [
+"화면에서 확인",
+"화면 확인"
+],
+"Switch Windows / Android / iOS": [
+"Windows / Android / iOS 전환",
+"OS 전환"
+],
+"Bluetooth settings": [
+"블루투스 설정 열기",
+"BT 설정"
+],
+"Keyboard settings": [
+"키보드 설정 열기",
+"키 설정"
+],
+"Custom action": [
+"사용자 지정 기능",
+"사용자 기능"
+],
+"Unpair and pair again": [
+"페어링 해제 후 다시 연결",
+"다시 페어링"
+],
+"Snap windows side by side": [
+"창을 좌우로 나누기",
+"좌우 분할"
+],
+"Switch laptop power mode": [
+"노트북 성능 모드 전환",
+"성능 모드"
+],
+"Lenovo Hotkey app": [
+"Lenovo Hotkey 열기",
+"Hotkey"
+],
+"Knob: volume": [
+"노브를 음량으로",
+"노브 음량"
+],
+"Knob: backlight": [
+"노브를 밝기로",
+"노브 밝기"
+],
+"Knob: media": [
+"노브를 재생으로",
+"노브 재생"
+],
+"Knob: zoom": [
+"노브를 확대/축소로",
+"노브 확대"
+],
+"White test light": [
+"흰색 조명 테스트",
+"흰색 테스트"
+],
+"Lock Win and Menu": [
+"Win 키와 메뉴 키 잠금",
+"Win 잠금"
+],
+"Switch desktop": [
+"데스크톱 전환",
+"데스크톱"
+],
+"Scroll Lock LED": [
+"Scroll Lock 표시등 켜기/끄기",
+"SCL 표시등"
+],
+"Office lighting": [
+"사무용 조명",
+"사무 조명"
+],
+"Lighting profile": [
+"조명 프로필 전환",
+"조명 프로필"
+],
+"Switch macro set": [
+"매크로 세트 전환",
+"매크로 세트"
+],
+"Lock media keys": [
+"미디어 키 잠금",
+"미디어 잠금"
+],
+"Cycle 7 colors": [
+"7색 자동 순환",
+"7색 순환"
+],
+"Breathe faster": [
+"숨쉬기 조명 빠르게",
+"숨쉬기 +"
+],
+"Breathe slower": [
+"숨쉬기 조명 느리게",
+"숨쉬기 −"
+],
+"Steady / breathing": [
+"항상 켜짐/숨쉬기 전환",
+"켜짐/숨쉬기"
+],
+"Cycle 9 effects": [
+"9가지 조명 효과 전환",
+"9종 효과"
+],
+"Record macro 1–3": [
+"매크로 1–3 녹화",
+"매크로 녹화"
+],
+"Game lighting 1–5": [
+"게임 조명 1–5",
+"게임 조명"
+],
+"Knob light effect": [
+"노브 조명 효과 전환",
+"노브 조명"
+],
+"Screen menu": [
+"화면 메뉴 전환",
+"화면 메뉴"
+],
+"Confirm on screen": [
+"화면 항목 확인",
+"확인"
+],
+"Lights off": [
+"조명 끄기",
+"조명 끔"
+],
+"Dot display mode": [
+"도트 화면 모드 바꾸기",
+"도트 모드"
+],
+"Key highlight effect": [
+"키 위치 표시 조명",
+"위치 조명"
+],
+"Key repeat rate": [
+"키 반복 속도 바꾸기",
+"반복 속도"
+],
+"Game lighting 1": [
+"게임 조명 1",
+"게임 조명 1"
+],
+"Game lighting 2": [
+"게임 조명 2",
+"게임 조명 2"
+],
+"Game lighting 3": [
+"게임 조명 3",
+"게임 조명 3"
+],
+"Game lighting 4": [
+"게임 조명 4",
+"게임 조명 4"
+],
+"Game lighting 5": [
+"게임 조명 5",
+"게임 조명 5"
+],
+"Game lighting 6": [
+"게임 조명 6",
+"게임 조명 6"
+],
+"Game lighting 7": [
+"게임 조명 7",
+"게임 조명 7"
+],
+"Game lighting 8": [
+"게임 조명 8",
+"게임 조명 8"
+],
+"Touch bar on/off": [
+"터치 바 켜기/끄기",
+"터치 바"
+],
+"Front light colour": [
+"앞쪽 조명 색 바꾸기",
+"앞조명 색"
+],
+"Speaker quieter": [
+"내장 스피커 소리 줄이기",
+"소리 작게"
+],
+"Speaker louder": [
+"내장 스피커 소리 키우기",
+"소리 크게"
+],
+"Key sound": [
+"키 소리 바꾸기",
+"키 소리"
+],
+"Charging light on/off": [
+"충전 표시등 켜기/끄기",
+"충전 표시등"
+],
+"Screen menu: confirm": [
+"화면 메뉴 확인",
+"화면 확인"
+],
+"Screen menu: previous": [
+"화면 메뉴 이전 항목",
+"화면 이전"
+],
+"Screen menu: next": [
+"화면 메뉴 다음 항목",
+"화면 다음"
+],
+"Screen home": [
+"화면 홈으로 돌아가기",
+"화면 홈"
+],
+"Office mode M1": [
+"사무 모드 M1",
+"사무 M1"
+],
+"Game mode M2": [
+"게임 모드 M2",
+"게임 M2"
+],
+"Esports mode M3": [
+"e스포츠 모드 M3",
+"대회 M3"
+],
+"Custom mode M4": [
+"사용자 지정 모드 M4",
+"사용자 M4"
+],
+"Auto-cycle effects": [
+"조명 효과 자동 순환",
+"자동 순환"
+],
+"Switch key mode": [
+"키 모드 바꾸기",
+"모드"
+],
+"Open official website": [
+"공식 웹사이트 열기",
+"공식 사이트"
+],
+"Lenovo service page": [
+"Lenovo 서비스 페이지 열기",
+"서비스"
+],
+"Voice typing (Win+H)": [
+"음성 입력 열기(Win+H)",
+"음성 입력"
+],
+"Mic": [
+"마이크",
+"마이크"
+],
+"Custom effect 4": [
+"사용자 조명 4",
+"내조명4"
+],
+"Custom effect 5": [
+"사용자 조명 5",
+"내조명5"
+],
+"Effect group M1": [
+"조명 효과 그룹 M1",
+"효과 M1"
+],
+"Effect group M2": [
+"조명 효과 그룹 M2",
+"효과 M2"
+],
+"Effect group M3": [
+"조명 효과 그룹 M3",
+"효과 M3"
+],
+"Effect group M4": [
+"조명 효과 그룹 M4",
+"효과 M4"
+],
+"Effect group M5": [
+"조명 효과 그룹 M5",
+"효과 M5"
+],
+"Effect group M6": [
+"조명 효과 그룹 M6",
+"효과 M6"
+],
+"Lock Win and Menu keys": [
+"Win 키와 메뉴 키 잠금",
+"Win 잠금"
+],
+"Flowing / spectrum": [
+"흐름 효과와 스펙트럼 전환",
+"흐름 전환"
+],
+"Custom game lighting": [
+"사용자 게임 조명",
+"게임조명"
+],
+"LED test": [
+"LED 테스트",
+"LED 검사"
 ]
 }

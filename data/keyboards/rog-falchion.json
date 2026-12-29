@@ -368,13 +368,8 @@
   ]
  ],
  "usb": [
-  {
-   "vid": 2821,
-   "pid": 6462,
-   "productName": "ROG FALCHION",
-   "via": "usb",
-   "source": "https://gitlab.com/CalcProgrammer1/OpenRGB/-/issues/2043"
-  }
+  {"vid": 2821, "pid": 6460, "productName": null, "via": "usb", "source": "https://gitlab.com/CalcProgrammer1/OpenRGB/-/raw/master/Controllers/AsusAuraUSBController/AsusAuraKeyboardController/AsusAuraKeyboardControllerDetect.cpp"},
+  {"vid": 2821, "pid": 6462, "productName": "ROG FALCHION", "via": "2.4g", "source": "https://gitlab.com/CalcProgrammer1/OpenRGB/-/issues/2043"}
  ],
  "modes": [
   {
@@ -896,7 +891,6 @@
  ],
  "unknown": [
   "M601 的电量查看组合键（说明书只写电量低于 20% 时指示灯红色呼吸）",
-  "PID 0x193E 是有线还是 2.4G 接收器未确认；另有第三方驱动库提到 0x193C，未核实",
   "固件更新版本是否改过组合键"
  ]
 }

@@ -1,0 +1,49 @@
+{
+ "id": "lenovo-xiaoxin-k1p",
+ "brand": "联想",
+ "brandEn": "Lenovo",
+ "name": "联想小新 K1P 机械键盘（98 键）",
+ "nameEn": "Lenovo Xiaoxin K1P",
+ "aliases": ["小新 K1P","小新 K1P 键鼠套装","Xiaoxin K1P"],
+ "type": "mechanical",
+ "layout": "98",
+ "keys": 98,
+ "knob": false,
+ "rows": [
+  [["Esc",1,"Escape"],["",1],["F1",1,"F1"],["F2",1,"F2"],["F3",1,"F3"],["F4",1,"F4"],["",0.5],["F5",1,"F5"],["F6",1,"F6"],["F7",1,"F7"],["F8",1,"F8"],["",0.5],["F9",1,"F9"],["F10",1,"F10"],["F11",1,"F11"],["F12",1,"F12"],["",0.5],["Del",1,"Delete"],["搜索",1,"BrowserSearch"],["PrtSc",1,"PrintScreen"],["计算器",1,"LaunchApp2"]],
+  [["`",1,"Backquote"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["",0.5],["Num",1,"NumLock"],["/",1,"NumpadDivide"],["*",1,"NumpadMultiply"],["-",1,"NumpadSubtract"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["",0.5],["7",1,"Numpad7"],["8",1,"Numpad8"],["9",1,"Numpad9"],["+",1,"NumpadAdd"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["",0.5],["4",1,"Numpad4"],["5",1,"Numpad5"],["6",1,"Numpad6"],["",1]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",1.75,"ShiftRight"],["",0.25],["↑",1,"ArrowUp"],["",0.25],["1",1,"Numpad1"],["2",1,"Numpad2"],["3",1,"Numpad3"],["Ent",1,"NumpadEnter"]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1,"AltRight"],["Fn",1,"Fn"],["Ctrl",1,"ControlRight"],["",0.25],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"],["",0.25],["0",1,"Numpad0"],[".",1,"NumpadDecimal"],["",1]]
+ ],
+ "usb": [],
+ "variants": "98 键 2.4G 款。右上角的搜索键和计算器键单按直接用。",
+ "combos": [
+  {"k":["Tab"],"fn":true,"hold":0,"g":"sys","t":"F 键锁定开关","tEn":"Toggle Fn lock","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F1"],"fn":true,"hold":0,"g":"media","t":"静音","tEn":"Mute","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F2"],"fn":true,"hold":0,"g":"media","t":"音量减","tEn":"Volume down","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F3"],"fn":true,"hold":0,"g":"media","t":"音量加","tEn":"Volume up","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F4"],"fn":true,"hold":0,"g":"media","t":"麦克风静音","tEn":"Mute microphone","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F5"],"fn":true,"hold":0,"g":"screen","t":"切换投影模式","tEn":"Project screen","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F6"],"fn":true,"hold":0,"g":"sys","t":"锁定电脑屏幕","tEn":"Lock screen","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F7"],"fn":true,"hold":0,"g":"other","t":"剪贴板历史","tEn":"Clipboard history","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F8"],"fn":true,"hold":0,"g":"other","t":"任务视图","tEn":"Task View","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F9"],"fn":true,"hold":0,"g":"other","t":"窗口左右分屏","tEn":"Snap windows side by side","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F10"],"fn":true,"hold":0,"g":"other","t":"显示桌面","tEn":"Show desktop","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F11"],"fn":true,"hold":0,"g":"other","t":"打开文件管理器","tEn":"File Explorer","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F12"],"fn":true,"hold":0,"g":"other","t":"打开设置","tEn":"Settings","danger":false,"src":[0],"sure":"manual"},
+  {"k":["BrowserSearch"],"fn":true,"hold":0,"g":"media","t":"上一首","tEn":"Previous track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["PrintScreen"],"fn":true,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play/Pause","danger":false,"src":[0],"sure":"manual"},
+  {"k":["LaunchApp2"],"fn":true,"hold":0,"g":"media","t":"下一首","tEn":"Next track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyQ"],"fn":true,"hold":0,"g":"sys","t":"切换电脑性能模式","tEn":"Switch laptop power mode","danger":false,"src":[0],"sure":"manual"},
+  {"k":["BrowserSearch"],"fn":false,"hold":0,"g":"other","t":"Windows 搜索","tEn":"Windows Search","danger":false,"src":[0],"sure":"manual"},
+  {"k":["LaunchApp2"],"fn":false,"hold":0,"g":"other","t":"打开计算器","tEn":"Calculator","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyS"],"fn":true,"hold":0,"g":"other","t":"打开联想超级热键","tEn":"Lenovo Hotkey app","danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://iknow.lenovo.com.cn/detail/421725","kind":"official-manual","note":"小新 K1P 套装说明书 PDF"}
+ ],
+ "conflicts": [],
+ "unknown": []
+}

@@ -1,0 +1,53 @@
+{
+ "id": "eweadn-dk68-v2",
+ "brand": "前行者",
+ "brandEn": "EWEADN",
+ "name": "前行者 DK68 V2 磁轴",
+ "nameEn": "EWEADN DK68 V2",
+ "aliases": ["EWEADN DK68V2","前行者 DK68 V2"],
+ "type": "magnetic",
+ "layout": "65",
+ "keys": 67,
+ "knob": false,
+ "rows": [
+  [["Esc",1,"Escape"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["Home",1,"Home"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["Del",1,"Delete"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["PgUp",1,"PageUp"]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",1.75,"ShiftRight"],["↑",1,"ArrowUp"],["PgDn",1,"PageDown"]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1.25,"AltRight"],["Fn",1.25,"Fn"],["",0.5],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"]]
+ ],
+ "usb": [],
+ "variants": "按 Fn+右 Shift 后，Esc 和数字行变成 Esc、F1–F12，再配合 Fn 用多媒体功能；Mac 系统下单按就是多媒体，其中 3、4、5 是调度中心、Siri、应用窗口。不同轴体模式由机身拨杆切换。",
+ "combos": [
+  {"k":["Backslash"],"fn":true,"hold":0,"g":"light","t":"切换背光灯效","tEn":"Next effect","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Enter"],"fn":true,"hold":0,"g":"light","t":"换背光颜色","tEn":"Backlight color","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Backspace"],"fn":true,"hold":0,"g":"light","t":"开关背光","tEn":"Backlight on/off","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowUp"],"fn":true,"hold":0,"g":"light","t":"背光调亮","tEn":"Backlight brighter","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowDown"],"fn":true,"hold":0,"g":"light","t":"背光调暗","tEn":"Backlight dimmer","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowLeft"],"fn":true,"hold":0,"g":"light","t":"灯效减慢","tEn":"Effect slower","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowRight"],"fn":true,"hold":0,"g":"light","t":"灯效加快","tEn":"Effect faster","danger":false,"src":[0],"sure":"manual"},
+  {"k":["CapsLock"],"fn":true,"hold":0,"g":"sys","t":"恢复出厂设置","tEn":"Factory reset","danger":true,"src":[0],"sure":"manual"},
+  {"k":["PageDown"],"fn":true,"hold":0,"g":"side","t":"切换前灯颜色","tEn":"Front light colour","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyA"],"fn":true,"hold":0,"g":"sys","t":"切到 Windows","tEn":"Windows mode","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyS"],"fn":true,"hold":0,"g":"sys","t":"切到 Mac","tEn":"Mac mode","danger":false,"src":[0],"sure":"manual"},
+  {"k":["MetaLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定 Win 键","tEn":"Lock Win key","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ShiftRight"],"fn":true,"hold":0,"g":"sys","t":"数字行变F键","tEn":"Number row as F keys","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit1"],"fn":true,"hold":0,"g":"screen","t":"屏幕调暗","tEn":"Screen dimmer","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit2"],"fn":true,"hold":0,"g":"screen","t":"屏幕调亮","tEn":"Screen brighter","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit3"],"fn":true,"hold":0,"g":"other","t":"打开计算器","tEn":"Calculator","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit4"],"fn":true,"hold":0,"g":"other","t":"打开此电脑","tEn":"My computer","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit5"],"fn":true,"hold":0,"g":"media","t":"打开播放器","tEn":"Media player","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit6"],"fn":true,"hold":0,"g":"media","t":"上一首","tEn":"Previous track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit7"],"fn":true,"hold":0,"g":"media","t":"下一首","tEn":"Next track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit8"],"fn":true,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play/Pause","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit9"],"fn":true,"hold":0,"g":"media","t":"停止播放","tEn":"Stop","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit0"],"fn":true,"hold":0,"g":"media","t":"静音","tEn":"Mute","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Minus"],"fn":true,"hold":0,"g":"media","t":"音量减","tEn":"Volume down","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Equal"],"fn":true,"hold":0,"g":"media","t":"音量加","tEn":"Volume up","danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://file.eweadn.cn/product-pdf/DK68V2%E7%A3%81%E8%BD%B4%E6%9C%89%E7%BA%BF%E7%94%B5%E5%AD%90%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf","kind":"official-manual","note":"官网“DK68V2磁轴有线”说明书：组合键和按键图"}
+ ],
+ "conflicts": ["说明书写“电脑主页”，同系列说明书写“电脑”“我的电脑”，按打开此电脑录"],
+ "unknown": ["右侧编辑键的顺序：线稿没标字，按说明书提到的键和同系列画的","没找到能确认的实物图，外观按说明书线稿画，配色是中性示意","USB 编号"]
+}

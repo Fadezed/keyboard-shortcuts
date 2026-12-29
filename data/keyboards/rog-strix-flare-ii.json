@@ -153,7 +153,9 @@
    ["", 1]
   ]
  ],
- "usb": [],
+ "usb": [
+  {"vid": 2821, "pid": 6654, "productName": null, "via": "usb", "source": "https://gitlab.com/CalcProgrammer1/OpenRGB/-/raw/master/Controllers/AsusAuraUSBController/AsusAuraKeyboardController/AsusAuraKeyboardControllerDetect.cpp"}
+ ],
  "variants": "本文件是有线全尺寸 ROG Strix Flare II（型号 XA08，按美式布局画）。带点阵屏的 Strix Flare II Animate 和初代 Strix Flare 不适用。左上角的音量滚轮、媒体拨杆、亮度键和 Win 锁定键不用按 Fn，不在图上。",
  "combos": [
   {

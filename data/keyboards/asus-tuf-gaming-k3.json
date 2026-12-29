@@ -152,7 +152,9 @@
    ["", 1]
   ]
  ],
- "usb": [],
+ "usb": [
+  {"vid": 2821, "pid": 6475, "productName": null, "via": "usb", "source": "https://gitlab.com/CalcProgrammer1/OpenRGB/-/raw/master/Controllers/AsusAuraUSBController/AsusAuraKeyboardController/AsusAuraKeyboardControllerDetect.cpp"}
+ ],
  "variants": "本文件是有线全尺寸 TUF Gaming K3（型号 RA05，按美式布局画）。TUF Gaming K3 Gen II（RA07，96% 布局）键位不同，K1、K5、K7 也不适用。",
  "combos": [
   {
