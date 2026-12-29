@@ -1,5 +1,6 @@
 import { T, WORDS, word, tx, esc, boardFor, flow, board, kbCombos, kbMarks, fnKeys, kbList, kbSay, kbFilter, modKeys, appItems, appMarks, appList, bestHeld, itemChips, isMod, plainMod, keyName, same } from './render.js';
 import { VIA, isVia, readVia, FULL_ROWS } from './hid.js';
+import { lights } from './lights.js';
 import { match } from './match.js';
 import { PLAIN } from './look.js';
 import APPS from 'virtual:apps';
@@ -109,7 +110,7 @@ function idle() {
   document.querySelectorAll('.hit').forEach(n => n.classList.remove('hit'));
   const a = app(); $('view').classList.remove('soft');
   $('say').className = 'say idle';
-  $('say').innerHTML = a ? '' : esc(T[lang].fnHint);
+  $('say').innerHTML = a ? '' : esc(live() ? T[lang].live : T[lang].fnHint);
 }
 /* soft: only looking, nothing picked */
 function light(codes, idx, html, soft) {
@@ -143,6 +144,15 @@ function pickKey(code, keep, soft) {
   light([code], hits.map(h => h[1]), hits.length ? hits.map(([c]) => kbSay(c, layout, lang, os, code)).join('') : none, soft);
 }
 function restore() { if (peek) { peek = null; paint(); } if (pin && !phys) pin(); else idle(); }
+/* The keyboard on the desk does it too, when it is one that lets a page change its lights. */
+let lamps = null; const live = () => !!lamps && !app() && combos.some(c => c.act && lamps.can(c.act));
+async function press(hits) {
+  // Only a cap that stands for one thing, and that a light.
+  const [c] = hits; if (app() || hits.length !== 1 || !c.act || !lamps?.can(c.act)) return;
+  let done = false; try { done = await lamps.press(c.act); } catch (e) { console.warn(e); }
+  if (!done) $('say').textContent = L('键盘没有回应', 'The keyboard did not answer');
+}
+async function wire(d, proto) { try { lamps = await lights(d, proto); } catch (e) { console.warn(e); } if (lamps && $('say').classList.contains('idle')) idle(); }
 /* On a phone the board stays on top and the answer is the row itself. */
 const showRow = () => { if (innerWidth <= 760) $('groups').querySelector('.row.hit')?.scrollIntoView({ block:'center', behavior:matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); };
 const toggle = code => { const m = plainMod(code), was = now(); phys = peek = pin = null; held = was.includes(m) ? was.filter(x => x !== m) : [...was, m]; paint(); idle(); };
@@ -159,9 +169,9 @@ if ($('view')) {
   addEventListener('resize', () => ['tabs', 'filter'].forEach(id => edges($(id))));
   const hover = matchMedia('(hover:hover)').matches;
   const row = e => e.target.closest('[data-i]'), key = e => e.target.closest('[data-k]');
-  $('groups').onclick = e => row(e) && pickRow(+row(e).dataset.i, true);
+  $('groups').onclick = e => { if (row(e)) { const i = +row(e).dataset.i; pickRow(i, true); press([combos[i]]); } };
   $('groups').onfocusin = e => row(e) && e.target.matches(':focus-visible') && pickRow(+row(e).dataset.i, true);
-  $('board').onclick = e => { const k = key(e); if (!k) return; if (app() && isMod(k.dataset.k)) return toggle(k.dataset.k); if (!/^Fn2?$/.test(k.dataset.k)) { pickKey(k.dataset.k, true); showRow(); } };
+  $('board').onclick = e => { const k = key(e); if (!k) return; if (app() && isMod(k.dataset.k)) return toggle(k.dataset.k); if (!/^Fn2?$/.test(k.dataset.k)) { const hits = combos.filter(c => c.k?.includes(k.dataset.k) && (!group || c.g === group)); pickKey(k.dataset.k, true); showRow(); press(hits); } };
   if (hover) {
     $('groups').onmouseover = e => row(e) && pickRow(+row(e).dataset.i, false, true);
     $('board').onmouseover = e => { const k = key(e); if (k?.classList.contains('on')) pickKey(k.dataset.k, false, true); };
@@ -267,7 +277,7 @@ async function identify(list, quiet) {
   let failed = '';
   if (via) {
     if (!quiet) ask(L('正在读取 ', 'Reading ') + name, { list:false, go:false });
-    try { open(await readVia(via, lang, isMac)); if (!quiet || tab('kb:lit') !== 'via') sweep(); $('name').textContent = name; document.title = name; return; }
+    try { const own = await readVia(via, lang, isMac); lamps = null; open(own); wire(via, own.proto); if (!quiet || tab('kb:lit') !== 'via') sweep(); $('name').textContent = name; document.title = name; return; }
     catch (e) { console.warn(e); failed = e.message === 'empty' ? L('没读到 {name} 的 Fn 组合键，搜一下型号', '{name} has no Fn combos we can read. Search for the model', name) : L('{name} 没有回应，插上数据线再试', '{name} did not answer. Plug in the cable and try again', name); }
   }
   // A VIA board that stays silent (often: on Bluetooth) may still be one we know by name.

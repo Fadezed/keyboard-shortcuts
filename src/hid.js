@@ -1,16 +1,18 @@
-// Talks to the keyboard over WebHID. Read only: a VIA command outside READ_ONLY is never sent.
+// Talks to the keyboard over WebHID. Recognising one only reads: a VIA command outside READ_ONLY is not sent. Clicking a light key on the page is the one thing that writes, see lights.js.
 export const VIA = { usagePage:0xFF60, usage:0x61 };
 const READ_ONLY = new Set([0x01, 0x04, 0x11]);      // protocol version, one key, layer count
 export const isVia = d => d.collections.some(c => c.usagePage === VIA.usagePage && c.usage === VIA.usage);
 
-function link(d) {
-  const end = Date.now() + 20000;                   // a board that answers, but slowly, must not hold the page
+/* A board that has no such thing answers 0xFF: null. */
+export function link(d, allowed = READ_ONLY, most = 20000) {
+  const end = Date.now() + most;                   // a board that answers, but slowly, must not hold the page
   return (cmd, ...args) => new Promise((ok, bad) => {
-    if (!READ_ONLY.has(cmd)) return bad(new Error('blocked command ' + cmd));
+    if (!allowed.has(cmd)) return bad(new Error('blocked command ' + cmd));
     if (Date.now() > end) return bad(new Error('timeout'));
+    const asked = cmd === 0x08 ? args.slice(0, args[0] < 8 ? 2 : 1) : args;   // the answer is written over the rest of the question
     const out = new Uint8Array(32); out.set([cmd, ...args]);
     const done = f => v => { clearTimeout(t); d.removeEventListener('inputreport', on); f(v); };
-    const on = e => { const b = new Uint8Array(e.data.buffer, e.data.byteOffset, e.data.byteLength); if (b[0] === cmd && args.every((a, i) => b[i + 1] === a)) done(ok)(b); };
+    const on = e => { const b = new Uint8Array(e.data.buffer, e.data.byteOffset, e.data.byteLength); if ((b[0] === cmd || b[0] === 0xFF && cmd >= 7) && asked.every((a, i) => b[i + 1] === a)) done(ok)(b[0] === cmd ? b : null); };
     const t = setTimeout(() => done(bad)(new Error('timeout ' + cmd)), 1000);
     d.addEventListener('inputreport', on); d.sendReport(0, out).catch(done(bad));
   });
@@ -28,6 +30,7 @@ export async function readVia(d, lang, isMac) {
     for (let l = 1; l < layers; l++) { map[l] = []; for (const [r, c] of cells) map[l].push(await get(l, r, c)); }
     const kb = fromKeymap(d.productName || 'VIA', renumber(map, proto), cells, lang, isMac, d.vendorId === 0x3434);
     if (!kb.combos.length || !kb.layout.keys.length) throw new Error('empty');
+    kb.proto = proto;
     return kb;
   } finally { await d.close(); }
 }
@@ -71,7 +74,7 @@ import { shape } from './shape.js';
 const say = s => { const [t, tEn] = s.split('|'); return { t, tEn:word(tEn) }; };
 function meaning(k, lang, isMac) {
   if (MEDIA[k]) return { g:k >= 0xBD || k === 0xB4 ? 'screen' : 'media', ...say(MEDIA[k]) };
-  if (LIGHT[k]) return { g:'light', ...say(LIGHT[k]) };
+  if (LIGHT[k]) return { g:'light', act:k, ...say(LIGHT[k]) };
   if (LINK[k]) return { g:'link', ...say(LINK[k]), danger:k === 0x7792 };
   if (SYS[k]) return { g:'sys', ...say(SYS[k]) };
   if (k === 0x7C00) return { g:'sys', t:'进入刷机模式', tEn:word('Enter bootloader'), danger:true };

@@ -25,7 +25,13 @@ export function look(skin) {
   return { accent, accentPrint, paper, link:until(skin.accent, mix(paper, skin.accent, .1), '#000000', 4.95), caps, names };
 }
 export const pageVars = skin => { const l = look(skin); return `--accent:${l.accent};--on-accent:${l.accentPrint};--link:${l.link};--paper:${l.paper}`; };
-export const caseVars = skin => `--shell:${skin.case[0]};--edge:${skin.case[1]};--floor:${skin.plate};` + look(skin).caps.map((c, i) => `--c${i}:${c.cap};--p${i}:${c.print};--d${i}:${c.dim};--f${i}:${c.fn}`).join(';');
+/* The case, a little apart from most of its caps: black on black is still a keyboard. */
+export const bodyOf = skin => {
+  const cap = look(skin).caps[0].cap, c = mix(skin.case[0], skin.case[1], .55), ways = ['#ffffff', '#000000'].map(t => until(c, cap, t, 1.32));
+  if (lum(c) < lum(cap)) ways.reverse();
+  return ways.find(w => contrast(w, cap) >= 1.32) || c;
+};
+export const caseVars = skin => `--body:${bodyOf(skin)};--shell:${skin.case[0]};--edge:${skin.case[1]};` + look(skin).caps.map((c, i) => `--c${i}:${c.cap};--p${i}:${c.print};--d${i}:${c.dim};--f${i}:${c.fn}`).join(';');
 export function capOf(skin, code) {
   let at = 'base';
   for (const [name, words] of Object.entries(skin.on)) if (words.split(' ').some(w => SETS[w] ? SETS[w].test(code) : w === code)) at = name;

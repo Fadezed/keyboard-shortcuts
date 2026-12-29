@@ -570,7 +570,7 @@
    "fn": true,
    "hold": 0,
    "g": "screen",
-   "t": "截图（PrtSc）",
+   "t": "截图 PrtSc",
    "tEn": "Print Screen",
    "danger": false,
    "src": [

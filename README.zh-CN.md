@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>键盘快捷键</h1>
+  <h1>fnkeys 键盘快捷键</h1>
   <p><b>认出接在电脑上的键盘，把它的 Fn 组合键标在键盘图上。</b></p>
   <p><a href="https://fnkeys.app/zh/">打开网页</a> · <a href="#加一款键盘">加一款键盘</a> · <a href="README.md">English</a></p>
   <a href="https://fnkeys.app/zh/"><img src="assets/og-zh.png" width="760" alt="网页上画出的键盘，背光和蓝牙的快捷键标在键帽上"></a>
@@ -15,7 +15,7 @@
 
 ## 会对键盘做什么
 
-只读。对 VIA 键盘只发三条读取命令，别的命令一律不发（见 `src/hid.js`）。键盘的信息不会离开这个网页。
+识别时只读（见 `src/hid.js`）。在页面上点灯光快捷键，VIA 和 Vial 键盘会当场照做：开关、灯效、颜色、亮度、快慢（见 `src/lights.js`）。这些改动不保存，拔掉重插就回到原来的灯光；别的设置一律写不进去。键盘的信息不会离开这个网页。
 
 ## 在自己电脑上跑
 
@@ -46,6 +46,7 @@ npm run dev
 | `src/render.js` | 画键盘和列表，构建时和网页里都用它 |
 | `src/match.js` | 判断设备是哪个型号 |
 | `src/hid.js` | 读 VIA 键盘的键位 |
+| `src/lights.js` | 点灯光键时改 VIA、Vial 键盘的灯 |
 | `src/skins.js` | 每款键盘的样子 |
 | `src/look.js` | 由样子算出页面用的颜色 |
 | `src/mini.js` | 首页的键盘小图 |

@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Keyboard Shortcuts</h1>
+  <h1>fnkeys</h1>
   <p><b>Identifies the keyboard you have plugged in and shows its Fn shortcuts on a picture of it.</b></p>
   <p><a href="https://fnkeys.app/">Open it</a> · <a href="#add-a-keyboard">Add a keyboard</a> · <a href="README.zh-CN.md">中文</a></p>
   <a href="https://fnkeys.app/"><img src="assets/og-en.png" width="760" alt="A keyboard drawn on the page, with its backlight and Bluetooth shortcuts marked on the keys"></a>
@@ -15,7 +15,7 @@ Which keys change the backlight? How do you pair a second device? Click once and
 
 ## What it does with your keyboard
 
-It only reads. For VIA keyboards it sends three read commands and refuses to send any other (`src/hid.js`). Nothing about your keyboard leaves the page.
+To recognise a keyboard it only reads (`src/hid.js`). When you click a light shortcut on the page, a VIA or Vial keyboard does it at once: on, off, effect, colour, brightness, speed (`src/lights.js`). That change is never saved, so unplugging the keyboard brings its old light back. No other setting can be written. Nothing about your keyboard leaves the page.
 
 ## Run it
 
@@ -46,6 +46,7 @@ I look after this in my spare time, so an answer may take a while or not come at
 | `src/render.js` | Draws the board and the lists, in the build and in the browser |
 | `src/match.js` | Decides which model a device is |
 | `src/hid.js` | Reads the key map of a VIA keyboard |
+| `src/lights.js` | Changes the lights of a VIA or Vial keyboard when you click one of its light keys |
 | `src/skins.js` | What each keyboard looks like |
 | `src/look.js` | Colours worked out from a look |
 | `src/mini.js` | The small pictures on the start page |

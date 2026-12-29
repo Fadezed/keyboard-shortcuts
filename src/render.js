@@ -25,10 +25,10 @@ const ICONS = {
 };
 export const icon = id => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ICONS[id]}"/></svg>`;
 export const T = {
-  zh: { fnHint:'按单键，查 Fn 组合', all:'全部', none:'没有快捷功能', hold:'长按', pair:'长按配对', sec:' 秒', space:'空格', check:'待核实', own:'键盘', danger:'' },
-  en: { fnHint:'Press one key to see its Fn combo', all:'All', none:'has no shortcut', hold:'hold', pair:'hold: pair', sec:' s', space:'Space', check:'unconfirmed', own:'Keyboard', danger:'' },
-  ja: { fnHint:'キーを押すと Fn の組み合わせを表示', all:'すべて', none:'ショートカットなし', hold:'長押', press:'長押し', pair:'長押 ペア設定', sec:' 秒', space:'スペース', check:'未確認', own:'キーボード', danger:'' },
-  ko: { fnHint:'키를 누르면 Fn 조합이 표시됩니다', all:'전체', none:'단축키 없음', hold:'길게', pair:'길게 페어링', sec:'초', space:'스페이스', check:'미확인', own:'키보드', danger:'' },
+  zh: { fnHint:'按单键，查 Fn 组合', live:'点灯光键，键盘跟着变', all:'全部', none:'没有快捷功能', hold:'长按', pair:'长按配对', sec:' 秒', space:'空格', check:'待核实', own:'键盘', danger:'' },
+  en: { fnHint:'Press one key to see its Fn combo', live:'Click a light key: your keyboard does it', all:'All', none:'has no shortcut', hold:'hold', pair:'hold: pair', sec:' s', space:'Space', check:'unconfirmed', own:'Keyboard', danger:'' },
+  ja: { fnHint:'キーを押すと Fn の組み合わせを表示', live:'ライトのキーをクリックすると、キーボードも変わる', all:'すべて', none:'ショートカットなし', hold:'長押', press:'長押し', pair:'長押 ペア設定', sec:' 秒', space:'スペース', check:'未確認', own:'キーボード', danger:'' },
+  ko: { fnHint:'키를 누르면 Fn 조합이 표시됩니다', live:'조명 키를 클릭하면 키보드도 바뀝니다', all:'전체', none:'단축키 없음', hold:'길게', pair:'길게 페어링', sec:'초', space:'스페이스', check:'미확인', own:'키보드', danger:'' },
 };
 /* tEn holds the words of whatever language the page is in, unless that is Chinese. */
 export const tx = (o, lang) => lang === 'zh' ? o.t : o.tEn || o.t;
