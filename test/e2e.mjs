@@ -75,6 +75,9 @@ const jobs = [
     await p.ev(`document.querySelector('#tabs [data-src=macos]').click()`); check('recognised: gone with the next choice', !await found());
     await p.go('about:blank'); await p.go(U + '/zh/melgeek-o2/'); await wait(200); check('recognised: not again on a later visit', !await found());
     await p.s('Emulation.setEmulatedMedia', { features:[{ name:'prefers-reduced-motion', value:'reduce' }] }); await p.ev(`document.getElementById('board').classList.add('found')`); check('reduced motion: nothing moves', await p.ev(`document.getAnimations().length`) === 0); },
+  async () => { const p = await b.page(); await p.size(1440, 900); await p.s('Page.addScriptToEvaluateOnNewDocument', { source:`{const f=window.fetch;let n=0;window.fetch=(u,o)=>String(u).includes('models-')&&n++<2?Promise.reject(Error('offline')):f(u,o)}` }); await p.go(U + '/zh/'); await wait(200);
+    const type = async q => { await p.ev(`(()=>{const f=document.getElementById('find');f.value='${q}';f.oninput()})()`); await wait(300); return p.ev(`[...document.querySelectorAll('[data-model]')].filter(m=>m.offsetParent).length + ' ' + (document.getElementById('nobody').hidden ? '' : document.getElementById('nobody').textContent)`); };
+    const no = await type('razer joro'), yes = await type('razer joro'); check('the list of models did not load: says so, and tries again', /^0 型号没加载出来/.test(no) && yes === '1 ', `${no} | ${yes}`); },
   async () => { const [, s] = await find({ vid:1, name:'MCHOSE X75 V2' }); check('a newer version is not taken for the old one', !s.view && /没认出 MCHOSE X75 V2，搜一下型号/.test(s.h1) && s.cards > 100, JSON.stringify(s)); },
   async () => { const [, s] = await find({ vid:1, name:'AULA-F87 Pro 5.0' }); check('a name two boards share: search for the model', !s.view && /搜一下型号/.test(s.h1) && s.cards > 100, JSON.stringify(s)); },
   async () => { const p = await b.page(); await p.size(1440, 900); await p.go(U + '/zh/');

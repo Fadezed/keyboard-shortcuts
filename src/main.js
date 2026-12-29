@@ -243,7 +243,13 @@ addEventListener('keyup', e => { if (isMod(e.code) && phys) { const m = modsOf(e
 addEventListener('blur', () => { if (kb && !$('view').hidden) letGo(); });
 
 /* ---------- Finding the keyboard ---------- */
-const MODELS = json('models') || [];
+/* The page comes with the popular models; the rest, and the names of all of them, follow in one file. It never throws: what did not
+   get through is asked for again with the next search or choice, and until then there is what the page has. */
+let MODELS = [], whole = false, failed = false, got = null, waiting = false;
+const load = () => got ||= fetch($('models-list').dataset.rest).then(r => r.ok ? r.json() : Promise.reject(Error(`models ${r.status}`)))
+  .then(({ cards, models }) => { $('models-list').insertAdjacentHTML('beforeend', cards); MODELS = models; whole = true; failed = false; })
+  .catch(e => { console.warn(e); got = null; failed = true; MODELS = [...document.querySelectorAll('[data-model]')].map(c => ({ id:c.dataset.model, words:[c.textContent], names:[], usb:[] })); })
+  .then(() => { if (waiting) { waiting = false; show(); } });
 let pickFor = null;      // the connected device a picked model is remembered for
 const url = id => `${base}${id}/`;
 /* The keyboard was just recognised: its lights run across it once. */
@@ -266,15 +272,16 @@ function only(ids, searching) { among = ids; $('sift').hidden = !!ids && !search
   if (ids?.length && !document.querySelector(ids.map(id => `[data-model="${id}"]${sift.type && `[data-type="${sift.type}"]`}${sift.brand && `[data-brand="${sift.brand}"]`}${sift.lit && '[data-lit="1"]'}`).join())) unsift();
   show(); }
 function show() {
+  if (!whole && !failed) { waiting = true; load(); }
   const cards = [...document.querySelectorAll('[data-model]')].map(el => ({ el, ...el.dataset })), left = cards.filter(c => !among || among.includes(c.model));
   const fits = (c, by) => !sift[by] || c[by] === sift[by];
   cards.forEach(c => { c.el.hidden = !(left.includes(c) && Object.keys(sift).every(by => fits(c, by))); });
   // A choice that would leave nothing is not offered.
   const few = hot && !among && !Object.values(sift).some(Boolean); $('models-list').classList.toggle('few', few); $('hot').setAttribute('aria-pressed', few); $('hot').hidden = !!among;
-  $('sift').querySelectorAll('[data-by]').forEach(b => { const { by, id } = b.dataset, others = Object.keys(sift).filter(o => o !== by); b.setAttribute('aria-pressed', by ? sift[by] === id : !few && !among && others.every(o => !sift[o])); b.hidden = by === 'lit' && !navigator.hid || !!by && sift[by] !== id && !left.some(c => c[by] === id && others.every(o => fits(c, o))); });
+  $('sift').querySelectorAll('[data-by]').forEach(b => { const { by, id } = b.dataset, others = Object.keys(sift).filter(o => o !== by); b.setAttribute('aria-pressed', by ? sift[by] === id : !few && !among && others.every(o => !sift[o])); b.hidden = by === 'lit' && !navigator.hid || whole && !!by && sift[by] !== id && !left.some(c => c[by] === id && others.every(o => fits(c, o))); });
   // Only the brands with the most models at first; a type or a search leaves few enough to see them all.
   $('brands').classList.toggle('open', wide || !!sift.type || !!sift.lit || !!among);
-  $('nobody').hidden = cards.some(c => !c.el.hidden);
+  $('nobody').hidden = !whole && !failed || cards.some(c => !c.el.hidden); $('nobody').textContent = whole ? L('还没有这个型号', 'We do not have this model yet') : L('型号没加载出来，检查网络再试', 'The models did not load. Check your connection and try again');
 }
 /* Every keyboard reports the keyboard usage, so asking for that keeps most mice and headsets out of the browser's window. */
 async function choose(every) {
@@ -311,6 +318,7 @@ async function identify(list, mine) {
     catch (e) { console.warn(e); if (now !== turn) return; failed = e.message === 'empty' ? L('没读到 {name} 的 Fn 组合键，搜一下型号', '{name} has no Fn combos we can read. Search for the model', name) : L('{name} 没有回应，插上数据线再试', '{name} did not answer. Plug in the cable and try again', name); }
   }
   // A VIA board that stays silent (often: on Bluetooth) may still be one we know by name.
+  await load(); if (now !== turn) return;
   const { id, mode } = known(d, !mine && location.hash === '#pick');   // "change keyboard", then identify: start over
   pickFor = keyOf(d);
   if (id) { isMine(pickFor, id); tab('kb:found', id); if (mode) store.set('mode:' + id, mode); go(id); return; }
@@ -321,6 +329,7 @@ async function identify(list, mine) {
 }
 
 if (page === 'hub') {
+  load();
   if (!navigator.hid) $('ask').textContent = L('选你的键盘', 'Pick your keyboard');
   $('go').hidden = $('diy').hidden = !navigator.hid;
   if (!isMac) document.querySelector('[data-only=mac]').hidden = true;
@@ -329,18 +338,18 @@ if (page === 'hub') {
   const lost = e => { console.warn(e); only(null); ask(L('没认出来，搜一下型号', 'Not one we recognise. Search for the model'), { lost:true }); };
   $('go').onclick = $('diy').onclick = () => choose(false).catch(lost); $('all').onclick = () => choose(true).catch(lost);
   const text = s => s.toLowerCase().replace(/[\s_·-]+/g, '');
-  $('find').oninput = () => { const q = text($('find').value); only(q ? MODELS.filter(m => m.words.some(w => text(w).includes(q))).map(m => m.id) : null, true); };
+  $('find').oninput = async () => { await load(); if ($('find').parentNode.hidden) return; const q = text($('find').value); only(q ? MODELS.filter(m => m.words.some(w => text(w).includes(q))).map(m => m.id) : null, true); };
   $('more').onclick = () => { wide = true; show(); document.querySelector('#brands .rest:not([hidden])').focus(); };
-  $('sift').onclick = e => { const b = e.target.closest('[data-by]'); if (!b) return; const { by, id } = b.dataset; if (by) sift[by] = sift[by] === id ? '' : id; else { unsift(); hot = false; $('find').value = ''; among = null; } show(); };
+  $('sift').onclick = e => { const b = e.target.closest('[data-by]'); if (!b) return; if (failed) failed = false; const { by, id } = b.dataset; if (by) sift[by] = sift[by] === id ? '' : id; else { unsift(); hot = false; $('find').value = ''; among = null; } show(); };
   $('hot').onclick = () => { unsift(); hot = true; wide = false; show(); };
-  $('find').onkeydown = e => { const hits = [...document.querySelectorAll('[data-model]:not([hidden])')]; if (e.key === 'Enter' && hits.length === 1) hits[0].click(); };
+  $('find').onkeydown = e => { const hits = [...document.querySelectorAll('[data-model]:not([hidden])')]; if (e.key === 'Enter' && whole && hits.length === 1) hits[0].click(); };
   // Only a keyboard searched for is the user's own: one opened from the list may be just to have a look.
   $('models-list').onclick = e => { const m = e.target.closest('[data-model]'); if (m && pickFor && text($('find').value)) { store.set(picked(pickFor), m.dataset.model); isMine(pickFor, m.dataset.model); } };
   const title = document.title, home = () => { pickFor = null; only(null); ask(L('看看你的键盘有哪些快捷键', 'See every shortcut your keyboard has')); document.title = title; };
   $('swap').onclick = e => { e.preventDefault(); home(); history.replaceState(null, '', '#pick'); };
   $('generic').onclick = () => { open({ name:L('软件快捷键', 'App shortcuts'), layout:flow(FULL_ROWS), combos:[], modes:[{ id:'mac' }, { id:'win' }] }); $('name').textContent = L('软件快捷键', 'App shortcuts'); };
   if (navigator.hid) {
-    const granted = async () => { const g = new Map(); (await navigator.hid.getDevices()).forEach(d => g.set(keyOf(d), [...(g.get(keyOf(d)) || []), d])); return [...g.values()].filter(l => l.some(isVia) || known(l[0]).id); };
+    const granted = async () => { await load(); const g = new Map(); (await navigator.hid.getDevices()).forEach(d => g.set(keyOf(d), [...(g.get(keyOf(d)) || []), d])); return [...g.values()].filter(l => l.some(isVia) || known(l[0]).id); };
     const start = async () => {
       if (location.hash === '#pick') {
         // Only a change made from the page this keyboard led to is about this keyboard.

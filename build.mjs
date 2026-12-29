@@ -126,7 +126,8 @@ for (const lang of ['zh', 'en', 'ja', 'ko']) {
   const n = models.length;
   // The first ones are part of the page, the rest are fetched as they scroll into sight.
   const small = (k, i) => { const svg = mini(k.id, flow(k.rows)); return i < 11 ? svg : `<img src="${hashed('m/' + k.id, 'svg', svg)}" ${/width="\d+" height="\d+"/.exec(svg)[0]} alt="" loading="lazy">`; };
-  const cardList = [...top.map(id => models.find(k => k.id === id)), ...models.filter(k => !top.includes(k.id))].map((k, i) => `<a class="model" href="${PATH[lang]}${k.id}/" data-model="${k.id}" data-brand="${esc(k.brandEn)}" data-type="${typeOf(k)}"${k.lights ? ' data-lit="1"' : ''}><span>${small(k, i)}</span><b>${esc(nameOf(k, lang)).replace(/\S+-\S+/g, '<span>$&</span>')}</b></a>`);
+  // The page itself carries the popular models and the ones with a page in the index. The rest, and the names to search and match, follow in one file, so the page weighs the same however many models there are.
+  const carried = [...new Set([...top, ...index])], cardList = [...carried.map(id => models.find(k => k.id === id)), ...models.filter(k => !carried.includes(k.id))].map((k, i) => `<a class="model" href="${PATH[lang]}${k.id}/" data-model="${k.id}" data-brand="${esc(k.brandEn)}" data-type="${typeOf(k)}"${k.lights ? ' data-lit="1"' : ''}><span>${small(k, i)}</span><b>${esc(nameOf(k, lang)).replace(/\S+-\S+/g, '<span>$&</span>')}</b></a>`);
   // Boards people put together themselves: nothing to look up, the page reads them.
   const tip = `<button class="tip" id="diy" type="button" hidden>${mini('diy', DIY(FULL_ROWS))}<span><b>${say(lang, '自己组装的键盘？', 'Built your own?')}</b> ${say(lang, '支持 VIA / Vial 就能识别', 'We can read it if it runs VIA or Vial')}</span></button><script>if(navigator.hid)document.getElementById('diy').hidden=false</script>`;
   const chip = (by, id, text, rest) => `<button type="button"${rest ? ' class="rest"' : ''} data-by="${by}" data-id="${esc(id)}" aria-pressed="false">${esc(text)}</button>`;
@@ -143,9 +144,9 @@ for (const lang of ['zh', 'en', 'ja', 'ko']) {
 ${picks(lang)}
 <p id="nobody" hidden>${say(lang, '还没有这个型号', 'We do not have this model yet')}</p>
 ${sift}
-<nav class="models few" id="models-list" aria-label="${say(lang, '键盘型号', 'Keyboards')}">${cardList.join('\n')}</nav></section>
+<nav class="models few" id="models-list" data-rest="${hashed('models-' + lang, 'json', JSON.stringify({ cards:cardList.slice(carried.length).join(''), models:idx }))}" aria-label="${say(lang, '键盘型号', 'Keyboards')}">${cardList.slice(0, carried.length).join('\n')}</nav></section>
 ${view({ lang, h:'', hidden:true })}
-</main><script type="application/json" id="models">${data(idx)}</script>`;
+</main>`;
   const ld = { '@context':'https://schema.org', '@type':'WebApplication', name:say(lang, '键盘快捷键查询', 'Keyboard Shortcut Finder'), url:SITE + PATH[lang], description, applicationCategory:'UtilitiesApplication', operatingSystem:'Any', inLanguage:LANGS[lang][0], offers:{ '@type':'Offer', price:'0', priceCurrency:'USD' }, author:{ '@type':'Person', name:'zed', url:'https://www.fadezed.com/' } };
   out(PATH[lang] + 'index.html', shell({ lang, title, description, body, page:'hub', indexed:lang === 'zh' || lang === 'en' ? 'both' : false, ld }));
   if (lang === 'zh' || lang === 'en') urls.push(PATH[lang]);
