@@ -246,15 +246,15 @@ addEventListener('blur', () => { if (kb && !$('view').hidden) letGo(); });
 const MODELS = json('models') || [];
 let pickFor = null;      // the connected device a picked model is remembered for
 const url = id => `${base}${id}/`;
-/* The keyboard was just recognised: its lights run across it once. On its own, only the first time in this tab. */
+/* The keyboard was just recognised: its lights run across it once. */
 const tab = (k, v) => { try { return v === undefined ? sessionStorage.getItem(k) : sessionStorage.setItem(k, v); } catch { return null; } };
 let dark = 0;
-function sweep() { clearTimeout(dark); tab('kb:lit', KB_ID || 'via'); $('board').classList.add('found'); dark = setTimeout(() => $('board').classList.remove('found'), 1600); }
+function sweep() { clearTimeout(dark); $('board').classList.add('found'); dark = setTimeout(() => $('board').classList.remove('found'), 1600); }
 function ask(title, { list = true, go = true, all = false, lost = false, picks = false } = {}) {
   $('picks').hidden = !picks;
-  $('start').classList.toggle('lost', lost); $('find').parentNode[lost ? 'after' : 'before']($('go'), $('diy')); $('go').querySelector('b').textContent = lost ? L('重新识别', 'Try again') : L('识别键盘', 'Identify my keyboard'); $('find').value = '';
-  $('start').hidden = false; $('view').hidden = true; kb = null; allUp();
-  $('ask').textContent = title; $('go').hidden = $('diy').hidden = !go || !navigator.hid; $('all').hidden = !all || !navigator.hid;
+  $('start').classList.toggle('lost', lost); $('find').parentNode[lost ? 'after' : 'before']($('go')); $('go').querySelector('b').textContent = lost ? L('重新识别', 'Try again') : L('识别键盘', 'Identify my keyboard'); $('find').value = '';
+  $('start').hidden = false; $('view').hidden = true; kb = null; allUp(); $('mine').removeAttribute('aria-current'); if (list && location.hash === '#mine') history.replaceState(null, '', base);
+  $('ask').textContent = title; $('go').hidden = !go || !navigator.hid; $('all').hidden = !all || !navigator.hid;
   $('find').parentNode.hidden = !list; $('models-list').hidden = !list; if (!list) $('sift').hidden = true;
 }
 const sift = { type:'', brand:'', lit:'' };
@@ -277,12 +277,12 @@ function show() {
   $('nobody').hidden = cards.some(c => !c.el.hidden);
 }
 /* Every keyboard reports the keyboard usage, so asking for that keeps most mice and headsets out of the browser's window. */
-async function choose(every, key = $('go')) {
+async function choose(every) {
   if ($('start').classList.contains('picking')) return;
   let list = [];
-  $('picks').hidden = false; $('start').classList.add('picking'); key.classList.add('asking');
+  $('picks').hidden = false; $('start').classList.add('picking');
   try { list = await navigator.hid.requestDevice({ filters:every ? [] : [{ usagePage:1, usage:6 }, VIA] }); } catch (e) { console.warn(e); }
-  $('picks').hidden = true; $('start').classList.remove('picking'); key.classList.remove('asking');
+  $('picks').hidden = true; $('start').classList.remove('picking');
   if (!list.length) { $('all').hidden = false; return; }
   await identify(list);
 }
@@ -296,20 +296,22 @@ function known(d, fresh) {
 }
 /* A name that says it is something else: 'own' for the laptop's keyboard, 'other' for the rest. */
 const notIt = ({ productName:n = '' }) => /internal keyboard/i.test(n) ? 'own' : !/keyboard|键盘/i.test(n) && /\b(mouse|headset|headphones?|earbuds|webcam|camera|display|speakers?|gamepad|trackpad|touchpad)\b|鼠标|耳机/i.test(n) ? 'other' : '';
-async function identify(list, quiet) {
-  const d = list[0], name = d.productName || L('这个设备', 'This device'), via = list.find(isVia), wrong = !quiet && !via && notIt(d);
+const go = id => location[location.hash === '#mine' ? 'replace' : 'assign'](url(id));   // #mine only passes on: back must not lead through it again
+let turn = 0;            // reading takes a moment: what comes in after the user has moved on is dropped
+async function identify(list, mine) {
+  const now = ++turn;
+  const d = list[0], name = d.productName || L('这个设备', 'This device'), via = list.find(isVia), wrong = !mine && !via && notIt(d);
   if (wrong) { only(null); return ask(wrong === 'own' ? L('这是电脑自带的键盘，选外接的那个', 'That is the built-in keyboard. Pick the one you plugged in') : L('{name} 不是键盘，再选一次', '{name} is not a keyboard. Pick again', name), { all:true, picks:true }); }
   let failed = '';
   if (via) {
-    if (!quiet) ask(L('正在读取 ', 'Reading ') + name, { list:false, go:false });
-    try { const own = await readVia(via, lang, isMac); lamps = null; asked = false; open(own); wire(via, own.proto); if (!quiet || tab('kb:lit') !== 'via') sweep(); $('name').textContent = name; document.title = name; return; }
-    catch (e) { console.warn(e); failed = e.message === 'empty' ? L('没读到 {name} 的 Fn 组合键，搜一下型号', '{name} has no Fn combos we can read. Search for the model', name) : L('{name} 没有回应，插上数据线再试', '{name} did not answer. Plug in the cable and try again', name); }
+    ask(L('正在读取 ', 'Reading ') + name, { list:false, go:false });
+    try { const own = await readVia(via, lang, isMac); if (now !== turn) return; lamps = null; asked = false; open(own); wire(via, own.proto); sweep(); $('name').textContent = name; document.title = name; store.set('kb:last', { key:keyOf(d) }); $('mine').hidden = false; $('mine').href = '#mine'; $('mine').setAttribute('aria-current', 'page'); if (location.hash !== '#mine') history.pushState(null, '', '#mine'); return; }
+    catch (e) { console.warn(e); if (now !== turn) return; failed = e.message === 'empty' ? L('没读到 {name} 的 Fn 组合键，搜一下型号', '{name} has no Fn combos we can read. Search for the model', name) : L('{name} 没有回应，插上数据线再试', '{name} did not answer. Plug in the cable and try again', name); }
   }
   // A VIA board that stays silent (often: on Bluetooth) may still be one we know by name.
-  const { id, ids, near, mode } = known(d, !quiet && location.hash === '#pick');   // "change keyboard", then identify: start over
-  if (quiet && !id) return;
+  const { id, ids, near, mode } = known(d, !mine && location.hash === '#pick');   // "change keyboard", then identify: start over
   pickFor = keyOf(d);
-  if (id) { store.set('kb:last', { key:pickFor, id }); if (!quiet || tab('kb:lit') !== id) tab('kb:found', id); if (mode) store.set('mode:' + id, mode); location[quiet ? 'replace' : 'assign'](url(id)); return; }
+  if (id) { store.set('kb:last', { key:pickFor, id }); tab('kb:found', id); if (mode) store.set('mode:' + id, mode); go(id); return; }
   only(ids.length ? ids : null);
   if (near) ask(L('还没有 {name}，最接近的是', 'We do not have {name} yet. The closest is', name), { lost:true });
   else if (ids.length) ask(ids.length > 1 ? L('{name}，是哪一把？', '{name}: which one is it?', name) : L('{name}，是这把吗？', '{name}: is it this one?', name), { lost:true });
@@ -324,7 +326,7 @@ if (page === 'hub') {
   // After a wrong pick the sheet stays, until the next thing done on the page.
   for (const on of ['pointerdown', 'focusin', 'keydown']) document.addEventListener(on, e => { if (!$('start').classList.contains('picking') && (on === 'keydown' ? e.key === 'Escape' : !e.target.closest('#picks,#go,#diy,#all'))) $('picks').hidden = true; });
   const lost = e => { console.warn(e); only(null); ask(L('没认出来，搜一下型号', 'Not one we recognise. Search for the model'), { lost:true }); };
-  $('go').onclick = $('diy').onclick = e => choose(false, e.currentTarget).catch(lost); $('all').onclick = () => choose(true).catch(lost);
+  $('go').onclick = $('diy').onclick = () => choose(false).catch(lost); $('all').onclick = () => choose(true).catch(lost);
   const text = s => s.toLowerCase().replace(/[\s_·-]+/g, '');
   $('find').oninput = () => { const q = text($('find').value); only(q ? MODELS.filter(m => m.words.some(w => text(w).includes(q))).map(m => m.id) : null, true); };
   $('more').onclick = () => { wide = true; show(); document.querySelector('#brands .rest:not([hidden])').focus(); };
@@ -332,7 +334,8 @@ if (page === 'hub') {
   $('hot').onclick = () => { unsift(); hot = true; wide = false; show(); };
   $('find').onkeydown = e => { const hits = [...document.querySelectorAll('[data-model]:not([hidden])')]; if (e.key === 'Enter' && hits.length === 1) hits[0].click(); };
   $('models-list').onclick = e => { const m = e.target.closest('[data-model]'); if (m && pickFor) { store.set(pickFor, m.dataset.model); store.set('kb:last', { key:pickFor, id:m.dataset.model }); } };
-  $('swap').onclick = e => { e.preventDefault(); pickFor = null; only(null); ask(L('看看你的键盘有哪些快捷键', 'See every shortcut your keyboard has')); history.replaceState(null, '', '#pick'); };
+  const title = document.title, home = () => { pickFor = null; only(null); ask(L('看看你的键盘有哪些快捷键', 'See every shortcut your keyboard has')); document.title = title; };
+  $('swap').onclick = e => { e.preventDefault(); home(); history.replaceState(null, '', '#pick'); };
   $('generic').onclick = () => { open({ name:L('软件快捷键', 'App shortcuts'), layout:flow(FULL_ROWS), combos:[], modes:[{ id:'mac' }, { id:'win' }] }); $('name').textContent = L('软件快捷键', 'App shortcuts'); };
   if (navigator.hid) {
     const granted = async () => { const g = new Map(); (await navigator.hid.getDevices()).forEach(d => g.set(keyOf(d), [...(g.get(keyOf(d)) || []), d])); return [...g.values()].filter(l => l.some(isVia) || known(l[0]).id); };
@@ -341,13 +344,23 @@ if (page === 'hub') {
         // Only a change made from the page this keyboard led to is about this keyboard.
         const last = store.get('kb:last'); if (last && document.referrer.includes(`/${last.id}/`)) pickFor = last.key; return;
       }
-      if (location.hash) return;          // came for the apps
-      const all = await granted(), ids = all.map(l => known(l[0]).id);
-      if (all.length === 1) return identify(all[0], true);
-      if (all.length && ids.every(Boolean)) { only(ids); ask(L('看哪一把？', 'Which one?')); }
+      if (location.hash === '#mine') return mine(true);
+      await offer();
     };
+    // The start page stays the start page: the way to one's own keyboard is a link, never a jump.
+    const offer = async () => { if ((await granted()).length) $('mine').hidden = false; };
+    const mine = async back => {   // back: to the one that was on show, without asking again
+      const all = await granted(), ids = all.map(l => known(l[0]).id), last = store.get('kb:last'), its = all.find(l => keyOf(l[0]) === last?.key);
+      if (!(back && its) && all.length > 1 && ids.every(Boolean)) { only(ids); return ask(L('看哪一把？', 'Which one?')); }
+      const own = its || all[0];
+      if (own) return identify(own, true);
+      if (last?.id) return go(last.id);
+      only(null); ask(L('{name} 没有回应，插上数据线再试', '{name} did not answer. Plug in the cable and try again', last?.key.split(':').slice(3).join(':') || L('这个设备', 'This device')));
+    };
+    addEventListener('popstate', () => { turn++; location.hash === '#mine' ? mine(true).catch(lost) : home(); });
+    $('mine').onclick = e => { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); mine().catch(lost); };
     start().catch(console.warn);
-    navigator.hid.addEventListener('connect', async e => { if (kb || $('find').value || location.hash) return; const l = (await granted()).find(l => l.includes(e.device)); if (l) identify(l, true).catch(console.warn); });
+    navigator.hid.addEventListener('connect', () => offer().catch(console.warn));
   }
   if (APPS.some(a => '#' + a.id === location.hash)) $('generic').onclick();
 } else { open(json('kb')); if (tab('kb:found') === KB_ID) { tab('kb:found', ''); sweep(); } if (navigator.hid) { const back = () => again().catch(console.warn); back(); navigator.hid.addEventListener('connect', back); } }

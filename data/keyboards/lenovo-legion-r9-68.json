@@ -1,0 +1,86 @@
+{
+  "id": "lenovo-legion-r9-68",
+  "brand": "联想",
+  "brandEn": "Lenovo",
+  "name": "联想拯救者 R9 68",
+  "nameEn": "Lenovo Legion R9 68",
+  "aliases": [
+    "拯救者 R9 68",
+    "Legion R9 68",
+    "LR968KB",
+    "拯救者 R9 68 磁轴键盘"
+  ],
+  "type": "magnetic",
+  "layout": "65",
+  "keys": 68,
+  "knob": false,
+  "rows": [
+    [["Esc",1,"Escape"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["Del",1,"Delete"]],
+    [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["Ins",1,"Insert"]],
+    [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["PgUp",1,"PageUp"]],
+    [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",1.75,"ShiftRight"],["↑",1,"ArrowUp"],["PgDn",1,"PageDown"]],
+    [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1,"AltRight"],["Fn",1,"Fn"],["Ctrl",1,"ControlRight"],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"]]
+  ],
+  "usb": [],
+  "modes": [{"id":"win","label":"Windows"},{"id":"mac","label":"Mac"}],
+  "variants": "有线磁轴，型号 LR968KB。多媒体键要同时按 Fn、右边的 Ctrl 和数字排，Windows 和 Mac 两套不一样。办公模式会关灯，再按一次回来。",
+  "combos": [
+    {"k":["Digit1","Digit2","Digit3","Digit4","Digit5","Digit6","Digit7","Digit8","Digit9","Digit0","Minus","Equal"],"fn":true,"hold":0,"g":"other","t":"输出 F1–F12","tEn":"Type F1–F12","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual","each":true},
+    {"k":["Escape"],"fn":true,"hold":0,"g":"other","t":"输出 ` 和 ~","tEn":"Type ` / ~","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ControlRight","Digit1"],"fn":true,"hold":0,"g":"other","t":"打开我的电脑","tEn":"My Computer","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ControlRight","Digit2"],"fn":true,"hold":0,"g":"other","t":"打开浏览器","tEn":"Browser","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ControlRight","Digit3"],"fn":true,"hold":0,"g":"other","t":"打开邮件","tEn":"Email","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ControlRight","Digit4"],"fn":true,"hold":0,"g":"media","t":"打开播放器","tEn":"Media player","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ControlRight","Digit5"],"fn":true,"hold":0,"g":"media","t":"上一曲","tEn":"Previous track","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ControlRight","Digit6"],"fn":true,"hold":0,"g":"media","t":"下一曲","tEn":"Next track","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ControlRight","Digit7"],"fn":true,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play / pause","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ControlRight","Digit8"],"fn":true,"hold":0,"g":"media","t":"停止播放","tEn":"Stop","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ControlRight","Digit9"],"fn":true,"hold":0,"g":"media","t":"音量加","tEn":"Volume up","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ControlRight","Digit0"],"fn":true,"hold":0,"g":"media","t":"音量减","tEn":"Volume down","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ControlRight","Minus"],"fn":true,"hold":0,"g":"media","t":"静音","tEn":"Mute","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ControlRight","Equal"],"fn":true,"hold":0,"g":"other","t":"打开计算器","tEn":"Calculator","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ControlRight","Digit1"],"fn":true,"hold":0,"g":"screen","t":"屏幕调暗","tEn":"Screen dimmer","modes":["mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ControlRight","Digit2"],"fn":true,"hold":0,"g":"screen","t":"屏幕调亮","tEn":"Screen brighter","modes":["mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ControlRight","Digit3"],"fn":true,"hold":0,"g":"other","t":"展开菜单","tEn":"Open the menu","modes":["mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ControlRight","Digit7"],"fn":true,"hold":0,"g":"media","t":"上一曲","tEn":"Previous track","modes":["mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ControlRight","Digit8"],"fn":true,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play / pause","modes":["mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ControlRight","Digit9"],"fn":true,"hold":0,"g":"media","t":"下一曲","tEn":"Next track","modes":["mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ControlRight","Digit0"],"fn":true,"hold":0,"g":"media","t":"静音","tEn":"Mute","modes":["mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ControlRight","Minus"],"fn":true,"hold":0,"g":"media","t":"音量减","tEn":"Volume down","modes":["mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ControlRight","Equal"],"fn":true,"hold":0,"g":"media","t":"音量加","tEn":"Volume up","modes":["mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["Tab"],"fn":true,"hold":3,"g":"sys","t":"切换 Win/Mac","tEn":"Switch Windows / Mac","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["CapsLock"],"fn":true,"hold":0,"g":"sys","t":"数字排变 F1–F12","tEn":"Number row as F1–F12","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["KeyV"],"fn":true,"hold":0,"g":"sys","t":"切换 6 键/全键无冲","tEn":"Toggle 6KRO/NKRO","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ShiftLeft"],"fn":true,"hold":0,"g":"sys","t":"WASD和方向键互换","tEn":"Swap WASD and arrows","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["MetaLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定或解锁 Win","tEn":"Lock / unlock Win key","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["KeyO"],"fn":true,"hold":0,"g":"other","t":"切换 RT 模式","tEn":"Rapid Trigger mode","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["Backslash"],"fn":true,"hold":0,"g":"sys","t":"办公模式（关灯）","tEn":"Office mode (lights off)","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["PageDown"],"fn":true,"hold":0,"g":"light","t":"下一个灯效","tEn":"Next effect","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["PageUp"],"fn":true,"hold":0,"g":"light","t":"上一个灯效","tEn":"Previous effect","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ArrowUp"],"fn":true,"hold":0,"g":"light","t":"背光调亮","tEn":"Backlight brighter","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ArrowDown"],"fn":true,"hold":0,"g":"light","t":"背光调暗","tEn":"Backlight dimmer","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ArrowRight"],"fn":true,"hold":0,"g":"light","t":"灯效加快","tEn":"Effect faster","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ArrowLeft"],"fn":true,"hold":0,"g":"light","t":"灯效减慢","tEn":"Effect slower","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["KeyY"],"fn":true,"hold":0,"g":"light","t":"微软灯光模式开关","tEn":"Windows lighting on/off","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ShiftRight"],"fn":true,"hold":0,"g":"side","t":"切换侧灯灯效","tEn":"Side light effect","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["Space"],"fn":true,"hold":0,"g":"side","t":"切换前灯灯效","tEn":"Front light effect","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["KeyH"],"fn":true,"hold":3,"g":"other","t":"打开网页驱动","tEn":"Open web driver","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ControlRight","Escape"],"fn":true,"hold":3,"g":"sys","t":"恢复出厂设置","tEn":"Factory reset","modes":["win","mac"],"danger":true,"src":[0],"sure":"manual"}
+  ],
+  "sources": [
+    {
+      "url": "https://iknow.lenovo.com.cn/detail/441863",
+      "kind": "official-manual",
+      "note": "联想知识库的拯救者 R9 68 说明书：键位图、Windows 和 Mac 两套组合键"
+    },
+    {
+      "url": "https://tech.ifeng.com/c/8wqhiT6UZDQ",
+      "kind": "review",
+      "note": "发布报道里的产品图，用来核对底排和配色"
+    }
+  ],
+  "conflicts": [],
+  "unknown": [
+    "Mac 下 Fn+右 Ctrl+4、5、6 说明书写的是没有功能"
+  ]
+}

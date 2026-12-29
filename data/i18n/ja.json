@@ -267,6 +267,14 @@
 "背景色を切り替える",
 "背景色"
 ],
+"Back to Battle mode": [
+"Battle モードに強制的に戻す",
+"Battle モード"
+],
+"Back to normal mode": [
+"通常モードに戻す",
+"通常モード"
+],
 "Back to stored effect": [
 "保存済みのライトエフェクトに戻す",
 "保存済み 復帰"
@@ -683,6 +691,10 @@
 "カラーサイクル",
 "色 循環"
 ],
+"Color mix": [
+"マルチカラー照明を切り替える",
+"多色 切替"
+],
 "Color palette": [
 "カラーパレットから色を選択",
 "色選択"
@@ -714,6 +726,10 @@
 "Colour wave upwards": [
 "レインボーウェーブ（下から上）",
 "虹 ↑"
+],
+"Comet effect": [
+"彗星の尾の効果",
+"彗星"
 ],
 "Command Palette": [
 "コマンド パレットを表示",
@@ -1063,6 +1079,10 @@
 "下矢印キー",
 "↓"
 ],
+"Drifting light": [
+"ゆったり流れる効果",
+"ゆるい流れ"
+],
 "Edit cell": [
 "セルを編集",
 "セル編集"
@@ -1222,6 +1242,14 @@
 "FKC hotkey": [
 "カスタムホットキー（FKC）のオン/オフ",
 "FKC 切替"
+],
+"Flowing colors": [
+"流れるカラー効果",
+"流れる色"
+],
+"Flowing colors on/off": [
+"流れるカラー効果の開始/一時停止",
+"流れる色 開始/停止"
 ],
 "FPS rapid-trigger preset": [
 "FPS 用ラピッドトリガープリセット",
@@ -1895,6 +1923,10 @@
 "ライトバーのエフェクトを遅くする",
 "バー 遅く"
 ],
+"Light zones": [
+"ゾーン別ライト",
+"ゾーン別"
+],
 "Lightbox brightness": [
 "ライトボックスの明るさを順に切り替える",
 "ボックス 明るさ"
@@ -2395,6 +2427,10 @@
 "Nキーロールオーバーに切り替える",
 "NKRO"
 ],
+"Neon effect": [
+"ネオン効果",
+"ネオン"
+],
 "NKRO / 6KRO": [
 "Nキーロールオーバー/6キーロールオーバーを切り替える",
 "NKRO 6KRO"
@@ -2547,6 +2583,10 @@
 "数字キーの列全体をファンクションキーに切り替える",
 "数字列 Fキー"
 ],
+"Number row as F1–F12": [
+"数字列を F1–F12 にする",
+"数字列→F1–F12"
+],
 "Numbered list": [
 "番号付きリスト",
 "番号付き"
@@ -2558,6 +2598,10 @@
 "Off": [
 "オフ",
 "オフ"
+],
+"Office mode (lights off)": [
+"オフィスモード（ライト消灯）",
+"オフィスモード"
 ],
 "Office profile": [
 "オフィス用プロファイル",
@@ -2646,6 +2690,10 @@
 "Open software download page": [
 "ソフトウェアのダウンロードページを開く",
 "アプリ DL"
+],
+"Open the menu": [
+"メニューを開く",
+"メニュー"
 ],
 "Open web browser": [
 "Web ブラウザーを開く",
@@ -3062,6 +3110,10 @@
 "Rapid Trigger adjust": [
 "ラピッドトリガー（RT）を調整",
 "RT 調整"
+],
+"Rapid Trigger mode": [
+"ラピッドトリガーのモードを切り替える",
+"RT モード"
 ],
 "Rapid Trigger on/off": [
 "ラピッドトリガーのオン/オフ",
@@ -4466,6 +4518,10 @@
 "Windows / macOS": [
 "Windows/macOS を切り替える",
 "Win Mac"
+],
+"Windows lighting on/off": [
+"Windows の動的ライティングのオン/オフ",
+"Windows ライト"
 ],
 "Windows Search": [
 "Windows 検索",

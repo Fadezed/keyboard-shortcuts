@@ -1,0 +1,71 @@
+{
+  "id": "lenovo-legion-ice-ring-63",
+  "brand": "联想",
+  "brandEn": "Lenovo",
+  "name": "联想拯救者 ice ring 63 RT",
+  "nameEn": "Lenovo Legion ice ring 63 RT",
+  "aliases": [
+    "ice ring 63 RT",
+    "Angry Miao ice ring 63 RT",
+    "Dry Studio ice ring 63 RT",
+    "怒喵 ice ring 63 RT",
+    "DR006"
+  ],
+  "type": "magnetic",
+  "layout": "60",
+  "keys": 64,
+  "knob": true,
+  "rows": [
+    [["Esc",1,"Escape"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"]],
+    [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"]],
+    [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"]],
+    [["Shift",2,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",1,"ShiftRight"],["↑",1,"ArrowUp"],["Fn",1,"Fn"]],
+    [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1,"AltRight"],["Ctrl",1,"ControlRight"],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"]]
+  ],
+  "usb": [],
+  "modes": [{"id":"win","label":"Windows"}],
+  "variants": "拯救者和怒喵合作的有线磁轴键盘，型号 DR006。按住 Fn 转左上角的旋钮调音量；直接转旋钮，每 90 度换一套模式：日常、瓦洛兰特、电竞、个性化。",
+  "combos": [
+    {"k":["KeyR"],"fn":true,"hold":3,"g":"sys","t":"恢复出厂设置","tEn":"Factory reset","modes":["win"],"danger":true,"src":[0],"sure":"manual"},
+    {"k":["ControlLeft","Digit1"],"fn":true,"hold":0,"g":"other","t":"打开我的电脑","tEn":"My Computer","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ControlLeft","Digit2"],"fn":true,"hold":0,"g":"other","t":"打开浏览器","tEn":"Browser","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ControlLeft","Digit3"],"fn":true,"hold":0,"g":"other","t":"打开邮件","tEn":"Email","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ControlLeft","Digit4"],"fn":true,"hold":0,"g":"media","t":"打开播放器","tEn":"Media player","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ControlLeft","Digit5"],"fn":true,"hold":0,"g":"media","t":"上一曲","tEn":"Previous track","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ControlLeft","Digit6"],"fn":true,"hold":0,"g":"media","t":"下一曲","tEn":"Next track","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ControlLeft","Digit7"],"fn":true,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play / pause","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ControlLeft","Digit8"],"fn":true,"hold":0,"g":"media","t":"停止播放","tEn":"Stop","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ControlLeft","Digit9"],"fn":true,"hold":0,"g":"media","t":"音量加","tEn":"Volume up","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ControlLeft","Digit0"],"fn":true,"hold":0,"g":"media","t":"音量减","tEn":"Volume down","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ControlLeft","Minus"],"fn":true,"hold":0,"g":"media","t":"静音","tEn":"Mute","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ControlLeft","Equal"],"fn":true,"hold":0,"g":"other","t":"打开计算器","tEn":"Calculator","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["BracketLeft"],"fn":true,"hold":0,"g":"light","t":"开关背光","tEn":"Backlight on/off","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["BracketRight"],"fn":true,"hold":0,"g":"light","t":"切换背光灯效","tEn":"Next effect","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ArrowUp","ArrowDown"],"fn":true,"hold":0,"g":"light","t":"调背光亮度","tEn":"Backlight brightness","modes":["win"],"danger":false,"src":[0],"sure":"manual","each":true},
+    {"k":["ArrowLeft"],"fn":true,"hold":0,"g":"light","t":"灯效减慢","tEn":"Effect slower","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ArrowRight"],"fn":true,"hold":0,"g":"light","t":"灯效加快","tEn":"Effect faster","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["Backslash"],"fn":true,"hold":0,"g":"light","t":"换背光颜色","tEn":"Backlight color","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["Comma"],"fn":true,"hold":0,"g":"side","t":"开关旋钮灯","tEn":"Knob light on/off","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["KeyB"],"fn":true,"hold":0,"g":"sys","t":"强制回到电竞模式","tEn":"Back to Battle mode","modes":["win"],"danger":false,"src":[0],"sure":"manual"}
+  ],
+  "sources": [
+    {
+      "url": "https://iknow.lenovo.com.cn/detail/423680",
+      "kind": "official-manual",
+      "note": "联想知识库的拯救者×怒喵 ice ring 63 RT 说明书：全部组合键和旋钮模式"
+    },
+    {
+      "url": "https://store.angrymiao.com/products/ice-ring-63-rt",
+      "kind": "official-page",
+      "note": "怒喵官网产品图，用来核对键帽文字、底排和配色"
+    }
+  ],
+  "conflicts": [
+    "说明书中文写 Fn+↑/↓ 是亮度降低/增加，和一般习惯相反，英文部分只写调亮度，这里不标方向"
+  ],
+  "unknown": [
+    "多媒体键要按的 Ctrl，说明书没说左右哪个，这里标在左边",
+    "Fn+B 会重新初始化板载模式，说明书没写自己改过的设置会不会丢",
+    "说明书没写 Mac 下的组合键"
+  ]
+}

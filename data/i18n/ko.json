@@ -267,6 +267,14 @@
 "배경색 변경",
 "배경색"
 ],
+"Back to Battle mode": [
+"Battle 모드로 강제 복귀",
+"Battle 모드"
+],
+"Back to normal mode": [
+"일반 모드로 되돌리기",
+"일반 모드"
+],
 "Back to stored effect": [
 "저장된 조명 효과로 복귀",
 "저장 효과"
@@ -683,6 +691,10 @@
 "색상 순환 효과",
 "색상 순환"
 ],
+"Color mix": [
+"멀티컬러 조명 전환",
+"멀티컬러"
+],
 "Color palette": [
 "색상표에서 색상 선택",
 "색상표"
@@ -714,6 +726,10 @@
 "Colour wave upwards": [
 "무지개 웨이브 아래에서 위로",
 "웨이브 ↑"
+],
+"Comet effect": [
+"혜성 꼬리 효과",
+"혜성"
 ],
 "Command Palette": [
 "명령 팔레트",
@@ -1063,6 +1079,10 @@
 "아래쪽 방향키",
 "↓"
 ],
+"Drifting light": [
+"잔잔히 흐르는 효과",
+"잔잔한 흐름"
+],
 "Edit cell": [
 "셀 편집",
 "셀 편집"
@@ -1222,6 +1242,14 @@
 "FKC hotkey": [
 "사용자 지정 단축키(FKC) 켜기/끄기",
 "FKC 켬/끔"
+],
+"Flowing colors": [
+"흐르는 색상 효과",
+"흐르는 색상"
+],
+"Flowing colors on/off": [
+"흐르는 색상 효과 시작/일시정지",
+"흐르는 색상 켬/끔"
 ],
 "FPS rapid-trigger preset": [
 "FPS 래피드 트리거 프리셋",
@@ -1895,6 +1923,10 @@
 "라이트 바 효과 느리게",
 "조명바 느리게"
 ],
+"Light zones": [
+"구역별 조명",
+"구역 조명"
+],
 "Lightbox brightness": [
 "라이트 박스 밝기 순환 변경",
 "박스 밝기"
@@ -2395,6 +2427,10 @@
 "무한 동시 입력으로 전환",
 "NKRO"
 ],
+"Neon effect": [
+"네온 효과",
+"네온"
+],
 "NKRO / 6KRO": [
 "무한 동시 입력/6키 동시 입력 전환",
 "NKRO 6KRO"
@@ -2547,6 +2583,10 @@
 "숫자 키 행 전체를 F 키로 전환",
 "숫자→F키"
 ],
+"Number row as F1–F12": [
+"숫자열을 F1–F12로 사용",
+"숫자열→F1–F12"
+],
 "Numbered list": [
 "번호 매기기 목록",
 "번호 목록"
@@ -2558,6 +2598,10 @@
 "Off": [
 "끄기",
 "끔"
+],
+"Office mode (lights off)": [
+"오피스 모드 (조명 끔)",
+"오피스 모드"
 ],
 "Office profile": [
 "사무용 프로필",
@@ -2646,6 +2690,10 @@
 "Open software download page": [
 "소프트웨어 다운로드 페이지 열기",
 "앱 다운로드"
+],
+"Open the menu": [
+"메뉴 열기",
+"메뉴"
 ],
 "Open web browser": [
 "웹 브라우저 열기",
@@ -3062,6 +3110,10 @@
 "Rapid Trigger adjust": [
 "래피드 트리거(RT) 조절",
 "RT 조절"
+],
+"Rapid Trigger mode": [
+"래피드 트리거 모드 전환",
+"RT 모드"
 ],
 "Rapid Trigger on/off": [
 "래피드 트리거 켜기/끄기",
@@ -4466,6 +4518,10 @@
 "Windows / macOS": [
 "Win/Mac 전환",
 "Win Mac"
+],
+"Windows lighting on/off": [
+"Windows 동적 조명 켜기/끄기",
+"Windows 조명"
 ],
 "Windows Search": [
 "Windows 검색",

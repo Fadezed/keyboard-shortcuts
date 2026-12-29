@@ -223,10 +223,6 @@
   "HHK",
   "HHK"
  ],
- "Custom-built": [
-  "自作キーボード",
-  "커스텀 키보드"
- ],
  "The keyboard did not answer": [
   "キーボードが応答しません",
   "키보드가 응답하지 않습니다"
@@ -278,5 +274,17 @@
  "Popular": [
   "人気",
   "인기"
+ ],
+ "Built your own?": [
+  "自作キーボードですか？",
+  "직접 조립한 키보드인가요?"
+ ],
+ "We can read it if it runs VIA or Vial": [
+  "VIA / Vial 対応なら読み取れます",
+  "VIA나 Vial을 지원하면 읽을 수 있어요"
+ ],
+ "My keyboard": [
+  "マイキーボード",
+  "내 키보드"
  ]
 }
