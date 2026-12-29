@@ -180,7 +180,7 @@ async function connect() {
 async function again() { const d = kb.lights && !lamps && (await navigator.hid.getDevices()).find(d => isVia(d) && kb.usb.includes(d.vendorId + ':' + d.productId)); if (d) await greet(d); }
 navigator.hid?.addEventListener('disconnect', e => { if (kb && lamps && lamps.of(e.device)) { lamps = null; asked = !kb.lights; paint(); idle(); } });
 /* On a phone the board stays on top and the answer is the row itself. */
-const showRow = () => { if (innerWidth <= 760) $('groups').querySelector('.row.hit')?.scrollIntoView({ block:'center', behavior:matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); };
+const showRow = () => { if (innerWidth < 761) $('groups').querySelector('.row.hit')?.scrollIntoView({ block:'center', behavior:matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); };
 const toggle = code => { const m = plainMod(code), was = now(); phys = peek = pin = null; held = was.includes(m) ? was.filter(x => x !== m) : [...was, m]; paint(); idle(); };
 
 if ($('view')) {
@@ -260,7 +260,7 @@ function ask(title, { list = true, go = true, all = false, lost = false, picks =
 const sift = { type:'', brand:'', lit:'' };
 /* The cards to choose from. ids: what a search or a connected device leaves; a device's own short list is not sifted further. */
 const unsift = () => Object.keys(sift).forEach(by => sift[by] = '');
-let among = null, wide = false;
+let among = null, wide = false, hot = true;   // hot: only the best-known models, as many as the window holds (style.css), until something is picked or searched
 const OWN = /diy|via\b|vial|qmk|custom|kit|gh60|组装|自组|客制|套件|自己|自作|カスタム|キット|커스텀|조립|\b(60|65|66|67|68|75|80|87|96|98|100|104|108)\b/i;
 function only(ids, searching) { among = ids; $('sift').hidden = !!ids && !searching; if (!searching) unsift();
   // A search looks everywhere when the picked brand or type has nothing for it.
@@ -271,7 +271,8 @@ function show() {
   const fits = (c, by) => !sift[by] || c[by] === sift[by];
   cards.forEach(c => { c.el.hidden = !(left.includes(c) && Object.keys(sift).every(by => fits(c, by))); });
   // A choice that would leave nothing is not offered.
-  $('sift').querySelectorAll('[data-by]').forEach(b => { const { by, id } = b.dataset, others = Object.keys(sift).filter(o => o !== by); b.setAttribute('aria-pressed', by ? sift[by] === id : others.every(o => !sift[o])); b.hidden = by === 'lit' && !navigator.hid || !!by && sift[by] !== id && !left.some(c => c[by] === id && others.every(o => fits(c, o))); });
+  const few = hot && !among && !Object.values(sift).some(Boolean); $('models-list').classList.toggle('few', few); $('hot').setAttribute('aria-pressed', few); $('hot').hidden = !!among;
+  $('sift').querySelectorAll('[data-by]').forEach(b => { const { by, id } = b.dataset, others = Object.keys(sift).filter(o => o !== by); b.setAttribute('aria-pressed', by ? sift[by] === id : !few && !among && others.every(o => !sift[o])); b.hidden = by === 'lit' && !navigator.hid || !!by && sift[by] !== id && !left.some(c => c[by] === id && others.every(o => fits(c, o))); });
   // Only the brands with the most models at first; a type or a search leaves few enough to see them all.
   $('brands').classList.toggle('open', wide || !!sift.type || !!sift.lit || !!among);
   $('nobody').hidden = cards.some(c => !c.el.hidden);
@@ -331,7 +332,8 @@ if (page === 'hub') {
   $('find').oninput = () => { const q = text($('find').value); only(q ? MODELS.filter(m => m.words.some(w => text(w).includes(q))).map(m => m.id) : null, true); };
   $('diy').onclick = () => $('go').click();
   $('more').onclick = () => { wide = true; show(); document.querySelector('#brands .rest:not([hidden])').focus(); };
-  $('sift').onclick = e => { const b = e.target.closest('[data-by]'); if (!b) return; const { by, id } = b.dataset; if (by) sift[by] = sift[by] === id ? '' : id; else unsift(); show(); };
+  $('sift').onclick = e => { const b = e.target.closest('[data-by]'); if (!b) return; const { by, id } = b.dataset; if (by) sift[by] = sift[by] === id ? '' : id; else { unsift(); hot = false; $('find').value = ''; among = null; } show(); };
+  $('hot').onclick = () => { unsift(); hot = true; wide = false; show(); };
   $('find').onkeydown = e => { const hits = [...document.querySelectorAll('[data-model]:not([hidden])')]; if (e.key === 'Enter' && hits.length === 1) hits[0].click(); };
   $('models-list').onclick = e => { const m = e.target.closest('[data-model]'); if (m && pickFor) { store.set(pickFor, m.dataset.model); store.set('kb:last', { key:pickFor, id:m.dataset.model }); } };
   $('swap').onclick = e => { e.preventDefault(); pickFor = null; only(null); ask(L('看看你的键盘有哪些快捷键', 'See every shortcut your keyboard has')); history.replaceState(null, '', '#pick'); };

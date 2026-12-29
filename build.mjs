@@ -15,7 +15,7 @@ const SITE = 'https://fnkeys.app', PATH = { en:'/', zh:'/zh/', ja:'/ja/', ko:'/k
 const LANGS = { en:['en', 'English'], zh:['zh-CN', '中文'], ja:['ja', '日本語'], ko:['ko', '한국어'] };
 const read = f => JSON.parse(readFileSync(f, 'utf8'));
 const load = d => readdirSync(d).filter(f => f.endsWith('.json')).map(f => read(`${d}/${f}`));
-const { order, index } = read('data/list.json');
+const { top, order, index } = read('data/list.json');
 const all = load('data/keyboards').map(tidy);
 for (const id of order) if (!SKINS[id]) throw new Error('no look for ' + id);
 const inOrder = order.map(id => all.find(k => k.id === id) || (() => { throw new Error('no data for ' + id); })());
@@ -53,6 +53,16 @@ const js = Object.fromEntries(await Promise.all(Object.keys(PATH).map(async lang
   } }] })).outputFiles[0].text])));
 const FONT = hashed('manrope', 'woff2', readFileSync('src/manrope-latin.woff2'));
 const css = await build({ entryPoints:['src/style.css'], minify:true, write:false });
+// The first look at the home page fits the window: the width sets how many keyboards stand in a row, the height how many rows there are. The rest is one press away.
+// [narrowest window, in a row, height the page needs with one row, height of each further row, the same two in a low window]: test/fit.mjs measures them.
+const FIT = [[0, 2, 685, 141], [390, 2, 655, 132], [561, 3, 620, 141], [761, 3, 845, 162, 743, 134], [881, 4, 845, 181, 743, 153], [1001, 5, 752, 181, 650, 153], [1101, 5, 743, 181, 637, 153], [1400, 5, 706, 181, 592, 153], ...[6, 7, 8, 9, 10, 11, 12].map(n => [n * 256 + 104, n, 706, 181, 592, 153])];
+// A window lower than this is a low one. Chosen so that a taller window never shows fewer.
+const LOW = w => w < 761 ? 0 : w < 881 ? 1007 : w < 1001 ? 1026 : w < 1400 ? 933 : 898;
+const fit = FIT.map(([w, n, one, more, lowOne, lowMore], i) => {
+  const rows = (media, r) => `@media${media}{.few>:nth-child(-n+${n * r}){display:flex}}`, tall = r => one + more * (r - 1), low = r => lowOne + lowMore * (r - 1);
+  return `@media(min-width:${w}px)${FIT[i + 1] ? ` and (max-width:${FIT[i + 1][0] - .02}px)` : ''}{.models{grid-template-columns:repeat(${n},minmax(0,1fr))}${n > 5 ? `main,.top,.foot>div{max-width:${n * 256 + 64}px}` : ''}.few>:nth-child(n+${n + 1}){display:none}`
+    + [2, 3, 4, 5, 6].map(r => rows(`(min-height:${Math.max(LOW(w), tall(r))}px)`, r) + (low(r) < LOW(w) ? rows(`(min-height:${low(r)}px) and (max-height:${LOW(w) - .02}px)`, r) : '')).join('') + '}';
+}).join('');
 const JS = Object.fromEntries(Object.entries(js).map(([l, text]) => [l, hashed('app-' + l, 'js', text)])), cssText = css.outputFiles[0].text.replace('./manrope-latin.woff2', FONT), CSS = hashed('app', 'css', cssText);
 
 const nameOf = (k, lang) => lang === 'zh' ? k.name : k.nameEn;
@@ -77,7 +87,7 @@ ${indexed === 'both' ? `<link rel="alternate" hreflang="en" href="${SITE}${PATH.
 <meta name="theme-color" content="${look(skin).paper}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${url}"><meta property="og:type" content="website"><meta property="og:image" content="${SITE}${PATH.en}og-${lang === 'zh' ? 'zh' : 'en'}.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="${FONT}" as="font" type="font/woff2" crossorigin>${page === 'hub' ? `<style>${cssText}</style><link rel="prefetch" href="${CSS}" as="style">` : `<link rel="stylesheet" href="${CSS}">`}
+<link rel="preload" href="${FONT}" as="font" type="font/woff2" crossorigin>${page === 'hub' ? `<style>${cssText}${fit}</style><link rel="prefetch" href="${CSS}" as="style">` : `<link rel="stylesheet" href="${CSS}">`}
 ${ld ? `<script type="application/ld+json">${data(ld)}</script>` : ''}
 </head>
 <body data-lang="${lang}" data-page="${page}" data-base="${PATH[lang]}"${id ? ` data-id="${id}"` : ''} style="${pageVars(skin)}">
@@ -114,13 +124,14 @@ for (const lang of ['zh', 'en', 'ja', 'ko']) {
   Object.assign(WORDS, OWN[lang]);
   const n = models.length;
   // The first ones are part of the page, the rest are fetched as they scroll into sight.
-  const small = (k, i) => { const svg = mini(k.id, flow(k.rows)); return i < 12 ? svg : `<img src="${hashed('m/' + k.id, 'svg', svg)}" ${/width="\d+" height="\d+"/.exec(svg)[0]} alt="" loading="lazy">`; };
-  const cardList = models.map((k, i) => `<a class="model" href="${PATH[lang]}${k.id}/" data-model="${k.id}" data-brand="${esc(k.brandEn)}" data-type="${typeOf(k)}"${k.lights ? ' data-lit="1"' : ''}><span>${small(k, i)}</span><b>${esc(nameOf(k, lang)).replace(/\S+-\S+/g, '<span>$&</span>')}</b></a>`);
+  const small = (k, i) => { const svg = mini(k.id, flow(k.rows)); return i < 11 ? svg : `<img src="${hashed('m/' + k.id, 'svg', svg)}" ${/width="\d+" height="\d+"/.exec(svg)[0]} alt="" loading="lazy">`; };
+  const cardList = [...top.map(id => models.find(k => k.id === id)), ...models.filter(k => !top.includes(k.id))].map((k, i) => `<a class="model" href="${PATH[lang]}${k.id}/" data-model="${k.id}" data-brand="${esc(k.brandEn)}" data-type="${typeOf(k)}"${k.lights ? ' data-lit="1"' : ''}><span>${small(k, i)}</span><b>${esc(nameOf(k, lang)).replace(/\S+-\S+/g, '<span>$&</span>')}</b></a>`);
   // Boards people put together themselves: nothing to look up, the page reads them.
-  const own67 = `<button class="model" id="diy" type="button" hidden><span>${mini('diy', DIY(FULL_ROWS))}</span><b>${say(lang, '自己组装的键盘', 'Custom-built')} <span>VIA / Vial</span></b></button><script>navigator.hid&&(document.getElementById('diy').hidden=false)</script>`;
-  const chip = (by, id, text, rest) => `<button type="button"${rest ? ' class="rest"' : ''} data-by="${by}" data-id="${esc(id)}" aria-pressed="${!id}">${esc(text)}</button>`;
-  const count = b => models.filter(k => k.brandEn === b).length, brands = [...new Map(models.map(k => [k.brandEn, k])).values()].sort((a, b) => count(b.brandEn) - count(a.brandEn));
-  const sift = `<div class="sift" id="sift"><div class="filter" role="group" aria-label="${say(lang, '类型', 'Type')}">${chip('', '', T[lang].all)}${TYPES.filter(([t]) => models.some(k => typeOf(k) === t)).map(([t, zh, en]) => chip('type', t, say(lang, zh, en))).join('')}${chip('lit', '1', say(lang, '能控制灯光', 'Lights you can control')).replace('<button', '<button id="lit" hidden')}<script>navigator.hid&&(document.getElementById('lit').hidden=false)</script></div><div class="filter" role="group" aria-label="${say(lang, '品牌', 'Brand')}" id="brands">${brands.map((k, i) => chip('brand', k.brandEn, lang === 'zh' ? k.brand : k.brandEn, i > 14)).join('')}<button type="button" id="more">${say(lang, '更多', 'More')}${icon('down')}</button></div></div>`;
+  const own67 = `<button class="model" id="diy" type="button" hidden><span>${mini('diy', DIY(FULL_ROWS))}</span><b>${say(lang, '自己组装的键盘', 'Custom-built')} <span>VIA / Vial</span></b></button>`;
+  const chip = (by, id, text, rest) => `<button type="button"${rest ? ' class="rest"' : ''} data-by="${by}" data-id="${esc(id)}" aria-pressed="false">${esc(text)}</button>`;
+  // The brands of the popular models first, then by how many models there are.
+  const count = b => models.filter(k => k.brandEn === b).length, first = [...new Set(top.map(id => models.find(k => k.id === id).brandEn))], known = k => first.indexOf(k.brandEn) + 1 || 99, brands = [...new Map(models.map(k => [k.brandEn, k])).values()].sort((a, b) => known(a) - known(b) || count(b.brandEn) - count(a.brandEn));
+  const sift = `<div class="sift" id="sift"><div class="filter" role="group" aria-label="${say(lang, '类型', 'Type')}"><button type="button" id="hot" aria-pressed="true">${say(lang, '热门', 'Popular')}</button>${chip('', '', `${T[lang].all} ${n}`)}${TYPES.filter(([t]) => models.some(k => typeOf(k) === t)).map(([t, zh, en]) => chip('type', t, say(lang, zh, en))).join('')}${chip('lit', '1', say(lang, '能控制灯光', 'Lights you can control')).replace('<button', '<button id="lit" hidden')}<script>navigator.hid&&(document.getElementById('lit').hidden=false)</script></div><div class="filter" role="group" aria-label="${say(lang, '品牌', 'Brand')}" id="brands">${brands.map((k, i) => chip('brand', k.brandEn, lang === 'zh' ? k.brand : k.brandEn, i > 11)).join('')}<button type="button" id="more">${say(lang, '更多', 'More')}${icon('down')}</button></div></div>`;
   const idx = models.map(k => ({ id:k.id, words:words(k), names:(k.usb || []).filter(u => u.productName && !u.shared && !u.maybe).map(u => u.productName), maybe:(k.usb || []).filter(u => u.maybe).map(u => u.productName), usb:(k.usb || []).filter(u => u.vid).map(({ vid, pid, brand, shared, mode }) => ({ vid, pid, brand, shared, mode })) }));
   const h1 = say(lang, '看看你的键盘有哪些快捷键', 'See every shortcut your keyboard has');
   const title = say(lang, '键盘快捷键查询：识别外接键盘，查背光、蓝牙和 Fn 组合键', 'Keyboard Shortcut Finder: Fn Keys for Your Exact Keyboard');
@@ -131,7 +142,7 @@ for (const lang of ['zh', 'en', 'ja', 'ko']) {
 ${picks(lang)}
 <p id="nobody" hidden>${say(lang, '还没有这个型号', 'We do not have this model yet')}</p>
 ${sift}
-<nav class="models" id="models-list" aria-label="${say(lang, '键盘型号', 'Keyboards')}">${[...cardList.slice(0, 3), own67, ...cardList.slice(3)].join('\n')}</nav></section>
+<nav class="models few" id="models-list" aria-label="${say(lang, '键盘型号', 'Keyboards')}">${[...cardList, own67].join('\n')}</nav><script>if(navigator.hid){const d=document.getElementById('diy');d.hidden=false;d.parentNode.children[3].after(d)}</script></section>
 ${view({ lang, h:'', hidden:true })}
 </main><script type="application/json" id="models">${data(idx)}</script>`;
   const ld = { '@context':'https://schema.org', '@type':'WebApplication', name:say(lang, '键盘快捷键查询', 'Keyboard Shortcut Finder'), url:SITE + PATH[lang], description, applicationCategory:'UtilitiesApplication', operatingSystem:'Any', inLanguage:LANGS[lang][0], offers:{ '@type':'Offer', price:'0', priceCurrency:'USD' }, author:{ '@type':'Person', name:'zed', url:'https://www.fadezed.com/' } };

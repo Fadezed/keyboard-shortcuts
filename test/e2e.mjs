@@ -1,5 +1,5 @@
 // Drives the built site in headless Chromium: every way a keyboard can be identified, the app view, and the layout on each screen.
-import { mkdirSync } from 'node:fs';
+import { mkdirSync, readdirSync } from 'node:fs';
 import { launch } from './browser.mjs';
 import { serve } from './serve.mjs';
 // PART=1/3 runs every third job, so parts can run side by side.
@@ -76,17 +76,26 @@ const jobs = [
   async () => { const [, s] = await find({ vid:1, name:'MCHOSE X75 V2' }); check('a newer version is not taken for the old one', !s.view && /还没有 MCHOSE X75 V2/.test(s.h1) && s.cards === 1, JSON.stringify(s)); },
   async () => { const [, s] = await find({ vid:1, name:'AULA-F87 Pro 5.0' }); check('a name two boards share is asked about', !s.view && /是哪|是这把吗|哪一/.test(s.h1) && s.cards === 2, JSON.stringify(s)); },
   async () => { const p = await b.page(); await p.size(1440, 900); await p.go(U + '/zh/');
-    const left = () => p.ev(`[...document.querySelectorAll('[data-model]:not([hidden])')].map(m=>m.dataset.type+'/'+m.dataset.brand)`), tap = id => p.ev(`document.querySelector('#sift [data-id="${id}"]').click()`), all = (await left()).length;
-    check('sift: the choice can be seen', await p.ev(`getComputedStyle(document.querySelector('#sift [aria-pressed=true]')).backgroundColor`) === 'rgb(74, 81, 87)');
+    const left = () => p.ev(`[...document.querySelectorAll('[data-model]')].filter(m=>m.offsetParent).map(m=>m.dataset.type+'/'+m.dataset.brand)`), tap = id => p.ev(`document.querySelector('#sift [data-id="${id}"]').click()`), fits = `document.documentElement.scrollHeight <= innerHeight`, on = `document.querySelector('#sift .filter [aria-pressed=true]').id`;
+    const hot = (await left()).length; check('home: the first look fits the window', hot > 3 && hot < 21 && await p.ev(fits) && await p.ev(on) === 'hot', hot);
+    await p.ev(`document.querySelector('#sift [data-id=""]').click()`); const all = (await left()).length; check('home: every model on request', all === readdirSync('data/keyboards').length && await p.ev(on) === '', all);
+    await p.ev(`document.getElementById('hot').click()`); check('home: back to the popular ones', (await left()).length === hot);
+    await p.ev(`document.getElementById('more').click()`); await p.ev(`document.getElementById('hot').click()`); check('home: popular folds the brands again', await p.ev(fits));
+    await wait(250); check('sift: the choice can be seen', await p.ev(`getComputedStyle(document.querySelector('#sift [aria-pressed=true]')).backgroundColor`) === 'rgb(74, 81, 87)');
     const brands = () => p.ev(`[...document.querySelectorAll('#brands [data-by]')].filter(b=>b.offsetParent).length`), few = await brands(); await p.ev(`document.getElementById('more').click()`);
     check('sift: more brands on request', few < 20 && await brands() > 40 && await p.ev(`document.activeElement.classList.contains('rest')&&!document.getElementById('more').offsetParent`), few);
     await tap('magnetic'); let l = await left(); check('sift: one type', l.length && l.length < all && l.every(x => x.startsWith('magnetic/')), l.join());
     await tap('MCHOSE'); l = await left(); check('sift: type and brand', l.length && l.every(x => x === 'magnetic/MCHOSE'), l.join());
     check('sift: a brand without that type is not offered', await p.ev(`document.querySelector('#sift [data-id="HHKB"]').hidden`));
-    await tap('MCHOSE'); await tap('magnetic'); check('sift: a second tap takes it off', (await left()).length === all);
+    await tap('MCHOSE'); await tap('magnetic'); check('sift: a second tap takes it off', (await left()).length === hot);
     check('sift: lights only where a page can reach them', await p.ev(`document.getElementById('lit').hidden === !navigator.hid`)); await p.ev(`document.querySelector('#sift [data-by=lit]').click()`); l = await left(); check('sift: lights a page can control', l.length === 27 && l.every(x => /Keychron|NuPhy|WOB|MonsGeek/.test(x)), l.length); await p.ev(`document.querySelector('#sift [data-by=lit]').click()`);
     await tap('AULA'); await p.ev(`document.querySelector('#sift [data-id=""]').click()`); check('sift: all', (await left()).length === all);
     await p.ev(`(()=>{const f=document.getElementById('find');f.value='f87';f.oninput()})()`); l = await left(); check('sift: with a search', l.length && l.length < all && await p.ev(`!document.getElementById('sift').hidden`), l.join());
+    check('sift: a search is not everything', await p.ev(`!document.querySelector('#sift [data-id=""][aria-pressed=true]')`));
+    await p.ev(`document.querySelector('#sift [data-id=""]').click()`); check('sift: all ends the search', (await left()).length === all && await p.ev(`!document.getElementById('find').value`));
+    const seen = []; for (const [w, h] of [[820, 1180], [1024, 768], [1280, 640], [1440, 740], [1440, 780], [1728, 1117], [1920, 970], [2560, 1300], [3440, 1300], [3840, 2000], [390, 844]]) { if (w < 500) await p.s('Page.addScriptToEvaluateOnNewDocument', { source:`Object.defineProperty(Navigator.prototype,'hid',{value:undefined})` }); await p.size(w, h, w < 500); await p.go(U + '/zh/'); check('home: fits ' + w + 'x' + h, await p.ev(fits), await p.ev('document.documentElement.scrollHeight')); seen.push((await left()).length); }
+    for (const w of [800, 950, 1050, 1280, 1920]) { const n = []; for (const h of [740, 897, 898, 932, 933, 1006, 1007, 1025, 1026, 1200]) { await p.size(w, h); n.push((await left()).length); if (!await p.ev(fits)) n.push(-1); } check('home: a taller window never shows fewer at ' + w, n.every((x, i) => !i || x >= n[i - 1]), n.join()); }
+    check('home: a bigger window shows more keyboards', seen[3] < seen[4] && seen[4] < seen[5] && seen[6] < seen[7] && seen[7] < seen[8] && seen[8] < seen[9], seen.join());
     check('no page errors: sift', !p.errs.length, p.errs.join()); },
   async () => { const p = await b.page(); await p.size(1440, 900); await p.s('Page.addScriptToEvaluateOnNewDocument', { source:mock({ vid:1, name:'x', hang:1 }) }); await p.go(U + '/zh/');
     const shown = () => p.ev(`!document.getElementById('picks').hidden`); check('which one to pick: not before asking', !await shown());
