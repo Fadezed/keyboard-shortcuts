@@ -5426,5 +5426,121 @@
 "Type 1–0": [
 "数字の 1〜0 を入力",
 "1〜0 入力"
+],
+"Color breathe": [
+"カラフルなブリージング",
+"多色 明滅"
+],
+"Aurora effect": [
+"オーロラエフェクト",
+"オーロラ"
+],
+"Curve effect": [
+"曲線のライトエフェクト",
+"曲線"
+],
+"Mixed light effect": [
+"色が混ざって変化するエフェクト",
+"混合"
+],
+"Flower effect": [
+"花のライトエフェクト",
+"花"
+],
+"FPS keys lit": [
+"FPSで使うキーだけ点灯",
+"FPS"
+],
+"MOBA keys lit": [
+"MOBAで使うキーだけ点灯",
+"MOBA"
+],
+"Touchpad on/off": [
+"タッチパッドのオン/オフ",
+"パッド"
+],
+"PC power": [
+"パソコンの電源ボタン",
+"電源"
+],
+"Color wave / random static": [
+"カラーウェーブ/ランダムな単色点灯",
+"波/単色"
+],
+"Collision effect": [
+"衝突のライトエフェクト",
+"衝突"
+],
+"Roulette effect": [
+"ルーレットのライトエフェクト",
+"ルーレット"
+],
+"Firework effect": [
+"花火のライトエフェクト",
+"花火"
+],
+"Raindrop effect": [
+"雨粒のライトエフェクト",
+"雨粒"
+],
+"Steady / breathe": [
+"常時点灯/ブリージング",
+"点灯/明滅"
+],
+"Shooting star effect": [
+"流れ星のライトエフェクト",
+"流れ星"
+],
+"Game key lighting": [
+"ゲーム別のキー点灯を切り替える",
+"ゲーム別"
+],
+"Fwd": [
+"次のページに進む",
+"進む"
+],
+"Fn lock / Search": [
+"Fnロック/検索",
+"Fn/検索"
+],
+"Taskbar": [
+"タスクバーを開く",
+"タスクバー"
+],
+"Applications": [
+"アプリ一覧を開く",
+"アプリ一覧"
+],
+"Swap Win / Alt": [
+"WinキーとAltキーを入れ替える",
+"Win⇄Alt"
+],
+"Report rate": [
+"レポートレートを切り替える",
+"レート"
+],
+"Dot-matrix brightness": [
+"ドットマトリクス画面の明るさを調整",
+"画面 明るさ"
+],
+"Arrows without Fn": [
+"Fnなしで矢印キーを使う",
+"矢印 固定"
+],
+"Preset lighting 1–5": [
+"プリセットライト 1–5",
+"プリセット"
+],
+"Wireless pairing": [
+"無線をペアリングし直す",
+"再ペア設定"
+],
+"Switch system": [
+"システムを切り替える",
+"OS切替"
+],
+"Volume / mute": [
+"回して音量、押してミュート",
+"音量/消音"
 ]
 }

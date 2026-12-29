@@ -37,7 +37,10 @@
   {"k":["Delete"],"fn":true,"hold":0,"g":"other","t":"Home","tEn":"Home","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
   {"k":["Action1"],"fn":true,"hold":0,"g":"other","t":"End","tEn":"End","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
   {"k":["Action2"],"fn":true,"hold":0,"g":"other","t":"上翻页","tEn":"Page up","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
-  {"k":["Action3"],"fn":true,"hold":0,"g":"other","t":"下翻页","tEn":"Page down","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"}
+  {"k":["Action3"],"fn":true,"hold":0,"g":"other","t":"下翻页","tEn":"Page down","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Escape"],"fn":true,"hold":0,"g":"sys","t":"切换F键/媒体键","tEn":"Toggle F-keys/media","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyP"],"fn":true,"hold":3,"g":"sys","t":"切到 Windows 布局","tEn":"Windows layout","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyO"],"fn":true,"hold":3,"g":"sys","t":"切到 macOS 布局","tEn":"macOS layout","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
   {"url":"https://support.logi.com/hc/zh-cn/articles/42541465178263","kind":"official-page","note":"K98M Plus Basekit 入门：每个键的说明"},

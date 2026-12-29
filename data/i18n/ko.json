@@ -5426,5 +5426,121 @@
 "Type 1–0": [
 "숫자 1~0 입력",
 "1~0 입력"
+],
+"Color breathe": [
+"컬러 숨쉬기 조명 효과",
+"컬러 숨쉬기"
+],
+"Aurora effect": [
+"오로라 조명 효과",
+"오로라"
+],
+"Curve effect": [
+"곡선 조명 효과",
+"곡선"
+],
+"Mixed light effect": [
+"색이 섞여 바뀌는 조명 효과",
+"혼합"
+],
+"Flower effect": [
+"꽃 조명 효과",
+"꽃"
+],
+"FPS keys lit": [
+"FPS에 쓰는 키만 켜기",
+"FPS"
+],
+"MOBA keys lit": [
+"MOBA에 쓰는 키만 켜기",
+"MOBA"
+],
+"Touchpad on/off": [
+"터치패드 켜기/끄기",
+"터치패드"
+],
+"PC power": [
+"컴퓨터 전원 버튼",
+"전원"
+],
+"Color wave / random static": [
+"컬러 웨이브/무작위 단색 고정",
+"웨이브/단색"
+],
+"Collision effect": [
+"충돌 조명 효과",
+"충돌"
+],
+"Roulette effect": [
+"룰렛 조명 효과",
+"룰렛"
+],
+"Firework effect": [
+"불꽃놀이 조명 효과",
+"불꽃"
+],
+"Raindrop effect": [
+"빗방울 조명 효과",
+"빗방울"
+],
+"Steady / breathe": [
+"고정/숨쉬기 조명 전환",
+"고정/숨쉬기"
+],
+"Shooting star effect": [
+"유성 조명 효과",
+"유성"
+],
+"Game key lighting": [
+"게임별 키 조명 전환",
+"게임별"
+],
+"Fwd": [
+"앞으로 가기",
+"앞으로"
+],
+"Fn lock / Search": [
+"Fn 잠금/검색",
+"Fn/검색"
+],
+"Taskbar": [
+"작업 표시줄 열기",
+"작업 표시줄"
+],
+"Applications": [
+"앱 목록 열기",
+"앱 목록"
+],
+"Swap Win / Alt": [
+"Win 키와 Alt 키 바꾸기",
+"Win⇄Alt"
+],
+"Report rate": [
+"폴링 레이트 전환",
+"폴링"
+],
+"Dot-matrix brightness": [
+"도트 매트릭스 화면 밝기",
+"도트 밝기"
+],
+"Arrows without Fn": [
+"Fn 없이 방향키 사용",
+"방향키 고정"
+],
+"Preset lighting 1–5": [
+"프리셋 조명 1–5",
+"프리셋"
+],
+"Wireless pairing": [
+"무선 다시 페어링",
+"재페어링"
+],
+"Switch system": [
+"시스템 전환",
+"OS 전환"
+],
+"Volume / mute": [
+"돌리면 음량, 누르면 음소거",
+"음량/음소거"
 ]
 }
