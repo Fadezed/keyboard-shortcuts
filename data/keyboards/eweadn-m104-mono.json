@@ -4,7 +4,7 @@
  "brandEn": "EWEADN",
  "name": "前行者 M104 单色光版",
  "nameEn": "EWEADN M104 White Backlight",
- "aliases": ["M104 单色光","M104 三模单色光"],
+ "aliases": ["MUSE-M104", "M104 单色光","M104 三模单色光"],
  "type": "mechanical",
  "layout": "100",
  "keys": 107,

@@ -4,7 +4,7 @@
  "brandEn": "EWEADN",
  "name": "前行者 TK100 三模",
  "nameEn": "EWEADN TK100 Tri-mode",
- "aliases": ["TK100 RF","TK100 无线"],
+ "aliases": ["EWEADN-TK100", "TK100 RF","TK100 无线"],
  "type": "mechanical",
  "layout": "100",
  "keys": 104,
