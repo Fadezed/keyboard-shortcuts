@@ -151,7 +151,9 @@
    ["", 1]
   ]
  ],
- "usb": [],
+ "usb": [
+  {"vid":4152,"pid":5650,"productName":null,"via":"usb","source":"https://gitlab.com/CalcProgrammer1/OpenRGB/-/blob/master/Controllers/SteelSeriesController/SteelSeriesDevices.h"}
+ ],
  "variants": "本文件是有线全尺寸 Apex 7（机械轴，按美式布局画；带 SteelSeries 标的键就是 Fn）。Apex 7 TKL、Apex 5、Apex Pro 不适用。右上角有小屏、音量滚轮和菜单键：菜单键长按 2 秒进菜单，按一下播放暂停、两下下一曲、三下上一曲，都不在图上。",
  "combos": [
   {

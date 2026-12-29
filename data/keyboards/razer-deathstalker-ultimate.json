@@ -1,0 +1,44 @@
+{
+ "id": "razer-deathstalker-ultimate",
+ "brand": "雷蛇",
+ "brandEn": "Razer",
+ "name": "雷蛇 DeathStalker Ultimate",
+ "nameEn": "Razer DeathStalker Ultimate",
+ "aliases": ["DeathStalker Ultimate","噬魂金蝎终极版"],
+ "type": "membrane",
+ "layout": "80",
+ "keys": 92,
+ "knob": false,
+ "rows": [
+  [["",1.25],["Esc",1,"Escape"],["",1],["F1",1,"F1"],["F2",1,"F2"],["F3",1,"F3"],["F4",1,"F4"],["",0.5],["F5",1,"F5"],["F6",1,"F6"],["F7",1,"F7"],["F8",1,"F8"],["",0.5],["F9",1,"F9"],["F10",1,"F10"],["F11",1,"F11"],["F12",1,"F12"],["",0.25],["Rec",1,"MacroRecord"],["游戏",1,"GameMode"],["图标",1,"SwitchbladeHome"]],
+  [["M1",1,"M1"],["",0.25],["`",1,"Backquote"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["",0.25],["Ins",1,"Insert"],["Home",1,"Home"],["PgUp",1,"PageUp"]],
+  [["M2",1,"M2"],["",0.25],["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["",0.25],["Del",1,"Delete"],["End",1,"End"],["PgDn",1,"PageDown"]],
+  [["M3",1,"M3"],["",0.25],["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["",3.25]],
+  [["M4",1,"M4"],["",0.25],["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",2.75,"ShiftRight"],["",1.25],["↑",1,"ArrowUp"],["",1]],
+  [["M5",1,"M5"],["",0.25],["Ctrl",1.5,"ControlLeft"],["Win",1,"MetaLeft"],["Alt",1.5,"AltLeft"],["Space",6,"Space"],["Alt",1.5,"AltRight"],["Fn",1,"Fn"],["Menu",1,"ContextMenu"],["Ctrl",1.5,"ControlRight"],["",0.25],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"]]
+ ],
+ "usb": [
+  {"vid":5426,"pid":276,"productName":null,"via":"usb","source":"http://www.linux-usb.org/usb.ids"}
+ ],
+ "variants": "本文件是右侧带 Switchblade 触屏和 10 个动态键、没有小键盘的 DeathStalker Ultimate（2012），左侧一列 M1–M5 宏键，按美式布局画。触屏和动态键的功能看打开的程序，不在图上。录宏键要装 Synapse 才能用。",
+ "combos": [
+  {"k":["F1"],"fn":true,"hold":0,"g":"media","t":"静音","tEn":"Mute","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F2"],"fn":true,"hold":0,"g":"media","t":"音量减","tEn":"Volume down","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F3"],"fn":true,"hold":0,"g":"media","t":"音量加","tEn":"Volume up","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F5"],"fn":true,"hold":0,"g":"media","t":"上一曲","tEn":"Previous track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F6"],"fn":true,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play/pause","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F7"],"fn":true,"hold":0,"g":"media","t":"下一曲","tEn":"Next track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F9"],"fn":true,"hold":0,"g":"other","t":"截图 PrtSc","tEn":"Print Screen","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F10"],"fn":true,"hold":0,"g":"other","t":"Pause 键","tEn":"Pause/Break","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F11"],"fn":true,"hold":0,"g":"light","t":"背光调暗","tEn":"Backlight dimmer","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F12"],"fn":true,"hold":0,"g":"light","t":"背光调亮","tEn":"Backlight brighter","danger":false,"src":[0],"sure":"manual"},
+  {"k":["MacroRecord"],"fn":false,"hold":0,"g":"other","t":"打开录宏程序","tEn":"Open macro recorder","danger":false,"src":[0],"sure":"manual"},
+  {"k":["GameMode"],"fn":false,"hold":0,"g":"sys","t":"游戏模式开关","tEn":"Gaming mode on/off","danger":false,"src":[0],"sure":"manual"},
+  {"k":["SwitchbladeHome"],"fn":false,"hold":0,"g":"other","t":"触屏回主页","tEn":"Home screen","danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://dl.razerzone.com/master-guides/DeathstalkerU/DeathstalkerUOMG-ENG.pdf","kind":"official-manual","note":"DeathStalker Ultimate 说明书：键位图、组合键、三个独立键"}
+ ],
+ "conflicts": [],
+ "unknown": ["Fn+F10 键帽印 Pause/Break，说明书的功能表没列"]
+}

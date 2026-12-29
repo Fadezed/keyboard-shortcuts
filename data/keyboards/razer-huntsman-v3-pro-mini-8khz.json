@@ -1,0 +1,31 @@
+{
+ "id": "razer-huntsman-v3-pro-mini-8khz",
+ "brand": "雷蛇",
+ "brandEn": "Razer",
+ "name": "雷蛇 Huntsman V3 Pro Mini 8KHz",
+ "nameEn": "Razer Huntsman V3 Pro Mini 8KHz",
+ "aliases": ["Huntsman V3 Pro Mini 8KHz","Huntsman V3 Pro Mini 8K","猎魂光蛛 V3 专业迷你版 8KHz","HV3 Pro Mini 8K"],
+ "type": "mechanical",
+ "layout": "60",
+ "keys": 61,
+ "knob": false,
+ "rows": [
+  [["Esc",1,"Escape"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",2.75,"ShiftRight"]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Fn",1.25,"Fn"],["Alt",1.25,"AltRight"],["Menu",1.25,"ContextMenu"],["Ctrl",1.25,"ControlRight"]]
+ ],
+ "usb": [],
+ "variants": "本文件是 60% 的 8000Hz 版 Huntsman V3 Pro Mini 8KHz，按美式布局画。进入两种调节后，先按要试的键，再用方向键改，按 Esc 保存退出；调快速触发时按 Caps 开关它。Snap Tap 默认管 A 和 D。早一款 Huntsman V3 Pro Mini 另有文件。",
+ "combos": [
+  {"k":["Tab"],"fn":true,"hold":0,"g":"other","t":"调触发键程","tEn":"Adjust actuation point","danger":false,"src":[0],"sure":"manual"},
+  {"k":["CapsLock"],"fn":true,"hold":0,"g":"other","t":"调快速触发","tEn":"Adjust rapid trigger","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ShiftLeft"],"fn":true,"hold":0,"g":"other","t":"Snap Tap 开关","tEn":"Snap Tap on/off","danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://www.razer.com/gaming-keyboards/razer-huntsman-v3-pro-mini-8khz","kind":"official-page","note":"官网商品页：三组板载调节快捷键；正面图：美式布局"}
+ ],
+ "conflicts": [],
+ "unknown": ["没找到说明书，只录了官网写明的三条；键帽侧面还印着 F1–F12、音量、播放、亮度等第二功能，图上看不清的没录","没查到可靠的 USB 编号"]
+}

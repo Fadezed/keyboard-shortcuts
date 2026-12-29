@@ -1,0 +1,61 @@
+{
+ "id": "razer-huntsman-v3-he-mini-8khz",
+ "brand": "雷蛇",
+ "brandEn": "Razer",
+ "name": "雷蛇 Huntsman V3 HE 磁轴 Mini 65% 8KHz",
+ "nameEn": "Razer Huntsman V3 HE Magnetic Mini 65% 8KHz",
+ "aliases": ["Huntsman V3 HE Magnetic Mini","Huntsman V3 HE Mini 65","猎魂光蛛 V3 HE 磁轴迷你版"],
+ "type": "magnetic",
+ "layout": "65",
+ "keys": 68,
+ "knob": false,
+ "rows": [
+  [["Esc",1,"Escape"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["Ins",1,"Insert"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["Del",1,"Delete"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["PgUp",1,"PageUp"]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",1.75,"ShiftRight"],["↑",1,"ArrowUp"],["PgDn",1,"PageDown"]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1,"AltRight"],["Fn",1,"Fn"],["Ctrl",1,"ControlRight"],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"]]
+ ],
+ "usb": [
+  {"vid":5426,"pid":740,"productName":null,"via":"usb","source":"https://gitlab.com/CalcProgrammer1/OpenRGB/-/blob/master/Controllers/RazerController/RazerDevices.h"}
+ ],
+ "variants": "本文件是 65% 磁轴的 Huntsman V3 HE Magnetic Mini 8KHz，按美式布局画。改键请用 Razer Synapse，改过就和这里不一样。",
+ "combos": [
+  {"k":["Digit1","Digit2","Digit3","Digit4","Digit5","Digit6","Digit7","Digit8","Digit9","Digit0","Minus","Equal"],"fn":true,"hold":0,"g":"other","t":"输出F1–F12","tEn":"F1–F12","danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["Escape"],"fn":true,"hold":0,"g":"other","t":"打出 ` 和 ~","tEn":"` / ~","danger":false,"src":[0],"sure":"manual"},
+  {"k":["BracketLeft"],"fn":true,"hold":0,"g":"media","t":"音量减","tEn":"Volume down","danger":false,"src":[0],"sure":"manual"},
+  {"k":["BracketRight"],"fn":true,"hold":0,"g":"media","t":"音量加","tEn":"Volume up","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Backslash"],"fn":true,"hold":0,"g":"media","t":"静音","tEn":"Mute","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Comma"],"fn":true,"hold":0,"g":"media","t":"上一曲","tEn":"Previous track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Period"],"fn":true,"hold":0,"g":"media","t":"下一曲","tEn":"Next track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Slash"],"fn":true,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play/pause","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyU"],"fn":true,"hold":0,"g":"sys","t":"电脑睡眠","tEn":"Sleep","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyI"],"fn":true,"hold":0,"g":"other","t":"开始/结束录宏","tEn":"Start/stop macro record","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyO"],"fn":true,"hold":0,"g":"sys","t":"游戏模式开关","tEn":"Gaming mode on/off","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyK"],"fn":true,"hold":0,"g":"light","t":"背光调暗","tEn":"Backlight dimmer","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyL"],"fn":true,"hold":0,"g":"light","t":"背光调亮","tEn":"Backlight brighter","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyP"],"fn":true,"hold":0,"g":"other","t":"截图 PrtSc","tEn":"Print Screen","danger":false,"src":[0],"sure":"manual"},
+  {"k":["PageUp"],"fn":true,"hold":0,"g":"other","t":"Home 键","tEn":"Home","danger":false,"src":[0],"sure":"manual"},
+  {"k":["PageDown"],"fn":true,"hold":0,"g":"other","t":"End 键","tEn":"End","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Semicolon"],"fn":true,"hold":0,"g":"other","t":"默认预设（2.0 毫米）","tEn":"Default preset (2.0 mm)","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Quote"],"fn":true,"hold":0,"g":"other","t":"循环键程预设","tEn":"Next actuation preset","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ShiftLeft"],"fn":true,"hold":0,"g":"other","t":"Snap Tap 开关","tEn":"Snap Tap on/off","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Tab"],"fn":true,"hold":0,"g":"other","t":"进入键程调节","tEn":"Adjust actuation point","danger":false,"src":[0],"sure":"manual"},
+  {"k":["CapsLock"],"fn":true,"hold":0,"g":"other","t":"进入快速触发调节","tEn":"Adjust rapid trigger","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlLeft","Digit1"],"fn":true,"hold":0,"g":"light","t":"关闭背光","tEn":"Lighting off","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlLeft","Digit2"],"fn":true,"hold":0,"g":"light","t":"常亮灯效","tEn":"Static effect","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlLeft","Digit3"],"fn":true,"hold":0,"g":"light","t":"呼吸灯效","tEn":"Breathing effect","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlLeft","Digit4"],"fn":true,"hold":0,"g":"light","t":"光谱循环","tEn":"Spectrum cycling","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlLeft","Digit5"],"fn":true,"hold":0,"g":"light","t":"波浪灯效","tEn":"Wave effect","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlLeft","Digit6"],"fn":true,"hold":0,"g":"light","t":"按键反应灯效","tEn":"Reactive effect","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlLeft","Digit7"],"fn":true,"hold":0,"g":"light","t":"星光灯效","tEn":"Starlight effect","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlLeft","Digit8"],"fn":true,"hold":0,"g":"light","t":"涟漪灯效","tEn":"Ripple effect","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlLeft","Digit9"],"fn":true,"hold":0,"g":"light","t":"轮盘灯效","tEn":"Wheel effect","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlLeft","Digit0"],"fn":true,"hold":0,"g":"light","t":"放射灯效","tEn":"Radiate effect","danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://dl.razerzone.com/master-guides/RazerSynapse4/HUNTSMANV3HEMAGNETICMINI658KHZ-00000740-en.pdf","kind":"official-manual","note":"Huntsman V3 HE Magnetic Mini 65% 8KHz 说明书 00000740：键位图、组合键、预设、灯效"}
+ ],
+ "conflicts": [],
+ "unknown": ["P、PgUp、PgDn 的第二功能按键位图上键帽正面的小字判读","Fn+Ctrl 用左右哪个 Ctrl 说明书没写（图上按左 Ctrl 画）"]
+}

@@ -6,7 +6,10 @@
  "nameEn": "Corsair K60 RGB PRO",
  "aliases": [
   "K60 RGB PRO",
-  "K60 PRO"
+  "K60 PRO",
+  "K60 RGB PRO SE",
+  "K60 RGB PRO Low Profile",
+  "K60 RGB PRO 矮轴版"
  ],
  "type": "mechanical",
  "layout": "100",
@@ -151,8 +154,12 @@
    ["", 1]
   ]
  ],
- "usb": [],
- "variants": "本文件是有线全尺寸 K60 RGB PRO（快速指南 49-002117，按美式布局画）。同系列的 K60 RGB PRO SE、K60 PRO 矮轴版、K60 PRO TKL 没核对过。灯效快捷键只在 iCUE 没运行时有效。",
+ "usb": [
+  {"vid":6940,"pid":7072,"productName":null,"via":"usb","source":"https://github.com/ckb-next/ckb-next/blob/master/src/daemon/usb.h"},
+  {"vid":6940,"pid":7053,"productName":null,"via":"usb","source":"https://github.com/ckb-next/ckb-next/blob/master/src/daemon/usb.h"},
+  {"vid":6940,"pid":7085,"productName":null,"via":"usb","source":"https://github.com/ckb-next/ckb-next/blob/master/src/daemon/usb.h"}
+ ],
+ "variants": "本文件是有线全尺寸 K60 RGB PRO（快速指南 49-002117，按美式布局画）。K60 RGB PRO SE 键表一样；矮轴版（Low Profile）官方说只差轴体和键帽，也按本文件看。红光的 K60 PRO 和 87 键的 K60 PRO TKL 另有文件。灯效快捷键只在 iCUE 没运行时有效。",
  "combos": [
   {
    "k": [
@@ -425,10 +432,12 @@
    "url": "https://assets.corsair.com/image/upload/corsairmedia/sys_master/productcontent/NA_K60_RGB_PRO_QSG_AB.pdf",
    "kind": "official-manual",
    "note": "K60 RGB PRO 快速指南：灯效和功能组合键、恢复出厂"
-  }
+  },
+  {"url":"https://assets.corsair.com/image/upload/corsairmedia/sys_master/productcontent/NA_K60_RGB_PRO_SE_QSG_AA.pdf","kind":"official-manual","note":"SE 版快速指南，灯效和 Fn+F1–F12 与普通版一样"},
+  {"url":"https://help.corsair.com/hc/en-us/articles/360050655192","kind":"official-page","note":"官方说明：K60 RGB PRO、SE、矮轴版之间只差轴体、键帽和背光"}
  ],
  "conflicts": [],
  "unknown": [
-  "调速和转向只对部分灯效有效"
+  "调速和转向只对部分灯效有效", "矮轴版自己的说明书没读到，依据是官方支持页", "矮轴版自己的说明书没读到，依据是官方支持页", "矮轴版自己的说明书没读到，依据是官方支持页"
  ]
 }

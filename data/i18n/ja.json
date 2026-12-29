@@ -4642,5 +4642,281 @@
 "Unlock Win key": [
 "Win キーのロックを解除",
 "Win 解除"
+],
+"AI Prompt Master": [
+"AI Prompt Master を開く",
+"AI"
+],
+"Next dial mode": [
+"ダイヤルを次の機能にする",
+"次の 機能"
+],
+"Previous dial mode": [
+"ダイヤルを前の機能に戻す",
+"前の 機能"
+],
+"Open Razer Cortex": [
+"Razer Cortex を開く",
+"Cortex"
+],
+"Android Back": [
+"Android の「戻る」",
+"戻る"
+],
+"Android Home": [
+"Android の「ホーム」",
+"ホーム"
+],
+"Profile 5": [
+"プロファイル 5",
+"設定 5"
+],
+"Profile 6": [
+"プロファイル 6",
+"設定 6"
+],
+"Profile 7": [
+"プロファイル 7",
+"設定 7"
+],
+"Profile 8": [
+"プロファイル 8",
+"設定 8"
+],
+"Profile 9": [
+"プロファイル 9",
+"設定 9"
+],
+"Profile 10": [
+"プロファイル 10",
+"設定 10"
+],
+"Snap Tap on/off": [
+"Snap Tap のオン/オフ",
+"Snap Tap"
+],
+"Tidal effect": [
+"潮の満ち引きのようなライトエフェクト",
+"潮汐"
+],
+"Open macro recorder": [
+"マクロ記録アプリを開く",
+"マクロ"
+],
+"Next actuation preset": [
+"次のアクチュエーションプリセットに切り替え",
+"次の 設定"
+],
+"Light bar on/off": [
+"ライトバーのオン/オフ",
+"ライト バー"
+],
+"Tap for ↑": [
+"軽く押すと ↑",
+"↑"
+],
+"Tap for ↓": [
+"軽く押すと ↓",
+"↓"
+],
+"Tap for ←": [
+"軽く押すと ←",
+"←"
+],
+"Tap for →": [
+"軽く押すと →",
+"→"
+],
+"Leave PlayStation mode": [
+"PlayStation モードを終了",
+"PS 終了"
+],
+"Hold while turning on: factory reset": [
+"押したまま電源を入れると工場出荷時に戻す",
+"初期化"
+],
+"Rainbow wave": [
+"レインボーウェーブ",
+"虹の 波"
+],
+"Color shift": [
+"色がゆっくり変わるエフェクト",
+"色変化"
+],
+"Static color, press to change": [
+"単色点灯(押すたびに色が変わる)",
+"単色"
+],
+"Three-zone color set": [
+"3 ゾーンの固定配色",
+"3 ゾーン"
+],
+"Cycle one color": [
+"3 ゾーンを同じ色で順に変える",
+"同色 循環"
+],
+"Flow right to left": [
+"右から左へ流れるエフェクト",
+"左へ 流れる"
+],
+"Change color of zone 1-3": [
+"ゾーン 1〜3 の色を変える",
+"ゾーン 色"
+],
+"FlashTap on/off": [
+"FlashTap のオン/オフ",
+"Flash Tap"
+],
+"Run screen action": [
+"画面に表示中の機能を実行",
+"画面 実行"
+],
+"Previous mini-screen page": [
+"小画面の前のページ",
+"前の 画面"
+],
+"Next mini-screen page": [
+"小画面の次のページ",
+"次の 画面"
+],
+"Open Stream Deck": [
+"Stream Deck を開く",
+"Stream Deck"
+],
+"Copilot key": [
+"Copilot キー",
+"Copilot"
+],
+"Save actuation and exit": [
+"アクチュエーションポイントを保存して終了",
+"保存"
+],
+"Gaming actuation": [
+"ゲーム用の浅い入力",
+"ゲーム"
+],
+"Typing actuation": [
+"タイピング用の深い入力",
+"タイプ"
+],
+"Rapid Tap on/off": [
+"Rapid Tap のオン/オフ",
+"Rapid Tap"
+],
+"Switch or pair Bluetooth 1": [
+"Bluetooth 1 の切り替え・ペアリング",
+"BT 1"
+],
+"Remove paired device 1": [
+"Bluetooth 1 のペアリングを削除",
+"登録 削除"
+],
+"Switch or pair Bluetooth 2": [
+"Bluetooth 2 の切り替え・ペアリング",
+"BT 2"
+],
+"Remove paired device 2": [
+"Bluetooth 2 のペアリングを削除",
+"登録 削除"
+],
+"Switch or pair Bluetooth 3": [
+"Bluetooth 3 の切り替え・ペアリング",
+"BT 3"
+],
+"Remove paired device 3": [
+"Bluetooth 3 のペアリングを削除",
+"登録 削除"
+],
+"Pick profile 1–10": [
+"続けて数字キーでプロファイル 1〜10 を選ぶ",
+"設定 選択"
+],
+"Pick profile 1–3": [
+"続けて数字キーでプロファイル 1〜3 を選ぶ",
+"設定 選択"
+],
+"Ambient light sensor on/off": [
+"環境光センサーのオン/オフ",
+"環境光"
+],
+"Typing mode on/off": [
+"タイピングモードのオン/オフ",
+"タイプ"
+],
+"Lock arrow layer": [
+"矢印キーのレイヤーを固定",
+"矢印 固定"
+],
+"Open keyboard software": [
+"キーボードの設定ソフトを開く",
+"設定 ソフト"
+],
+"Answer or decline call": [
+"電話に出る・拒否する",
+"通話"
+],
+"Open chat app": [
+"メッセージアプリを開く",
+"チャット"
+],
+"Go live / stop": [
+"配信の開始/停止",
+"配信"
+],
+"Previous preset color": [
+"前のプリセット色",
+"前の 色"
+],
+"Mouse battery": [
+"マウスのバッテリー残量",
+"マウス 残量"
+],
+"Headset battery": [
+"ヘッドセットのバッテリー残量",
+"ヘッド 残量"
+],
+"Swap Win and Fn": [
+"Win と Fn を入れ替え",
+"Win⇄Fn"
+],
+"Numpad 1–9": [
+"テンキーの 1〜9 として入力",
+"テン キー"
+],
+"AirTrack sensor on/off": [
+"AirTrack センサーのオン/オフ",
+"センサー"
+],
+"AirTrack gestures on/off": [
+"AirTrack ジェスチャーのオン/オフ",
+"空中 操作"
+],
+"AirTrack standby on/off": [
+"AirTrack 待機モードのオン/オフ",
+"待機"
+],
+"Full / custom backlight": [
+"全点灯とカスタム点灯を切り替え",
+"全点灯"
+],
+"Set custom backlight": [
+"点灯するキーを選ぶ・保存",
+"点灯 設定"
+],
+"Macro bank 1–3": [
+"マクロのバンクを切り替え",
+"マクロ バンク"
+],
+"Easy-Shift on/off": [
+"Easy-Shift のオン/オフ",
+"Easy-Shift"
+],
+"Task View / Mission Control": [
+"タスクビュー／Mission Control",
+"タスク ビュー"
+],
+"F9–F12 as media keys": [
+"F9～F12 をメディアキーにする",
+"F9～F12 メディア"
 ]
 }

@@ -1,0 +1,62 @@
+{
+ "id": "razer-blackwidow-v3-mini-hyperspeed",
+ "brand": "雷蛇",
+ "brandEn": "Razer",
+ "name": "雷蛇 BlackWidow V3 Mini HyperSpeed",
+ "nameEn": "Razer BlackWidow V3 Mini HyperSpeed",
+ "aliases": ["BlackWidow V3 Mini","BlackWidow V3 Mini HyperSpeed Phantom","黑寡妇蜘蛛 V3 迷你极速版"],
+ "type": "mechanical",
+ "layout": "65",
+ "keys": 68,
+ "knob": false,
+ "rows": [
+  [["Esc",1,"Escape"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["Del",1,"Delete"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["PgUp",1,"PageUp"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["PgDn",1,"PageDown"]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",1.75,"ShiftRight"],["↑",1,"ArrowUp"],["Ins",1,"Insert"]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1,"AltRight"],["Fn",1,"Fn"],["Ctrl",1,"ControlRight"],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"]]
+ ],
+ "usb": [
+  {"vid":5426,"pid":600,"productName":null,"via":"usb","source":"https://github.com/openrazer/openrazer/blob/master/driver/razerkbd_driver.h"},
+  {"vid":5426,"pid":625,"productName":null,"via":"2.4g","source":"https://github.com/openrazer/openrazer/blob/master/driver/razerkbd_driver.h"}
+ ],
+ "variants": "本文件是 65% 三模 BlackWidow V3 Mini HyperSpeed，按美式布局画。Phantom 版只是键帽不同。侧面拨杆选 2.4G、关机、蓝牙。右边一列加 Fn 是可编程的 M1–M4，要在 Synapse 里设。改键请用 Razer Synapse，改过就和这里不一样。",
+ "combos": [
+  {"k":["Digit1","Digit2","Digit3","Digit4","Digit5","Digit6","Digit7","Digit8","Digit9","Digit0","Minus","Equal"],"fn":true,"hold":0,"g":"other","t":"输出F1–F12","tEn":"F1–F12","danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["Escape"],"fn":true,"hold":0,"g":"other","t":"打出 ` 和 ~","tEn":"` / ~","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyB"],"fn":true,"hold":0,"g":"media","t":"静音","tEn":"Mute","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyN"],"fn":true,"hold":0,"g":"media","t":"音量减","tEn":"Volume down","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyM"],"fn":true,"hold":0,"g":"media","t":"音量加","tEn":"Volume up","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Comma"],"fn":true,"hold":0,"g":"media","t":"上一曲","tEn":"Previous track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Period"],"fn":true,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play/pause","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Slash"],"fn":true,"hold":0,"g":"media","t":"下一曲","tEn":"Next track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyG"],"fn":true,"hold":0,"g":"light","t":"背光调暗","tEn":"Backlight dimmer","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyH"],"fn":true,"hold":0,"g":"light","t":"背光调亮","tEn":"Backlight brighter","danger":false,"src":[0],"sure":"manual"},
+  {"k":["BracketRight"],"fn":true,"hold":0,"g":"sys","t":"电脑睡眠","tEn":"Sleep","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyY"],"fn":true,"hold":0,"g":"other","t":"开始/结束录宏","tEn":"Start/stop macro record","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyU"],"fn":true,"hold":0,"g":"sys","t":"游戏模式开关","tEn":"Gaming mode on/off","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyO"],"fn":true,"hold":0,"g":"other","t":"截图 PrtSc","tEn":"Print Screen","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyP"],"fn":true,"hold":0,"g":"other","t":"Scroll Lock","tEn":"Scroll Lock","danger":false,"src":[0],"sure":"manual"},
+  {"k":["BracketLeft"],"fn":true,"hold":0,"g":"other","t":"Pause 键","tEn":"Pause/Break","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Enter"],"fn":true,"hold":0,"g":"other","t":"Home 键","tEn":"Home","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ShiftRight"],"fn":true,"hold":0,"g":"other","t":"End 键","tEn":"End","danger":false,"src":[0],"sure":"manual"},
+  {"k":["AltLeft","Digit1"],"fn":true,"hold":0,"g":"link","t":"切到蓝牙 1","tEn":"Bluetooth 1","danger":false,"src":[0],"sure":"manual"},
+  {"k":["AltLeft","Digit2"],"fn":true,"hold":0,"g":"link","t":"切到蓝牙 2","tEn":"Bluetooth 2","danger":false,"src":[0],"sure":"manual"},
+  {"k":["AltLeft","Digit3"],"fn":true,"hold":0,"g":"link","t":"切到蓝牙 3","tEn":"Bluetooth 3","danger":false,"src":[0],"sure":"manual"},
+  {"k":["AltLeft","Digit1"],"fn":true,"hold":true,"g":"link","t":"蓝牙 1 配对","tEn":"Pair Bluetooth 1","danger":false,"src":[0],"sure":"manual"},
+  {"k":["AltLeft","Digit2"],"fn":true,"hold":true,"g":"link","t":"蓝牙 2 配对","tEn":"Pair Bluetooth 2","danger":false,"src":[0],"sure":"manual"},
+  {"k":["AltLeft","Digit3"],"fn":true,"hold":true,"g":"link","t":"蓝牙 3 配对","tEn":"Pair Bluetooth 3","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlLeft","Digit1"],"fn":true,"hold":0,"g":"light","t":"关闭背光","tEn":"Lighting off","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlLeft","Digit2"],"fn":true,"hold":0,"g":"light","t":"常亮灯效","tEn":"Static effect","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlLeft","Digit3"],"fn":true,"hold":0,"g":"light","t":"呼吸灯效","tEn":"Breathing effect","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlLeft","Digit4"],"fn":true,"hold":0,"g":"light","t":"光谱循环","tEn":"Spectrum cycling","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlLeft","Digit5"],"fn":true,"hold":0,"g":"light","t":"波浪灯效","tEn":"Wave effect","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlLeft","Digit6"],"fn":true,"hold":0,"g":"light","t":"按键反应灯效","tEn":"Reactive effect","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlLeft","Digit7"],"fn":true,"hold":0,"g":"light","t":"星光灯效","tEn":"Starlight effect","danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://dl.razerzone.com/master-guides/RazerSynapse3/BLACKWIDOWV3MINIHYPERSPEED-00000600-en.pdf","kind":"official-manual","note":"BlackWidow V3 Mini HyperSpeed 说明书 00000600：键位图、组合键、蓝牙配对、预设灯效"}
+ ],
+ "conflicts": [],
+ "unknown": ["Fn+Ctrl 用左右哪个 Ctrl 说明书没写（图上按左 Ctrl 画）","Fn+Alt 用左右哪个 Alt 说明书没写（图上按左 Alt 画）","蓝牙连接时的设备编号"]
+}

@@ -4642,5 +4642,281 @@
 "Unlock Win key": [
 "Win 키 잠금 해제",
 "Win 해제"
+],
+"AI Prompt Master": [
+"AI Prompt Master 열기",
+"AI"
+],
+"Next dial mode": [
+"다이얼을 다음 기능으로 전환",
+"다음 기능"
+],
+"Previous dial mode": [
+"다이얼을 이전 기능으로 전환",
+"이전 기능"
+],
+"Open Razer Cortex": [
+"Razer Cortex 열기",
+"Cortex"
+],
+"Android Back": [
+"Android 뒤로 가기",
+"뒤로"
+],
+"Android Home": [
+"Android 홈",
+"홈"
+],
+"Profile 5": [
+"프로필 5로 전환",
+"프로필 5"
+],
+"Profile 6": [
+"프로필 6로 전환",
+"프로필 6"
+],
+"Profile 7": [
+"프로필 7로 전환",
+"프로필 7"
+],
+"Profile 8": [
+"프로필 8로 전환",
+"프로필 8"
+],
+"Profile 9": [
+"프로필 9로 전환",
+"프로필 9"
+],
+"Profile 10": [
+"프로필 10로 전환",
+"프로필 10"
+],
+"Snap Tap on/off": [
+"Snap Tap 켜기/끄기",
+"Snap Tap"
+],
+"Tidal effect": [
+"밀물·썰물 조명 효과",
+"밀물"
+],
+"Open macro recorder": [
+"매크로 기록 앱 열기",
+"매크로"
+],
+"Next actuation preset": [
+"다음 입력 지점 프리셋으로 전환",
+"다음 설정"
+],
+"Light bar on/off": [
+"라이트 바 켜기/끄기",
+"라이트 바"
+],
+"Tap for ↑": [
+"짧게 누르면 ↑",
+"↑"
+],
+"Tap for ↓": [
+"짧게 누르면 ↓",
+"↓"
+],
+"Tap for ←": [
+"짧게 누르면 ←",
+"←"
+],
+"Tap for →": [
+"짧게 누르면 →",
+"→"
+],
+"Leave PlayStation mode": [
+"PlayStation 모드 종료",
+"PS 종료"
+],
+"Hold while turning on: factory reset": [
+"누른 채 전원을 켜면 공장 초기화",
+"초기화"
+],
+"Rainbow wave": [
+"무지개 물결 효과",
+"무지개"
+],
+"Color shift": [
+"색이 서서히 바뀌는 효과",
+"색 변화"
+],
+"Static color, press to change": [
+"단색 조명(누를 때마다 색 변경)",
+"단색"
+],
+"Three-zone color set": [
+"3구역 고정 색 조합",
+"3구역"
+],
+"Cycle one color": [
+"세 구역을 같은 색으로 순환",
+"색 순환"
+],
+"Flow right to left": [
+"오른쪽에서 왼쪽으로 흐르는 효과",
+"왼쪽 흐름"
+],
+"Change color of zone 1-3": [
+"구역 1~3 색 변경",
+"구역 색"
+],
+"FlashTap on/off": [
+"FlashTap 켜기/끄기",
+"Flash Tap"
+],
+"Run screen action": [
+"화면에 표시된 기능 실행",
+"화면 실행"
+],
+"Previous mini-screen page": [
+"미니 화면 이전 페이지",
+"이전 화면"
+],
+"Next mini-screen page": [
+"미니 화면 다음 페이지",
+"다음 화면"
+],
+"Open Stream Deck": [
+"Stream Deck 열기",
+"Stream Deck"
+],
+"Copilot key": [
+"Copilot 키",
+"Copilot"
+],
+"Save actuation and exit": [
+"입력 지점 저장 후 종료",
+"저장"
+],
+"Gaming actuation": [
+"게임용 얕은 입력",
+"게임"
+],
+"Typing actuation": [
+"타이핑용 깊은 입력",
+"타이핑"
+],
+"Rapid Tap on/off": [
+"Rapid Tap 켜기/끄기",
+"Rapid Tap"
+],
+"Switch or pair Bluetooth 1": [
+"Bluetooth 1 전환·페어링",
+"BT 1"
+],
+"Remove paired device 1": [
+"Bluetooth 1 페어링 삭제",
+"페어링 삭제"
+],
+"Switch or pair Bluetooth 2": [
+"Bluetooth 2 전환·페어링",
+"BT 2"
+],
+"Remove paired device 2": [
+"Bluetooth 2 페어링 삭제",
+"페어링 삭제"
+],
+"Switch or pair Bluetooth 3": [
+"Bluetooth 3 전환·페어링",
+"BT 3"
+],
+"Remove paired device 3": [
+"Bluetooth 3 페어링 삭제",
+"페어링 삭제"
+],
+"Pick profile 1–10": [
+"이어서 숫자 키로 프로필 1~10 선택",
+"프로필 선택"
+],
+"Pick profile 1–3": [
+"이어서 숫자 키로 프로필 1~3 선택",
+"프로필 선택"
+],
+"Ambient light sensor on/off": [
+"주변광 센서 켜기/끄기",
+"주변광"
+],
+"Typing mode on/off": [
+"타이핑 모드 켜기/끄기",
+"타이핑"
+],
+"Lock arrow layer": [
+"방향키 레이어 고정",
+"방향키 고정"
+],
+"Open keyboard software": [
+"키보드 설정 프로그램 열기",
+"설정 앱"
+],
+"Answer or decline call": [
+"전화 받기/거절",
+"통화"
+],
+"Open chat app": [
+"메시지 앱 열기",
+"메시지"
+],
+"Go live / stop": [
+"방송 시작/중지",
+"방송"
+],
+"Previous preset color": [
+"이전 프리셋 색상",
+"이전 색"
+],
+"Mouse battery": [
+"마우스 배터리 잔량",
+"마우스 잔량"
+],
+"Headset battery": [
+"헤드셋 배터리 잔량",
+"헤드셋 잔량"
+],
+"Swap Win and Fn": [
+"Win과 Fn 맞바꾸기",
+"Win⇄Fn"
+],
+"Numpad 1–9": [
+"숫자 패드 1~9로 입력",
+"숫자 패드"
+],
+"AirTrack sensor on/off": [
+"AirTrack 센서 켜기/끄기",
+"센서"
+],
+"AirTrack gestures on/off": [
+"AirTrack 제스처 켜기/끄기",
+"제스처"
+],
+"AirTrack standby on/off": [
+"AirTrack 대기 모드 켜기/끄기",
+"대기"
+],
+"Full / custom backlight": [
+"전체 점등과 사용자 지정 점등 전환",
+"전체 점등"
+],
+"Set custom backlight": [
+"켜질 키 선택 및 저장",
+"점등 설정"
+],
+"Macro bank 1–3": [
+"매크로 뱅크 전환",
+"매크로 뱅크"
+],
+"Easy-Shift on/off": [
+"Easy-Shift 켜기/끄기",
+"Easy-Shift"
+],
+"Task View / Mission Control": [
+"작업 보기/Mission Control",
+"작업 보기"
+],
+"F9–F12 as media keys": [
+"F9–F12를 미디어 키로 사용",
+"F9–F12 미디어"
 ]
 }

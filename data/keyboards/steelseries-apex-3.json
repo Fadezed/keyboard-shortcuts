@@ -151,7 +151,9 @@
    ["", 1]
   ]
  ],
- "usb": [],
+ "usb": [
+  {"vid":4152,"pid":5658,"productName":null,"via":"usb","source":"https://gitlab.com/CalcProgrammer1/OpenRGB/-/blob/master/Controllers/SteelSeriesController/SteelSeriesDevices.h"}
+ ],
  "variants": "本文件是有线全尺寸 Apex 3（防水薄膜，按美式布局画；带 SteelSeries 标的键就是 Fn）。Apex 3 TKL 和 Gen 3 新款不适用。右上角滚轮调音量、按下静音；旁边的媒体键按一下播放暂停、两下下一曲、三下上一曲，都不在图上。",
  "combos": [
   {

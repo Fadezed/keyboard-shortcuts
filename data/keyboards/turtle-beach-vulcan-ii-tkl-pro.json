@@ -124,7 +124,9 @@
    ["→", 1, "ArrowRight"]
   ]
  ],
- "usb": [],
+ "usb": [
+  {"vid":4341,"pid":20481,"productName":null,"via":"usb","source":"https://gitlab.com/CalcProgrammer1/OpenRGB/-/blob/master/Controllers/RoccatController/RoccatVulcanKeyboardController/RoccatVulcanKeyboardController.h"}
+ ],
  "variants": "本文件是有线 87 键布局的磁轴款 Vulcan II TKL Pro（按美式布局画），原来的冰豹 ROCCAT 系列，现在用 Turtle Beach 的牌子卖。老款 ROCCAT Vulcan TKL Pro 是光轴、键位不同；Vulcan II TKL、Vulcan II、Vulcan II Max 也不适用。右上角旋钮转动调音量、按下静音，不用按 Fn，不在图上。这里是没装 Swarm II 软件时的功能，装了改过就不一样。",
  "combos": [
   {

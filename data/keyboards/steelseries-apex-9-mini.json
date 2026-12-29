@@ -1,0 +1,56 @@
+{
+ "id": "steelseries-apex-9-mini",
+ "brand": "赛睿",
+ "brandEn": "SteelSeries",
+ "name": "赛睿 Apex 9 Mini",
+ "nameEn": "SteelSeries Apex 9 Mini",
+ "aliases": ["Apex 9 Mini","SteelSeries Apex 9 Mini"],
+ "type": "mechanical",
+ "layout": "60",
+ "keys": 61,
+ "knob": false,
+ "rows": [
+  [["Esc",1,"Escape"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",2.75,"ShiftRight"]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1.25,"AltRight"],["Win",1.25,"MetaRight"],["SS",1.25,"Fn"],["Ctrl",1.25,"ControlRight"]]
+ ],
+ "usb": [
+  {"vid":4152,"pid":5664,"productName":null,"via":"usb","source":"https://gitlab.com/CalcProgrammer1/OpenRGB/-/blob/master/Controllers/SteelSeriesController/SteelSeriesDevices.h"}
+ ],
+ "variants": "本文件是有线 60% 的 Apex 9 Mini（热插拔光轴，按美式布局画；带 SteelSeries 标的键就是 Fn）。Apex Pro Mini 的 Fn+I、Fn+O 作用不同。录完宏后按一下想绑定的键。",
+ "combos": [
+  {"k":["KeyO"],"fn":true,"hold":0,"g":"other","t":"游戏模式（浅触发）","tEn":"Gaming actuation","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyI"],"fn":true,"hold":0,"g":"other","t":"打字模式（深触发）","tEn":"Typing actuation","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyZ"],"fn":true,"hold":0,"g":"other","t":"切换配置","tEn":"Cycle profiles","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyX"],"fn":true,"hold":2,"g":"other","t":"开始录宏","tEn":"Start macro recording","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyX"],"fn":true,"hold":0,"g":"other","t":"结束录宏","tEn":"Finish macro recording","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyC"],"fn":true,"hold":0,"g":"light","t":"背光调暗","tEn":"Backlight dimmer","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyV"],"fn":true,"hold":0,"g":"light","t":"背光调亮","tEn":"Backlight brighter","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyB"],"fn":true,"hold":0,"g":"media","t":"音量减","tEn":"Volume down","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyN"],"fn":true,"hold":0,"g":"media","t":"音量加","tEn":"Volume up","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyM"],"fn":true,"hold":0,"g":"media","t":"静音","tEn":"Mute","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Comma"],"fn":true,"hold":0,"g":"media","t":"上一曲","tEn":"Previous track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Period"],"fn":true,"hold":0,"g":"media","t":"下一曲","tEn":"Next track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Slash"],"fn":true,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play/pause","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit1","Digit2","Digit3","Digit4","Digit5","Digit6","Digit7","Digit8","Digit9","Digit0","Minus","Equal"],"fn":true,"hold":0,"g":"other","t":"输出F1–F12","tEn":"F1-F12","danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["Escape"],"fn":true,"hold":0,"g":"other","t":"打出 ` 和 ~","tEn":"` / ~","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Backspace"],"fn":true,"hold":0,"g":"other","t":"向后删除（Del）","tEn":"Delete","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyW"],"fn":true,"hold":0,"g":"other","t":"上方向键","tEn":"Up arrow","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyA"],"fn":true,"hold":0,"g":"other","t":"左方向键","tEn":"Left arrow","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyS"],"fn":true,"hold":0,"g":"other","t":"下方向键","tEn":"Down arrow","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyD"],"fn":true,"hold":0,"g":"other","t":"右方向键","tEn":"Right arrow","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyP"],"fn":true,"hold":0,"g":"screen","t":"截图 PrtSc","tEn":"Print Screen","danger":false,"src":[0],"sure":"manual"},
+  {"k":["BracketLeft"],"fn":true,"hold":0,"g":"other","t":"Home 键","tEn":"Home","danger":false,"src":[0],"sure":"manual"},
+  {"k":["BracketRight"],"fn":true,"hold":0,"g":"other","t":"Page Up","tEn":"Page Up","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyL"],"fn":true,"hold":0,"g":"other","t":"Insert 键","tEn":"Insert","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Semicolon"],"fn":true,"hold":0,"g":"other","t":"End 键","tEn":"End","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Quote"],"fn":true,"hold":0,"g":"other","t":"Page Down","tEn":"Page Down","danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://downloads.steelseriescdn.com/guides/KB_apex_9_mini_pig_web_1.pdf","kind":"official-manual","note":"键位图、两档触发、组合键、录宏步骤"}
+ ],
+ "conflicts": [],
+ "unknown": ["说明书没写锁 Win、恢复出厂的组合键","数字键、方向键、翻页键这些第二功能，说明书正文没列，按键位图上键帽侧面的小字判读","六个媒体键说明书只标了位置，具体功能按键帽小图标判读"]
+}

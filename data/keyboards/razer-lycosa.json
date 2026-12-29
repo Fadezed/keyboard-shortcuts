@@ -1,0 +1,44 @@
+{
+ "id": "razer-lycosa",
+ "brand": "雷蛇",
+ "brandEn": "Razer",
+ "name": "雷蛇 Lycosa",
+ "nameEn": "Razer Lycosa",
+ "aliases": ["Lycosa","Lycosa Mirror","黑腹狼蛛","黑腹狼蛛镜面版"],
+ "type": "membrane",
+ "layout": "100",
+ "keys": 105,
+ "knob": false,
+ "rows": [
+  [["Esc",1,"Escape"],["",1],["F1",1,"F1"],["F2",1,"F2"],["F3",1,"F3"],["F4",1,"F4"],["",0.5],["F5",1,"F5"],["F6",1,"F6"],["F7",1,"F7"],["F8",1,"F8"],["",0.5],["F9",1,"F9"],["F10",1,"F10"],["F11",1,"F11"],["F12",1,"F12"],["",0.25],["PrtSc",1,"PrintScreen"],["ScrLk",1,"ScrollLock"],["Pause",1,"Pause"],["",1.65],["图标",1,"RazerLogo"],["",1.6]],
+  [["`",1,"Backquote"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["",0.25],["Ins",1,"Insert"],["Home",1,"Home"],["PgUp",1,"PageUp"],["",0.25],["Num",1,"NumLock"],["/",1,"NumpadDivide"],["*",1,"NumpadMultiply"],["-",1,"NumpadSubtract"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["",0.25],["Del",1,"Delete"],["End",1,"End"],["PgDn",1,"PageDown"],["",0.25],["7",1,"Numpad7"],["8",1,"Numpad8"],["9",1,"Numpad9"],["+",1,"NumpadAdd"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["",3.25],["",0.25],["4",1,"Numpad4"],["5",1,"Numpad5"],["6",1,"Numpad6"],["",1]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",2.75,"ShiftRight"],["",1.25],["↑",1,"ArrowUp"],["",1],["",0.25],["1",1,"Numpad1"],["2",1,"Numpad2"],["3",1,"Numpad3"],["Ent",1,"NumpadEnter"]],
+  [["Ctrl",1.5,"ControlLeft"],["Win",1,"MetaLeft"],["Alt",1.5,"AltLeft"],["Space",6,"Space"],["Alt",1.5,"AltRight"],["Win",1,"MetaRight"],["Menu",1,"ContextMenu"],["Ctrl",1.5,"ControlRight"],["",0.25],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"],["",0.25],["0",2,"Numpad0"],[".",1,"NumpadDecimal"],["",1]]
+ ],
+ "usb": [
+  {"vid":5426,"pid":265,"productName":null,"via":"usb","source":"http://www.linux-usb.org/usb.ids"},
+  {"vid":5426,"pid":281,"productName":null,"via":"usb","source":"http://www.linux-usb.org/usb.ids"}
+ ],
+ "rightWin": true,
+ "variants": "本文件是 2008 年起的 Lycosa（含镜面版 Mirror），没有 Fn 键，按美式布局画。右上角触控区中间是雷蛇标志键，四周的播放/暂停、停止、上一曲、下一曲、音量减、音量加、灯光键直接点，不在图上；灯光键在全亮、关、只亮 WASD 三档间换。标志键加左右哪个 Win 键都行。换配置要装 Synapse 2.0。",
+ "combos": [
+  {"k":["RazerLogo","MetaLeft"],"fn":false,"hold":0,"g":"sys","t":"游戏模式开关","tEn":"Gaming mode on/off","danger":false,"src":[0],"sure":"manual"},
+  {"k":["RazerLogo","F1"],"fn":false,"hold":0,"g":"sys","t":"配置 1","tEn":"Profile 1","danger":false,"src":[0],"sure":"manual"},
+  {"k":["RazerLogo","F2"],"fn":false,"hold":0,"g":"sys","t":"配置 2","tEn":"Profile 2","danger":false,"src":[0],"sure":"manual"},
+  {"k":["RazerLogo","F3"],"fn":false,"hold":0,"g":"sys","t":"配置 3","tEn":"Profile 3","danger":false,"src":[0],"sure":"manual"},
+  {"k":["RazerLogo","F4"],"fn":false,"hold":0,"g":"sys","t":"配置 4","tEn":"Profile 4","danger":false,"src":[0],"sure":"manual"},
+  {"k":["RazerLogo","F5"],"fn":false,"hold":0,"g":"sys","t":"配置 5","tEn":"Profile 5","danger":false,"src":[0],"sure":"manual"},
+  {"k":["RazerLogo","F6"],"fn":false,"hold":0,"g":"sys","t":"配置 6","tEn":"Profile 6","danger":false,"src":[0],"sure":"manual"},
+  {"k":["RazerLogo","F7"],"fn":false,"hold":0,"g":"sys","t":"配置 7","tEn":"Profile 7","danger":false,"src":[0],"sure":"manual"},
+  {"k":["RazerLogo","F8"],"fn":false,"hold":0,"g":"sys","t":"配置 8","tEn":"Profile 8","danger":false,"src":[0],"sure":"manual"},
+  {"k":["RazerLogo","F9"],"fn":false,"hold":0,"g":"sys","t":"配置 9","tEn":"Profile 9","danger":false,"src":[0],"sure":"manual"},
+  {"k":["RazerLogo","F10"],"fn":false,"hold":0,"g":"sys","t":"配置 10","tEn":"Profile 10","danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://dl.razerzone.com/master-guides/Lycosa/LycosaOMG-ENG.pdf","kind":"official-manual","note":"Lycosa 说明书：键位图、触控区、游戏模式、切换配置"}
+ ],
+ "conflicts": [],
+ "unknown": []
+}

@@ -1,0 +1,43 @@
+{
+ "id": "steelseries-apex-pro-mini-gen-3",
+ "brand": "赛睿",
+ "brandEn": "SteelSeries",
+ "name": "赛睿 Apex Pro Mini Gen 3",
+ "nameEn": "SteelSeries Apex Pro Mini Gen 3",
+ "aliases": ["Apex Pro Mini Gen 3","SteelSeries Apex Pro Mini Gen 3","Apex Pro Mini 第三代"],
+ "type": "magnetic",
+ "layout": "60",
+ "keys": 61,
+ "knob": false,
+ "rows": [
+  [["Esc",1,"Escape"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",2.75,"ShiftRight"]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1.25,"AltRight"],["Win",1.25,"MetaRight"],["SS",1.25,"Fn"],["Ctrl",1.25,"ControlRight"]]
+ ],
+ "usb": [],
+ "variants": "本文件是有线 Apex Pro Mini Gen 3（60% 磁轴，按美式布局画；带 SteelSeries 标的键就是 Fn）。初代和无线版的触发点键不一样。Rapid Tap 默认管 A 和 D 这一对，同时按时后按的优先。录完宏后按一下想绑定的键。",
+ "combos": [
+  {"k":["KeyQ"],"fn":true,"hold":0,"g":"other","t":"开关 Rapid Tap","tEn":"Rapid Tap on/off","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyT"],"fn":true,"hold":0,"g":"other","t":"开关快速触发","tEn":"Rapid Trigger on/off","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyI"],"fn":true,"hold":0,"g":"other","t":"触发点调深","tEn":"Deeper actuation","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyO"],"fn":true,"hold":0,"g":"other","t":"触发点调浅","tEn":"Shallower actuation","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyZ"],"fn":true,"hold":0,"g":"other","t":"切换配置","tEn":"Cycle profiles","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyX"],"fn":true,"hold":2,"g":"other","t":"开始录宏","tEn":"Start macro recording","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyX"],"fn":true,"hold":0,"g":"other","t":"结束录宏","tEn":"Finish macro recording","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyC"],"fn":true,"hold":0,"g":"light","t":"背光调暗","tEn":"Backlight dimmer","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyV"],"fn":true,"hold":0,"g":"light","t":"背光调亮","tEn":"Backlight brighter","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyB"],"fn":true,"hold":0,"g":"media","t":"音量减","tEn":"Volume down","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyN"],"fn":true,"hold":0,"g":"media","t":"音量加","tEn":"Volume up","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyM"],"fn":true,"hold":0,"g":"media","t":"静音","tEn":"Mute","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Comma"],"fn":true,"hold":0,"g":"media","t":"上一曲","tEn":"Previous track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Period"],"fn":true,"hold":0,"g":"media","t":"下一曲","tEn":"Next track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Slash"],"fn":true,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play/pause","danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://downloads.steelseriescdn.com/guides/KB_apex_pro_mini_gen3_pig_web.pdf","kind":"official-manual","note":"键位图、触发点、快速触发、Rapid Tap、组合键、录宏步骤、媒体键"}
+ ],
+ "conflicts": [],
+ "unknown": ["说明书没写锁 Win、恢复出厂的组合键","说明书的键位图没标 F1–F12、方向键这些第二功能在哪，没写进来","没查到可靠的 USB 编号"]
+}

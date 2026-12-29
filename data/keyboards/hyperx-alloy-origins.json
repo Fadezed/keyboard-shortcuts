@@ -7,7 +7,9 @@
  "aliases": [
   "Alloy Origins",
   "阿洛伊起源",
-  "HX-KB6"
+  "HX-KB6",
+  "Alloy Origins PBT",
+  "HyperX Alloy Origins PBT"
  ],
  "type": "mechanical",
  "layout": "100",
@@ -611,7 +613,10 @@
    ]
   ]
  ],
- "usb": [],
+ "usb": [
+  {"vid":2385,"pid":5861,"productName":null,"via":"usb","source":"https://gitlab.com/CalcProgrammer1/OpenRGB/-/blob/master/Controllers/HyperXKeyboardController/HyperXAlloyOriginsController/HyperXAlloyOriginsControllerDetect.cpp"},
+  {"vid":1008,"pid":1425,"productName":null,"via":"usb","source":"https://gitlab.com/CalcProgrammer1/OpenRGB/-/blob/master/Controllers/HyperXKeyboardController/HyperXAlloyOriginsController/HyperXAlloyOriginsControllerDetect.cpp"}
+ ],
  "modes": [
   {
    "id": "win",
@@ -832,12 +837,13 @@
    "url": "https://supportcenter.hyperx.com/articles/alloy-origins/how-do-you-reset-the-hyperx-alloy-origins-keyboard/68d6c9a17579af534d6cc7a7",
    "kind": "official-page",
    "note": "HyperX 支持中心的复位说明"
-  }
+  },
+  {"url":"https://files.hyperx.com/Manuals/Keyboards/Alloy_Origins_PBT/4402229-HX-Alloy-Origins-PBT-QSG-web.pdf","kind":"official-manual","note":"Alloy Origins PBT 快速指南：功能键和本款相同"}
  ],
  "conflicts": [
   "恢复出厂 Fn+Esc 的长按时间：官方说明书写 5 秒，官方支持中心写 3 秒；本文件按 5 秒"
  ],
  "unknown": [
-  "没有查到可靠的 VID/PID"
+  "USB 编号来自 OpenRGB 的公开设备表，两组分别是金士顿时期和惠普时期的，没有实机核对过"
  ]
 }

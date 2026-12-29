@@ -124,7 +124,9 @@
    ["→", 1, "ArrowRight"]
   ]
  ],
- "usb": [],
+ "usb": [
+  {"vid":5426,"pid":679,"productName":null,"via":"usb","source":"https://github.com/openrazer/openrazer/blob/master/driver/razerkbd_driver.h"}
+ ],
  "variants": "本文件是有线 87 键布局的 Huntsman V3 Pro TKL（模拟光轴，说明书 00000679，按美式布局画）。全尺寸、Mini、8KHz、矮轴版和 V3 TKL 磁轴版各有说明书，不适用。右上角两个键和旋钮不用按 Fn，不在图上。默认预设再按一次就回到上一个配置。改键请用 Razer Synapse，改过就和这里不一样。",
  "combos": [
   {

@@ -1,0 +1,45 @@
+{
+ "id": "razer-ornata-v3-tkl",
+ "brand": "雷蛇",
+ "brandEn": "Razer",
+ "name": "雷蛇 Ornata V3 TKL",
+ "nameEn": "Razer Ornata V3 Tenkeyless",
+ "aliases": ["Ornata V3 Tenkeyless","Ornata V3 TKL","雨林狼蛛 V3 竞技版"],
+ "type": "membrane",
+ "layout": "80",
+ "keys": 84,
+ "knob": false,
+ "rows": [
+  [["Esc",1,"Escape"],["",1],["F1",1,"F1"],["F2",1,"F2"],["F3",1,"F3"],["F4",1,"F4"],["",0.5],["F5",1,"F5"],["F6",1,"F6"],["F7",1,"F7"],["F8",1,"F8"],["",0.5],["F9",1,"F9"],["F10",1,"F10"],["F11",1,"F11"],["F12",1,"F12"],["",3.25]],
+  [["`",1,"Backquote"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["",0.25],["Ins",1,"Insert"],["Home",1,"Home"],["PgUp",1,"PageUp"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["",0.25],["Del",1,"Delete"],["End",1,"End"],["PgDn",1,"PageDown"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["",3.25]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",2.75,"ShiftRight"],["",1.25],["↑",1,"ArrowUp"],["",1]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1.25,"AltRight"],["Fn",1.25,"Fn"],["Menu",1.25,"ContextMenu"],["Ctrl",1.25,"ControlRight"],["",0.25],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"]]
+ ],
+ "usb": [
+  {"vid":5426,"pid":675,"productName":null,"via":"usb","source":"https://github.com/openrazer/openrazer/blob/master/driver/razerkbd_driver.h"}
+ ],
+ "variants": "本文件是没有小键盘的 Ornata V3 Tenkeyless，按美式布局画。联名版只是外观不同。右上角媒体键和两个音量键不用按 Fn，不在图上。改键请用 Razer Synapse，改过就和这里不一样。",
+ "combos": [
+  {"k":["F9"],"fn":true,"hold":0,"g":"other","t":"开始/结束录宏","tEn":"Start/stop macro record","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F10"],"fn":true,"hold":0,"g":"sys","t":"游戏模式开关","tEn":"Gaming mode on/off","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F11"],"fn":true,"hold":0,"g":"light","t":"背光调暗","tEn":"Backlight dimmer","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F12"],"fn":true,"hold":0,"g":"light","t":"背光调亮","tEn":"Backlight brighter","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Delete"],"fn":true,"hold":0,"g":"media","t":"静音","tEn":"Mute","danger":false,"src":[0],"sure":"manual"},
+  {"k":["PageDown"],"fn":true,"hold":0,"g":"sys","t":"电脑睡眠","tEn":"Sleep","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Insert"],"fn":true,"hold":0,"g":"other","t":"截图 PrtSc","tEn":"Print Screen","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Home"],"fn":true,"hold":0,"g":"other","t":"Scroll Lock","tEn":"Scroll Lock","danger":false,"src":[0],"sure":"manual"},
+  {"k":["PageUp"],"fn":true,"hold":0,"g":"other","t":"Pause 键","tEn":"Pause/Break","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlLeft","Digit1"],"fn":true,"hold":0,"g":"light","t":"关闭背光","tEn":"Lighting off","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlLeft","Digit2"],"fn":true,"hold":0,"g":"light","t":"常亮灯效","tEn":"Static effect","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlLeft","Digit3"],"fn":true,"hold":0,"g":"light","t":"呼吸灯效","tEn":"Breathing effect","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlLeft","Digit4"],"fn":true,"hold":0,"g":"light","t":"光谱循环","tEn":"Spectrum cycling","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlLeft","Digit5"],"fn":true,"hold":0,"g":"light","t":"波浪灯效","tEn":"Wave effect","danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://dl.razerzone.com/master-guides/RazerSynapse3/ORNATAV3-00000675-en.pdf","kind":"official-manual","note":"Ornata V3 Tenkeyless 说明书 00000675：键位图、组合键、预设灯效"}
+ ],
+ "conflicts": [],
+ "unknown": ["Ins、Home、PgUp 的第二功能按键位图上键帽正面的小字判读","Fn+Ctrl 用左右哪个 Ctrl 说明书没写（图上按左 Ctrl 画）"]
+}

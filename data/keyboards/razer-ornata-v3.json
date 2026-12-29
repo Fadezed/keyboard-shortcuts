@@ -638,7 +638,8 @@
    "productName": null,
    "via": "usb",
    "source": "https://github.com/openrazer/openrazer/blob/master/daemon/openrazer_daemon/hardware/keyboards.py"
-  }
+  },
+  {"vid":5426,"pid":655,"productName":null,"via":"usb","source":"https://github.com/openrazer/openrazer/blob/master/driver/razerkbd_driver.h"}
  ],
  "variants": "本文件是有线全尺寸 Ornata V3（半机械薄膜，说明书 00000655，按美式布局画）。Ornata V3 X、V3 Tenkeyless、Ornata V2 不适用。右上角媒体圆键（按一下播放暂停、两下下一曲、三下上一曲）和静音、音量键是独立按键，不在图上。改键请用 Razer Synapse，改过就和这里不一样。",
  "combos": [

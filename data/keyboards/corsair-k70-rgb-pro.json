@@ -6,7 +6,9 @@
  "nameEn": "Corsair K70 RGB PRO",
  "aliases": [
   "K70 RGB PRO",
-  "Corsair K70 RGB Pro"
+  "Corsair K70 RGB Pro",
+  "K70 PRO OPX",
+  "K70 RGB PRO 光轴版"
  ],
  "type": "mechanical",
  "layout": "100",
@@ -637,7 +639,8 @@
    "productName": null,
    "via": "usb",
    "source": "https://github.com/CalcProgrammer1/OpenRGB/blob/master/Controllers/CorsairPeripheralV2Controller/CorsairPeripheralV2Devices.h"
-  }
+  },
+  {"vid":6940,"pid":7124,"productName":null,"via":"usb","source":"https://github.com/ckb-next/ckb-next/blob/master/src/daemon/usb.h"}
  ],
  "variants": "本文件是有线全尺寸 K70 RGB PRO（说明书 49-002449，按美式布局画）。K70 PRO 光轴版与它共用说明书；K70 RGB TKL、K70 PRO TKL、K70 CORE、K70 MK.2 都不适用。左上角的配置切换、亮度（每按一次 20%）、Win 锁定（按住 2 秒录宏）和右上角静音键、音量滚轮、媒体键是独立按键，不在图上；背面有比赛模式拨杆。灯效快捷键只在 iCUE 没运行时有效。",
  "combos": [

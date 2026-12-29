@@ -163,7 +163,9 @@
    ["", 1]
   ]
  ],
- "usb": [],
+ "usb": [
+  {"vid":5426,"pid":659,"productName":null,"via":"usb","source":"https://github.com/openrazer/openrazer/blob/master/driver/razerkbd_driver.h"}
+ ],
  "variants": "本文件是有线全尺寸 BlackWidow V4 X（说明书 00000659，按美式布局画）。V4、V4 Pro、V4 75% 各有说明书，不适用。左侧 M1–M6 是宏键，右上角滚轮调音量，不用按 Fn。改键请用 Razer Synapse，改过就和这里不一样。",
  "combos": [
   {

@@ -4,7 +4,10 @@
   "brandEn": "Ducky",
   "name": "Ducky One 2 Mini",
   "nameEn": "Ducky One 2 Mini",
-  "aliases": ["One 2 Mini","Mecha Mini","Ducky Mecha Mini","DKON2061ST"],
+  "aliases": ["One 2 Mini","Mecha Mini","Ducky Mecha Mini","DKON2061ST",
+  "HyperX x Ducky One 2 Mini",
+  "HyperX Ducky One 2 Mini"
+ ],
   "type": "mechanical",
   "layout": "60",
   "keys": 61,
@@ -79,8 +82,9 @@
   "sources": [
     {"url":"https://cdn.shopify.com/s/files/1/0728/4382/1295/files/Ducky_Mecha_One2mini_2061ST_usermanual.pdf?v=132967241217567126","kind":"official-manual","note":"Mecha Mini / One 2 Mini（2061ST）说明书：Fn 层、Fn+Alt 层图、灯光、拨码、恢复出厂"},
     {"url":"https://ducky.global/pages/downloads","kind":"official-page","note":"官方下载页，说明书链接出处"},
-    {"url":"https://cdn.shopify.com/s/files/1/0728/4382/1295/files/one2-pro-mini_asset_product_bk_1.jpg?v=1791946518","kind":"official-page","note":"官网同系列黑色款产品图，用来定配色"}
-  ],
+    {"url":"https://cdn.shopify.com/s/files/1/0728/4382/1295/files/one2-pro-mini_asset_product_bk_1.jpg?v=1791946518","kind":"official-page","note":"官网同系列黑色款产品图，用来定配色"},
+  {"url":"https://files.hyperx.com/Manuals/Keyboards/Ducky_One_2_Mini/HyperX_Ducky_One_2_Mini_QSG.pdf","kind":"official-manual","note":"HyperX 联名版说明书：HyperX 轴，标准层、Fn 层、Fn+Alt 层和恢复出厂都和本款相同"}
+ ],
   "conflicts": [],
   "unknown": ["“任一 Alt / 任一 Win”的组合按左边的键画","拨码 1 关 Win 键、2 切 6 键无冲、3 自定义 VID、4 展示模式；没列进组合","没有可靠出处的 VID/PID"]
 }

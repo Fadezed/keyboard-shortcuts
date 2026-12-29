@@ -164,7 +164,11 @@
    ["", 1]
   ]
  ],
- "usb": [],
+ "usb": [
+  {"vid":6940,"pid":7036,"productName":null,"via":"usb","source":"https://github.com/ckb-next/ckb-next/blob/master/src/daemon/usb.h"},
+  {"vid":6940,"pid":7037,"productName":null,"via":"usb","source":"https://github.com/ckb-next/ckb-next/blob/master/src/daemon/usb.h"},
+  {"vid":6940,"pid":7109,"productName":null,"via":"usb","source":"https://github.com/ckb-next/ckb-next/blob/master/src/daemon/usb.h"}
+ ],
  "variants": "本文件是有线全尺寸 K100 RGB（按美式布局画）。K100 AIR 无线矮轴版不适用。左上角的配置键、iCUE 旋钮、Win 锁定键，右上角的静音键、音量滚轮和四个媒体键都不用按 Fn，不在图上。左侧 G1–G6 是宏键。灯效快捷键只在 iCUE 没运行时有效。",
  "combos": [
   {

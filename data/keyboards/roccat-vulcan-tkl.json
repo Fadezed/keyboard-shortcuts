@@ -1,0 +1,48 @@
+{
+ "id": "roccat-vulcan-tkl",
+ "brand": "Turtle Beach",
+ "brandEn": "Turtle Beach",
+ "name": "冰豹 Vulcan TKL",
+ "nameEn": "ROCCAT Vulcan TKL",
+ "aliases": ["ROCCAT Vulcan TKL Pro","冰豹 Vulcan TKL Pro","Vulcan TKL Pro","瓦肯 TKL","瓦肯 TKL Pro"],
+ "type": "mechanical",
+ "layout": "tkl",
+ "keys": 84,
+ "knob": true,
+ "rows": [
+  [["Esc",1,"Escape"],["",1],["F1",1,"F1"],["F2",1,"F2"],["F3",1,"F3"],["F4",1,"F4"],["",0.5],["F5",1,"F5"],["F6",1,"F6"],["F7",1,"F7"],["F8",1,"F8"],["",0.5],["F9",1,"F9"],["F10",1,"F10"],["F11",1,"F11"],["F12",1,"F12"],["",0.25],["",3]],
+  [["`",1,"Backquote"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["",0.25],["Ins",1,"Insert"],["Home",1,"Home"],["PgUp",1,"PageUp"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["",0.25],["Del",1,"Delete"],["End",1,"End"],["PgDn",1,"PageDown"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["",3.25]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",2.75,"ShiftRight"],["",1.25],["↑",1,"ArrowUp"],["",1]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1.25,"AltRight"],["Fn",1.25,"Fn"],["Menu",1.25,"ContextMenu"],["Ctrl",1.25,"ControlRight"],["",0.25],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"]]
+ ],
+ "usb": [
+  {"vid":7805,"pid":12270,"productName":null,"via":"usb","source":"https://gitlab.com/CalcProgrammer1/OpenRGB/-/blob/master/Controllers/RoccatController/RoccatVulcanKeyboardController/RoccatVulcanKeyboardController.h"},
+  {"vid":7805,"pid":12570,"productName":null,"via":"usb","source":"https://gitlab.com/CalcProgrammer1/OpenRGB/-/blob/master/Controllers/RoccatController/RoccatVulcanKeyboardController/RoccatVulcanKeyboardController.h"}
+ ],
+ "variants": "本文件管 Vulcan TKL（机械轴）和 Vulcan TKL Pro（光轴），两款布局和组合键相同，按美式布局画。Vulcan II TKL 不适用。右上角的静音键和音量旋钮没画成按键。",
+ "combos": [
+  {"k":["F9"],"fn":true,"hold":0,"g":"media","t":"上一曲","tEn":"Previous track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F10"],"fn":true,"hold":0,"g":"media","t":"停止播放","tEn":"Stop","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F11"],"fn":true,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play / pause","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F12"],"fn":true,"hold":0,"g":"media","t":"下一曲","tEn":"Next track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Insert"],"fn":true,"hold":0,"g":"screen","t":"截图 PrtSc","tEn":"Print Screen","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Home"],"fn":true,"hold":0,"g":"other","t":"滚动锁定","tEn":"Scroll Lock","danger":false,"src":[0],"sure":"manual"},
+  {"k":["PageUp"],"fn":true,"hold":0,"g":"other","t":"Pause 键","tEn":"Pause","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Delete"],"fn":true,"hold":0,"g":"other","t":"F9–F12 直接当媒体键","tEn":"F9–F12 as media keys","danger":false,"src":[0],"sure":"manual"},
+  {"k":["End"],"fn":true,"hold":0,"g":"sys","t":"Win 和 Fn 对调","tEn":"Swap Win and Fn","danger":false,"src":[0],"sure":"manual"},
+  {"k":["PageDown"],"fn":true,"hold":0,"g":"sys","t":"游戏模式开关","tEn":"Game Mode on/off","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlRight"],"fn":true,"hold":0,"g":"light","t":"背光开关","tEn":"Backlight on/off","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowUp"],"fn":true,"hold":0,"g":"light","t":"背光调亮","tEn":"Backlight brighter","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowDown"],"fn":true,"hold":0,"g":"light","t":"背光调暗","tEn":"Backlight dimmer","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowRight"],"fn":true,"hold":0,"g":"light","t":"下一个灯效","tEn":"Next lighting effect","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowLeft"],"fn":true,"hold":0,"g":"light","t":"上一个灯效","tEn":"Previous lighting effect","danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://cdn.turtlebeach.com/device/qig/vulcan-tkl/vulcan-tkl_220-0887-v1.pdf","kind":"official-manual","note":"Vulcan TKL 快速指南：Fn 层"},
+  {"url":"https://api.roccat-neon.com/device/Support/Qig/Download/453/Vulcan-TKL-Pro.pdf","kind":"official-manual","note":"Vulcan TKL Pro 快速指南：Fn 层和 Vulcan TKL 相同"}
+ ],
+ "conflicts": [],
+ "unknown": ["说明书没写恢复出厂的组合键","说明书没写游戏模式具体停用哪些键"]
+}

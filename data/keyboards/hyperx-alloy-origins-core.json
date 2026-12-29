@@ -7,7 +7,9 @@
  "aliases": [
   "起源 Core",
   "Alloy Origins Core",
-  "Alloy Origins TKL"
+  "Alloy Origins TKL",
+  "Alloy Origins Core PBT",
+  "HyperX Alloy Origins Core PBT"
  ],
  "type": "mechanical",
  "layout": "tkl",
@@ -126,7 +128,10 @@
    ["→", 1, "ArrowRight"]
   ]
  ],
- "usb": [],
+ "usb": [
+  {"vid":2385,"pid":5862,"productName":null,"via":"usb","source":"https://gitlab.com/CalcProgrammer1/OpenRGB/-/blob/master/Controllers/HyperXKeyboardController/HyperXAlloyOriginsCoreController/HyperXAlloyOriginsCoreControllerDetect.cpp"},
+  {"vid":1008,"pid":2447,"productName":null,"via":"usb","source":"https://gitlab.com/CalcProgrammer1/OpenRGB/-/blob/master/Controllers/HyperXKeyboardController/HyperXAlloyOriginsCoreController/HyperXAlloyOriginsCoreControllerDetect.cpp"}
+ ],
  "variants": "本文件是有线 87 键布局的 Alloy Origins Core（按美式布局画）。全尺寸 Alloy Origins、Origins 60、Origins 65 不适用。",
  "combos": [
   {
@@ -303,7 +308,8 @@
    "url": "https://media.kingston.com/support/downloads/Alloy_Origins_Core_user_manual.pdf",
    "kind": "official-manual",
    "note": "Alloy Origins Core 用户手册：功能键、键位图、恢复出厂"
-  }
+  },
+  {"url":"https://files.hyperx.com/Manuals/Keyboards/Alloy_Origins_Core_PBT/4402230-HX-Alloy-Origins-Core-PBT-QSG-web.pdf","kind":"official-manual","note":"Alloy Origins Core PBT 快速指南：功能键和本款相同"}
  ],
  "conflicts": [],
  "unknown": [

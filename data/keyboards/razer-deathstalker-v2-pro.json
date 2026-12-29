@@ -151,7 +151,10 @@
    ["", 1]
   ]
  ],
- "usb": [],
+ "usb": [
+  {"vid":5426,"pid":658,"productName":null,"via":"usb","source":"https://github.com/openrazer/openrazer/blob/master/driver/razerkbd_driver.h"},
+  {"vid":5426,"pid":656,"productName":null,"via":"2.4g","source":"https://github.com/openrazer/openrazer/blob/master/driver/razerkbd_driver.h"}
+ ],
  "variants": "本文件是三模矮光轴全尺寸 DeathStalker V2 Pro（说明书 00000658，按美式布局画）。有线版 DeathStalker V2 和 V2 Pro TKL 各有说明书，不适用。蓝牙、关机、2.4G 用背后开关切换；背后 1、2、3 键换蓝牙设备，长按 5 秒配对。右上角滚轮和媒体键不用按 Fn，不在图上。改键请用 Razer Synapse，改过就和这里不一样。",
  "combos": [
   {

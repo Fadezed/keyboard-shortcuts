@@ -1,0 +1,40 @@
+{
+ "id": "corsair-k70-rgb-tkl",
+ "brand": "海盗船",
+ "brandEn": "Corsair",
+ "name": "海盗船 K70 RGB TKL",
+ "nameEn": "Corsair K70 RGB TKL",
+ "aliases": ["K70 RGB TKL","K70 RGB TKL CHAMPION SERIES","K70 TKL 冠军系列","K70 RGB TKL OPX","K70 TKL OPX 光轴","CH-911901A"],
+ "type": "mechanical",
+ "layout": "80",
+ "keys": 87,
+ "knob": false,
+ "rows": [
+  [["Esc",1,"Escape"],["",1],["F1",1,"F1"],["F2",1,"F2"],["F3",1,"F3"],["F4",1,"F4"],["",0.5],["F5",1,"F5"],["F6",1,"F6"],["F7",1,"F7"],["F8",1,"F8"],["",0.5],["F9",1,"F9"],["F10",1,"F10"],["F11",1,"F11"],["F12",1,"F12"],["",0.25],["PrtSc",1,"PrintScreen"],["ScrLk",1,"ScrollLock"],["Pause",1,"Pause"]],
+  [["`",1,"Backquote"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["",0.25],["Ins",1,"Insert"],["Home",1,"Home"],["PgUp",1,"PageUp"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["",0.25],["Del",1,"Delete"],["End",1,"End"],["PgDn",1,"PageDown"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["",3.25]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",2.75,"ShiftRight"],["",1.25],["↑",1,"ArrowUp"],["",1]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1.25,"AltRight"],["Fn",1.25,"Fn"],["Menu",1.25,"ContextMenu"],["Ctrl",1.25,"ControlRight"],["",0.25],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"]]
+ ],
+ "usb": [
+  {"vid":6940,"pid":7027,"productName":null,"via":"usb","source":"https://github.com/ckb-next/ckb-next/blob/master/src/daemon/usb.h"},
+  {"vid":6940,"pid":7097,"productName":null,"via":"usb","source":"https://github.com/ckb-next/ckb-next/blob/master/src/daemon/usb.h"}
+ ],
+ "variants": "本文件是有线 87 键 K70 RGB TKL 冠军系列，机械轴版和 OPX 光轴版键表一样（按美式布局画）。K70 CORE TKL、K70 PRO TKL 不适用。媒体键、静音、音量滚轮、配置切换、亮度和 Win 锁定都是顶上的独立按键，不用按 Fn，不在图上；背面有比赛模式拨杆。灯效快捷键只在 iCUE 没运行时有效。",
+ "combos": [
+  {"k":["Digit1","Digit2","Digit3","Digit4","Digit5","Digit6","Digit7","Digit8","Digit9","Digit0"],"fn":true,"hold":0,"g":"light","t":"换灯效（共10种）","tEn":"Pick a lighting effect","danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["Backquote"],"fn":true,"hold":0,"g":"light","t":"回到存储的灯效","tEn":"Back to stored lighting","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Minus"],"fn":true,"hold":0,"g":"light","t":"灯效调慢","tEn":"Effect slower","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Equal"],"fn":true,"hold":0,"g":"light","t":"灯效调快","tEn":"Effect faster","danger":false,"src":[0],"sure":"manual"},
+  {"k":["BracketLeft"],"fn":true,"hold":0,"g":"light","t":"灯效向左转","tEn":"Rotate effect left","danger":false,"src":[0],"sure":"manual"},
+  {"k":["BracketRight"],"fn":true,"hold":0,"g":"light","t":"灯效向右转","tEn":"Rotate effect right","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Escape"],"fn":false,"hold":2,"g":"sys","t":"插线时按住恢复出厂","tEn":"Hold while plugging in: factory reset","danger":true,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://cwsmgmt.corsair.com/documents/keyboards/K70_RGB_TKL_CHAMPION_SERIES_QSG_AA_EU.pdf","kind":"official-manual","note":"机械轴版快速指南：灯效快捷键、恢复出厂"},
+  {"url":"https://cwsmgmt.corsair.com/documents/keyboards/K70_TKL_OPX_QSG_AB_WW.pdf","kind":"official-manual","note":"OPX 光轴版快速指南，键表相同"}
+ ],
+ "conflicts": [],
+ "unknown": ["调速和转向只对部分灯效有效"]
+}

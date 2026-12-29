@@ -6,7 +6,9 @@
  "nameEn": "Corsair K65 RGB MINI",
  "aliases": [
   "K65 MINI",
-  "K65 RGB MINI 60%"
+  "K65 RGB MINI 60%",
+  "K65 RGB MINI SE",
+  "K65 MINI SE"
  ],
  "type": "mechanical",
  "layout": "60",
@@ -85,8 +87,10 @@
    ["Ctrl", 1.25, "ControlRight"]
   ]
  ],
- "usb": [],
- "variants": "本文件是有线 60% 的 K65 RGB MINI（按美式布局画）。K65 PLUS、K70 PRO MINI、K65 PRO MINI 不适用。菜单键同时是第二个 Fn（说明书叫 FN2），用来存宏。灯效快捷键只在 iCUE 没运行时有效。",
+ "usb": [
+  {"vid":6940,"pid":7087,"productName":null,"via":"usb","source":"https://github.com/ckb-next/ckb-next/blob/master/src/daemon/usb.h"}
+ ],
+ "variants": "本文件是有线 60% 的 K65 RGB MINI（按美式布局画），K65 RGB MINI SE 键表一样。K65 PLUS、K70 PRO MINI、K65 PRO MINI 不适用。菜单键同时是第二个 Fn（说明书叫 FN2），用来存宏。灯效快捷键只在 iCUE 没运行时有效。",
  "combos": [
   {
    "k": [
@@ -653,7 +657,8 @@
    "url": "https://assets.corsair.com/image/upload/corsairmedia/sys_master/productcontent/NA_K65_RGB_MINI_QSG_WEB_AB.pdf",
    "kind": "official-manual",
    "note": "K65 RGB MINI 快速指南：特殊功能、录宏、全尺寸键、媒体、鼠标、灯效、恢复出厂"
-  }
+  },
+  {"url":"https://assets.corsair.com/image/upload/corsairmedia/sys_master/productcontent/NA_K65_RGB_MINI_SE_QSG_AA.pdf","kind":"official-manual","note":"SE 版快速指南，快捷键表和普通版一样"}
  ],
  "conflicts": [],
  "unknown": [

@@ -1,0 +1,49 @@
+{
+ "id": "hyperx-alloy-origins-65",
+ "brand": "HyperX",
+ "brandEn": "HyperX",
+ "name": "HyperX Alloy Origins 65",
+ "nameEn": "HyperX Alloy Origins 65",
+ "aliases": ["Alloy Origins 65","阿洛伊起源 65","起源 65"],
+ "type": "mechanical",
+ "layout": "65",
+ "keys": 67,
+ "knob": false,
+ "rows": [
+  [["Esc",1,"Escape"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["Home",1,"Home"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["Del",1,"Delete"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["PgUp",1,"PageUp"]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",1.75,"ShiftRight"],["↑",1,"ArrowUp"],["PgDn",1,"PageDown"]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1.25,"AltRight"],["Fn",1.25,"Fn"],["",0.5],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"]]
+ ],
+ "usb": [
+  {"vid":1008,"pid":911,"productName":null,"via":"usb","source":"https://gitlab.com/CalcProgrammer1/OpenRGB/-/blob/master/Controllers/HyperXKeyboardController/HyperXAlloyOrigins60and65Controller/HyperXAlloyOrigins60and65ControllerDetect.cpp"}
+ ],
+ "variants": "本文件是有线 65% 的初代 Alloy Origins 65，按美式布局画。Origins 2 65 的音量、截图、游戏模式键位都不一样，另有文件。游戏模式会停用 Win 键。",
+ "combos": [
+  {"k":["Home"],"fn":true,"hold":0,"g":"other","t":"切到配置 1","tEn":"Profile 1","danger":false,"src":[1],"sure":"one"},
+  {"k":["Delete"],"fn":true,"hold":0,"g":"other","t":"切到配置 2","tEn":"Profile 2","danger":false,"src":[1],"sure":"one"},
+  {"k":["PageUp"],"fn":true,"hold":0,"g":"other","t":"切到配置 3","tEn":"Profile 3","danger":false,"src":[1],"sure":"one"},
+  {"k":["KeyL"],"fn":true,"hold":0,"g":"media","t":"上一曲","tEn":"Previous track","danger":false,"src":[1],"sure":"one"},
+  {"k":["Semicolon"],"fn":true,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play / pause","danger":false,"src":[1],"sure":"one"},
+  {"k":["Quote"],"fn":true,"hold":0,"g":"media","t":"下一曲","tEn":"Next track","danger":false,"src":[1],"sure":"one"},
+  {"k":["Comma"],"fn":true,"hold":0,"g":"media","t":"静音","tEn":"Mute","danger":false,"src":[1],"sure":"one"},
+  {"k":["Period"],"fn":true,"hold":0,"g":"media","t":"音量减","tEn":"Volume down","danger":false,"src":[1],"sure":"one"},
+  {"k":["Slash"],"fn":true,"hold":0,"g":"media","t":"音量加","tEn":"Volume up","danger":false,"src":[1],"sure":"one"},
+  {"k":["PageDown"],"fn":true,"hold":0,"g":"sys","t":"游戏模式开关","tEn":"Game Mode on/off","danger":false,"src":[1],"sure":"one"},
+  {"k":["BracketLeft"],"fn":true,"hold":0,"g":"light","t":"背光调暗","tEn":"Backlight dimmer","danger":false,"src":[1],"sure":"one"},
+  {"k":["BracketRight"],"fn":true,"hold":0,"g":"light","t":"背光调亮","tEn":"Backlight brighter","danger":false,"src":[1],"sure":"one"},
+  {"k":["Escape"],"fn":true,"hold":0,"g":"other","t":"打出 ` 和 ~","tEn":"` / ~","danger":false,"src":[1],"sure":"one"},
+  {"k":["Digit1","Digit2","Digit3","Digit4","Digit5","Digit6","Digit7","Digit8","Digit9","Digit0","Minus","Equal"],"fn":true,"hold":0,"g":"other","t":"输出F1–F12","tEn":"F1–F12","danger":false,"src":[1],"sure":"one","each":true},
+  {"k":["KeyI"],"fn":true,"hold":0,"g":"screen","t":"截图 PrtSc","tEn":"Print Screen","danger":false,"src":[1],"sure":"one"},
+  {"k":["KeyO"],"fn":true,"hold":0,"g":"other","t":"End 键","tEn":"End","danger":false,"src":[1],"sure":"one"},
+  {"k":["KeyP"],"fn":true,"hold":0,"g":"other","t":"Insert 键","tEn":"Insert","danger":false,"src":[1],"sure":"one"},
+  {"k":["AltLeft","Space"],"fn":true,"hold":5,"g":"sys","t":"恢复出厂设置","tEn":"Factory reset","danger":true,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://files.hyperx.com/Manuals/Keyboards/Alloy_Origins_65/HyperX_Alloy_Origins_65_QSG_4402214B.pdf","kind":"official-manual","note":"功能清单（只有图标）、恢复出厂"},
+  {"url":"https://www.gamesradar.com/hyperx-alloy-origins-65-review/","kind":"third-party","note":"GamesRadar 评测实拍：键帽侧面的印字"}
+ ],
+ "conflicts": [],
+ "unknown": ["官方功能表只列图标、没写在哪个键上；键位按评测实拍里键帽侧面的印字对"]
+}

@@ -1,0 +1,42 @@
+{
+ "id": "razer-turret",
+ "brand": "雷蛇",
+ "brandEn": "Razer",
+ "name": "雷蛇 Turret 沙发键鼠",
+ "nameEn": "Razer Turret",
+ "aliases": ["Razer Turret 2015","Turret Gaming Lapboard","RZ03-0133","雷蛇 Turret 键鼠套装"],
+ "type": "membrane",
+ "layout": "75",
+ "keys": 79,
+ "knob": false,
+ "rows": [
+  [["Esc",0.95,"Escape"],["F1",0.97,"F1"],["F2",0.97,"F2"],["F3",0.97,"F3"],["F4",0.97,"F4"],["F5",0.97,"F5"],["F6",0.97,"F6"],["F7",0.97,"F7"],["F8",0.97,"F8"],["F9",0.97,"F9"],["F10",0.97,"F10"],["F11",0.97,"F11"],["F12",0.97,"F12"],["Cortex",0.96,"Cortex"],["Del",0.95,"Delete"]],
+  [["`",1,"Backquote"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",1.5,"Backspace"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1,"Backslash"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",1.75,"Enter"]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",2.25,"ShiftRight"]],
+  [["Ctrl",1,"ControlLeft"],["Fn",1,"Fn"],["Win",1,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",5,"Space"],["Back",1.25,"BrowserBack"],["Home",1,"BrowserHome"],["←",1,"ArrowLeft"],["↑",0.5,"ArrowUp"],["↓",0.5,"ArrowDown"],["→",1,"ArrowRight"]]
+ ],
+ "usb": [
+  {"vid":5426,"pid":74,"productName":null,"via":"2.4g","source":"http://www.linux-usb.org/usb.ids","shared":true}
+ ],
+ "variants": "本文件是 2015 年的 Turret 沙发键鼠套装里的键盘（蓝牙/2.4G，右侧是折叠鼠标垫），按美式布局画。侧面电源键长按 3 秒重新配对蓝牙，旁边的拨杆选蓝牙或 2.4G。Xbox One 版 Turret 是另一款机械键盘，没找到键表。",
+ "combos": [
+  {"k":["F1"],"fn":true,"hold":0,"g":"media","t":"静音","tEn":"Mute","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F2"],"fn":true,"hold":0,"g":"media","t":"音量减","tEn":"Volume down","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F3"],"fn":true,"hold":0,"g":"media","t":"音量加","tEn":"Volume up","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F5"],"fn":true,"hold":0,"g":"media","t":"上一曲","tEn":"Previous track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F6"],"fn":true,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play/pause","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F7"],"fn":true,"hold":0,"g":"media","t":"下一曲","tEn":"Next track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F12"],"fn":true,"hold":0,"g":"other","t":"截图 PrtSc","tEn":"Print Screen","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Delete"],"fn":true,"hold":0,"g":"other","t":"Insert 键","tEn":"Insert","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Cortex"],"fn":false,"hold":0,"g":"other","t":"打开 Razer Cortex","tEn":"Open Razer Cortex","danger":false,"src":[0],"sure":"manual"},
+  {"k":["BrowserBack"],"fn":false,"hold":0,"g":"sys","t":"安卓返回","tEn":"Android Back","danger":false,"src":[0],"sure":"manual"},
+  {"k":["BrowserHome"],"fn":false,"hold":0,"g":"sys","t":"安卓主页","tEn":"Android Home","danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://dl.razerzone.com/master-guides/Turret/RazerTurret-en.pdf","kind":"official-manual","note":"Turret 说明书：键位图、音量和媒体键、安卓键、配对"}
+ ],
+ "conflicts": [],
+ "unknown": ["2.4G 接收器和套装里的鼠标共用一个编号","F12 旁边的键按说明书「Cortex 快启键」写，图例没标","Fn+F12、Fn+Del 只有键帽印字，说明书的功能表没列"]
+}

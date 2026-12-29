@@ -163,7 +163,9 @@
    ["", 1]
   ]
  ],
- "usb": [],
+ "usb": [
+  {"vid":5426,"pid":653,"productName":null,"via":"usb","source":"https://github.com/openrazer/openrazer/blob/master/driver/razerkbd_driver.h"}
+ ],
  "variants": "本文件是有线全尺寸 BlackWidow V4 Pro（说明书 00000653，按美式布局画）。V4、V4 X、V4 Pro 75% 各有说明书，不适用。左上角指令旋钮按一下换模式、Shift+按下回到上一个模式；右上角滚轮、四个媒体键和左侧面三个键都不用按 Fn，不在图上。M1–M5 是宏键。改键请用 Razer Synapse，改过就和这里不一样。",
  "combos": [
   {
