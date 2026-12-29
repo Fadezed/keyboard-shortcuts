@@ -110,6 +110,9 @@ const jobs = [
     await p.ev('document.getElementById("swap").click()'); check('which one to pick: gone on starting over', !await shown()); },
   async () => { const [p, s] = await find({ vid:0x046d, name:'MX Vertical Advanced Ergonomic Mouse' }); check('a mouse: says so, asks again', !s.view && /不是键盘/.test(s.h1) && s.all && s.cards > 100 && await p.ev(`!document.getElementById('picks').hidden`), JSON.stringify(s)); },
   async () => { const [, s] = await find({ vid:0x05ac, name:'Apple Internal Keyboard / Trackpad' }); check('the built-in keyboard: says so', !s.view && /自带/.test(s.h1), JSON.stringify(s)); },
+  async () => { const [p, s] = await find({ vid:1, name:'USB Gaming Keyboard ', label:'a name anybody uses' }); check('a name anybody uses: asks if it is this one', !s.view && /是这把吗/.test(s.h1) && s.cards === 1, JSON.stringify(s)); await p.shot(`${SHOTS}/generic.png`);
+    await p.ev(`(()=>{const f=document.getElementById('find');f.value='f87';f.oninput()})()`); check('a name anybody uses: searching looks through them all', await p.ev(`document.querySelectorAll('[data-model]:not([hidden])').length`) > 1); await p.ev(`(()=>{const f=document.getElementById('find');f.value='';f.oninput()})()`);
+    await p.ev(`document.querySelector('[data-model=aula-f2088-pro]').click()`, true); await wait(900); check('a name anybody uses: one click opens it', await p.ev('location.pathname') === '/zh/aula-f2088-pro/'); },
   async () => { const [, s] = await find({ vid:1, name:'x', cancel:1 }); check('cancelled: offers every device', s.all && !s.view, JSON.stringify(s)); },
   async () => { const p = await b.page(); await p.size(1440, 900); await p.go(U + '/zh/melgeek-o2/');
     const before = await p.ev('document.querySelectorAll(".row").length');

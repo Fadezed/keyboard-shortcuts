@@ -6,9 +6,9 @@ const CHIPS = new Set([0x258a, 0x3554, 0x0c45]);
 const text = s => String(s || '').toLowerCase().replace(/[\s_·-]+/g, '');
 export function match(d, models) {
   const name = text(d.productName);
-  // A name two generations share: ask, do not guess.
+  // A name two generations share: ask, do not guess. One without a number ("USB Gaming Keyboard") could be anybody's: only when nothing else helps.
   const maybe = models.filter(m => m.maybe.some(n => text(n) === name.replace(/bt\d*$/, ''))).map(m => m.id);
-  if (maybe.length) return { id:null, ids:maybe };
+  if (maybe.length && /\d/.test(name)) return { id:null, ids:maybe };
   if (name.length > 2) {
     // Short names ("M601") must stand on their own, not inside another one ("KM601").
     const alone = w => w.length > 5 || new RegExp('(^|[^a-z0-9])' + [...w].map(c => c.replace(/[^\p{L}\p{N}]/u, '\\$&')).join('[\\s_·-]*')).test(d.productName.toLowerCase());
@@ -26,12 +26,13 @@ export function match(d, models) {
       return { id:null, ids:best, near:true };
     }
   }
-  if (BORROWED.has(d.vendorId)) return { id:null, ids:[] };
+  if (BORROWED.has(d.vendorId)) return { id:null, ids:maybe };
   const usb = models.filter(m => m.usb.some(u => u.vid === d.vendorId && u.pid === d.productId && !u.shared));
   if (usb.length === 1) return { id:usb[0].id, ids:[usb[0].id] };
   if (usb.length) return { id:null, ids:usb.map(m => m.id) };
   // Boards of one maker with the very same numbers: ask which one it is.
   const twins = CHIPS.has(d.vendorId) ? [] : models.filter(m => m.usb.some(u => u.vid === d.vendorId && u.pid && u.pid === d.productId)).map(m => m.id);
   if (twins.length > 1 && new Set(twins.map(id => id.split('-')[0])).size === 1) return { id:null, ids:twins };
-  return { id:null, ids:models.filter(m => m.usb.some(u => u.vid === d.vendorId && u.brand)).map(m => m.id) };
+  const brand = models.filter(m => m.usb.some(u => u.vid === d.vendorId && u.brand)).map(m => m.id);
+  return { id:null, ids:brand.length ? brand : maybe };
 }

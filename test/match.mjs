@@ -10,4 +10,8 @@ for (const [productName, want, vendorId = 1, productId = 1] of [['Logi TKL Mecha
 }
 const two = match({ productName:'USB Receiver', vendorId:12815, productId:20616 }, M).ids.sort().join(); if (two !== 'wob-crush80,wob-rainy75') { bad++; console.log('✗ the receiver two boards share:', two); }
 for (const [vendorId, productId] of [[0x3554, 0xfa09], [0x258a, 0x010c], [0x0c45, 0x8009]]) { const { ids } = match({ productName:'USB Receiver', vendorId, productId }, M); if (ids.length) { bad++; console.log('✗ a chip many makers use says nothing:', vendorId.toString(16), ids.join()); } }
+const generic = (vendorId, productId) => match({ productName:'USB Gaming Keyboard ', vendorId, productId }, M);
+const shy = generic(1, 1); if (shy.id || shy.ids.join() !== 'aula-f2088-pro') { bad++; console.log('✗ a name anybody uses: ask', JSON.stringify(shy)); }
+const sure = M.find(m => m.usb.some(u => u.vid && u.vid !== 0x05ac && u.pid && !u.shared && M.filter(x => x.usb.some(y => y.vid === u.vid && y.pid === u.pid && !y.shared)).length === 1)), at = sure.usb.find(u => u.vid && u.vid !== 0x05ac && u.pid && !u.shared), got = generic(at.vid, at.pid);
+if (got.id !== sure.id) { bad++; console.log('✗ a name anybody uses, numbers on file: the numbers decide', sure.id, JSON.stringify(got)); }
 process.exit(bad ? 1 : 0);
