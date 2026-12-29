@@ -1,7 +1,8 @@
 // Draws assets/og-zh.png and og-en.png, the link previews. Run by hand after the look changes: node build.mjs && node test/og.mjs
 import { readFileSync } from 'node:fs';
 import { flow, board, boardFor, kbCombos, kbMarks } from '../src/render.js';
-import { SKINS, pageVars } from '../src/skins.js';
+import { SKINS } from '../src/skins.js';
+import { pageVars } from '../src/look.js';
 import { tidy } from '../src/tidy.js';
 import { launch } from './browser.mjs';
 import { serve } from './serve.mjs';

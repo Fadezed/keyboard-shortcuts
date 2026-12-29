@@ -1,0 +1,47 @@
+{
+ "id": "logitech-ergo-k860",
+ "brand": "罗技",
+ "brandEn": "Logitech",
+ "name": "罗技 ERGO K860",
+ "nameEn": "Logitech ERGO K860",
+ "aliases": ["K860", "Logitech ERGO K860", "罗技 K860"],
+ "type": "scissor",
+ "layout": "100",
+ "keys": 109,
+ "knob": false,
+ "rows": [
+  [["Esc", 1.25, "Escape"], ["F1", 0.95, "F1"], ["F2", 0.95, "F2"], ["F3", 0.95, "F3"], ["F4", 0.95, "F4"], ["F5", 0.95, "F5"], ["F6", 0.95, "F6"], ["", 1.1], ["F7", 0.95, "F7"], ["F8", 0.95, "F8"], ["F9", 0.95, "F9"], ["F10", 0.95, "F10"], ["F11", 0.95, "F11"], ["F12", 0.95, "F12"], ["F锁", 0.95, "FnLock"], ["PrtSc", 1.3, "PrintScreen"], ["", 0.25], ["1", 1, "EasySwitch1"], ["2", 1, "EasySwitch2"], ["3", 1, "EasySwitch3"], ["", 0.25], ["计算器", 1, "LaunchApp2"], ["电量", 1, "Action1"], ["菜单", 1, "ContextMenu"], ["锁屏", 1, "LockScreen"]],
+  [["`", 1, "Backquote"], ["1", 1, "Digit1"], ["2", 1, "Digit2"], ["3", 1, "Digit3"], ["4", 1, "Digit4"], ["5", 1, "Digit5"], ["6", 1, "Digit6"], ["", 1], ["7", 1, "Digit7"], ["8", 1, "Digit8"], ["9", 1, "Digit9"], ["0", 1, "Digit0"], ["-", 1, "Minus"], ["=", 1, "Equal"], ["Backspace", 2, "Backspace"], ["", 0.25], ["Insert", 1, "Insert"], ["Home", 1, "Home"], ["PgUp", 1, "PageUp"], ["", 0.25], ["Num", 1, "NumLock"], ["/", 1, "NumpadDivide"], ["*", 1, "NumpadMultiply"], ["-", 1, "NumpadSubtract"]],
+  [["Tab", 1.5, "Tab"], ["Q", 1, "KeyQ"], ["W", 1, "KeyW"], ["E", 1, "KeyE"], ["R", 1, "KeyR"], ["T", 1, "KeyT"], ["", 1], ["Y", 1, "KeyY"], ["U", 1, "KeyU"], ["I", 1, "KeyI"], ["O", 1, "KeyO"], ["P", 1, "KeyP"], ["[", 1, "BracketLeft"], ["]", 1, "BracketRight"], ["\\", 1.5, "Backslash"], ["", 0.25], ["Delete", 1, "Delete"], ["End", 1, "End"], ["PgDn", 1, "PageDown"], ["", 0.25], ["7", 1, "Numpad7"], ["8", 1, "Numpad8"], ["9", 1, "Numpad9"], ["+", 1, "NumpadAdd"]],
+  [["Caps", 1.75, "CapsLock"], ["A", 1, "KeyA"], ["S", 1, "KeyS"], ["D", 1, "KeyD"], ["F", 1, "KeyF"], ["G", 1, "KeyG"], ["", 1], ["H", 1, "KeyH"], ["J", 1, "KeyJ"], ["K", 1, "KeyK"], ["L", 1, "KeyL"], [";", 1, "Semicolon"], ["'", 1, "Quote"], ["Enter", 2.25, "Enter"], ["", 3.5], ["4", 1, "Numpad4"], ["5", 1, "Numpad5"], ["6", 1, "Numpad6"], ["", 1]],
+  [["Shift", 2.25, "ShiftLeft"], ["Z", 1, "KeyZ"], ["X", 1, "KeyX"], ["C", 1, "KeyC"], ["V", 1, "KeyV"], ["B", 1, "KeyB"], ["", 1], ["N", 1, "KeyN"], ["M", 1, "KeyM"], [",", 1, "Comma"], [".", 1, "Period"], ["/", 1, "Slash"], ["Shift", 2.75, "ShiftRight"], ["", 1.25], ["▲", 1, "ArrowUp"], ["", 1.25], ["1", 1, "Numpad1"], ["2", 1, "Numpad2"], ["3", 1, "Numpad3"], ["Enter", 1, "NumpadEnter"]],
+  [["Ctrl", 1.25, "ControlLeft"], ["opt|start", 1.25, "MetaLeft"], ["cmd|alt", 1.25, "AltLeft"], ["Space", 8.25, "Space"], ["cmd|alt", 1.25, "AltRight"], ["Fn", 1.5, "Fn"], ["opt|ctrl", 1.25, "ControlRight"], ["", 0.25], ["◄", 1, "ArrowLeft"], ["▼", 1, "ArrowDown"], ["►", 1, "ArrowRight"], ["", 0.25], ["0", 2, "Numpad0"], [".", 1, "NumpadDecimal"], ["", 1]]
+ ],
+ "usb": [{"vid": 1133, "pid": null, "productName": null, "via": "2.4g", "brand": true, "shared": true, "source": "046D is Logitech's own vendor id; the receiver does not say which keyboard is behind it"}],
+ "modes": [{"id": "win", "label": "Windows"}, {"id": "mac", "label": "macOS"}],
+ "variants": "本文件是分体弧形的 ERGO K860。商用版 ERGO K860 for Business 没有单独核对。Wave Keys 是另一款，F 键排列完全不同。两半空格键在图里合成一个。",
+ "combos": [
+  {"k": ["F1"], "fn": false, "hold": 0, "g": "screen", "t": "屏幕调暗", "tEn": "Screen dimmer", "danger": false, "src": [1], "sure": "manual"},
+  {"k": ["F2"], "fn": false, "hold": 0, "g": "screen", "t": "屏幕调亮", "tEn": "Screen brighter", "danger": false, "src": [1], "sure": "manual"},
+  {"k": ["F3"], "fn": false, "hold": 0, "g": "other", "t": "任务视图", "tEn": "Task view", "danger": false, "src": [1], "sure": "manual"},
+  {"k": ["F4"], "fn": false, "hold": 0, "g": "other", "t": "切换应用/启动台", "tEn": "App switcher", "danger": false, "src": [1], "sure": "manual"},
+  {"k": ["F6"], "fn": false, "hold": 0, "g": "other", "t": "搜索", "tEn": "Search", "danger": false, "src": [1], "sure": "manual"},
+  {"k": ["F7"], "fn": false, "hold": 0, "g": "media", "t": "上一曲", "tEn": "Previous track", "danger": false, "src": [1], "sure": "manual"},
+  {"k": ["F8"], "fn": false, "hold": 0, "g": "media", "t": "播放/暂停", "tEn": "Play / pause", "danger": false, "src": [1], "sure": "manual"},
+  {"k": ["F9"], "fn": false, "hold": 0, "g": "media", "t": "下一曲", "tEn": "Next track", "danger": false, "src": [1], "sure": "manual"},
+  {"k": ["F10"], "fn": false, "hold": 0, "g": "media", "t": "静音", "tEn": "Mute", "danger": false, "src": [1], "sure": "manual"},
+  {"k": ["F11"], "fn": false, "hold": 0, "g": "media", "t": "音量减", "tEn": "Volume down", "danger": false, "src": [1], "sure": "manual"},
+  {"k": ["F12"], "fn": false, "hold": 0, "g": "media", "t": "音量加", "tEn": "Volume up", "danger": false, "src": [1], "sure": "manual"},
+  {"k": ["LaunchApp2"], "fn": false, "hold": 0, "g": "other", "t": "计算器", "tEn": "Calculator", "danger": false, "src": [1], "sure": "manual"},
+  {"k": ["LockScreen"], "fn": false, "hold": 0, "g": "sys", "t": "锁定电脑屏幕", "tEn": "Lock screen", "danger": false, "src": [1], "sure": "manual"},
+  {"k": ["EasySwitch1", "EasySwitch2", "EasySwitch3"], "fn": false, "hold": 0, "g": "link", "t": "切换已配对设备", "tEn": "Switch device", "danger": false, "src": [0], "sure": "manual", "each": true},
+  {"k": ["EasySwitch1", "EasySwitch2", "EasySwitch3"], "fn": false, "hold": 3, "g": "link", "t": "进入蓝牙配对", "tEn": "Pair this channel", "danger": false, "src": [0], "sure": "manual", "each": true},
+  {"k": ["FnLock"], "fn": false, "hold": 0, "g": "sys", "t": "切换F键/媒体键", "tEn": "Toggle F-keys/media", "danger": false, "src": [0], "sure": "manual"}
+ ],
+ "sources": [
+  {"url": "https://support.logi.com/hc/en-us/articles/360041797553-Getting-Started-ERGO-K860", "kind": "official-page", "note": "K860 入门页：Easy-Switch、F-lock"},
+  {"url": "https://resource.logitech.com/w_3000,c_limit,q_85,f_jpg,b_white,dpr_1.0/content/dam/logitech/en/products/keyboards/k860-ergo/gallery/ergo-k860-gallery-1-us-new.png", "kind": "official-page", "note": "官方产品图，读键帽图标"}
+ ],
+ "conflicts": [],
+ "unknown": ["F 键行和右上角各键按官方产品图的图标判读，官方没有文字对照表", "F5 印的图标像方框加一支笔，官方没写是什么功能，没收", "数字区上方带电池图标的键，按下去显示什么官方没写", "菜单键下方另印的小图标（像 Scroll Lock）按法没有官方文字，未收录", "没有官方 VID/PID"]
+}

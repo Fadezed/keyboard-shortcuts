@@ -1,0 +1,916 @@
+{
+ "id": "wob-rainy75",
+ "brand": "WOB",
+ "brandEn": "WOBKEY",
+ "name": "WOB Rainy75",
+ "nameEn": "WOBKEY Rainy 75",
+ "aliases": [
+  "Rainy75",
+  "Rainy 75",
+  "WOB Rainy 75"
+ ],
+ "type": "mechanical",
+ "layout": "75",
+ "keys": 81,
+ "knob": false,
+ "rows": [
+  [
+   [
+    "Esc",
+    1,
+    "Escape"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "F1",
+    1,
+    "F1"
+   ],
+   [
+    "F2",
+    1,
+    "F2"
+   ],
+   [
+    "F3",
+    1,
+    "F3"
+   ],
+   [
+    "F4",
+    1,
+    "F4"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "F5",
+    1,
+    "F5"
+   ],
+   [
+    "F6",
+    1,
+    "F6"
+   ],
+   [
+    "F7",
+    1,
+    "F7"
+   ],
+   [
+    "F8",
+    1,
+    "F8"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "F9",
+    1,
+    "F9"
+   ],
+   [
+    "F10",
+    1,
+    "F10"
+   ],
+   [
+    "F11",
+    1,
+    "F11"
+   ],
+   [
+    "F12",
+    1,
+    "F12"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "Del",
+    1,
+    "Delete"
+   ],
+   [
+    "Home",
+    1,
+    "Home"
+   ]
+  ],
+  [
+   [
+    "`",
+    1,
+    "Backquote"
+   ],
+   [
+    "1",
+    1,
+    "Digit1"
+   ],
+   [
+    "2",
+    1,
+    "Digit2"
+   ],
+   [
+    "3",
+    1,
+    "Digit3"
+   ],
+   [
+    "4",
+    1,
+    "Digit4"
+   ],
+   [
+    "5",
+    1,
+    "Digit5"
+   ],
+   [
+    "6",
+    1,
+    "Digit6"
+   ],
+   [
+    "7",
+    1,
+    "Digit7"
+   ],
+   [
+    "8",
+    1,
+    "Digit8"
+   ],
+   [
+    "9",
+    1,
+    "Digit9"
+   ],
+   [
+    "0",
+    1,
+    "Digit0"
+   ],
+   [
+    "-",
+    1,
+    "Minus"
+   ],
+   [
+    "=",
+    1,
+    "Equal"
+   ],
+   [
+    "Backspace",
+    2,
+    "Backspace"
+   ],
+   [
+    "End",
+    1,
+    "End"
+   ]
+  ],
+  [
+   [
+    "Tab",
+    1.5,
+    "Tab"
+   ],
+   [
+    "Q",
+    1,
+    "KeyQ"
+   ],
+   [
+    "W",
+    1,
+    "KeyW"
+   ],
+   [
+    "E",
+    1,
+    "KeyE"
+   ],
+   [
+    "R",
+    1,
+    "KeyR"
+   ],
+   [
+    "T",
+    1,
+    "KeyT"
+   ],
+   [
+    "Y",
+    1,
+    "KeyY"
+   ],
+   [
+    "U",
+    1,
+    "KeyU"
+   ],
+   [
+    "I",
+    1,
+    "KeyI"
+   ],
+   [
+    "O",
+    1,
+    "KeyO"
+   ],
+   [
+    "P",
+    1,
+    "KeyP"
+   ],
+   [
+    "[",
+    1,
+    "BracketLeft"
+   ],
+   [
+    "]",
+    1,
+    "BracketRight"
+   ],
+   [
+    "\\",
+    1.5,
+    "Backslash"
+   ],
+   [
+    "PgUp",
+    1,
+    "PageUp"
+   ]
+  ],
+  [
+   [
+    "Caps",
+    1.75,
+    "CapsLock"
+   ],
+   [
+    "A",
+    1,
+    "KeyA"
+   ],
+   [
+    "S",
+    1,
+    "KeyS"
+   ],
+   [
+    "D",
+    1,
+    "KeyD"
+   ],
+   [
+    "F",
+    1,
+    "KeyF"
+   ],
+   [
+    "G",
+    1,
+    "KeyG"
+   ],
+   [
+    "H",
+    1,
+    "KeyH"
+   ],
+   [
+    "J",
+    1,
+    "KeyJ"
+   ],
+   [
+    "K",
+    1,
+    "KeyK"
+   ],
+   [
+    "L",
+    1,
+    "KeyL"
+   ],
+   [
+    ";",
+    1,
+    "Semicolon"
+   ],
+   [
+    "'",
+    1,
+    "Quote"
+   ],
+   [
+    "Enter",
+    2.25,
+    "Enter"
+   ],
+   [
+    "PgDn",
+    1,
+    "PageDown"
+   ]
+  ],
+  [
+   [
+    "Shift",
+    2.25,
+    "ShiftLeft"
+   ],
+   [
+    "Z",
+    1,
+    "KeyZ"
+   ],
+   [
+    "X",
+    1,
+    "KeyX"
+   ],
+   [
+    "C",
+    1,
+    "KeyC"
+   ],
+   [
+    "V",
+    1,
+    "KeyV"
+   ],
+   [
+    "B",
+    1,
+    "KeyB"
+   ],
+   [
+    "N",
+    1,
+    "KeyN"
+   ],
+   [
+    "M",
+    1,
+    "KeyM"
+   ],
+   [
+    ",",
+    1,
+    "Comma"
+   ],
+   [
+    ".",
+    1,
+    "Period"
+   ],
+   [
+    "/",
+    1,
+    "Slash"
+   ],
+   [
+    "Shift",
+    1.75,
+    "ShiftRight"
+   ],
+   [
+    "↑",
+    1,
+    "ArrowUp"
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  [
+   [
+    "Ctrl",
+    1.25,
+    "ControlLeft"
+   ],
+   [
+    "Win",
+    1.25,
+    "MetaLeft"
+   ],
+   [
+    "Alt",
+    1.25,
+    "AltLeft"
+   ],
+   [
+    "Space",
+    6.25,
+    "Space"
+   ],
+   [
+    "Fn",
+    1.25,
+    "Fn"
+   ],
+   [
+    "Ctrl",
+    1.25,
+    "ControlRight"
+   ],
+   [
+    "",
+    0.5
+   ],
+   [
+    "←",
+    1,
+    "ArrowLeft"
+   ],
+   [
+    "↓",
+    1,
+    "ArrowDown"
+   ],
+   [
+    "→",
+    1,
+    "ArrowRight"
+   ]
+  ]
+ ],
+ "usb": [
+  {
+   "vid": 12815,
+   "pid": 20565,
+   "productName": "Rainy 75",
+   "via": "usb",
+   "source": "https://drive.wobkey.com/f/d/XNltG/Rainy-75-RGB-USB-3.0.JSON",
+   "shared": true
+  },
+  {
+   "vid": 12815,
+   "pid": 20616,
+   "productName": "Rainy 75",
+   "via": "2.4g",
+   "source": "https://drive.wobkey.com/f/d/o29f2/Rainy-75-RGB-2.4G-3.0.JSON",
+   "shared": true
+  },
+  {
+   "vid": null,
+   "pid": null,
+   "productName": "Rainy75-1",
+   "via": "bt",
+   "source": "https://wiki.wobkey.com/en/products/rainy-75/quick-start"
+  },
+  {
+   "vid": null,
+   "pid": null,
+   "productName": "Rainy75-2",
+   "via": "bt",
+   "source": "https://wiki.wobkey.com/en/products/rainy-75/quick-start"
+  },
+  {
+   "vid": null,
+   "pid": null,
+   "productName": "Rainy75-3",
+   "via": "bt",
+   "source": "https://wiki.wobkey.com/en/products/rainy-75/quick-start"
+  }
+ ],
+ "modes": [
+  {
+   "id": "win",
+   "label": "Windows"
+  },
+  {
+   "id": "mac",
+   "label": "Mac"
+  }
+ ],
+ "variants": "本文件是初代 Rainy 75 美式配列的 RGB 版（Standard / Pro），81 键，没有右 Alt。无 RGB 的 Lite 没有换颜色等灯光键，查电量时亮 Esc 到 F4。Fn+L 要 2024-01-21 之后的固件。支持 VIA 改键，改过以实际为准。Rainy75 V2 没找到官方说明书，不要套用。",
+ "combos": [
+  {
+   "k": [
+    "Tab"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "link",
+   "t": "轮换连接方式",
+   "tEn": "Cycle connection modes",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    1
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F1"
+   ],
+   "fn": true,
+   "hold": true,
+   "g": "link",
+   "t": "蓝牙1配对",
+   "tEn": "Pair Bluetooth 1",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    1
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F2"
+   ],
+   "fn": true,
+   "hold": true,
+   "g": "link",
+   "t": "蓝牙2配对",
+   "tEn": "Pair Bluetooth 2",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    1
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F3"
+   ],
+   "fn": true,
+   "hold": true,
+   "g": "link",
+   "t": "蓝牙3配对",
+   "tEn": "Pair Bluetooth 3",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    1
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyM"
+   ],
+   "fn": true,
+   "hold": 3,
+   "g": "sys",
+   "t": "切换 Win/Mac",
+   "tEn": "Switch Windows / Mac",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    1
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Space"
+   ],
+   "fn": true,
+   "hold": true,
+   "g": "sys",
+   "t": "查看电量",
+   "tEn": "Battery level",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    1
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyL"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "sys",
+   "t": "长续航模式",
+   "tEn": "Long battery life mode",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    2
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyH"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "sys",
+   "t": "低延迟模式",
+   "tEn": "Ultra-low latency mode",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "MetaLeft"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "sys",
+   "t": "锁定 Win 键",
+   "tEn": "Win key lock",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Escape"
+   ],
+   "fn": true,
+   "hold": 3,
+   "g": "sys",
+   "t": "恢复出厂设置",
+   "tEn": "Factory reset",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": true,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Backspace"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "开关背光",
+   "tEn": "Backlight on/off",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Backslash"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "切换背光灯效",
+   "tEn": "Next backlight effect",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Enter"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "换背光颜色",
+   "tEn": "Backlight color",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ArrowUp"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "背光调亮",
+   "tEn": "Backlight brighter",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ArrowDown"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "背光调暗",
+   "tEn": "Backlight dimmer",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ArrowRight"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "灯效加快",
+   "tEn": "Effect faster",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ArrowLeft"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "灯效减慢",
+   "tEn": "Effect slower",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F10"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "静音",
+   "tEn": "Mute",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F11"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "音量减小",
+   "tEn": "Volume down",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F12"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "音量增大",
+   "tEn": "Volume up",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://wiki.wobkey.com/en/products/rainy-75/user-manual",
+   "kind": "official-page",
+   "note": "官方 wiki 说明书：组合键表、灯光、延迟"
+  },
+  {
+   "url": "https://wiki.wobkey.com/en/products/rainy-75/quick-start",
+   "kind": "official-page",
+   "note": "连接方式、配对、Win/Mac、电量"
+  },
+  {
+   "url": "https://wiki.wobkey.com/en/products/rainy-75/driver-firmware",
+   "kind": "official-page",
+   "note": "写明是初代 Rainy 75；Fn+L 的来历；VIA 配置文件"
+  },
+  {
+   "url": "https://wiki.wobkey.com/en/products/rainy-75",
+   "kind": "official-page",
+   "note": "产品页实物图，核对键位和配色"
+  }
+ ],
+ "conflicts": [
+  "有线和 2.4G 的 VID/PID 与 Crush 80 完全一样（320F:5055、320F:5088），只能靠设备名区分"
+ ],
+ "unknown": [
+  "Mac 模式的 F 区：官方表列了 F1/F2 屏幕亮度、F3 调度中心、F4 启动台、F7–F9 切歌、F10–F12 音量，但没写要不要按 Fn，没录入",
+  "恢复出厂和 F10–F12 音量，表里只写键名；页面开头说这些都是 Fn 组合键，按 Fn 组合录入"
+ ]
+}

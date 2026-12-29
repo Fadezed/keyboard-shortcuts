@@ -1,0 +1,872 @@
+{
+ "id": "iqunix-ez63",
+ "brand": "IQUNIX",
+ "brandEn": "IQUNIX",
+ "name": "IQUNIX EZ63",
+ "nameEn": "IQUNIX EZ63",
+ "aliases": [
+  "EZ63",
+  "IQUNIX EZ63 HE"
+ ],
+ "type": "magnetic",
+ "layout": "60",
+ "keys": 64,
+ "knob": false,
+ "rows": [
+  [
+   [
+    "Esc",
+    1,
+    "Escape"
+   ],
+   [
+    "1",
+    1,
+    "Digit1"
+   ],
+   [
+    "2",
+    1,
+    "Digit2"
+   ],
+   [
+    "3",
+    1,
+    "Digit3"
+   ],
+   [
+    "4",
+    1,
+    "Digit4"
+   ],
+   [
+    "5",
+    1,
+    "Digit5"
+   ],
+   [
+    "6",
+    1,
+    "Digit6"
+   ],
+   [
+    "7",
+    1,
+    "Digit7"
+   ],
+   [
+    "8",
+    1,
+    "Digit8"
+   ],
+   [
+    "9",
+    1,
+    "Digit9"
+   ],
+   [
+    "0",
+    1,
+    "Digit0"
+   ],
+   [
+    "-",
+    1,
+    "Minus"
+   ],
+   [
+    "=",
+    1,
+    "Equal"
+   ],
+   [
+    "Backspace",
+    2,
+    "Backspace"
+   ]
+  ],
+  [
+   [
+    "Tab",
+    1.5,
+    "Tab"
+   ],
+   [
+    "Q",
+    1,
+    "KeyQ"
+   ],
+   [
+    "W",
+    1,
+    "KeyW"
+   ],
+   [
+    "E",
+    1,
+    "KeyE"
+   ],
+   [
+    "R",
+    1,
+    "KeyR"
+   ],
+   [
+    "T",
+    1,
+    "KeyT"
+   ],
+   [
+    "Y",
+    1,
+    "KeyY"
+   ],
+   [
+    "U",
+    1,
+    "KeyU"
+   ],
+   [
+    "I",
+    1,
+    "KeyI"
+   ],
+   [
+    "O",
+    1,
+    "KeyO"
+   ],
+   [
+    "P",
+    1,
+    "KeyP"
+   ],
+   [
+    "[",
+    1,
+    "BracketLeft"
+   ],
+   [
+    "]",
+    1,
+    "BracketRight"
+   ],
+   [
+    "\\",
+    1.5,
+    "Backslash"
+   ]
+  ],
+  [
+   [
+    "Caps",
+    1.75,
+    "CapsLock"
+   ],
+   [
+    "A",
+    1,
+    "KeyA"
+   ],
+   [
+    "S",
+    1,
+    "KeyS"
+   ],
+   [
+    "D",
+    1,
+    "KeyD"
+   ],
+   [
+    "F",
+    1,
+    "KeyF"
+   ],
+   [
+    "G",
+    1,
+    "KeyG"
+   ],
+   [
+    "H",
+    1,
+    "KeyH"
+   ],
+   [
+    "J",
+    1,
+    "KeyJ"
+   ],
+   [
+    "K",
+    1,
+    "KeyK"
+   ],
+   [
+    "L",
+    1,
+    "KeyL"
+   ],
+   [
+    ";",
+    1,
+    "Semicolon"
+   ],
+   [
+    "'",
+    1,
+    "Quote"
+   ],
+   [
+    "Enter",
+    2.25,
+    "Enter"
+   ]
+  ],
+  [
+   [
+    "Shift",
+    2,
+    "ShiftLeft"
+   ],
+   [
+    "Z",
+    1,
+    "KeyZ"
+   ],
+   [
+    "X",
+    1,
+    "KeyX"
+   ],
+   [
+    "C",
+    1,
+    "KeyC"
+   ],
+   [
+    "V",
+    1,
+    "KeyV"
+   ],
+   [
+    "B",
+    1,
+    "KeyB"
+   ],
+   [
+    "N",
+    1,
+    "KeyN"
+   ],
+   [
+    "M",
+    1,
+    "KeyM"
+   ],
+   [
+    ",",
+    1,
+    "Comma"
+   ],
+   [
+    ".",
+    1,
+    "Period"
+   ],
+   [
+    "/",
+    1,
+    "Slash"
+   ],
+   [
+    "Super",
+    1,
+    "MetaRight"
+   ],
+   [
+    "↑",
+    1,
+    "ArrowUp"
+   ],
+   [
+    "Del",
+    1,
+    "Delete"
+   ]
+  ],
+  [
+   [
+    "Ctrl",
+    1.25,
+    "ControlLeft"
+   ],
+   [
+    "Win",
+    1.25,
+    "MetaLeft"
+   ],
+   [
+    "Alt",
+    1.25,
+    "AltLeft"
+   ],
+   [
+    "Space",
+    6.25,
+    "Space"
+   ],
+   [
+    "Alt",
+    1,
+    "AltRight"
+   ],
+   [
+    "Fn",
+    1,
+    "Fn"
+   ],
+   [
+    "←",
+    1,
+    "ArrowLeft"
+   ],
+   [
+    "↓",
+    1,
+    "ArrowDown"
+   ],
+   [
+    "→",
+    1,
+    "ArrowRight"
+   ]
+  ]
+ ],
+ "usb": [],
+ "modes": [
+  {
+   "id": "win",
+   "label": "Windows"
+  },
+  {
+   "id": "mac",
+   "label": "Mac"
+  }
+ ],
+ "variants": "本文件只对应 64 键、带方向键的 EZ63（有线磁轴）。同系列 EZ60 是 61 键、没有方向键，切换背光颜色在右 Shift 上，也没有音量组合；EZ80、EZ75、EV63 是别的型号。",
+ "combos": [
+  {
+   "k": [
+    "Escape"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "输入 ~ 和 ` 键",
+   "tEn": "~ / ` key",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Digit1"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "F1",
+   "tEn": "F1",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Digit2"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "F2",
+   "tEn": "F2",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Digit3"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "F3",
+   "tEn": "F3",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Digit4"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "F4",
+   "tEn": "F4",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Digit5"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "F5",
+   "tEn": "F5",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Digit6"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "F6",
+   "tEn": "F6",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Digit7"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "F7",
+   "tEn": "F7",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Digit8"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "F8",
+   "tEn": "F8",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Digit9"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "F9",
+   "tEn": "F9",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Digit0"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "F10",
+   "tEn": "F10",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Minus"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "F11",
+   "tEn": "F11",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Equal"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "F12",
+   "tEn": "F12",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyZ"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "背光开关",
+   "tEn": "Backlight on/off",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyX"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "背光调暗",
+   "tEn": "Backlight dimmer",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyC"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "背光调亮",
+   "tEn": "Backlight brighter",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Enter"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "切换背光灯效",
+   "tEn": "Backlight effect",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "MetaRight"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "切换背光颜色",
+   "tEn": "Backlight colour",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ArrowUp"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "音量加",
+   "tEn": "Volume up",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ArrowDown"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "音量减",
+   "tEn": "Volume down",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ArrowLeft"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "上一首",
+   "tEn": "Previous track",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ArrowRight"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "下一首",
+   "tEn": "Next track",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Delete"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "Insert",
+   "tEn": "Insert",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Tab"
+   ],
+   "fn": true,
+   "hold": 5,
+   "g": "sys",
+   "t": "切换 Win/Mac",
+   "tEn": "Windows / Mac switch",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "MetaLeft"
+   ],
+   "fn": true,
+   "hold": 5,
+   "g": "sys",
+   "t": "锁定/解锁 Win 键",
+   "tEn": "Lock / unlock Win key",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Space"
+   ],
+   "fn": true,
+   "hold": 5,
+   "g": "sys",
+   "t": "恢复出厂设置",
+   "tEn": "Factory reset",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": true,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://iqunix.com/blogs/news/ez60-ez63-user-guide",
+   "kind": "official-page",
+   "note": "EZ60 / EZ63 官方使用指南"
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0676/7853/5986/files/20240828-144544.jpg?v=1724827556",
+   "kind": "official-manual",
+   "note": "EZ63 快速上手卡（官方图）：键位图、短按和长按 5 秒组合键"
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "USB VID/PID",
+  "右下角 Super 键单按发的是右 Win 还是右 Shift，官方图没有说明，这里按 Win 记"
+ ]
+}

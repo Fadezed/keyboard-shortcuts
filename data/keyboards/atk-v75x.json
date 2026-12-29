@@ -1,0 +1,1555 @@
+{
+ "id": "atk-v75x",
+ "brand": "ATK",
+ "brandEn": "ATK",
+ "name": "ATK VXE V75 X",
+ "nameEn": "ATK VXE V75 X",
+ "aliases": [
+  "V75X",
+  "VXE V75X",
+  "VXE V75 X",
+  "ATK V75 X"
+ ],
+ "type": "mechanical",
+ "layout": "75",
+ "keys": 80,
+ "knob": false,
+ "rows": [
+  [
+   [
+    "Esc",
+    1,
+    "Escape"
+   ],
+   [
+    "",
+    0.5
+   ],
+   [
+    "F1",
+    1,
+    "F1"
+   ],
+   [
+    "F2",
+    1,
+    "F2"
+   ],
+   [
+    "F3",
+    1,
+    "F3"
+   ],
+   [
+    "F4",
+    1,
+    "F4"
+   ],
+   [
+    "",
+    0.5
+   ],
+   [
+    "F5",
+    1,
+    "F5"
+   ],
+   [
+    "F6",
+    1,
+    "F6"
+   ],
+   [
+    "F7",
+    1,
+    "F7"
+   ],
+   [
+    "F8",
+    1,
+    "F8"
+   ],
+   [
+    "",
+    0.5
+   ],
+   [
+    "F9",
+    1,
+    "F9"
+   ],
+   [
+    "F10",
+    1,
+    "F10"
+   ],
+   [
+    "F11",
+    1,
+    "F11"
+   ],
+   [
+    "F12",
+    1,
+    "F12"
+   ],
+   [
+    "",
+    0.5
+   ],
+   [
+    "Del",
+    1,
+    "Delete"
+   ]
+  ],
+  [
+   [
+    "`",
+    1,
+    "Backquote"
+   ],
+   [
+    "1",
+    1,
+    "Digit1"
+   ],
+   [
+    "2",
+    1,
+    "Digit2"
+   ],
+   [
+    "3",
+    1,
+    "Digit3"
+   ],
+   [
+    "4",
+    1,
+    "Digit4"
+   ],
+   [
+    "5",
+    1,
+    "Digit5"
+   ],
+   [
+    "6",
+    1,
+    "Digit6"
+   ],
+   [
+    "7",
+    1,
+    "Digit7"
+   ],
+   [
+    "8",
+    1,
+    "Digit8"
+   ],
+   [
+    "9",
+    1,
+    "Digit9"
+   ],
+   [
+    "0",
+    1,
+    "Digit0"
+   ],
+   [
+    "-",
+    1,
+    "Minus"
+   ],
+   [
+    "=",
+    1,
+    "Equal"
+   ],
+   [
+    "Backspace",
+    2,
+    "Backspace"
+   ],
+   [
+    "Ins",
+    1,
+    "Insert"
+   ]
+  ],
+  [
+   [
+    "Tab",
+    1.5,
+    "Tab"
+   ],
+   [
+    "Q",
+    1,
+    "KeyQ"
+   ],
+   [
+    "W",
+    1,
+    "KeyW"
+   ],
+   [
+    "E",
+    1,
+    "KeyE"
+   ],
+   [
+    "R",
+    1,
+    "KeyR"
+   ],
+   [
+    "T",
+    1,
+    "KeyT"
+   ],
+   [
+    "Y",
+    1,
+    "KeyY"
+   ],
+   [
+    "U",
+    1,
+    "KeyU"
+   ],
+   [
+    "I",
+    1,
+    "KeyI"
+   ],
+   [
+    "O",
+    1,
+    "KeyO"
+   ],
+   [
+    "P",
+    1,
+    "KeyP"
+   ],
+   [
+    "[",
+    1,
+    "BracketLeft"
+   ],
+   [
+    "]",
+    1,
+    "BracketRight"
+   ],
+   [
+    "\\",
+    1.5,
+    "Backslash"
+   ],
+   [
+    "PgUp",
+    1,
+    "PageUp"
+   ]
+  ],
+  [
+   [
+    "Caps",
+    1.75,
+    "CapsLock"
+   ],
+   [
+    "A",
+    1,
+    "KeyA"
+   ],
+   [
+    "S",
+    1,
+    "KeyS"
+   ],
+   [
+    "D",
+    1,
+    "KeyD"
+   ],
+   [
+    "F",
+    1,
+    "KeyF"
+   ],
+   [
+    "G",
+    1,
+    "KeyG"
+   ],
+   [
+    "H",
+    1,
+    "KeyH"
+   ],
+   [
+    "J",
+    1,
+    "KeyJ"
+   ],
+   [
+    "K",
+    1,
+    "KeyK"
+   ],
+   [
+    "L",
+    1,
+    "KeyL"
+   ],
+   [
+    ";",
+    1,
+    "Semicolon"
+   ],
+   [
+    "'",
+    1,
+    "Quote"
+   ],
+   [
+    "Enter",
+    2.25,
+    "Enter"
+   ],
+   [
+    "PgDn",
+    1,
+    "PageDown"
+   ]
+  ],
+  [
+   [
+    "Shift",
+    2.25,
+    "ShiftLeft"
+   ],
+   [
+    "Z",
+    1,
+    "KeyZ"
+   ],
+   [
+    "X",
+    1,
+    "KeyX"
+   ],
+   [
+    "C",
+    1,
+    "KeyC"
+   ],
+   [
+    "V",
+    1,
+    "KeyV"
+   ],
+   [
+    "B",
+    1,
+    "KeyB"
+   ],
+   [
+    "N",
+    1,
+    "KeyN"
+   ],
+   [
+    "M",
+    1,
+    "KeyM"
+   ],
+   [
+    ",",
+    1,
+    "Comma"
+   ],
+   [
+    ".",
+    1,
+    "Period"
+   ],
+   [
+    "/",
+    1,
+    "Slash"
+   ],
+   [
+    "Shift",
+    1.75,
+    "ShiftRight"
+   ],
+   [
+    "↑",
+    1,
+    "ArrowUp"
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  [
+   [
+    "Ctrl",
+    1.25,
+    "ControlLeft"
+   ],
+   [
+    "Win",
+    1.25,
+    "MetaLeft"
+   ],
+   [
+    "Alt",
+    1.25,
+    "AltLeft"
+   ],
+   [
+    "Space",
+    6.25,
+    "Space"
+   ],
+   [
+    "Alt",
+    1.25,
+    "AltRight"
+   ],
+   [
+    "Fn",
+    1.25,
+    "Fn"
+   ],
+   [
+    "",
+    0.5
+   ],
+   [
+    "←",
+    1,
+    "ArrowLeft"
+   ],
+   [
+    "↓",
+    1,
+    "ArrowDown"
+   ],
+   [
+    "→",
+    1,
+    "ArrowRight"
+   ]
+  ]
+ ],
+ "usb": [],
+ "modes": [
+  {
+   "id": "win",
+   "label": "Windows"
+  },
+  {
+   "id": "mac",
+   "label": "Mac"
+  }
+ ],
+ "variants": "本文件对应 80 键三模机械轴的 V75 X（VXE 是 ATK 的产品线，同一份说明书也写 V75 K）。V75 Pro、Yogo 75、Edge 75 HE、VXE 75 是别的型号。自定义灯光：按 Fn+` 选方案，再按一次开始编辑，按第三次保存。",
+ "combos": [
+  {
+   "k": [
+    "F1"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "打开我的电脑",
+   "tEn": "This PC",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F2"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "打开浏览器主页",
+   "tEn": "Browser home",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F3"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "打开计算器",
+   "tEn": "Calculator",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F4"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "打开播放器",
+   "tEn": "Media player",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F5"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "上一首",
+   "tEn": "Previous track",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F6"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "下一首",
+   "tEn": "Next track",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F7"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "播放/暂停",
+   "tEn": "Play / pause",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F8"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "停止播放",
+   "tEn": "Stop",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F9"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "静音",
+   "tEn": "Mute",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F10"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "音量减",
+   "tEn": "Volume down",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F11"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "音量加",
+   "tEn": "Volume up",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F12"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "打开邮件",
+   "tEn": "Mail",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F1"
+   ],
+   "fn": false,
+   "hold": 0,
+   "g": "screen",
+   "t": "屏幕调暗",
+   "tEn": "Screen dimmer",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F2"
+   ],
+   "fn": false,
+   "hold": 0,
+   "g": "screen",
+   "t": "屏幕调亮",
+   "tEn": "Screen brighter",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F3"
+   ],
+   "fn": false,
+   "hold": 0,
+   "g": "other",
+   "t": "调度中心",
+   "tEn": "Mission Control",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F4"
+   ],
+   "fn": false,
+   "hold": 0,
+   "g": "other",
+   "t": "应用列表",
+   "tEn": "App list",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F7"
+   ],
+   "fn": false,
+   "hold": 0,
+   "g": "media",
+   "t": "上一首",
+   "tEn": "Previous track",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F8"
+   ],
+   "fn": false,
+   "hold": 0,
+   "g": "media",
+   "t": "播放/暂停",
+   "tEn": "Play / pause",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F9"
+   ],
+   "fn": false,
+   "hold": 0,
+   "g": "media",
+   "t": "下一首",
+   "tEn": "Next track",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F10"
+   ],
+   "fn": false,
+   "hold": 0,
+   "g": "media",
+   "t": "静音",
+   "tEn": "Mute",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F11"
+   ],
+   "fn": false,
+   "hold": 0,
+   "g": "media",
+   "t": "音量减",
+   "tEn": "Volume down",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F12"
+   ],
+   "fn": false,
+   "hold": 0,
+   "g": "media",
+   "t": "音量加",
+   "tEn": "Volume up",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F1"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "F1",
+   "tEn": "F1",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F2"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "F2",
+   "tEn": "F2",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F3"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "F3",
+   "tEn": "F3",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F4"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "F4",
+   "tEn": "F4",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F5"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "F5",
+   "tEn": "F5",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F6"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "F6",
+   "tEn": "F6",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F7"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "F7",
+   "tEn": "F7",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F8"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "F8",
+   "tEn": "F8",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F9"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "F9",
+   "tEn": "F9",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F10"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "F10",
+   "tEn": "F10",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F11"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "F11",
+   "tEn": "F11",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F12"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "F12",
+   "tEn": "F12",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyA"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "sys",
+   "t": "切到 Windows",
+   "tEn": "Windows mode",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyS"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "sys",
+   "t": "切到 Mac",
+   "tEn": "Mac mode",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "MetaLeft"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "sys",
+   "t": "锁定/解锁 Win 键",
+   "tEn": "Lock / unlock Win key",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "AltRight"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "sys",
+   "t": "看电量",
+   "tEn": "Battery level",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Digit1",
+    "Digit2",
+    "Digit3"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "link",
+   "t": "切换蓝牙设备",
+   "tEn": "Switch Bluetooth device",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual",
+   "each": true
+  },
+  {
+   "k": [
+    "Digit1",
+    "Digit2",
+    "Digit3"
+   ],
+   "fn": true,
+   "hold": true,
+   "g": "link",
+   "t": "进入蓝牙配对",
+   "tEn": "Bluetooth pairing",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual",
+   "each": true
+  },
+  {
+   "k": [
+    "Digit4"
+   ],
+   "fn": true,
+   "hold": true,
+   "g": "link",
+   "t": "配对 2.4G",
+   "tEn": "2.4G pairing",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Delete"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "背光开关",
+   "tEn": "Backlight on/off",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Backslash"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "切换背光灯效",
+   "tEn": "Backlight effect",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ArrowUp"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "背光调亮",
+   "tEn": "Backlight brighter",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ArrowDown"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "背光调暗",
+   "tEn": "Backlight dimmer",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Equal"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "灯效加速",
+   "tEn": "Faster effect",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Minus"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "灯效减速",
+   "tEn": "Slower effect",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ArrowLeft"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "改变灯效方向",
+   "tEn": "Effect direction",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ArrowRight"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "切换七种背光颜色",
+   "tEn": "Cycle seven colours",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Space"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "选背光颜色",
+   "tEn": "Pick colour",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Backquote"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "录制自定义灯光",
+   "tEn": "Record custom lighting",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Insert"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "side",
+   "t": "切换灯条灯效",
+   "tEn": "Light bar effect",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Enter"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "side",
+   "t": "切换灯条颜色",
+   "tEn": "Light bar colour",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "PageUp"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "side",
+   "t": "灯条加速",
+   "tEn": "Light bar faster",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "PageDown"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "side",
+   "t": "灯条减速",
+   "tEn": "Light bar slower",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "BracketLeft"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "side",
+   "t": "灯条调暗",
+   "tEn": "Light bar dimmer",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "BracketRight"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "side",
+   "t": "灯条调亮",
+   "tEn": "Light bar brighter",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Escape"
+   ],
+   "fn": true,
+   "hold": 3,
+   "g": "sys",
+   "t": "恢复出厂设置",
+   "tEn": "Factory reset",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": true,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0691/4942/5882/files/ATK_V75_User_Manual.pdf?v=1744091203",
+   "kind": "official-manual",
+   "note": "ATK V75 说明书：V75 X / V75 K 键位图、F 区表、灯光和连接组合键"
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "USB VID/PID",
+  "配对要长按几秒，说明书没写"
+ ]
+}

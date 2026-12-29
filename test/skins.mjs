@@ -1,7 +1,8 @@
 // Every keyboard has a look of its own, and everything printed on it can be read.
 import { readFileSync } from 'node:fs';
 import { flow } from '../src/render.js';
-import { SKINS, PLAIN, look, capOf, contrast, mix } from '../src/skins.js';
+import { SKINS } from '../src/skins.js';
+import { PLAIN, look, capOf, contrast, mix } from '../src/look.js';
 const { order } = JSON.parse(readFileSync('data/list.json', 'utf8'));
 const css = readFileSync('src/style.css', 'utf8'); let bad = 0; const check = (ok, what) => { if (!ok) { bad++; console.log('✗', what); } };
 for (const id of [...order, 'plain']) {

@@ -2,9 +2,12 @@
 import { build } from 'esbuild';
 import { createHash } from 'node:crypto';
 import { copyFileSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
-import { esc, flow, boardFor, board, kbCombos, kbMarks, fnKeys, kbList, kbFilter, icon, mini, T } from './src/render.js';
-import { SKINS, PLAIN, look, pageVars } from './src/skins.js';
+import { esc, flow, boardFor, board, kbCombos, kbMarks, fnKeys, kbList, kbFilter, icon, T } from './src/render.js';
+import { mini } from './src/mini.js';
+import { SKINS } from './src/skins.js';
+import { PLAIN, look, pageVars } from './src/look.js';
 import { tidy } from './src/tidy.js';
+import { inEnglish } from './src/keys-en.js';
 
 const SITE = 'https://www.fadezed.com', PATH = { en:'/keyboard-shortcuts/', zh:'/zh/keyboard-shortcuts/' };
 const read = f => JSON.parse(readFileSync(f, 'utf8'));
@@ -31,7 +34,8 @@ const JS = hashed('app', 'js', js.outputFiles[0].text), CSS = hashed('app', 'css
 
 const data = o => JSON.stringify(o).replace(/</g, '\\u003c');
 const nameOf = (k, lang) => lang === 'en' ? k.nameEn : k.name;
-const words = k => [...new Set([k.name, k.nameEn, ...(k.aliases || [])])];
+// Devices often leave the maker out: "MX Mechanical Mini". A bare word like "Edge" would be too little to go by.
+const words = k => { const w = [k.name, k.nameEn, ...(k.aliases || [])], bare = (k.usb || []).some(u => u.maybe) ? '' : k.nameEn.replace(k.brandEn + ' ', ''); return [...new Set([...w, ...(bare.length > 3 && /\d| /.test(bare) && !w.some(x => x.toLowerCase() === bare.toLowerCase()) ? [bare] : [])])]; };
 
 function shell({ lang, path, other, title, description, body, page, indexed = true, ld, id }) {
   const skin = SKINS[id] || PLAIN, url = SITE + path, en = lang === 'en' ? path : other, zh = lang === 'zh' ? path : other;
@@ -81,9 +85,12 @@ const TOPICS = { light:['背光', 'backlight'], side:['灯条', 'side lights'], 
 const urls = [];
 for (const lang of ['zh', 'en']) {
   const other = lang === 'en' ? 'zh' : 'en', n = models.length;
-  const cards = models.map(k => `<a class="model" href="${PATH[lang]}${k.id}/" data-model="${k.id}" data-brand="${esc(k.brandEn)}" data-type="${typeOf(k)}"><span>${mini(k.id, flow(k.rows))}</span><b>${esc(nameOf(k, lang)).replace(/\S+-\S+/g, '<span>$&</span>')}</b></a>`).join('\n');
-  const chip = (by, id, text) => `<button type="button" data-by="${by}" data-id="${esc(id)}" aria-pressed="${!id}">${esc(text)}</button>`;
-  const sift = `<div class="sift" id="sift"><div class="filter" role="group" aria-label="${lang === 'en' ? 'Type' : '类型'}">${chip('', '', T[lang].all)}${TYPES.filter(([t]) => models.some(k => typeOf(k) === t)).map(([t, zh, en]) => chip('type', t, lang === 'en' ? en : zh)).join('')}</div><div class="filter" role="group" aria-label="${lang === 'en' ? 'Brand' : '品牌'}">${[...new Map(models.map(k => [k.brandEn, k])).values()].map(k => chip('brand', k.brandEn, lang === 'en' ? k.brandEn : k.brand)).join('')}</div></div>`;
+  // The first ones are part of the page, the rest are fetched as they scroll into sight.
+  const small = (k, i) => { const svg = mini(k.id, flow(k.rows)); return i < 12 ? svg : `<img src="${hashed('m/' + k.id, 'svg', svg)}" ${/width="\d+" height="\d+"/.exec(svg)[0]} alt="" loading="lazy">`; };
+  const cards = models.map((k, i) => `<a class="model" href="${PATH[lang]}${k.id}/" data-model="${k.id}" data-brand="${esc(k.brandEn)}" data-type="${typeOf(k)}"><span>${small(k, i)}</span><b>${esc(nameOf(k, lang)).replace(/\S+-\S+/g, '<span>$&</span>')}</b></a>`).join('\n');
+  const chip = (by, id, text, rest) => `<button type="button"${rest ? ' class="rest"' : ''} data-by="${by}" data-id="${esc(id)}" aria-pressed="${!id}">${esc(text)}</button>`;
+  const count = b => models.filter(k => k.brandEn === b).length, brands = [...new Map(models.map(k => [k.brandEn, k])).values()].sort((a, b) => count(b.brandEn) - count(a.brandEn));
+  const sift = `<div class="sift" id="sift"><div class="filter" role="group" aria-label="${lang === 'en' ? 'Type' : '类型'}">${chip('', '', T[lang].all)}${TYPES.filter(([t]) => models.some(k => typeOf(k) === t)).map(([t, zh, en]) => chip('type', t, lang === 'en' ? en : zh)).join('')}</div><div class="filter" role="group" aria-label="${lang === 'en' ? 'Brand' : '品牌'}" id="brands">${brands.map((k, i) => chip('brand', k.brandEn, lang === 'en' ? k.brandEn : k.brand, i > 14)).join('')}<button type="button" id="more">${lang === 'en' ? 'More' : '更多'}${icon('down')}</button></div></div>`;
   const idx = models.map(k => ({ id:k.id, words:words(k), names:(k.usb || []).filter(u => u.productName && !u.shared && !u.maybe).map(u => u.productName), maybe:(k.usb || []).filter(u => u.maybe).map(u => u.productName), usb:(k.usb || []).filter(u => u.vid).map(({ vid, pid, brand, shared, mode }) => ({ vid, pid, brand, shared, mode })) }));
   const h1 = lang === 'en' ? 'See every shortcut your keyboard has' : '看看你的键盘有哪些快捷键';
   const title = lang === 'en' ? 'Keyboard Shortcut Finder: Fn Keys for Your Exact Keyboard' : '键盘快捷键查询：识别外接键盘，查背光、蓝牙和 Fn 组合键';
@@ -101,14 +108,14 @@ ${view({ lang, h:'', hidden:true })}
   out(PATH[lang] + 'index.html', shell({ lang, path:PATH[lang], other:PATH[other], title, description, body, page:'hub', indexed:'both', ld }));
   urls.push(PATH[lang]);
 
-  for (const k of models) {
+  for (const k of lang === 'en' ? models.map(inEnglish) : models) {
     const name = nameOf(k, lang), { modes } = k, os = (modes.find(m => m.id === 'win' && modes[0].id !== 'hhk') || modes[0]).id;
     const layout = flow(k.rows), shown = boardFor({ ...k, layout }, os), combos = kbCombos(k, os, shown);
     const topics = Object.entries(TOPICS).filter(([g]) => k.combos.some(c => g === 'os' ? /^切.*(Mac|Win)/.test(c.t) : g === 'reset' ? /^恢复/.test(c.t) : c.g === g)).map(([, t]) => t[lang === 'en' ? 1 : 0]);
     const official = k.sources.find(s => s.kind === 'official-manual') || k.sources.find(s => s.kind === 'official-page');
     const source = official ? `<p id="source"><a class="txt" href="${esc(official.url)}" rel="noopener">${lang === 'en' ? official.kind === 'official-manual' ? 'Official manual' : 'Official guide' : official.kind === 'official-manual' ? '官方说明书' : '官方说明'}</a></p>` : '';
     const path = `${PATH[lang]}${k.id}/`, indexed = lang === 'zh' && index.includes(k.id);
-    const page = { name:k.name, nameEn:k.nameEn, layout, modes, combos:k.combos, fixed:k.fixed };
+    const page = { name:k.name, nameEn:k.nameEn, layout, modes, combos:k.combos, fixed:k.fixed, skin:SKINS[k.id] };
     out(path + 'index.html', shell({ lang, path, other:`${PATH[other]}${k.id}/`, page:'model', id:k.id, indexed,
       title:lang === 'en' ? `${name} Shortcuts: ${topics.slice(0, 3).join(', ')}` : `${name} 快捷键：${topics.slice(0, 3).join('、')}`,
       description:lang === 'en' ? `Shortcuts of the ${name}, on a picture of the keyboard: ${topics.join(', ')}.` : `${name} 的快捷键，标在键盘图上：${topics.join('、')}。按一下键就能看到它的功能。`,

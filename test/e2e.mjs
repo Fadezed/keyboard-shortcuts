@@ -25,7 +25,9 @@ const state = `JSON.stringify({path:location.pathname,view:!document.getElementB
 const find = async (o, path = '/zh/keyboard-shortcuts/') => {
   const p = await b.page(); await p.size(1440, 900); await p.s('Page.addScriptToEvaluateOnNewDocument', { source:mock(o) }); await p.go(U + path);
   if (!o.known) await p.ev('document.getElementById("go").click()', true);
-  let s; for (let i = 0; i < 120; i++) { await wait(100); s = JSON.parse(await p.ev(state)); if (!/^(正在|Reading)/.test(s.h1 || '') || s.view) break; } await wait(300); s = JSON.parse(await p.ev(state));
+  // Found: the page moves on to the model. Under load the new one may not be there yet.
+  const read = async () => { for (;;) { const s = JSON.parse(await p.ev(`document.readyState==='complete'?${state}:'null'`)); if (s) return s; await wait(50); } };
+  let s; for (let i = 0; i < 120; i++) { await wait(100); s = await read(); if (!/^(正在|Reading)/.test(s.h1 || '') || s.view) break; } await wait(300); s = await read();
   const errs = p.errs.filter(x => !(o.mute && /timeout 1/.test(x) || o.blank && /empty/.test(x))); check('no page errors: ' + (o.label || o.name), !errs.length, errs.join()); return [p, s];
 };
 const jobs = [
@@ -45,6 +47,8 @@ const jobs = [
   async () => { const [, s] = await find({ vid:1, name:'AULA-F87 Pro 5.0' }); check('a name two boards share is asked about', !s.view && /是哪|是这把吗|哪一/.test(s.h1) && s.cards === 2, JSON.stringify(s)); },
   async () => { const p = await b.page(); await p.size(1440, 900); await p.go(U + '/zh/keyboard-shortcuts/');
     const left = () => p.ev(`[...document.querySelectorAll('[data-model]:not([hidden])')].map(m=>m.dataset.type+'/'+m.dataset.brand)`), tap = id => p.ev(`document.querySelector('#sift [data-id="${id}"]').click()`), all = (await left()).length;
+    const brands = () => p.ev(`[...document.querySelectorAll('#brands [data-by]')].filter(b=>b.offsetParent).length`), few = await brands(); await p.ev(`document.getElementById('more').click()`);
+    check('sift: more brands on request', few < 20 && await brands() > 40 && await p.ev(`document.activeElement.classList.contains('rest')&&!document.getElementById('more').offsetParent`), few);
     await tap('magnetic'); let l = await left(); check('sift: one type', l.length && l.length < all && l.every(x => x.startsWith('magnetic/')), l.join());
     await tap('MCHOSE'); l = await left(); check('sift: type and brand', l.length && l.every(x => x === 'magnetic/MCHOSE'), l.join());
     check('sift: a brand without that type is not offered', await p.ev(`document.querySelector('#sift [data-id="HHKB"]').hidden`));
@@ -124,7 +128,7 @@ const jobs = [
     const [w, h] = size.split('x').map(Number), p = await b.page(); await p.size(w, h, w < 900);
     for (const [n, path] of [...(g ? [] : [['hub', '/zh/keyboard-shortcuts/'], ['o2', '/zh/keyboard-shortcuts/melgeek-o2/'], ['app', '/zh/keyboard-shortcuts/melgeek-o2/#photoshop'], ['en', '/keyboard-shortcuts/melgeek-o2/']]), ...group.map(id => [id, `/zh/keyboard-shortcuts/${id}/`])]) {
       await p.go('about:blank'); await p.go(U + path); const x = JSON.parse(await p.ev(`JSON.stringify({over:document.documentElement.scrollWidth-innerWidth,h:document.documentElement.scrollHeight,cut:(()=>{const bad=()=>[...document.querySelectorAll('.key .f')].filter(f=>f.offsetParent&&(f.scrollWidth>f.clientWidth+1||f.getBoundingClientRect().bottom>f.parentElement.getBoundingClientRect().bottom+1||f.getBoundingClientRect().top<f.previousElementSibling.getBoundingClientRect().bottom-2||f.previousElementSibling.getBoundingClientRect().top<f.parentElement.getBoundingClientRect().top-1)).map(f=>f.textContent),all=bad();for(const g of [...document.querySelectorAll('#filter [data-g]')].map(b=>b.dataset.g)){const press=()=>document.querySelector('#filter [data-g="'+g+'"]').click();press();all.push(...bad().map(t=>g+': '+t));press()}return all.slice(0,8)})(),spill:[...document.querySelectorAll('kbd')].filter(k=>k.offsetParent&&k.scrollWidth>k.clientWidth+1).map(k=>k.textContent).slice(0,6)})`));
-      check(`${size} ${n} fits the width (height ${x.h})`, x.over <= 0, JSON.stringify(x)); check(`${size} ${n} no text cut`, !x.cut.length && !x.spill.length, JSON.stringify([x.cut, x.spill])); await p.shot(`${SHOTS}/${w}-${n}.png`);
+      check(`${size} ${n} fits the width (height ${x.h})`, x.over <= 0, JSON.stringify(x)); check(`${size} ${n} no text cut`, !x.cut.length && !x.spill.length, JSON.stringify([x.cut, x.spill])); if (process.env.SHOTS) await p.shot(`${SHOTS}/${w}-${n}.png`);
     }
     check(`no page errors: ${size}`, !p.errs.length, p.errs.join()); })),
 ].filter((_, i) => i % PARTS === PART - 1);

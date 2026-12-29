@@ -1,0 +1,520 @@
+{
+ "id": "razer-huntsman-v3-pro-tkl",
+ "brand": "雷蛇",
+ "brandEn": "Razer",
+ "name": "雷蛇 Huntsman V3 Pro TKL",
+ "nameEn": "Razer Huntsman V3 Pro Tenkeyless",
+ "aliases": [
+  "猎魂光蛛 V3 专业竞技版",
+  "Huntsman V3 Pro TKL",
+  "HV3 Pro TKL"
+ ],
+ "type": "mechanical",
+ "layout": "tkl",
+ "keys": 84,
+ "knob": true,
+ "rows": [
+  [
+   ["Esc", 1, "Escape"],
+   ["", 1],
+   ["F1", 1, "F1"],
+   ["F2", 1, "F2"],
+   ["F3", 1, "F3"],
+   ["F4", 1, "F4"],
+   ["", 0.5],
+   ["F5", 1, "F5"],
+   ["F6", 1, "F6"],
+   ["F7", 1, "F7"],
+   ["F8", 1, "F8"],
+   ["", 0.5],
+   ["F9", 1, "F9"],
+   ["F10", 1, "F10"],
+   ["F11", 1, "F11"],
+   ["F12", 1, "F12"],
+   ["", 0.25],
+   ["", 3]
+  ],
+  [
+   ["`", 1, "Backquote"],
+   ["1", 1, "Digit1"],
+   ["2", 1, "Digit2"],
+   ["3", 1, "Digit3"],
+   ["4", 1, "Digit4"],
+   ["5", 1, "Digit5"],
+   ["6", 1, "Digit6"],
+   ["7", 1, "Digit7"],
+   ["8", 1, "Digit8"],
+   ["9", 1, "Digit9"],
+   ["0", 1, "Digit0"],
+   ["-", 1, "Minus"],
+   ["=", 1, "Equal"],
+   ["Backspace", 2, "Backspace"],
+   ["", 0.25],
+   ["Ins", 1, "Insert"],
+   ["Home", 1, "Home"],
+   ["PgUp", 1, "PageUp"]
+  ],
+  [
+   ["Tab", 1.5, "Tab"],
+   ["Q", 1, "KeyQ"],
+   ["W", 1, "KeyW"],
+   ["E", 1, "KeyE"],
+   ["R", 1, "KeyR"],
+   ["T", 1, "KeyT"],
+   ["Y", 1, "KeyY"],
+   ["U", 1, "KeyU"],
+   ["I", 1, "KeyI"],
+   ["O", 1, "KeyO"],
+   ["P", 1, "KeyP"],
+   ["[", 1, "BracketLeft"],
+   ["]", 1, "BracketRight"],
+   ["\\", 1.5, "Backslash"],
+   ["", 0.25],
+   ["Del", 1, "Delete"],
+   ["End", 1, "End"],
+   ["PgDn", 1, "PageDown"]
+  ],
+  [
+   ["Caps", 1.75, "CapsLock"],
+   ["A", 1, "KeyA"],
+   ["S", 1, "KeyS"],
+   ["D", 1, "KeyD"],
+   ["F", 1, "KeyF"],
+   ["G", 1, "KeyG"],
+   ["H", 1, "KeyH"],
+   ["J", 1, "KeyJ"],
+   ["K", 1, "KeyK"],
+   ["L", 1, "KeyL"],
+   [";", 1, "Semicolon"],
+   ["'", 1, "Quote"],
+   ["Enter", 2.25, "Enter"],
+   ["", 0.25],
+   ["", 3]
+  ],
+  [
+   ["Shift", 2.25, "ShiftLeft"],
+   ["Z", 1, "KeyZ"],
+   ["X", 1, "KeyX"],
+   ["C", 1, "KeyC"],
+   ["V", 1, "KeyV"],
+   ["B", 1, "KeyB"],
+   ["N", 1, "KeyN"],
+   ["M", 1, "KeyM"],
+   [",", 1, "Comma"],
+   [".", 1, "Period"],
+   ["/", 1, "Slash"],
+   ["Shift", 2.75, "ShiftRight"],
+   ["", 0.25],
+   ["", 1],
+   ["↑", 1, "ArrowUp"],
+   ["", 1]
+  ],
+  [
+   ["Ctrl", 1.25, "ControlLeft"],
+   ["Win", 1.25, "MetaLeft"],
+   ["Alt", 1.25, "AltLeft"],
+   ["Space", 6.25, "Space"],
+   ["Alt", 1.25, "AltRight"],
+   ["Fn", 1.25, "Fn"],
+   ["Menu", 1.25, "ContextMenu"],
+   ["Ctrl", 1.25, "ControlRight"],
+   ["", 0.25],
+   ["←", 1, "ArrowLeft"],
+   ["↓", 1, "ArrowDown"],
+   ["→", 1, "ArrowRight"]
+  ]
+ ],
+ "usb": [],
+ "variants": "本文件是有线 87 键布局的 Huntsman V3 Pro TKL（模拟光轴，说明书 00000679，按美式布局画）。全尺寸、Mini、8KHz、矮轴版和 V3 TKL 磁轴版各有说明书，不适用。右上角两个键和旋钮不用按 Fn，不在图上。默认预设再按一次就回到上一个配置。改键请用 Razer Synapse，改过就和这里不一样。",
+ "combos": [
+  {
+   "k": [
+    "F8"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "sys",
+   "t": "电脑睡眠",
+   "tEn": "Sleep",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F9"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "开始/结束录宏",
+   "tEn": "Start/stop macro record",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F10"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "sys",
+   "t": "游戏模式开关",
+   "tEn": "Gaming mode on/off",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F11"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "背光调暗",
+   "tEn": "Backlight dimmer",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F12"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "背光调亮",
+   "tEn": "Backlight brighter",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Insert"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "载入上次用的配置",
+   "tEn": "Load last-used profile",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Home"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "默认预设（1.2 毫米）",
+   "tEn": "Default preset (1.2 mm)",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "PageUp"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "射击快速触发预设",
+   "tEn": "FPS rapid-trigger preset",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Delete"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "WASD 当摇杆预设",
+   "tEn": "Analog WASD preset",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "End"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "赛车预设",
+   "tEn": "Racing preset",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "PageDown"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "高灵敏预设",
+   "tEn": "High-sensitivity preset",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Tab"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "进入键程调节",
+   "tEn": "Adjust actuation point",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "CapsLock"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "进入快速触发调节",
+   "tEn": "Adjust rapid trigger",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ContextMenu"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "sys",
+   "t": "切换配置文件",
+   "tEn": "Next profile",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ControlLeft",
+    "Digit1"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "关闭背光",
+   "tEn": "Lighting off",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ControlLeft",
+    "Digit2"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "常亮灯效",
+   "tEn": "Static effect",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ControlLeft",
+    "Digit3"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "呼吸灯效",
+   "tEn": "Breathing effect",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ControlLeft",
+    "Digit4"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "光谱循环",
+   "tEn": "Spectrum cycling",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ControlLeft",
+    "Digit5"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "波浪灯效",
+   "tEn": "Wave effect",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ControlLeft",
+    "Digit6"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "按键反应灯效",
+   "tEn": "Reactive effect",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ControlLeft",
+    "Digit7"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "星光灯效",
+   "tEn": "Starlight effect",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ControlLeft",
+    "Digit8"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "涟漪灯效",
+   "tEn": "Ripple effect",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ControlLeft",
+    "Digit9"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "轮盘灯效",
+   "tEn": "Wheel effect",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "ControlLeft",
+    "Digit0"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "放射灯效",
+   "tEn": "Radiate effect",
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://dl.razerzone.com/master-guides/RazerSynapse3/HUNTSMANV3PROTENKEYLESS-00000679-en.pdf",
+   "kind": "official-manual",
+   "note": "Huntsman V3 Pro TKL 说明书：Fn 功能、六个预设、键程和快速触发调节、Fn+Ctrl+0–9 灯效"
+  },
+  {
+   "url": "https://dl.razerzone.com/master-guides/RazerSynapse3/HUNTSMANV3PROTENKEYLESS-00000679-ja.pdf",
+   "kind": "official-manual",
+   "note": "同一份说明书的日文版：文字能直接检索，用来核对"
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "摇杆和赛车预设要装 Synapse 才有用",
+  "F6、F7 键帽上另印着截屏、滚动锁定，说明书没解释怎么按，未收",
+  "Fn+菜单键换配置写在 Synapse 一章，没装 Synapse 时有没有用没写",
+  "Fn+Ctrl 用左右哪个 Ctrl 说明书没写（图上按左 Ctrl 画）"
+ ]
+}

@@ -516,6 +516,7 @@
   {
    "vid": 12815,
    "pid": 20565,
+   "shared": true,
    "productName": "Crush 80",
    "via": "usb",
    "source": "https://drive.wobkey.com/f/d/zWafO/Crush%C2%A080%20RGB-USB.JSON"
@@ -523,6 +524,7 @@
   {
    "vid": 12815,
    "pid": 20616,
+   "shared": true,
    "productName": "Crush 80",
    "via": "2.4g",
    "source": "https://drive.wobkey.com/f/d/a6zFJ/Crush%C2%A080%20RGB-2.4G.JSON"

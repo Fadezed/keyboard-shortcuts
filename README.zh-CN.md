@@ -5,7 +5,7 @@
   <a href="https://www.fadezed.com/zh/keyboard-shortcuts/"><img src="assets/og-zh.png" width="760" alt="网页上画出的键盘，背光和蓝牙的快捷键标在键帽上"></a>
 </div>
 
-背光按哪个键调？怎么配对第二台设备？点一下，就能看到你手上这把键盘的答案。现在有 119 款键盘，还能查 macOS、Windows、飞书、VS Code、Photoshop、Excel 的快捷键。有中文和英文。
+背光按哪个键调？怎么配对第二台设备？点一下，就能看到你手上这把键盘的答案。现在有 261 款键盘，还能查 macOS、Windows、飞书、VS Code、Photoshop、Excel 的快捷键。有中文和英文。
 
 ## 能认出哪些
 
@@ -47,6 +47,9 @@ npm run dev
 | `src/match.js` | 判断设备是哪个型号 |
 | `src/hid.js` | 读 VIA 键盘的键位 |
 | `src/skins.js` | 每款键盘的样子 |
+| `src/look.js` | 由样子算出页面用的颜色 |
+| `src/mini.js` | 首页的键盘小图 |
+| `src/keys-en.js` | 英文页的键名 |
 | `build.mjs` | 把网站生成到 `dist/` |
 
 ## 许可证

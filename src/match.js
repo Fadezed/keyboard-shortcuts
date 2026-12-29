@@ -1,6 +1,8 @@
 // Which model a connected device is. The name decides first: several boards share one receiver chip and its ids.
 // 05AC is Apple's id. Many Chinese boards and some Keychrons borrow it (05AC:024F), so it says nothing about the model.
 const BORROWED = new Set([0x05ac]);
+// Chip makers whose ids turn up in anybody's keyboard and receiver.
+const CHIPS = new Set([0x258a, 0x3554, 0x0c45]);
 const text = s => String(s || '').toLowerCase().replace(/[\s_·-]+/g, '');
 export function match(d, models) {
   const name = text(d.productName);
@@ -28,5 +30,8 @@ export function match(d, models) {
   const usb = models.filter(m => m.usb.some(u => u.vid === d.vendorId && u.pid === d.productId && !u.shared));
   if (usb.length === 1) return { id:usb[0].id, ids:[usb[0].id] };
   if (usb.length) return { id:null, ids:usb.map(m => m.id) };
+  // Boards of one maker with the very same numbers: ask which one it is.
+  const twins = CHIPS.has(d.vendorId) ? [] : models.filter(m => m.usb.some(u => u.vid === d.vendorId && u.pid && u.pid === d.productId)).map(m => m.id);
+  if (twins.length > 1 && new Set(twins.map(id => id.split('-')[0])).size === 1) return { id:null, ids:twins };
   return { id:null, ids:models.filter(m => m.usb.some(u => u.vid === d.vendorId && u.brand)).map(m => m.id) };
 }

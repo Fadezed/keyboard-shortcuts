@@ -1,6 +1,7 @@
 // Checks every data file against data/SCHEMA.md. Exits 1 on an error.
 import { readFileSync, readdirSync } from 'node:fs';
 import { flow, GROUPS, isMod } from '../src/render.js';
+import { untold } from '../src/keys-en.js';
 const err = [], warn = [], load = d => readdirSync(d).filter(f => f.endsWith('.json')).map(f => [f, JSON.parse(readFileSync(`${d}/${f}`, 'utf8'))]);
 const ids = new Map(), plain = s => s.toLowerCase().replace(/[\s_·-]+/g, '');
 for (const [f, k] of load('data/keyboards')) {
@@ -10,6 +11,7 @@ for (const [f, k] of load('data/keyboards')) {
   if (!['mechanical', 'magnetic', 'membrane', 'scissor', 'capacitive'].includes(k.type)) e('type ' + k.type); if (!k.brand || !k.brandEn) e('no brand');
   if (!/^[a-z0-9-]+$/.test(k.id)) e('id'); k.sources.forEach(s => /^https?:\/\//.test(s.url) || e('source url ' + s.url));
   const L = flow(k.rows), codes = L.keys.map(x => x.code), dup = codes.filter((c, i) => codes.indexOf(c) !== i && c !== 'Fn'); // some boards have two Fn keys
+  if (untold(k).length) e('no English for the key ' + untold(k));
   if (dup.length) e('key twice: ' + dup); if (!codes.includes('Fn') && k.combos.some(c => c.fn !== false)) e('no Fn key');
   const wide = k.rows.map(r => +r.reduce((s, x) => s + x[1], 0).toFixed(2)); if (new Set(wide).size > 1) w('row widths ' + wide.join(' '));
   if (k.keys && Math.abs(k.keys - codes.length) > 0) w(`says ${k.keys} keys, draws ${codes.length}`);

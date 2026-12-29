@@ -1,0 +1,46 @@
+{
+  "id": "attack-shark-x68-he",
+  "brand": "Attack Shark",
+  "brandEn": "Attack Shark",
+  "name": "Attack Shark X68 HE",
+  "nameEn": "Attack Shark X68 HE",
+  "aliases": ["Attack Shark X68HE","X68 HE","X68HE","攻击鲨 X68 HE"],
+  "type": "magnetic",
+  "layout": "65",
+  "keys": 66,
+  "knob": false,
+  "rows": [
+    [["Esc",1,"Escape"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["Del",1,"Delete"]],
+    [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["PgUp",1,"PageUp"]],
+    [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["PgDn",1,"PageDown"]],
+    [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",1.75,"ShiftRight"],["↑",1,"ArrowUp"],["",1]],
+    [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Fn",1.25,"Fn"],["Ctrl",1.25,"ControlRight"],["",0.5],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"]]
+  ],
+  "usb": [],
+  "modes": [{"id":"win","label":"Windows"},{"id":"mac","label":"Mac"}],
+  "variants": "本文件是有线磁轴的 X68 HE。X68、X68 Pro、X68 Max 等没有核对，别混用。Win/Mac 靠背面开关切。按 Fn+右Shift 把数字行变成 F1 到 F12 后，说明书另有一套亮度、音量、切歌功能，因为和 Fn+数字冲突没有收进图里。",
+  "combos": [
+    {"k":["Digit1","Digit2","Digit3","Digit4","Digit5","Digit6","Digit7","Digit8","Digit9","Digit0","Minus","Equal"],"fn":true,"hold":0,"g":"other","t":"输出 F1–F12","tEn":"F1–F12","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual","each":true},
+    {"k":["ShiftLeft","Escape"],"fn":true,"hold":0,"g":"other","t":"输出 ~","tEn":"Type ~","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["CapsLock"],"fn":true,"hold":3,"g":"sys","t":"恢复出厂设置","tEn":"Factory reset","modes":["win","mac"],"danger":true,"src":[0],"sure":"manual"},
+    {"k":["Delete"],"fn":true,"hold":0,"g":"other","t":"输出 Home","tEn":"Home","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["PageUp"],"fn":true,"hold":0,"g":"other","t":"输出 Insert","tEn":"Insert","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["PageDown"],"fn":true,"hold":0,"g":"other","t":"输出 End","tEn":"End","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["MetaLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定/解锁Win键","tEn":"Lock/unlock Win key","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ShiftRight"],"fn":true,"hold":0,"g":"sys","t":"数字行整排变 F 键","tEn":"Number row as F keys","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["Backslash"],"fn":true,"hold":0,"g":"light","t":"切换背光灯效","tEn":"Next effect","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["Tab"],"fn":true,"hold":0,"g":"light","t":"一键变白光","tEn":"White light","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["Backspace"],"fn":true,"hold":0,"g":"light","t":"开关背光","tEn":"Backlight on/off","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["Enter"],"fn":true,"hold":0,"g":"light","t":"换背光颜色","tEn":"Backlight color","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ArrowUp"],"fn":true,"hold":0,"g":"light","t":"背光调亮","tEn":"Backlight brighter","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ArrowDown"],"fn":true,"hold":0,"g":"light","t":"背光调暗","tEn":"Backlight dimmer","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ArrowLeft"],"fn":true,"hold":0,"g":"light","t":"灯效减慢","tEn":"Effect slower","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ArrowRight"],"fn":true,"hold":0,"g":"light","t":"灯效加快","tEn":"Effect faster","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"}
+  ],
+  "sources": [
+    {"url":"https://download.attackshark.pro/ATTACKSHARK/X68HE/X68HEUserManual.pdf","kind":"official-manual","note":"Attack Shark 官网 X68 HE 说明书"},
+    {"url":"https://attackshark.com/pages/driver-download","kind":"official-page","note":"Attack Shark 官网驱动和说明书下载页"}
+  ],
+  "conflicts": ["Fn+数字：平时输出 F1 到 F12；按 Fn+右Shift 切换后，说明书写成 F1、F2 调屏幕亮度，F10 静音，F11、F12 音量等（Win 要按 Fn，Mac 直接按），只收平时的","Fn+Esc：说明书图上印的键帽像个句点，按旁边 Fn+左Shift+Esc 是 ~ 来看应是 `，说不清，未收"],
+  "unknown": ["USB VID/PID"]
+}

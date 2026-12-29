@@ -1,0 +1,51 @@
+{
+ "id": "logitech-g-pro-x-60",
+ "brand": "罗技",
+ "brandEn": "Logitech",
+ "name": "罗技 G PRO X 60 LIGHTSPEED",
+ "nameEn": "Logitech G PRO X 60 LIGHTSPEED",
+ "aliases": ["PRO X 60", "GPX 60", "罗技 PRO X 60"],
+ "type": "mechanical",
+ "layout": "60",
+ "keys": 61,
+ "knob": true,
+ "rows": [
+  [["Esc", 1, "Escape"], ["1", 1, "Digit1"], ["2", 1, "Digit2"], ["3", 1, "Digit3"], ["4", 1, "Digit4"], ["5", 1, "Digit5"], ["6", 1, "Digit6"], ["7", 1, "Digit7"], ["8", 1, "Digit8"], ["9", 1, "Digit9"], ["0", 1, "Digit0"], ["-", 1, "Minus"], ["=", 1, "Equal"], ["Backspace", 2, "Backspace"]],
+  [["Tab", 1.5, "Tab"], ["Q", 1, "KeyQ"], ["W", 1, "KeyW"], ["E", 1, "KeyE"], ["R", 1, "KeyR"], ["T", 1, "KeyT"], ["Y", 1, "KeyY"], ["U", 1, "KeyU"], ["I", 1, "KeyI"], ["O", 1, "KeyO"], ["P", 1, "KeyP"], ["[", 1, "BracketLeft"], ["]", 1, "BracketRight"], ["\\", 1.5, "Backslash"]],
+  [["Caps", 1.75, "CapsLock"], ["A", 1, "KeyA"], ["S", 1, "KeyS"], ["D", 1, "KeyD"], ["F", 1, "KeyF"], ["G", 1, "KeyG"], ["H", 1, "KeyH"], ["J", 1, "KeyJ"], ["K", 1, "KeyK"], ["L", 1, "KeyL"], [";", 1, "Semicolon"], ["'", 1, "Quote"], ["Enter", 2.25, "Enter"]],
+  [["Shift", 2.25, "ShiftLeft"], ["Z", 1, "KeyZ"], ["X", 1, "KeyX"], ["C", 1, "KeyC"], ["V", 1, "KeyV"], ["B", 1, "KeyB"], ["N", 1, "KeyN"], ["M", 1, "KeyM"], [",", 1, "Comma"], [".", 1, "Period"], ["/", 1, "Slash"], ["Shift", 2.75, "ShiftRight"]],
+  [["Ctrl", 1.25, "ControlLeft"], ["Win", 1.25, "MetaLeft"], ["Alt", 1.25, "AltLeft"], ["Space", 6.25, "Space"], ["Alt", 1.25, "AltRight"], ["Fn", 1.25, "Fn"], ["菜单", 1.25, "ContextMenu"], ["Ctrl", 1.25, "ControlRight"]]
+ ],
+ "usb": [{"vid": 1133, "pid": 50503, "productName": null, "via": "2.4g", "shared": true, "source": "https://support.logi.com/hc/en-us/articles/21073629288215"}, {"vid": 1133, "pid": null, "productName": null, "via": "2.4g", "brand": true, "shared": true, "source": "046D is Logitech's own vendor id; the receiver does not say which keyboard is behind it"}],
+ "modes": [{"id": "win", "label": "Windows"}],
+ "variants": "本文件是无线的 PRO X 60 LIGHTSPEED。音量滚轮、游戏模式滑块、LIGHTSPEED 和蓝牙按钮都在机身侧边，不在键盘图里。左上角 G 标键就是 Esc。",
+ "combos": [
+  {"k": ["KeyP"], "fn": true, "hold": 0, "g": "media", "t": "播放/暂停", "tEn": "Play / pause", "danger": false, "src": [0], "sure": "manual"},
+  {"k": ["KeyO"], "fn": true, "hold": 0, "g": "media", "t": "上一曲", "tEn": "Previous track", "danger": false, "src": [0], "sure": "manual"},
+  {"k": ["BracketLeft"], "fn": true, "hold": 0, "g": "media", "t": "下一曲", "tEn": "Next track", "danger": false, "src": [0], "sure": "manual"},
+  {"k": ["BracketRight"], "fn": true, "hold": 0, "g": "media", "t": "静音", "tEn": "Mute", "danger": false, "src": [0], "sure": "manual"},
+  {"k": ["KeyK"], "fn": true, "hold": 0, "g": "other", "t": "方向键 上", "tEn": "Up arrow", "danger": false, "src": [0], "sure": "manual"},
+  {"k": ["KeyM"], "fn": true, "hold": 0, "g": "other", "t": "方向键 左", "tEn": "Left arrow", "danger": false, "src": [0], "sure": "manual"},
+  {"k": ["Comma"], "fn": true, "hold": 0, "g": "other", "t": "方向键 下", "tEn": "Down arrow", "danger": false, "src": [0], "sure": "manual"},
+  {"k": ["Period"], "fn": true, "hold": 0, "g": "other", "t": "方向键 右", "tEn": "Right arrow", "danger": false, "src": [0], "sure": "manual"},
+  {"k": ["Escape"], "fn": true, "hold": 0, "g": "other", "t": "输入 `", "tEn": "Backtick", "danger": false, "src": [0], "sure": "manual"},
+  {"k": ["ShiftLeft", "Escape"], "fn": true, "hold": 0, "g": "other", "t": "输入 ~", "tEn": "Tilde", "danger": false, "src": [0], "sure": "manual"},
+  {"k": ["Quote"], "fn": true, "hold": 0, "g": "other", "t": "Home", "tEn": "Home", "danger": false, "src": [0], "sure": "manual"},
+  {"k": ["Slash"], "fn": true, "hold": 0, "g": "other", "t": "End", "tEn": "End", "danger": false, "src": [0], "sure": "manual"},
+  {"k": ["KeyL"], "fn": true, "hold": 0, "g": "other", "t": "上翻页", "tEn": "Page up", "danger": false, "src": [0], "sure": "manual"},
+  {"k": ["Semicolon"], "fn": true, "hold": 0, "g": "other", "t": "下翻页", "tEn": "Page down", "danger": false, "src": [0], "sure": "manual"},
+  {"k": ["KeyI"], "fn": true, "hold": 0, "g": "other", "t": "Insert", "tEn": "Insert", "danger": false, "src": [0], "sure": "manual"},
+  {"k": ["KeyU"], "fn": true, "hold": 0, "g": "other", "t": "Scroll Lock", "tEn": "Scroll Lock", "danger": false, "src": [0], "sure": "manual"},
+  {"k": ["KeyN"], "fn": true, "hold": 0, "g": "other", "t": "Pause", "tEn": "Pause / Break", "danger": false, "src": [0], "sure": "manual"},
+  {"k": ["KeyJ"], "fn": true, "hold": 0, "g": "screen", "t": "截图", "tEn": "Screenshot", "danger": false, "src": [0], "sure": "manual"},
+  {"k": ["KeyA"], "fn": true, "hold": 0, "g": "sys", "t": "默认/自定义键位切换", "tEn": "Default / custom layout", "danger": false, "src": [0], "sure": "manual"},
+  {"k": ["KeyS", "KeyD", "KeyF"], "fn": true, "hold": 0, "g": "sys", "t": "切换板载配置 1–3", "tEn": "Onboard profile 1–3", "danger": false, "src": [0], "sure": "manual", "each": true}
+ ],
+ "sources": [
+  {"url": "https://support.logi.com/hc/en-us/articles/21876041969431-Shortcut-and-function-keys-on-the-PRO-X-60-Keyboard", "kind": "official-page", "note": "官方快捷键全表"},
+  {"url": "https://support.logi.com/hc/en-us/articles/21875842142359-How-do-I-enable-Game-Mode-on-my-G-PRO-X-60", "kind": "official-page", "note": "游戏模式滑块"},
+  {"url": "https://support.logi.com/hc/en-us/articles/21073629288215-Specification-Logitech-G-PRO-X-60-Lightspeed-Gaming-Keyboard-Linear", "kind": "official-page", "note": "规格页：接收器 PID C547"}
+ ],
+ "conflicts": [],
+ "unknown": ["数字行正面印着 F1–F12、Backspace 正面印着 DEL，Z X C V 侧面也有图标，但官方快捷键表没写按法，未收录", "Fn+S/D/F 与配置 1/2/3 的先后按表里的顺序记", "键盘本体有线连接时的 PID 没查到"]
+}

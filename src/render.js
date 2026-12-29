@@ -1,5 +1,5 @@
 // Shared by the build (static HTML) and the browser (switching views). Returns HTML strings only.
-import { PLAIN, SKINS, capOf, caseVars, contrast, look, mix } from './skins.js';
+import { PLAIN, capOf, caseVars } from './look.js';
 export const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
 
 export const GROUPS = {
@@ -16,7 +16,7 @@ const ICONS = {
   side:'M2 9h20v6H2zM7 9v6m5-6v6m5-6v6M12 3v2m-7-1 1 1m13-1-1 1M12 19v2', link:'M5 6l13 11-6 5V2l6 5L5 18',
   sys:'M4 4h16q2 0 2 2v9q0 2-2 2H4q-2 0-2-2V6q0-2 2-2M12 17v4m-4 0h8', screen:'M3 5h18v14H3zM7 12a5 5 0 0 0 10 0z',
   media:'M3 9h4l5-4v14l-5-4H3zM16 9q3 3 0 6m3-9q6 6 0 12', other:'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z',
-  danger:'M12 3 2 20h20zM12 9v4m0 3v.2', globe:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M2 12h20M12 2c-6 5-6 15 0 20 6-5 6-15 0-20', swap:'M3 8h17l-4-4M21 16H4l4 4',
+  danger:'M12 3 2 20h20zM12 9v4m0 3v.2', down:'m6 9 6 6 6-6', globe:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M2 12h20M12 2c-6 5-6 15 0 20 6-5 6-15 0-20', swap:'M3 8h17l-4-4M21 16H4l4 4',
   keyboard:'M4 5h16q2 0 2 2v10q0 2-2 2H4q-2 0-2-2V7q0-2 2-2M6 9h.2m3.8 0h.2m3.8 0h.2m3.8 0h.2M6 12h.2m3.8 0h.2m3.8 0h.2m3.8 0h.2M8 15h8', search:'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6', arrow:'M5 12h14m-6-6 6 6-6 6', check:'M5 12.5l4.5 4.5L19 7.5', cross:'M7 7l10 10M17 7 7 17',
 };
 export const icon = id => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ICONS[id]}"/></svg>`;
@@ -77,7 +77,7 @@ function eachName(codes, ...rest) {
   return codes.map(c => keyName(c, ...rest)).join(' / ');
 }
 export function chips(c, layout, lang, os, code) {
-  const out = c.fn === false ? [] : (c.via || 'Fn').split(' + ').map(k => `<kbd${/^Fn/.test(k) ? ' class="fn"' : ''}>${esc(k)}</kbd>`);
+  const out = c.fn === false ? [] : (c.via || 'Fn').split(' + ').map(k => `<kbd${second(c) || /^Fn/.test(k) ? ' class="fn"' : ''}>${esc(k)}</kbd>`);
   if (c.each && c.k.length > 1) out.push(`<kbd>${esc(code ? keyName(code, layout, lang, os, true) : c.n || eachName(c.k, layout, lang, os, true))}</kbd>`);
   else if (c.n) out.push(`<kbd>${esc(c.n)}</kbd>`);
   else c.k.forEach(k => out.push(`<kbd>${esc((c.fn === false ? '' : sideName(k, lang)) + keyName(k, layout, lang, os, true))}</kbd>`));
@@ -180,13 +180,4 @@ export function appList(app, items, layout, lang, os) {
     const rows = items.map((it, i) => [it, i]).filter(([it]) => it.gi === gi);
     return rows.length ? `<section class="g"><h2>${esc(tx(g, lang))}</h2>${rows.map(([it, i]) => row(i, itemChips(it, layout, lang, os), esc(tx(it, lang)))).join('')}</section>` : '';
   }).join('');
-}
-
-/* A small picture of the whole keyboard for the start page. */
-export function mini(id, layout) {
-  const skin = SKINS[id], l = look(skin), round = /round/.test(skin.shape), n = v => +v.toFixed(2), by = l.caps.map(() => []);
-  layout.keys.forEach(k => by[capOf(skin, k.code)].push(round && k.w === 1 ? `M${n(k.x + .14)} ${n(k.y + .5)}a.36.36 0 1 0 .72 0 .36.36 0 1 0-.72 0` : `M${n(k.x + .14)} ${n(k.y + .14)}h${n(k.w - .28)}v${n(k.h - .28)}h-${n(k.w - .28)}z`));
-  // At this size black keys on a black case need a little more light.
-  const tone = c => contrast(c, '#000000') < 2.6 ? mix(c, '#ffffff', .13) : c, flat = /flat/.test(skin.shape), top = /brow|beam/.test(skin.shape) ? .95 : .42, low = /chin/.test(skin.shape) ? .85 : .42, w = n(layout.cols + .84), h = n(layout.rows + top + low);
-  return `<svg viewBox="-.42 -${top} ${w} ${n(h + .3)}" width="${Math.round(w * 14)}" height="${Math.round((h + .3) * 14)}" aria-hidden="true"><rect x="-.42" y="${n(.3 - top)}" width="${w}" height="${h}" rx=".5" fill="${mix(skin.case[1], '#000000', .22)}"/><rect x="-.42" y="-${top}" width="${w}" height="${h}" rx=".5" fill="${mix(skin.case[0], skin.case[1], .3)}"/>${flat ? '' : `<path fill="${skin.plate}" stroke="${skin.plate}" stroke-width=".32" stroke-linejoin="round" d="${by.flat().join('')}"/>`}${by.map((d, i) => d.length ? `<g stroke-width=".16" stroke-linejoin="round" fill="${mix(l.caps[i].cap, '#000000', .3)}" stroke="${mix(l.caps[i].cap, '#000000', .3)}"><path id="${id}${i}" d="${d.join('')}"/></g><use href="#${id}${i}" y="-.09" fill="${tone(l.caps[i].cap)}" stroke="${tone(l.caps[i].cap)}" stroke-width=".1" stroke-linejoin="round"/>` : '').join('')}${(skin.parts || []).map(([kind, x, y, pw, ph, color]) => kind === 'knob' ? `<circle cx="${n(x + pw / 2)}" cy="${n(y + ph / 2)}" r=".42" fill="${color || mix(skin.case[0], skin.case[1], .8)}" stroke="${mix(skin.case[1], '#000000', .3)}" stroke-width=".07"/>` : kind === 'screen' ? `<rect x="${x}" y="${y}" width="${pw}" height="${ph}" rx=".12" fill="#15181b"/>` : kind === 'panel' ? `<rect x="${x}" y="${y}" width="${pw}" height="${ph}" rx=".12" fill="${mix(skin.case[0], '#ffffff', .5)}" stroke="${skin.plate}" stroke-width=".05"/>` : '').join('')}${/edge/.test(skin.shape) ? `<rect x="-.42" y=".3" width=".12" height="${n(layout.rows - .6)}" fill="${skin.accent}"/>` : ''}</svg>`;
 }

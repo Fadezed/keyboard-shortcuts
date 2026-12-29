@@ -5,7 +5,7 @@
   <a href="https://www.fadezed.com/keyboard-shortcuts/"><img src="assets/og-en.png" width="760" alt="A keyboard drawn on the page, with its backlight and Bluetooth shortcuts marked on the keys"></a>
 </div>
 
-Which keys change the backlight? How do you pair a second device? Click once and the page tells you, for the keyboard in front of you. 119 models so far, plus the shortcuts of macOS, Windows, Feishu, VS Code, Photoshop and Excel. In English and Chinese.
+Which keys change the backlight? How do you pair a second device? Click once and the page tells you, for the keyboard in front of you. 261 models so far, plus the shortcuts of macOS, Windows, Feishu, VS Code, Photoshop and Excel. In English and Chinese.
 
 ## What it can identify
 
@@ -47,6 +47,9 @@ I look after this in my spare time, so an answer may take a while or not come at
 | `src/match.js` | Decides which model a device is |
 | `src/hid.js` | Reads the key map of a VIA keyboard |
 | `src/skins.js` | What each keyboard looks like |
+| `src/look.js` | Colours worked out from a look |
+| `src/mini.js` | The small pictures on the start page |
+| `src/keys-en.js` | Key names on the English pages |
 | `build.mjs` | Writes the site to `dist/` |
 
 ## License

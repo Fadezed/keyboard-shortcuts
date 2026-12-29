@@ -1,7 +1,7 @@
 import { T, tx, esc, boardFor, flow, board, kbCombos, kbMarks, fnKeys, kbList, kbSay, kbFilter, modKeys, appItems, appMarks, appList, bestHeld, itemChips, isMod, plainMod, keyName, same } from './render.js';
 import { VIA, isVia, readVia, FULL_ROWS } from './hid.js';
 import { match } from './match.js';
-import { SKINS, PLAIN } from './skins.js';
+import { PLAIN } from './look.js';
 import APPS from 'virtual:apps';
 
 const $ = id => document.getElementById(id);
@@ -20,7 +20,7 @@ const app = () => APPS.find(a => a.id === src);
 const OTHER = isMac ? 'windows' : 'macos', TABS = [...APPS.filter(a => a.id === (isMac ? 'macos' : 'windows')), ...APPS.filter(a => !['macos', 'windows'].includes(a.id)), ...APPS.filter(a => a.id === OTHER)];
 const appOs = a => ['mac', 'win'].filter(o => appItems(a, o).length);
 
-const KB_ID = document.body.dataset.id, skin = SKINS[KB_ID] || PLAIN;
+const KB_ID = document.body.dataset.id, skin = json('kb')?.skin || PLAIN;
 const ownModes = () => kb.modes.some(m => m.id !== 'mac' && m.id !== 'win');
 function open(next) {
   kb = next; src = 'kb';
@@ -172,7 +172,7 @@ function ask(title, { list = true, go = true, all = false, lost = false, picks =
 }
 const sift = { type:'', brand:'' };
 /* The cards to choose from. ids: what a search or a connected device leaves; a device's own short list is not sifted further. */
-let among = null;
+let among = null, wide = false;
 function only(ids, searching) { among = ids; $('sift').hidden = !!ids && !searching; if (!searching) sift.type = sift.brand = '';
   // A search looks everywhere when the picked brand or type has nothing for it.
   if (ids?.length && !document.querySelector(ids.map(id => `[data-model="${id}"]${sift.type && `[data-type="${sift.type}"]`}${sift.brand && `[data-brand="${sift.brand}"]`}`).join())) sift.type = sift.brand = '';
@@ -182,7 +182,9 @@ function show() {
   const fits = (c, by) => !sift[by] || c[by] === sift[by];
   cards.forEach(c => { c.el.hidden = !(left.includes(c) && fits(c, 'type') && fits(c, 'brand')); });
   // A choice that would leave nothing is not offered.
-  $('sift').querySelectorAll('button').forEach(b => { const { by, id } = b.dataset, other = by === 'type' ? 'brand' : 'type'; b.setAttribute('aria-pressed', by ? sift[by] === id : !sift.type && !sift.brand); b.hidden = !!by && sift[by] !== id && !left.some(c => c[by] === id && fits(c, other)); });
+  $('sift').querySelectorAll('[data-by]').forEach(b => { const { by, id } = b.dataset, other = by === 'type' ? 'brand' : 'type'; b.setAttribute('aria-pressed', by ? sift[by] === id : !sift.type && !sift.brand); b.hidden = !!by && sift[by] !== id && !left.some(c => c[by] === id && fits(c, other)); });
+  // Only the brands with the most models at first; a type or a search leaves few enough to see them all.
+  $('brands').classList.toggle('open', wide || !!sift.type || !!among);
   $('nobody').hidden = cards.some(c => !c.el.hidden);
 }
 /* Every keyboard reports the keyboard usage, so asking for that keeps most mice and headsets out of the browser's window. */
@@ -236,7 +238,8 @@ if (page === 'hub') {
   $('go').onclick = () => choose(false).catch(lost); $('all').onclick = () => choose(true).catch(lost);
   const text = s => s.toLowerCase().replace(/[\s_·-]+/g, '');
   $('find').oninput = () => { const q = text($('find').value); only(q ? MODELS.filter(m => m.words.some(w => text(w).includes(q))).map(m => m.id) : null, true); };
-  $('sift').onclick = e => { const b = e.target.closest('button'); if (!b) return; const { by, id } = b.dataset; if (by) sift[by] = sift[by] === id ? '' : id; else sift.type = sift.brand = ''; show(); };
+  $('more').onclick = () => { wide = true; show(); document.querySelector('#brands .rest:not([hidden])').focus(); };
+  $('sift').onclick = e => { const b = e.target.closest('[data-by]'); if (!b) return; const { by, id } = b.dataset; if (by) sift[by] = sift[by] === id ? '' : id; else sift.type = sift.brand = ''; show(); };
   $('find').onkeydown = e => { const hits = [...document.querySelectorAll('[data-model]:not([hidden])')]; if (e.key === 'Enter' && hits.length === 1) hits[0].click(); };
   $('models-list').onclick = e => { const m = e.target.closest('[data-model]'); if (m && pickFor) { store.set(pickFor, m.dataset.model); store.set('kb:last', { key:pickFor, id:m.dataset.model }); } };
   $('swap').onclick = e => { e.preventDefault(); pickFor = null; only(null); ask(L('看看你的键盘有哪些快捷键', 'See every shortcut your keyboard has')); history.replaceState(null, '', '#pick'); };

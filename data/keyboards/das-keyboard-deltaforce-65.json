@@ -1,0 +1,51 @@
+{
+  "id": "das-keyboard-deltaforce-65",
+  "brand": "Das Keyboard",
+  "brandEn": "Das Keyboard",
+  "name": "Das Keyboard DeltaForce 65",
+  "nameEn": "Das Keyboard DeltaForce 65",
+  "aliases": ["DeltaForce 65","Das DeltaForce 65"],
+  "type": "mechanical",
+  "layout": "65",
+  "keys": 67,
+  "knob": true,
+  "rows": [
+    [["Esc",1,"Escape"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["",1.25]],
+    [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["",0.25],["Del",1,"Delete"]],
+    [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["",0.25],["PgUp",1,"PageUp"]],
+    [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",1.75,"ShiftRight"],["",0.25],["↑",1,"ArrowUp"],["PgDn",1,"PageDown"]],
+    [["Ctrl",1.25,"ControlLeft"],["Das",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1,"AltRight"],["Fn",1,"Fn"],["Ctrl",1,"ControlRight"],["",0.25],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"]]
+  ],
+  "usb": [],
+  "modes": [{"id":"win","label":"Windows"}],
+  "variants": "本文件是 DeltaForce 65（67 键加旋钮，美式键位）。Das 4、5、6 系列是另外的产品，没核对，别套用。用 VIA 或驱动改过键的以实际为准。",
+  "combos": [
+    {"k":["MetaLeft","Escape"],"fn":false,"hold":0,"g":"other","t":"输出 `","tEn":"Type `","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ShiftLeft","Escape"],"fn":false,"hold":0,"g":"other","t":"输出 ~","tEn":"Type ~","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["Digit1","Digit2","Digit3","Digit4","Digit5","Digit6","Digit7","Digit8","Digit9","Digit0","Minus","Equal"],"fn":true,"hold":0,"g":"other","t":"输出 F1–F12","tEn":"Type F1–F12","modes":["win"],"danger":false,"src":[0],"sure":"manual","each":true},
+    {"k":["Backspace"],"fn":true,"hold":0,"g":"other","t":"向后删除(Del)","tEn":"Forward delete","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["Backslash"],"fn":true,"hold":0,"g":"sys","t":"Fn 锁定开关","tEn":"Fn lock","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["KeyW"],"fn":true,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play / pause","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["KeyE"],"fn":true,"hold":0,"g":"media","t":"下一曲","tEn":"Next track","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["KeyI"],"fn":true,"hold":0,"g":"screen","t":"截屏键","tEn":"Print Screen","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["KeyO"],"fn":true,"hold":0,"g":"other","t":"滚动锁定","tEn":"Scroll Lock","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["KeyP"],"fn":true,"hold":0,"g":"other","t":"暂停键","tEn":"Pause / Break","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["KeyK"],"fn":true,"hold":0,"g":"other","t":"插入(Insert)","tEn":"Insert","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["KeyL"],"fn":true,"hold":0,"g":"other","t":"Home","tEn":"Home","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["Semicolon"],"fn":true,"hold":0,"g":"other","t":"End","tEn":"End","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["KeyS"],"fn":true,"hold":0,"g":"sys","t":"电脑睡眠","tEn":"Computer sleep","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["MetaLeft"],"fn":true,"hold":2,"g":"sys","t":"开关游戏模式","tEn":"Game mode (Win lock)","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["Tab"],"fn":true,"hold":0,"g":"light","t":"切换背光灯效","tEn":"Next effect","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ArrowLeft"],"fn":true,"hold":0,"g":"light","t":"灯效减慢","tEn":"Effect slower","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ArrowRight"],"fn":true,"hold":0,"g":"light","t":"灯效加快","tEn":"Effect faster","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ArrowUp"],"fn":true,"hold":0,"g":"light","t":"背光调亮","tEn":"Backlight brighter","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["ArrowDown"],"fn":true,"hold":0,"g":"light","t":"背光调暗","tEn":"Backlight dimmer","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+    {"k":["Escape"],"fn":true,"hold":0,"g":"sys","t":"恢复出厂设置","tEn":"Factory reset","modes":["win"],"danger":true,"src":[0],"sure":"manual"}
+  ],
+  "sources": [
+    {"url":"https://support.daskeyboard.com/deltaforce-65-user-manual","kind":"official-manual","note":"Das Keyboard 官方 DeltaForce 65 说明：组合键总表"},
+    {"url":"https://www.daskeyboard.com/_next/image?url=%2Fimages%2Fdeltaforce-65%2Fshadow%2Ffront.png&w=1200&q=75","kind":"official-page","note":"官方正面产品图：键位和配色"}
+  ],
+  "conflicts": ["上一曲：说明书表里那一行的键印成了 /，按排列多半是 Q，没放进组合"],
+  "unknown": ["旋钮的作用这页没查到明确写法，没写","没有可靠出处的 VID/PID"]
+}
