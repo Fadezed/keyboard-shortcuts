@@ -3,6 +3,12 @@
 const W = '#ffffff', K = '#1b1e21';
 const o2 = { shape:'low glass', case:['#d9dcdd', '#b9bec0'], plate:'#c9cdcf', caps:{ base:['#f2f1ed', '#25282a'], esc:['#dc562c', W], enter:['#1f4d84', W] }, on:{ esc:'esc', enter:'enter' }, accent:'#b8421c' };
 const black = { plate:'#101112', caps:{ base:['#242628', '#dfe2e3'] }, on:{} };
+// Hexgears: one photographed colour per series; models of a series wear it together.
+const hexM = { shape:'tall', case:['#d6c8ea', '#b3a1d0'], plate:'#8b7dab', caps:{ base:['#f3f1e6', '#2c4650'], blue:['#a3aedb', '#1c2445'] }, on:{ blue:'big nav mid esc arrows ops' }, accent:'#6b5bb5' };
+const hexX = { shape:'tall chin', case:['#f4f4f3', '#cfd1d1'], plate:'#2a2b2d', caps:{ base:['#f5f5f3', '#2b2d2f'] }, on:{}, accent:'#b06a3a' };
+const hexY = { shape:'tall chin', case:['#f6f6f5', '#d6d8d9'], plate:'#cdd2d6', caps:{ base:['#f7f7f5', '#33373b'] }, on:{}, accent:'#3f86c4' };
+const hexRed = { shape:'tall metal', case:['#c2333a', '#861d24'], plate:'#4c1216', caps:{ base:['#b3262c', W], dark:['#3a2a2a', '#f7e9e2'], gold:['#e9b23a', '#2b1c04'] }, on:{ dark:'big nav arrows F5 F6 F7 F8 F9 F10 F11 F12 NumLock NumpadDivide NumpadMultiply NumpadSubtract NumpadAdd', gold:'esc enter ok' }, accent:'#e2a22c' };
+const hexI = { shape:'tall metal', case:['#55585c', '#2c2e31'], plate:'#1b1c1e', caps:{ base:['#3a3d40', '#f0c05a'], amber:['#eba63c', '#241804'] }, on:{ amber:'big nav mid esc arrows ops' }, accent:'#4fa0c8' };
 export const SKINS = {
   'filco-convertible-3':{ ...black, shape:'tall brow', case:['#3b3d3f', '#242628'], accent:'#6fa3cf', parts:[['leds', 17.6, -.5, 2.6, .2]] },
   'filco-minila-r':{ shape:'tall brow', case:['#3d3f41', '#242628'], plate:'#1a1b1d', caps:{ base:['#c0c3c3', K], dark:['#65696c', W] }, on:{ dark:'big Delete' }, accent:'#4f97a3', parts:[['leds', 9.6, -.5, 4, .2]] },
@@ -281,4 +287,30 @@ export const SKINS = {
   'thunderobot-k60':{ shape:'tall round metal', case:['#d9b98c', '#1b1a1c'], plate:'#0d0e16', caps:{ base:['#161826', '#f0e3cc'] }, on:{  }, accent:'#b98a4e', parts:[['leds', 18.9, .42, 2.8, .16]] },
   'thunderobot-k70':{ shape:'tall metal', case:['#8a8d92', '#55585d'], plate:'#85888d', caps:{ base:['#1e1f21', '#ff7a74'], blue:['#1e1f21', '#7db4ff'] }, on:{ blue:'arrows MetaLeft' }, accent:'#c9302f', parts:[['leds', 19, .42, 2.8, .16]] },
   'miiiw-blackio-83':{ shape:'tall brow', case:['#2c2023', '#120c0e'], plate:'#120d0f', caps:{ base:['#33242b', '#e9e4ea'], violet:['#6a4fc0', W], blue:['#33242b', '#7fb6ff'] }, on:{ violet:'arrows', blue:'KeyI KeyO' }, accent:'#7a5fd6', parts:[['leds', 5, -.6, 6.5, .18]] },
+  'hexgears-m2':{ ...hexM }, 'hexgears-m2-pro':{ ...hexM }, 'hexgears-m3':{ ...hexM }, 'hexgears-m3-pro':{ ...hexM }, 'hexgears-m4':{ ...hexM }, 'hexgears-m4-pro':{ ...hexM }, 'hexgears-m5-pro':{ ...hexM },
+  'hexgears-m5':{ shape:'tall', case:['#36383b', '#1f2123'], plate:'#1a1b1d', caps:{ base:['#6b6e71', W], dark:['#26282a', '#ffb45c'] }, on:{ dark:'big nav mid esc arrows ops LaunchApp2 AudioVolumeMute AudioVolumeDown AudioVolumeUp' }, accent:'#e08a2c' },
+  'hexgears-x1-pro':{ shape:'tall slim', case:['#f6f7f7', '#d2d6d6'], plate:'#b9cec3', caps:{ base:['#eef0ec', '#3c4643'] }, on:{  }, accent:'#4f8f78' },
+  'hexgears-x2':{ ...hexX }, 'hexgears-x3':{ ...hexX }, 'hexgears-x3-pro':{ ...hexX }, 'hexgears-x4':{ ...hexX },
+  'hexgears-x5':{ shape:'tall chin', case:['#2b2d30', '#16171a'], plate:'#1b1c1e', caps:{ base:['#74777b', W], dark:['#3a3c40', '#eceef0'], red:['#a8322c', W], coral:['#e8705c', '#2a0d08'] }, on:{ dark:'big nav arrows ops LaunchApp2 AudioVolumeMute AudioVolumeDown AudioVolumeUp', red:'esc', coral:'enter' }, accent:'#c9402f' },
+  'hexgears-x5-pro':{ ...hexX },
+  'hexgears-y2':{ ...hexY }, 'hexgears-y3':{ ...hexY, parts:[['screen', 17.3, 4.05, .9, .9]] }, 'hexgears-y5':{ ...hexY, parts:[['screen', 17.3, 4.05, .9, .9]] },
+  'hexgears-y7':{ ...hexRed, on:{ dark:'big nav arrows F5 F6 F7 F8 F9 F10 F11 F12', gold:'esc enter' } }, 'hexgears-y9':{ ...hexRed },
+  'hexgears-y10':{ shape:'tall metal', case:['#5d7391', '#3b4c66'], plate:'#22324b', caps:{ base:['#2c3d58', '#eef2f7'] }, on:{  }, accent:'#5f8fd0' },
+  'hexgears-z2':{ shape:'tall metal', case:['#b4b7ba', '#85898d'], plate:'#5e6467', caps:{ base:['#12604e', '#eef6f2'], gold:['#e6bd45', '#2a2006'] }, on:{ gold:'esc enter' }, accent:'#c4982a' },
+  'hexgears-z2-pro':{ shape:'tall metal', case:['#3fa37c', '#24735a'], plate:'#17201d', caps:{ base:['#2f3133', '#ffa25e'] }, on:{  }, accent:'#c96a22', parts:[['knob', 15.27, .02, .96, .96], ['screen', 15.35, 3.08, .8, 1.7]] },
+  'hexgears-v99':{ shape:'tall', case:['#eceae6', '#cbc8c2'], plate:'#a8a6a2', caps:{ base:['#f4f3ef', '#262626'], grey:['#55565a', W], red:['#c52b2f', W] }, on:{ grey:'outer F11 Digit1 Digit2 Digit3 Digit4 Digit5 Digit6 Digit7 Digit8 Digit9 Digit0 Minus Equal NumLock NumpadDivide NumpadMultiply', red:'esc enter space F12 NumpadSubtract ok' }, accent:'#b8262a' },
+  'hexgears-week84':{ ...black, shape:'low slim metal', case:['#2f3133', '#17181a'], accent:'#7f8fa3' },
+  'hexgears-week100':{ shape:'low slim metal', case:['#dfe1e3', '#b2b6ba'], plate:'#8f9498', caps:{ base:['#f4f4f3', '#2d3135'] }, on:{  }, accent:'#5d7a99' },
+  'hexgears-mk87':{ shape:'tall', case:['#f3f4f5', '#cfd2d6'], plate:'#7d8186', caps:{ base:['#f5f5f4', '#26282b'], dark:['#232528', W] }, on:{ dark:'big nav mid esc arrows' }, accent:'#3f9a72' },
+  'hexgears-mk99':{ shape:'tall', case:['#f4f4f3', '#d2d3d3'], plate:'#a9adae', caps:{ base:['#f6f6f4', '#26282a'], grey:['#6f7476', W], brown:['#5f3a34', W] }, on:{ grey:'big nav mid arrows ops', brown:'esc enter space ok' }, accent:'#8a5448' },
+  'hexgears-mag68':{ shape:'tall slim metal', case:['#8f9296', '#55585c'], plate:'#17191d', caps:{ base:['#23272b', '#d9efe8'], teal:['#1d4a48', '#dff7ee'] }, on:{ teal:'Digit6 Digit7 Digit8 KeyR KeyT KeyY KeyU KeyG KeyH KeyJ KeyB KeyN' }, accent:'#8a4fe0' },
+  'hexgears-mx68':{ shape:'tall slim brow', case:['#3c3e42', '#1d1e21'], plate:'#151618', caps:{ base:['#2b2d30', '#f0f2f4'] }, on:{  }, accent:'#8a5fe0' },
+  'hexgears-mx68-v2':{ shape:'tall slim brow', case:['#f3f4f7', '#ccd0d9'], plate:'#c3cfe2', caps:{ base:['#e9eef6', '#2b3444'] }, on:{  }, accent:'#4f7fd6' },
+  'hexgears-north-star-68':{ shape:'tall chin metal', case:['#a3a8ab', '#5a6064'], plate:'#0a1a1f', caps:{ base:['#0f3b44', '#d8fbff'] }, on:{  }, accent:'#1fa9b8', parts:[['leds', 12.6, -.5, 3, .16]] },
+  'hexgears-q3':{ shape:'tall', case:['#f1cba9', '#d5a582'], plate:'#b98a6a', caps:{ base:['#f6e2c6', '#6e2c22'], coral:['#b8483c', W] }, on:{ coral:'big nav mid esc arrows' }, accent:'#e08a3c' },
+  'hexgears-q3-pro':{ shape:'tall', case:['#5a4d70', '#392f4a'], plate:'#241d31', caps:{ base:['#41365a', '#f3b58a'] }, on:{  }, accent:'#d07a45' },
+  'hexgears-q87':{ shape:'tall', case:['#22242a', '#101115'], plate:'#15161a', caps:{ base:['#5c4552', W], ink:['#262a33', '#eceef4'], slate:['#3a3944', '#f3eef2'], rose:['#a8647e', '#120509'], pink:['#f2a3c0', '#3a0f20'] }, on:{ ink:'esc outer mid F10 F11 F12 PrintScreen ScrollLock Pause', slate:'Backquote Digit1 Digit2 Digit3 Digit4 Digit5 Digit6 Digit7 Digit8 Digit9 Digit0 Minus Equal Backspace Insert Home PageUp', rose:'CapsLock KeyA KeyS KeyD KeyF KeyG KeyH KeyJ KeyK KeyL Semicolon Quote enter', pink:'ShiftLeft KeyZ KeyX KeyC KeyV KeyB KeyN KeyM Comma Period Slash ShiftRight ControlLeft MetaLeft AltLeft space AltRight Fn ContextMenu ControlRight arrows' }, accent:'#c2356f' },
+  'hexgears-q5-pro':{ shape:'tall', case:['#eef0f1', '#c9cdd1'], plate:'#9da2ab', caps:{ base:['#f4f5f4', '#2e3340'], blue:['#8e9cc4', '#141a30'], green:['#5a9a6c', '#06170b'] }, on:{ blue:'big nav mid arrows NumpadAdd', green:'esc enter ok' }, accent:'#3f8a58' },
+  'hexgears-i2':{ ...hexI }, 'hexgears-i3':{ ...hexI }, 'hexgears-i4':{ ...hexI }, 'hexgears-i5':{ ...hexI },
+  'hexgears-gk715':{ shape:'tall metal', case:['#c9cbcd', '#8f9296'], plate:'#a9acb0', caps:{ base:['#5f6266', W], red:['#8e2f36', W] }, on:{ red:'big mid esc PrintScreen ScrollLock Pause ops' }, accent:'#c4663a', parts:[['leds', 19, .42, 2.8, .16]] },
 };

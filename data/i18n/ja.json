@@ -371,6 +371,10 @@
 "電池残量を確認",
 "電池残量"
 ],
+"Battery screen on/off": [
+"電池残量画面をオン/オフ",
+"残量画面"
+],
 "Battery-save on/off": [
 "省電力モードのオン/オフ",
 "省電力 切替"
@@ -3871,6 +3875,10 @@
 "Bluetooth デバイスを切り替える",
 "BT 切替"
 ],
+"Switch calibration": [
+"スイッチのキャリブレーション",
+"スイッチ調整"
+],
 "Switch Mac / Win": [
 "Mac/Win を切り替える",
 "OS"
@@ -4322,6 +4330,10 @@
 "Upper LEDs on/off (HE)": [
 "上段の LED のオン/オフ（HE）",
 "上段LED 切替"
+],
+"Use / save custom lighting": [
+"カスタムライトを使用/保存",
+"カスタム 照明"
 ],
 "Use 2.4 GHz": [
 "2.4 GHz 接続を使用",

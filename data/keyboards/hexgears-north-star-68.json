@@ -1,0 +1,984 @@
+{
+  "id": "hexgears-north-star-68",
+  "brand": "黑峡谷",
+  "brandEn": "Hexgears",
+  "name": "黑峡谷 North Star 68",
+  "nameEn": "Hexgears North Star 68",
+  "aliases": [
+    "North Star 68",
+    "黑峡谷North Star 68",
+    "Hyeku North Star 68",
+    "DK790"
+  ],
+  "type": "magnetic",
+  "layout": "65",
+  "keys": 68,
+  "knob": false,
+  "rows": [
+    [
+      [
+        "Esc",
+        1,
+        "Escape"
+      ],
+      [
+        "1",
+        1,
+        "Digit1"
+      ],
+      [
+        "2",
+        1,
+        "Digit2"
+      ],
+      [
+        "3",
+        1,
+        "Digit3"
+      ],
+      [
+        "4",
+        1,
+        "Digit4"
+      ],
+      [
+        "5",
+        1,
+        "Digit5"
+      ],
+      [
+        "6",
+        1,
+        "Digit6"
+      ],
+      [
+        "7",
+        1,
+        "Digit7"
+      ],
+      [
+        "8",
+        1,
+        "Digit8"
+      ],
+      [
+        "9",
+        1,
+        "Digit9"
+      ],
+      [
+        "0",
+        1,
+        "Digit0"
+      ],
+      [
+        "-",
+        1,
+        "Minus"
+      ],
+      [
+        "=",
+        1,
+        "Equal"
+      ],
+      [
+        "Backspace",
+        2,
+        "Backspace"
+      ],
+      [
+        "`",
+        1,
+        "Backquote"
+      ]
+    ],
+    [
+      [
+        "Tab",
+        1.5,
+        "Tab"
+      ],
+      [
+        "Q",
+        1,
+        "KeyQ"
+      ],
+      [
+        "W",
+        1,
+        "KeyW"
+      ],
+      [
+        "E",
+        1,
+        "KeyE"
+      ],
+      [
+        "R",
+        1,
+        "KeyR"
+      ],
+      [
+        "T",
+        1,
+        "KeyT"
+      ],
+      [
+        "Y",
+        1,
+        "KeyY"
+      ],
+      [
+        "U",
+        1,
+        "KeyU"
+      ],
+      [
+        "I",
+        1,
+        "KeyI"
+      ],
+      [
+        "O",
+        1,
+        "KeyO"
+      ],
+      [
+        "P",
+        1,
+        "KeyP"
+      ],
+      [
+        "[",
+        1,
+        "BracketLeft"
+      ],
+      [
+        "]",
+        1,
+        "BracketRight"
+      ],
+      [
+        "\\",
+        1.5,
+        "Backslash"
+      ],
+      [
+        "Del",
+        1,
+        "Delete"
+      ]
+    ],
+    [
+      [
+        "Caps",
+        1.75,
+        "CapsLock"
+      ],
+      [
+        "A",
+        1,
+        "KeyA"
+      ],
+      [
+        "S",
+        1,
+        "KeyS"
+      ],
+      [
+        "D",
+        1,
+        "KeyD"
+      ],
+      [
+        "F",
+        1,
+        "KeyF"
+      ],
+      [
+        "G",
+        1,
+        "KeyG"
+      ],
+      [
+        "H",
+        1,
+        "KeyH"
+      ],
+      [
+        "J",
+        1,
+        "KeyJ"
+      ],
+      [
+        "K",
+        1,
+        "KeyK"
+      ],
+      [
+        "L",
+        1,
+        "KeyL"
+      ],
+      [
+        ";",
+        1,
+        "Semicolon"
+      ],
+      [
+        "'",
+        1,
+        "Quote"
+      ],
+      [
+        "Enter",
+        2.25,
+        "Enter"
+      ],
+      [
+        "PgUp",
+        1,
+        "PageUp"
+      ]
+    ],
+    [
+      [
+        "Shift",
+        2.25,
+        "ShiftLeft"
+      ],
+      [
+        "Z",
+        1,
+        "KeyZ"
+      ],
+      [
+        "X",
+        1,
+        "KeyX"
+      ],
+      [
+        "C",
+        1,
+        "KeyC"
+      ],
+      [
+        "V",
+        1,
+        "KeyV"
+      ],
+      [
+        "B",
+        1,
+        "KeyB"
+      ],
+      [
+        "N",
+        1,
+        "KeyN"
+      ],
+      [
+        "M",
+        1,
+        "KeyM"
+      ],
+      [
+        ",",
+        1,
+        "Comma"
+      ],
+      [
+        ".",
+        1,
+        "Period"
+      ],
+      [
+        "/",
+        1,
+        "Slash"
+      ],
+      [
+        "Shift",
+        1.75,
+        "ShiftRight"
+      ],
+      [
+        "↑",
+        1,
+        "ArrowUp"
+      ],
+      [
+        "PgDn",
+        1,
+        "PageDown"
+      ]
+    ],
+    [
+      [
+        "Ctrl",
+        1.25,
+        "ControlLeft"
+      ],
+      [
+        "Win",
+        1.25,
+        "MetaLeft"
+      ],
+      [
+        "Alt",
+        1.25,
+        "AltLeft"
+      ],
+      [
+        "Space",
+        6.25,
+        "Space"
+      ],
+      [
+        "Alt",
+        1,
+        "AltRight"
+      ],
+      [
+        "Fn",
+        1,
+        "Fn"
+      ],
+      [
+        "Ctrl",
+        1,
+        "ControlRight"
+      ],
+      [
+        "←",
+        1,
+        "ArrowLeft"
+      ],
+      [
+        "↓",
+        1,
+        "ArrowDown"
+      ],
+      [
+        "→",
+        1,
+        "ArrowRight"
+      ]
+    ]
+  ],
+  "usb": [],
+  "modes": [
+    {
+      "id": "win",
+      "label": "Windows"
+    },
+    {
+      "id": "mac",
+      "label": "Mac"
+    }
+  ],
+  "variants": "",
+  "combos": [
+    {
+      "k": [
+        "Escape"
+      ],
+      "fn": true,
+      "hold": 5,
+      "g": "sys",
+      "t": "恢复出厂设置",
+      "tEn": "Factory reset",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": true,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "Tab"
+      ],
+      "fn": true,
+      "hold": 5,
+      "g": "sys",
+      "t": "切换 Win/Mac",
+      "tEn": "Switch Windows / Mac",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "MetaLeft"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "sys",
+      "t": "锁定或解锁 Win",
+      "tEn": "Lock / unlock Win key",
+      "modes": [
+        "win"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "Digit1",
+        "Digit2",
+        "Digit3",
+        "Digit4",
+        "Digit5",
+        "Digit6",
+        "Digit7",
+        "Digit8",
+        "Digit9",
+        "Digit0",
+        "Minus",
+        "Equal"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "other",
+      "t": "输出 F1–F12",
+      "tEn": "F1–F12",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual",
+      "each": true
+    },
+    {
+      "k": [
+        "Backspace"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "light",
+      "t": "换背光颜色",
+      "tEn": "Backlight color",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "Backquote"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "media",
+      "t": "音量加",
+      "tEn": "Volume up",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "Delete"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "media",
+      "t": "音量减",
+      "tEn": "Volume down",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "PageUp"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "media",
+      "t": "静音",
+      "tEn": "Mute",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "CapsLock"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "light",
+      "t": "开关全部灯光",
+      "tEn": "All lights on/off",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "KeyO"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "other",
+      "t": "打开网页驱动",
+      "tEn": "Open web driver",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "KeyP"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "other",
+      "t": "输出 PrtSc",
+      "tEn": "Print Screen",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "BracketLeft"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "other",
+      "t": "滚动锁定",
+      "tEn": "Scroll Lock",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "BracketRight"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "other",
+      "t": "输出 Pause",
+      "tEn": "Pause",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "KeyL"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "other",
+      "t": "输出 Insert",
+      "tEn": "Insert",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "Semicolon"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "other",
+      "t": "输出 Home",
+      "tEn": "Home",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "Quote"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "other",
+      "t": "输出 End",
+      "tEn": "End",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "Comma"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "side",
+      "t": "侧灯调亮",
+      "tEn": "Side light up",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "Period"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "side",
+      "t": "侧灯调暗",
+      "tEn": "Side light down",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "AltRight"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "side",
+      "t": "切换侧灯灯效",
+      "tEn": "Side light effect",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "Slash"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "side",
+      "t": "切换侧灯颜色",
+      "tEn": "Side light color",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "ControlRight"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "light",
+      "t": "切换背光灯效",
+      "tEn": "Next effect",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "Backslash"
+      ],
+      "fn": true,
+      "hold": 3,
+      "g": "sys",
+      "t": "轴体校准",
+      "tEn": "Switch calibration",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "KeyZ",
+        "KeyX",
+        "KeyC",
+        "KeyV"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "other",
+      "t": "切换配置 1–4",
+      "tEn": "Switch profile 1–4",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual",
+      "each": true
+    },
+    {
+      "k": [
+        "ShiftRight"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "light",
+      "t": "换灯效方向",
+      "tEn": "Effect direction",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "KeyN"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "side",
+      "t": "侧灯加速",
+      "tEn": "Side light faster",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "KeyM"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "side",
+      "t": "侧灯减速",
+      "tEn": "Side light slower",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "ArrowUp"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "light",
+      "t": "背光调亮",
+      "tEn": "Backlight brighter",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "ArrowDown"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "light",
+      "t": "背光调暗",
+      "tEn": "Backlight dimmer",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "ArrowLeft"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "light",
+      "t": "灯效变慢",
+      "tEn": "Effect slower",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
+        "ArrowRight"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "light",
+      "t": "灯效变快",
+      "tEn": "Effect faster",
+      "modes": [
+        "win",
+        "mac"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://hexgears.com.cn/uploadfile/2026/1106/20261106103523308.pdf",
+      "kind": "official-manual",
+      "note": "黑峡谷官网说明书：键位图和全部组合键"
+    },
+    {
+      "url": "https://www.hexgears.com/",
+      "kind": "official-page",
+      "note": "黑峡谷国际站首页的产品图，用来核对配色和排布"
+    }
+  ],
+  "conflicts": [],
+  "unknown": [
+    "没有可靠出处的 VID/PID"
+  ]
+}

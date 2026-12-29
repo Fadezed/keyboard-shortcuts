@@ -134,7 +134,7 @@ export function kbMarks(combos, lang, cols = 0, os = 'win') {
   const rank = c => (modsIn(c).length || c.alt ? 8 : 0) + (c.danger ? 4 : 0) + (c.hold ? 2 : 0) + (c.k.length > 1 && !c.each ? 1 : 0);
   // Keys that share a line in the list say their own part on the keycap: "Profile 1–5" is 1 on the first, W A S D are ↑ ← ↓ →.
   const own = (t, c, i) => !c.each ? t : (c.s || c.t) === '方向键' && /^(KeyW,KeyA,KeyS,KeyD|KeyI,KeyJ,KeyK,KeyL)$/.test(c.k.join()) ? '↑←↓→'[i] : t.replace(/(\d) ?[-–\/] ?(\d)$/, (m, a, b) => b - a + 1 === c.k.length ? +a + i : m);
-  const word = (c, i) => own(full(c, i), c, i), full = (c, i) => c.frow ? `F${i + 1}` : lang !== 'zh' ? (c.num ? `BT ${i + 1}` : c.sEn || tx(c, lang)) : (cols > 20 && (c.hold || c.k.length > 1) && /^恢复出厂/.test(c.s || c.t) ? '重置' : c.s || c.t) + (c.num ? ` ${i + 1}` : '');
+  const word = (c, i) => own(full(c, i), c, i), full = (c, i) => c.frow ? `F${i + 1}` : lang !== 'zh' ? (c.num ? `BT ${i + 1}` : c.sEn || tx(c, lang)) : (cols > 20 && (c.hold || c.k.length > 1) && /^恢复出厂/.test(c.s || c.t) ? '重置' : cols > 20 && c.hold && c.s === '清除灯光' ? '清除' : c.s || c.t) + (c.num ? ` ${i + 1}` : '');
   [...seen].sort((a, b) => rank(a) - rank(b)).forEach(c => c.k.forEach((k, i) => {
     const extra = modsIn(c); if (marks.has(k) || extra.includes(k)) return;
     const pair = lang === 'zh' && cols <= 20 && !c.hold && seen.find(o => o.hold && o.k.length === 1 + (o.each ? o.k.length - 1 : 0) && o.k.includes(k) && (o.fn === false) === (c.fn === false) && !o.alt === !c.alt && /配对/.test(o.t));

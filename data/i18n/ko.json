@@ -371,6 +371,10 @@
 "배터리 잔량 확인",
 "배터리 잔량"
 ],
+"Battery screen on/off": [
+"배터리 화면 켜기/끄기",
+"배터리 화면"
+],
 "Battery-save on/off": [
 "절전 모드 켜기/끄기",
 "절전 켬/끔"
@@ -3871,6 +3875,10 @@
 "블루투스 기기 전환",
 "BT 전환"
 ],
+"Switch calibration": [
+"스위치 보정",
+"스위치 보정"
+],
 "Switch Mac / Win": [
 "Mac/Win 전환",
 "OS"
@@ -4322,6 +4330,10 @@
 "Upper LEDs on/off (HE)": [
 "상단 LED 켜기/끄기 (HE)",
 "상단 LED"
+],
+"Use / save custom lighting": [
+"사용자 조명 사용/저장",
+"사용자 조명"
 ],
 "Use 2.4 GHz": [
 "2.4 GHz 무선 연결",
