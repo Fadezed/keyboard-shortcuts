@@ -95,7 +95,7 @@ function paint() {
   const a = app(), on = now(), shown = a || !group ? combos : combos.filter(c => c.g === group);
   put(board(a
     ? { skin, layout, marks:appMarks(combos, on, lang), mods:true, held:new Set(on.flatMap(m => [m, m.replace('Left', 'Right')])) }
-    : { skin, layout, held:fnKeys(shown), marks:kbMarks(shown, lang, layout.cols) }));
+    : { skin, layout, held:fnKeys(shown), marks:kbMarks(shown, lang, layout.cols, os) }));
   fill($('filter'), a ? modKeys(combos, os).map(m => `<button type="button" class="mod" data-m="${m}" aria-pressed="${on.includes(m)}">${esc(keyName(m, layout, lang, os))}</button>`).join('') : kbFilter(combos, group, lang));
   $('groups').classList.toggle('one-group', !!group);
   $('groups').querySelectorAll('[data-g]').forEach(g => { g.hidden = !!group && g.dataset.g !== group; });

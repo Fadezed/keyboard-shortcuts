@@ -119,7 +119,7 @@ ${view({ lang, h:'', hidden:true })}
     out(path + 'index.html', shell({ lang, path, other:`${PATH[other]}${k.id}/`, page:'model', id:k.id, indexed,
       title:lang === 'en' ? `${name} Shortcuts: ${topics.slice(0, 3).join(', ')}` : `${name} 快捷键：${topics.slice(0, 3).join('、')}`,
       description:lang === 'en' ? `Shortcuts of the ${name}, on a picture of the keyboard: ${topics.join(', ')}.` : `${name} 的快捷键，标在键盘图上：${topics.join('、')}。按一下键就能看到它的功能。`,
-      body:`<main>${view({ lang, h:name + (lang === 'en' ? ' shortcuts' : ' 快捷键'), ratio:layout.cols / layout.rows, boardHtml:board({ skin:SKINS[k.id], layout:shown, held:fnKeys(combos), marks:kbMarks(combos, lang, layout.cols) }), filter:kbFilter(combos, '', lang), list:kbList(combos, shown, lang, os), source })}</main><script type="application/json" id="kb">${data(page)}</script>` }));
+      body:`<main>${view({ lang, h:name + (lang === 'en' ? ' shortcuts' : ' 快捷键'), ratio:layout.cols / layout.rows, boardHtml:board({ skin:SKINS[k.id], layout:shown, held:fnKeys(combos), marks:kbMarks(combos, lang, layout.cols, os) }), filter:kbFilter(combos, '', lang), list:kbList(combos, shown, lang, os), source })}</main><script type="application/json" id="kb">${data(page)}</script>` }));
     if (indexed) urls.push(path);
   }
 }

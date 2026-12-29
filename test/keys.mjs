@@ -17,4 +17,9 @@ for (const f of readdirSync('data/keyboards')) {
 { const kb = tidy(JSON.parse(readFileSync('data/keyboards/anne-pro-2.json', 'utf8'))), marks = kbMarks(kbCombos(kb, 'win'), 'zh', 15); check('Fn2 pairing is not shown on Fn + 1', !/配对/.test(marks.get('Digit1').text.join('')), marks.get('Digit1').text);
   const red = tidy(JSON.parse(readFileSync('data/keyboards/redragon-k530.json', 'utf8'))), back = kbMarks(kbCombos(red, 'win'), 'zh', 15).get('Backspace'); check('a key only Fn2 uses says so', back.text[0] === 'Fn2 +' && !back.fn, JSON.stringify(back));
   const link = kbCombos(red, 'win').filter(c => c.g === 'link'), esc = kbMarks(link, 'zh', 15).get('Escape'); check('Bluetooth on the K530 is held with Fn2, and the board shows that one', [...fnKeys(link)].join() === 'Fn2', [...fnKeys(link)]); check('a long press with Fn2 says it is long', /长按/.test(esc.text[0]), esc.text); }
+// "Win + ↓, held" must not read as "hold ↓": on many boards that is the factory reset.
+for (const [id, os, key, want] of [['ducky-one-3-sf', 'win', 'ArrowDown', 'Win + 长按'], ['epomaker-th96', 'win', 'Escape', 'Ctrl Alt'], ['akko-5087-v5-he', 'win', 'ContextMenu', 'Win + 长按'], ['akko-5087-v5-he', 'mac', 'ContextMenu', 'Opt + 长按'], ['akko-5087-v5-he', 'win', 'Escape', null]]) {
+  const kb = tidy(JSON.parse(readFileSync(`data/keyboards/${id}.json`, 'utf8'))), layout = flow(kb.rows), got = kbMarks(kbCombos(kb, os, boardFor({ ...kb, layout }, os)), 'zh', 18, os).get(key)?.text[0] ?? null;
+  check(`${id} ${os} ${key} names every key to hold`, got === want, got);
+}
 console.log(`${n} checks, ${bad} failed`); process.exit(bad ? 1 : 0);

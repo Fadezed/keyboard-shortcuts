@@ -104,9 +104,9 @@ export function kbCombos(kb, os, { moved = {} } = {}) { return kb.combos.filter(
 // "Fn + Shift" is the same Fn with one more key, for a whole row that needs both.
 const second = c => c.alt && !c.via.includes(' + ');
 export const fnKeys = combos => new Set([...(combos.length && combos.every(second) ? [] : ['Fn']), ...(combos.some(second) ? ['Fn2'] : [])]);
-export function kbMarks(combos, lang, cols = 0) {
+export function kbMarks(combos, lang, cols = 0, os = 'win') {
   const marks = new Map(), seen = combos.filter(c => !c.quiet);
-  // Fn + Ctrl + 1 goes on the 1, and only when nothing simpler is there.
+  // Fn + Ctrl + 1 goes on the 1, and only when nothing simpler is there. The keys to hold come before the word "hold": the list has that too.
   const modsIn = c => c.k.length > 1 && !c.each ? c.k.filter(isMod) : [];
   const rank = c => (modsIn(c).length || c.alt ? 8 : 0) + (c.danger ? 4 : 0) + (c.hold ? 2 : 0) + (c.k.length > 1 && !c.each ? 1 : 0);
   // Keys that share a line in the list say their own part on the keycap: "Profile 1–5" is 1 on the first, W A S D are ↑ ← ↓ →.
@@ -115,7 +115,7 @@ export function kbMarks(combos, lang, cols = 0) {
   [...seen].sort((a, b) => rank(a) - rank(b)).forEach(c => c.k.forEach((k, i) => {
     const extra = modsIn(c); if (marks.has(k) || extra.includes(k)) return;
     const pair = lang === 'zh' && cols <= 20 && !c.hold && seen.find(o => o.hold && o.k.length === 1 + (o.each ? o.k.length - 1 : 0) && o.k.includes(k) && (o.fn === false) === (c.fn === false) && !o.alt === !c.alt && /配对/.test(o.t));
-    const text = c.alt ? [c.via.replace(/^Fn \+ /, '') + (c.hold || pair ? ' + ' : ' +') + (c.hold ? T[lang].hold : ''), word(c, i), ...(pair ? [T[lang].pair] : [])].map(s => s.trim()) : pair ? [word(c, i), /^清除/.test(pair.t) ? '长按清除' : T[lang].pair] : c.hold && !/^(长按|hold)/i.test(word(c, i)) ? [T[lang].hold, word(c, i)] : extra.length ? [extra.map(m => m.startsWith('Control') ? 'Ctrl' : m.replace(/Left|Right/, '')).join(' ') + ' +', word(c, i)] : [word(c, i)];
+    const text = c.alt ? [c.via.replace(/^Fn \+ /, '') + (c.hold || pair ? ' + ' : ' +') + (c.hold ? T[lang].hold : ''), word(c, i), ...(pair ? [T[lang].pair] : [])].map(s => s.trim()) : pair ? [word(c, i), /^清除/.test(pair.t) ? '长按清除' : T[lang].pair] : extra.length ? [extra.map(m => m.startsWith('Control') ? 'Ctrl' : m.startsWith('Shift') ? 'Shift' : keyName(m, null, lang, os)).join(' ') + (c.hold && extra.length > 1 ? '' : ' +') + (c.hold && extra.length < 2 && cols <= 20 ? ' ' + T[lang].hold : ''), word(c, i)] : c.hold && !/^(长按|hold)/i.test(word(c, i)) ? [T[lang].hold, word(c, i)] : [word(c, i)];
     // On a full-size board four characters do not fit on a line: break in the middle, not after the third.
     if (cols > 20 && text.length === 1 && /^[\u4e00-\u9fff]{4}$/.test(text[0])) text.splice(0, 1, text[0].slice(0, 2), text[0].slice(2));
     marks.set(k, { text, fn:c.fn !== false && !second(c) });
