@@ -109,6 +109,7 @@ h1,h2{margin:0}
 }
 .c0{--cap:var(--c0);--print:var(--p0);--dim:var(--d0);--fn:var(--f0)}.c1{--cap:var(--c1);--print:var(--p1);--dim:var(--d1);--fn:var(--f1)}
 .c2{--cap:var(--c2);--print:var(--p2);--dim:var(--d2);--fn:var(--f2)}.c3{--cap:var(--c3);--print:var(--p3);--dim:var(--d3);--fn:var(--f3)}
+.c4{--cap:var(--c4);--print:var(--p4);--dim:var(--d4);--fn:var(--f4)}.c5{--cap:var(--c5);--print:var(--p5);--dim:var(--d5);--fn:var(--f5)}
 .key i{
   position:relative;display:block;height:100%;font-style:normal;padding:var(--back) var(--side) var(--front);border-radius:var(--r);
   background:linear-gradient(90deg,#0003,#fff2 5%,transparent 11%,transparent 85%,#0004 97%,#0005),var(--cap);
@@ -150,7 +151,7 @@ h1,h2{margin:0}
 @media(hover:hover){.key.on:hover u{outline:.085cqw solid #ffffff6b;outline-offset:-.1cqw}}
 
 .part{border-radius:.3cqw}
-.knob{border-radius:50%;background:radial-gradient(circle at 42% 34%,#ffffff73,#fff0 46%),conic-gradient(from 210deg,#fff6,#0002 18%,#fff5 34%,#0003 56%,#fff5 74%,#0002 90%,#fff6),color-mix(in srgb,var(--shell) 60%,var(--edge));box-shadow:0 0 0 .14cqw color-mix(in srgb,var(--edge) 72%,#000),.1cqw .35cqw .5cqw #0007,inset 0 0 0 .28cqw #0000001c}
+.knob{border-radius:50%;background:radial-gradient(circle at 42% 34%,#ffffff73,#fff0 46%),conic-gradient(from 210deg,#fff6,#0002 18%,#fff5 34%,#0003 56%,#fff5 74%,#0002 90%,#fff6),var(--part,color-mix(in srgb,var(--shell) 60%,var(--edge)));box-shadow:0 0 0 .14cqw color-mix(in srgb,var(--edge) 72%,#000),.1cqw .35cqw .5cqw #0007,inset 0 0 0 .28cqw #0000001c}
 .screen{background:linear-gradient(130deg,#ffffff2b,#fff0 38%),#12161a;box-shadow:inset 0 0 0 .12cqw #000,0 .08cqw .05cqw #ffffff59,0 0 0 .1cqw #0005}
 .roller{background:repeating-linear-gradient(#0000 0 .22cqw,#0004 .22cqw .3cqw),linear-gradient(90deg,#0004,#fff8 45%,#0005),var(--edge);border-radius:.2cqw;box-shadow:0 0 0 .1cqw #0005}
 .panel{background:linear-gradient(115deg,#fff9,#fff0 40%,#fff5 70%,#0001),var(--shell);box-shadow:inset 0 .1cqw .1cqw #fff9,0 .15cqw .25cqw #0004,0 0 0 .06cqw #0003}

@@ -77,7 +77,7 @@ function eachName(codes, ...rest) {
   return codes.map(c => keyName(c, ...rest)).join(' / ');
 }
 export function chips(c, layout, lang, os, code) {
-  const out = c.fn === false ? [] : [`<kbd class="fn">${esc(c.via || 'Fn')}</kbd>`];
+  const out = c.fn === false ? [] : (c.via || 'Fn').split(' + ').map(k => `<kbd${/^Fn/.test(k) ? ' class="fn"' : ''}>${esc(k)}</kbd>`);
   if (c.each && c.k.length > 1) out.push(`<kbd>${esc(code ? keyName(code, layout, lang, os, true) : c.n || eachName(c.k, layout, lang, os, true))}</kbd>`);
   else if (c.n) out.push(`<kbd>${esc(c.n)}</kbd>`);
   else c.k.forEach(k => out.push(`<kbd>${esc((c.fn === false ? '' : sideName(k, lang)) + keyName(k, layout, lang, os, true))}</kbd>`));
@@ -93,7 +93,7 @@ export function board({ layout, marks = new Map(), held = new Set(['Fn']), mods 
     const text = m && !on && !slim ? [].concat(m.text) : [], own = text.join('') === k.l;
     return `<div class="key ${cls}" data-k="${esc(k.code)}" style="${at(k.x, k.y, k.w, k.h)}"><i><u><span class="l${k.l.length > k.w * 4 ? ' long' : ''}"${k.l.length > 3 ? ` data-s="${esc(k.w < 1.7 ? k.l === 'Ctrl' ? 'Ctl' : k.l.slice(0, 3) : k.l)}"` : ''}>${esc(k.l)}</span>${text.length && !own ? `<span class="f">${text.map(esc).join('<br>')}</span>` : ''}</u></i></div>`;
   }).join('');
-  return `<div class="case ${skin.shape}${layout.cols > 20 ? ' wide' : ''}" style="${caseVars(skin)}"><div class="plate" style="--cols:${layout.cols};--rows:${layout.rows}">${(skin.parts || []).map(([kind, ...p]) => `<div class="part ${kind}" style="${at(...p)}"></div>`).join('')}${keys}</div></div>`;
+  return `<div class="case ${skin.shape}${layout.cols > 20 ? ' wide' : ''}" style="${caseVars(skin)}"><div class="plate" style="--cols:${layout.cols};--rows:${layout.rows}">${(skin.parts || []).map(([kind, x, y, w, h, color]) => `<div class="part ${kind}" style="${at(x, y, w, h)}${color ? `;--part:${color}` : ''}"></div>`).join('')}${keys}</div></div>`;
 }
 
 /* ---------- The keyboard's own shortcuts ---------- */
@@ -101,7 +101,9 @@ export const inMode = (c, os) => !c.modes || !c.modes.length || c.modes.includes
 // A keyboard's own shortcut stays on its physical key when Alt and Win trade places. sent: the codes are already what this mode sends.
 export function kbCombos(kb, os, { moved = {} } = {}) { return kb.combos.filter(c => inMode(c, os)).map(c => kb.sent || !c.k.some(k => moved[k]) ? c : { ...c, k:c.k.map(k => moved[k] || k) }); }
 // The Fn keys to draw as pressed: with a second one, whichever the shortcuts on show are held with.
-export const fnKeys = combos => new Set([...(combos.length && combos.every(c => c.alt) ? [] : ['Fn']), ...(combos.some(c => c.alt) ? ['Fn2'] : [])]);
+// "Fn + Shift" is the same Fn with one more key, for a whole row that needs both.
+const second = c => c.alt && !c.via.includes(' + ');
+export const fnKeys = combos => new Set([...(combos.length && combos.every(second) ? [] : ['Fn']), ...(combos.some(second) ? ['Fn2'] : [])]);
 export function kbMarks(combos, lang, cols = 0) {
   const marks = new Map(), seen = combos.filter(c => !c.quiet);
   // Fn + Ctrl + 1 goes on the 1, and only when nothing simpler is there.
@@ -113,10 +115,10 @@ export function kbMarks(combos, lang, cols = 0) {
   [...seen].sort((a, b) => rank(a) - rank(b)).forEach(c => c.k.forEach((k, i) => {
     const extra = modsIn(c); if (marks.has(k) || extra.includes(k)) return;
     const pair = lang === 'zh' && cols <= 20 && !c.hold && seen.find(o => o.hold && o.k.length === 1 + (o.each ? o.k.length - 1 : 0) && o.k.includes(k) && (o.fn === false) === (c.fn === false) && !o.alt === !c.alt && /配对/.test(o.t));
-    const text = c.alt ? [c.via + (c.hold || pair ? ' + ' : ' +') + (c.hold ? T[lang].hold : ''), word(c, i), ...(pair ? [T[lang].pair] : [])].map(s => s.trim()) : pair ? [word(c, i), /^清除/.test(pair.t) ? '长按清除' : T[lang].pair] : c.hold && !/^(长按|hold)/i.test(word(c, i)) ? [T[lang].hold, word(c, i)] : extra.length ? [extra.map(m => m.startsWith('Control') ? 'Ctrl' : m.replace(/Left|Right/, '')).join(' ') + ' +', word(c, i)] : [word(c, i)];
+    const text = c.alt ? [c.via.replace(/^Fn \+ /, '') + (c.hold || pair ? ' + ' : ' +') + (c.hold ? T[lang].hold : ''), word(c, i), ...(pair ? [T[lang].pair] : [])].map(s => s.trim()) : pair ? [word(c, i), /^清除/.test(pair.t) ? '长按清除' : T[lang].pair] : c.hold && !/^(长按|hold)/i.test(word(c, i)) ? [T[lang].hold, word(c, i)] : extra.length ? [extra.map(m => m.startsWith('Control') ? 'Ctrl' : m.replace(/Left|Right/, '')).join(' ') + ' +', word(c, i)] : [word(c, i)];
     // On a full-size board four characters do not fit on a line: break in the middle, not after the third.
     if (cols > 20 && text.length === 1 && /^[\u4e00-\u9fff]{4}$/.test(text[0])) text.splice(0, 1, text[0].slice(0, 2), text[0].slice(2));
-    marks.set(k, { text, fn:c.fn !== false && !c.alt });
+    marks.set(k, { text, fn:c.fn !== false && !second(c) });
   }));
   return marks;
 }
@@ -186,5 +188,5 @@ export function mini(id, layout) {
   layout.keys.forEach(k => by[capOf(skin, k.code)].push(round && k.w === 1 ? `M${n(k.x + .14)} ${n(k.y + .5)}a.36.36 0 1 0 .72 0 .36.36 0 1 0-.72 0` : `M${n(k.x + .14)} ${n(k.y + .14)}h${n(k.w - .28)}v${n(k.h - .28)}h-${n(k.w - .28)}z`));
   // At this size black keys on a black case need a little more light.
   const tone = c => contrast(c, '#000000') < 2.6 ? mix(c, '#ffffff', .13) : c, flat = /flat/.test(skin.shape), top = /brow|beam/.test(skin.shape) ? .95 : .42, low = /chin/.test(skin.shape) ? .85 : .42, w = n(layout.cols + .84), h = n(layout.rows + top + low);
-  return `<svg viewBox="-.42 -${top} ${w} ${n(h + .3)}" width="${Math.round(w * 14)}" height="${Math.round((h + .3) * 14)}" aria-hidden="true"><rect x="-.42" y="${n(.3 - top)}" width="${w}" height="${h}" rx=".5" fill="${mix(skin.case[1], '#000000', .22)}"/><rect x="-.42" y="-${top}" width="${w}" height="${h}" rx=".5" fill="${mix(skin.case[0], skin.case[1], .3)}"/>${flat ? '' : `<path fill="${skin.plate}" stroke="${skin.plate}" stroke-width=".32" stroke-linejoin="round" d="${by.flat().join('')}"/>`}${by.map((d, i) => d.length ? `<g stroke-width=".16" stroke-linejoin="round" fill="${mix(l.caps[i].cap, '#000000', .3)}" stroke="${mix(l.caps[i].cap, '#000000', .3)}"><path id="${id}${i}" d="${d.join('')}"/></g><use href="#${id}${i}" y="-.09" fill="${tone(l.caps[i].cap)}" stroke="${tone(l.caps[i].cap)}" stroke-width=".1" stroke-linejoin="round"/>` : '').join('')}${(skin.parts || []).map(([kind, x, y, pw, ph]) => kind === 'knob' ? `<circle cx="${n(x + pw / 2)}" cy="${n(y + ph / 2)}" r=".42" fill="${mix(skin.case[0], skin.case[1], .8)}" stroke="${mix(skin.case[1], '#000000', .3)}" stroke-width=".07"/>` : kind === 'screen' ? `<rect x="${x}" y="${y}" width="${pw}" height="${ph}" rx=".12" fill="#15181b"/>` : kind === 'panel' ? `<rect x="${x}" y="${y}" width="${pw}" height="${ph}" rx=".12" fill="${mix(skin.case[0], '#ffffff', .5)}" stroke="${skin.plate}" stroke-width=".05"/>` : '').join('')}${/edge/.test(skin.shape) ? `<rect x="-.42" y=".3" width=".12" height="${n(layout.rows - .6)}" fill="${skin.accent}"/>` : ''}</svg>`;
+  return `<svg viewBox="-.42 -${top} ${w} ${n(h + .3)}" width="${Math.round(w * 14)}" height="${Math.round((h + .3) * 14)}" aria-hidden="true"><rect x="-.42" y="${n(.3 - top)}" width="${w}" height="${h}" rx=".5" fill="${mix(skin.case[1], '#000000', .22)}"/><rect x="-.42" y="-${top}" width="${w}" height="${h}" rx=".5" fill="${mix(skin.case[0], skin.case[1], .3)}"/>${flat ? '' : `<path fill="${skin.plate}" stroke="${skin.plate}" stroke-width=".32" stroke-linejoin="round" d="${by.flat().join('')}"/>`}${by.map((d, i) => d.length ? `<g stroke-width=".16" stroke-linejoin="round" fill="${mix(l.caps[i].cap, '#000000', .3)}" stroke="${mix(l.caps[i].cap, '#000000', .3)}"><path id="${id}${i}" d="${d.join('')}"/></g><use href="#${id}${i}" y="-.09" fill="${tone(l.caps[i].cap)}" stroke="${tone(l.caps[i].cap)}" stroke-width=".1" stroke-linejoin="round"/>` : '').join('')}${(skin.parts || []).map(([kind, x, y, pw, ph, color]) => kind === 'knob' ? `<circle cx="${n(x + pw / 2)}" cy="${n(y + ph / 2)}" r=".42" fill="${color || mix(skin.case[0], skin.case[1], .8)}" stroke="${mix(skin.case[1], '#000000', .3)}" stroke-width=".07"/>` : kind === 'screen' ? `<rect x="${x}" y="${y}" width="${pw}" height="${ph}" rx=".12" fill="#15181b"/>` : kind === 'panel' ? `<rect x="${x}" y="${y}" width="${pw}" height="${ph}" rx=".12" fill="${mix(skin.case[0], '#ffffff', .5)}" stroke="${skin.plate}" stroke-width=".05"/>` : '').join('')}${/edge/.test(skin.shape) ? `<rect x="-.42" y=".3" width=".12" height="${n(layout.rows - .6)}" fill="${skin.accent}"/>` : ''}</svg>`;
 }

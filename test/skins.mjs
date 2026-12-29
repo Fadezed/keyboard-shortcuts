@@ -3,13 +3,14 @@ import { readFileSync } from 'node:fs';
 import { flow } from '../src/render.js';
 import { SKINS, PLAIN, look, capOf, contrast, mix } from '../src/skins.js';
 const { order } = JSON.parse(readFileSync('data/list.json', 'utf8'));
-let bad = 0; const check = (ok, what) => { if (!ok) { bad++; console.log('✗', what); } };
+const css = readFileSync('src/style.css', 'utf8'); let bad = 0; const check = (ok, what) => { if (!ok) { bad++; console.log('✗', what); } };
 for (const id of [...order, 'plain']) {
   const skin = id === 'plain' ? PLAIN : SKINS[id]; check(skin, `${id}: no look`); if (!skin) continue;
   const l = look(skin), read = (a, b, what, min = 4.5) => check(contrast(a, b) >= min, `${id}: ${what} ${a} on ${b} is ${contrast(a, b).toFixed(2)}`);
   l.caps.forEach((c, i) => { for (const [k, w] of [['print', 'print'], ['dim', 'print of an idle key'], ['fn', 'function']]) read(c[k], c.cap, `${l.names[i]} ${w}`); });
   read(l.accentPrint, l.accent, 'pressed key'); read(l.link, l.paper, 'link'); read(l.link, mix('#ffffff', l.accent, .1), 'picked row'); read('#525b64', l.paper, 'quiet text');
   for (const words of Object.keys(skin.on)) check(skin.caps[words], `${id}: no cap called ${words}`);
+  l.caps.forEach((c, i) => check(css.includes(`.c${i}{`), `${id}: the style sheet has no colour ${i}`));
   if (id === 'plain') continue;
   const { keys, cols, rows } = flow(JSON.parse(readFileSync(`data/keyboards/${id}.json`, 'utf8')).rows), used = new Set(keys.map(k => capOf(skin, k.code)));
   check(used.size === l.names.length && !used.has(-1), `${id}: a cap colour nobody wears`);
