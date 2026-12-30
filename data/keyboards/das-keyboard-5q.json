@@ -1,0 +1,47 @@
+{
+ "id": "das-keyboard-5q",
+ "brand": "Das Keyboard",
+ "brandEn": "Das Keyboard",
+ "name": "Das Keyboard 5Q",
+ "nameEn": "Das Keyboard 5Q",
+ "aliases": ["Das 5Q","Das Keyboard 5Q Smart RGB"],
+ "type": "mechanical",
+ "layout": "100",
+ "keys": 108,
+ "knob": true,
+ "rows": [
+  [["Esc",1,"Escape"],["",1],["F1",1,"F1"],["F2",1,"F2"],["F3",1,"F3"],["F4",1,"F4"],["",0.5],["F5",1,"F5"],["F6",1,"F6"],["F7",1,"F7"],["F8",1,"F8"],["",0.5],["F9",1,"F9"],["F10",1,"F10"],["F11",1,"F11"],["F12",1,"F12"],["",0.25],["PrtSc",1,"PrintScreen"],["ScrLk",1,"ScrollLock"],["Pause",1,"Pause"],["",0.25],["亮度",1,"LightKey"],["播放",1,"MediaPlayPause"],["下一曲",1,"MediaTrackNext"],["旋钮",1,"Knob"]],
+  [["`",1,"Backquote"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["",0.25],["Ins",1,"Insert"],["Home",1,"Home"],["PgUp",1,"PageUp"],["",0.25],["Num",1,"NumLock"],["/",1,"NumpadDivide"],["*",1,"NumpadMultiply"],["-",1,"NumpadSubtract"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["",0.25],["Del",1,"Delete"],["End",1,"End"],["PgDn",1,"PageDown"],["",0.25],["7",1,"Numpad7"],["8",1,"Numpad8"],["9",1,"Numpad9"],["+",1,"NumpadAdd"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["",3.25],["",0.25],["4",1,"Numpad4"],["5",1,"Numpad5"],["6",1,"Numpad6"],["",1]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",2.75,"ShiftRight"],["",1.25],["↑",1,"ArrowUp"],["",1],["",0.25],["1",1,"Numpad1"],["2",1,"Numpad2"],["3",1,"Numpad3"],["Ent",1,"NumpadEnter"]],
+  [["Ctrl",1.25,"ControlLeft"],["Das",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1.25,"AltRight"],["Fn",1.25,"Fn"],["Menu",1.25,"ContextMenu"],["Ctrl",1.25,"ControlRight"],["",0.25],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"],["",0.25],["0",2,"Numpad0"],[".",1,"NumpadDecimal"],["",1]]
+ ],
+ "usb": [
+  {"vid":9456,"pid":8224,"productName":"Das Keyboard 5Q","via":"usb","source":"http://www.linux-usb.org/usb.ids"}
+ ],
+ "modes": [{"id":"win","label":"Windows"}],
+ "variants": "本文件是 5Q（RGB，104 键，已停售）。键盘自带的灯效要先退出 Q 软件并停掉它的后台服务才管用。Mac 模式下 Fn 移到右边的菜单键上，F14、F15 调屏幕亮度，游戏模式停用。5QS 多了自定义灯光槽和录宏，是另一款。",
+ "combos": [
+  {"k":["LightKey"],"fn":false,"hold":0,"g":"light","t":"背光亮度","tEn":"Backlight level","modes":["win"],"danger":false,"src":[2],"sure":"manual"},
+  {"k":["MediaPlayPause"],"fn":false,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play / pause","modes":["win"],"danger":false,"src":[2],"sure":"manual"},
+  {"k":["MediaTrackNext"],"fn":false,"hold":0,"g":"media","t":"下一曲","tEn":"Next track","modes":["win"],"danger":false,"src":[2],"sure":"manual"},
+  {"k":["Knob"],"fn":false,"hold":0,"g":"media","t":"旋钮调音量","tEn":"Knob: volume","modes":["win"],"danger":false,"src":[2],"sure":"manual"},
+  {"k":["Numpad1"],"fn":true,"hold":0,"g":"light","t":"蓝色背光","tEn":"Blue light","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Numpad2"],"fn":true,"hold":0,"g":"light","t":"绿色背光","tEn":"Green light","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Numpad3"],"fn":true,"hold":0,"g":"light","t":"红色背光","tEn":"Red light","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Numpad4"],"fn":true,"hold":0,"g":"light","t":"整板循环变色","tEn":"Color cycle","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Numpad5"],"fn":true,"hold":0,"g":"light","t":"慢速彩虹","tEn":"Slow rainbow","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Numpad6"],"fn":true,"hold":0,"g":"light","t":"按过的键亮白光","tEn":"White key trail","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Pause"],"fn":true,"hold":0,"g":"sys","t":"游戏模式和全键无冲","tEn":"Game mode and NKRO","modes":["win"],"danger":false,"src":[3],"sure":"manual"},
+  {"k":["ControlLeft","ShiftLeft","MediaTrackNext"],"fn":false,"hold":0,"g":"sys","t":"开关 Mac 模式","tEn":"Toggle Mac mode","modes":["win"],"danger":false,"src":[1],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://support.daskeyboard.com/das-keyboard-5q-built-in-rgb-profiles","kind":"official-page","note":"官方支持页：5Q 自带灯效的组合键"},
+  {"url":"https://support.daskeyboard.com/switching-to-mac-mode-on-your-das-keyboard-5q-or-5qs","kind":"official-page","note":"官方支持页：5Q、5QS 的 Mac 模式"},
+  {"url":"https://www.daskeyboard.com/p/5qs-smart-rgb-mechanical-keyboard","kind":"official-page","note":"官方产品页上的 5Q 正面图和侧面图：键位、右上角媒体键和旋钮"},
+  {"url":"https://support.daskeyboard.com/what-is-nkro","kind":"official-page","note":"官方支持页：各型号怎么开关全键无冲和游戏模式"}
+ ],
+ "conflicts": ["Mac 模式官方写 CTRL、SHIFT，没分左右；这里画左边那组"],
+ "unknown": ["Mac 模式要固件 v7.3.253，没有恢复出厂的官方说明"]
+}

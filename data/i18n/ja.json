@@ -6026,5 +6026,181 @@
 "Turn on auto sleep": [
 "自動スリープをオンにする",
 "自動 スリープ オン"
+],
+"Quick number pad on/off": [
+"テンキー機能のクイックオン/オフ",
+"テンキー 切替"
+],
+"Left / right arrow": [
+"左右の矢印キー",
+"← →"
+],
+"Switch layout": [
+"キー配列を切り替える",
+"配列 切替"
+],
+"Bluetooth setup": [
+"Bluetooth 設定モードに入る",
+"BT 設定"
+],
+"Delete macro": [
+"マクロを削除",
+"マクロ 削除"
+],
+"Play macro once": [
+"マクロを 1 回再生",
+"マクロ 1 回"
+],
+"Repeat macro": [
+"マクロを繰り返し再生",
+"マクロ 反復"
+],
+"Loop macro forever": [
+"マクロを無限に繰り返す",
+"マクロ 無限"
+],
+"Linux layout": [
+"Linux 配列に切り替える",
+"Linux"
+],
+"Linux mode": [
+"Linux モードに切り替える",
+"Linux"
+],
+"QWERTY layout": [
+"QWERTY 配列に切り替える",
+"QWERTY"
+],
+"Dvorak layout": [
+"Dvorak 配列に切り替える",
+"Dvorak"
+],
+"Colemak layout": [
+"Colemak 配列に切り替える",
+"Colemak"
+],
+"Workman layout": [
+"Workman 配列に切り替える",
+"Workman"
+],
+"Reset all to default": [
+"すべての設定を初期状態に戻す",
+"全初期化"
+],
+"Open Q software": [
+"Q ソフトウェアを開く",
+"Q アプリ"
+],
+"Slow rainbow": [
+"ゆっくり流れるレインボー",
+"遅い虹"
+],
+"White key trail": [
+"押したキーが白く残る",
+"白い軌跡"
+],
+"Game mode and NKRO": [
+"ゲームモードと全キーロールオーバーを切り替える",
+"ゲーム+NKRO"
+],
+"Cycle rainbow styles": [
+"レインボーの種類を順に切り替える",
+"虹 切替"
+],
+"Light blue light": [
+"バックライトを水色にする",
+"水色"
+],
+"Purple light": [
+"バックライトを紫にする",
+"紫"
+],
+"Edit lighting, save": [
+"ライトの編集を開始、もう一度で保存して終了",
+"ライト 編集"
+],
+"Current solid color": [
+"現在の色で常時点灯",
+"単色 点灯"
+],
+"Laser effect": [
+"レーザーのライトエフェクト",
+"レーザー"
+],
+"Inward ripple": [
+"内側へ向かう波紋",
+"内向き波紋"
+],
+"Green on red": [
+"赤い背景に緑の光",
+"赤地に緑"
+],
+"Green blink on blue": [
+"青い背景で緑に点滅",
+"青地に緑"
+],
+"Color keys on blue": [
+"青い背景で押したキーの色が変わる",
+"青地に変色"
+],
+"Yellow inward ripple": [
+"青い背景に内側へ向かう黄色の波紋",
+"黄の波紋"
+],
+"Yellow laser on blue": [
+"青い背景に黄色のレーザー",
+"黄レーザー"
+],
+"Red outward ripple": [
+"青い背景に外側へ広がる赤の波紋",
+"赤の波紋"
+],
+"Minus": [
+"マイナスキーを入力",
+"-"
+],
+"Equals": [
+"イコールキーを入力",
+"="
+],
+"Apostrophe": [
+"アポストロフィキーを入力",
+"'"
+],
+"Slash": [
+"スラッシュキーを入力",
+"/"
+],
+"Left bracket": [
+"左角かっこキーを入力",
+"["
+],
+"Right bracket": [
+"右角かっこキーを入力",
+"]"
+],
+"Backslash": [
+"バックスラッシュキーを入力",
+"\\"
+],
+"Remap mode on/off": [
+"キー割り当て変更モードを開始/終了",
+"割当 変更"
+],
+"Bottom keys as arrows": [
+"右下のキーを矢印キーとして使う",
+"矢印 切替"
+],
+"Backlight on/off, mode": [
+"バックライトのオン/オフとモード切り替え",
+"ライト 切替"
+],
+"Next layer": [
+"次のキーレイヤーに切り替える",
+"次レイヤー"
+],
+"Numpad as nav keys": [
+"テンキーを編集・矢印キーとして使う",
+"編集キー化"
 ]
 }

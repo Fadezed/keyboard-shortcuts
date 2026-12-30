@@ -1,0 +1,50 @@
+{
+ "id": "anne-pro",
+ "brand": "Anne Pro",
+ "brandEn": "Anne Pro",
+ "name": "Anne Pro",
+ "nameEn": "Anne Pro",
+ "aliases": ["Anne Pro 1","ANNE PRO 一代"],
+ "type": "mechanical",
+ "layout": "60",
+ "keys": 61,
+ "knob": false,
+ "rows": [
+  [["Esc",1,"Escape"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",2.75,"ShiftRight"]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1.25,"AltRight"],["Fn",1.25,"Fn"],["Anne",1.25,"Action1"],["Ctrl",1.25,"ControlRight"]]
+ ],
+ "usb": [],
+ "modes": [{"id":"win","label":"Windows"}],
+ "variants": "本文件是初代 ANNE PRO 的键位布局 1（61 键，出厂默认）。左右 Ctrl 同按会换布局，换过以后右下角的键不一样。先按 Fn+B 进蓝牙设置，再按加号开广播、减号关蓝牙；1–4 切换已存的设备，Fn+1–4 把当前设备存到对应位置，Fn+0 切换 L0/L1 模式（Win7 用 L1），Esc 退出。",
+ "combos": [
+  {"k":["AltLeft","AltRight"],"fn":false,"hold":0,"g":"sys","t":"锁定/解锁 Fn","tEn":"Fn lock on/off","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlLeft","ControlRight"],"fn":false,"hold":0,"g":"sys","t":"切换键位布局","tEn":"Switch layout","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["MetaLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定/解锁Win键","tEn":"Lock/unlock Win key","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyR"],"fn":true,"hold":0,"g":"light","t":"开关背光","tEn":"Backlight on/off","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyU"],"fn":true,"hold":0,"g":"light","t":"切换灯效","tEn":"Next effect","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyY"],"fn":true,"hold":0,"g":"light","t":"背光亮度","tEn":"Backlight level","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyT"],"fn":true,"hold":0,"g":"light","t":"灯效速度","tEn":"Effect speed","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyB"],"fn":true,"hold":0,"g":"link","t":"进入蓝牙设置","tEn":"Bluetooth setup","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Escape"],"fn":true,"hold":0,"g":"other","t":"反引号键","tEn":"Backtick","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit1","Digit2","Digit3","Digit4","Digit5","Digit6","Digit7","Digit8","Digit9","Digit0","Minus","Equal"],"fn":true,"hold":0,"g":"other","t":"输出 F1–F12","tEn":"Type F1–F12","modes":["win"],"danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["KeyW","KeyA","KeyS","KeyD"],"fn":true,"hold":0,"g":"other","t":"方向键","tEn":"Arrow keys","modes":["win"],"danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["KeyI","KeyJ","KeyK","KeyL"],"fn":true,"hold":0,"g":"other","t":"方向键","tEn":"Arrow keys","modes":["win"],"danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["KeyO"],"fn":true,"hold":0,"g":"other","t":"Scroll Lock","tEn":"Scroll Lock","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyP"],"fn":true,"hold":0,"g":"other","t":"Pause/Break","tEn":"Pause / Break","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Backslash"],"fn":true,"hold":0,"g":"screen","t":"截图","tEn":"Print screen","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Semicolon"],"fn":true,"hold":0,"g":"other","t":"上翻页","tEn":"Page up","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Quote"],"fn":true,"hold":0,"g":"other","t":"下翻页","tEn":"Page down","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Period"],"fn":true,"hold":0,"g":"other","t":"Insert","tEn":"Insert","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Slash"],"fn":true,"hold":0,"g":"other","t":"Delete","tEn":"Delete","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["BracketLeft"],"fn":true,"hold":0,"g":"other","t":"Home","tEn":"Home","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["BracketRight"],"fn":true,"hold":0,"g":"other","t":"End","tEn":"End","modes":["win"],"danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://service.hexcore.xyz/manual/annepro/","kind":"official-page","note":"厂家服务站的 ANNE PRO 说明：组合表、蓝牙步骤和布局图"}
+ ],
+ "conflicts": ["Fn 功能切换（左右 Alt 同按）：原文只写 FN function Toggle，这里按锁定 Fn 理解"],
+ "unknown": ["没有恢复出厂的键盘组合","没有可靠出处的 VID/PID"]
+}

@@ -1,0 +1,40 @@
+{
+ "id": "das-keyboard-4q",
+ "brand": "Das Keyboard",
+ "brandEn": "Das Keyboard",
+ "name": "Das Keyboard 4Q",
+ "nameEn": "Das Keyboard 4Q",
+ "aliases": ["Das 4Q","Das Keyboard 4Q Smart RGB"],
+ "type": "mechanical",
+ "layout": "100",
+ "keys": 110,
+ "knob": true,
+ "rows": [
+  [["",18.5],["☾",1,"Sleep"],["",1],["Q",1,"Action1"],["",1]],
+  [["Esc",1,"Escape"],["",1],["F1",1,"F1"],["F2",1,"F2"],["F3",1,"F3"],["F4",1,"F4"],["",0.5],["F5",1,"F5"],["F6",1,"F6"],["F7",1,"F7"],["F8",1,"F8"],["",0.5],["F9",1,"F9"],["F10",1,"F10"],["F11",1,"F11"],["F12",1,"F12"],["",0.25],["PrtSc",1,"PrintScreen"],["ScrLk",1,"ScrollLock"],["Pause",1,"Pause"],["",0.25],["亮度",1,"LightKey"],["播放",1,"MediaPlayPause"],["下一曲",1,"MediaTrackNext"],["旋钮",1,"Knob"]],
+  [["`",1,"Backquote"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["",0.25],["Ins",1,"Insert"],["Home",1,"Home"],["PgUp",1,"PageUp"],["",0.25],["Num",1,"NumLock"],["/",1,"NumpadDivide"],["*",1,"NumpadMultiply"],["-",1,"NumpadSubtract"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["",0.25],["Del",1,"Delete"],["End",1,"End"],["PgDn",1,"PageDown"],["",0.25],["7",1,"Numpad7"],["8",1,"Numpad8"],["9",1,"Numpad9"],["+",1,"NumpadAdd"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["",3.25],["",0.25],["4",1,"Numpad4"],["5",1,"Numpad5"],["6",1,"Numpad6"],["",1]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",2.75,"ShiftRight"],["",1.25],["↑",1,"ArrowUp"],["",1],["",0.25],["1",1,"Numpad1"],["2",1,"Numpad2"],["3",1,"Numpad3"],["Ent",1,"NumpadEnter"]],
+  [["Ctrl",1.25,"ControlLeft"],["Das",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1.25,"AltRight"],["Das",1.25,"MetaRight"],["Menu",1.25,"ContextMenu"],["Ctrl",1.25,"ControlRight"],["",0.25],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"],["",0.25],["0",2,"Numpad0"],[".",1,"NumpadDecimal"],["",1]]
+ ],
+ "usb": [],
+ "modes": [{"id":"win","label":"Windows"}],
+ "variants": "本文件是 4Q（RGB，Cherry 轴，104 键）。没有 Fn 键，功能都在右上角的独立键上。官方说只支持 Windows。5Q、5QS、X50Q 有 Fn 键，是另外的型号。",
+ "combos": [
+  {"k":["Sleep"],"fn":false,"hold":0,"g":"sys","t":"电脑睡眠","tEn":"Sleep","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["LightKey"],"fn":false,"hold":0,"g":"light","t":"循环背光亮度","tEn":"Cycle backlight brightness","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["MediaPlayPause"],"fn":false,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play / pause","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["MediaTrackNext"],"fn":false,"hold":0,"g":"media","t":"下一曲","tEn":"Next track","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Knob"],"fn":false,"hold":0,"g":"media","t":"旋钮调音量","tEn":"Knob: volume","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Action1"],"fn":false,"hold":0,"g":"other","t":"打开 Q 软件","tEn":"Open Q software","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlLeft","Action1"],"fn":false,"hold":0,"g":"sys","t":"全键无冲开关","tEn":"Toggle NKRO","modes":["win"],"danger":false,"src":[0,2],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://docs.google.com/document/d/113RqlXeGU22Wx8xhvaGl6w--tYiXIrimflQeGH7x9EQ/mobilebasic","kind":"official-manual","note":"官方 4Q 说明书：右上角各键、全键无冲"},
+  {"url":"https://www.daskeyboard.com/p/4q-smart-rgb-mechanical-keyboard","kind":"official-page","note":"官方产品图：右上角键的位置"},
+  {"url":"https://support.daskeyboard.com/what-is-nkro","kind":"official-page","note":"官方支持页：各型号怎么开关全键无冲和游戏模式"}
+ ],
+ "conflicts": ["Q 键：说明书说按下旋钮就是 Q 键，产品图上旋钮左边另有一个圆形 Q 键，这里按图画"],
+ "unknown": ["没有可靠出处的 VID/PID"]
+}
