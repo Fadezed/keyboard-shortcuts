@@ -10,7 +10,7 @@ for (const [f, k] of load('data/keyboards')) {
   if (f !== k.id + '.json') e('id is not the file name');
   for (const p of ['name', 'nameEn', 'rows', 'combos', 'sources']) if (!k[p]?.length) e('no ' + p);
   if (!['mechanical', 'magnetic', 'membrane', 'scissor', 'capacitive'].includes(k.type)) e('type ' + k.type); if (!k.brand || !k.brandEn) e('no brand');
-  if (!/^[a-z0-9-]+$/.test(k.id)) e('id'); k.sources.forEach(s => /^https?:\/\//.test(s.url) || e('source url ' + s.url));
+  if (!/^[a-z0-9-]+$/.test(k.id)) e('id'); k.sources.forEach(s => s.kind === 'photo' ? s.url && e('photo with a url') : /^https?:\/\//.test(s.url) || e('source url ' + s.url));
   const L = flow(k.rows), codes = L.keys.map(x => x.code), dup = codes.filter((c, i) => codes.indexOf(c) !== i && c !== 'Fn'); // some boards have two Fn keys
   if (untold(k).length) e('no English for the key ' + untold(k));
   if (dup.length) e('key twice: ' + dup); if (!codes.includes('Fn') && k.combos.some(c => c.fn !== false)) e('no Fn key');
