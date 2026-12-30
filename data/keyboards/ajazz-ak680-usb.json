@@ -1,0 +1,51 @@
+{
+ "id": "ajazz-ak680-usb",
+ "brand": "黑爵",
+ "brandEn": "Ajazz",
+ "name": "黑爵 AK680 有线版（17 种灯效）",
+ "nameEn": "Ajazz AK680 wired (17 effects)",
+ "aliases": ["AK680 有线机械键盘 RGB"],
+ "type": "mechanical",
+ "layout": "65",
+ "keys": 68,
+ "knob": false,
+ "rows": [
+  [["Esc",1,"Escape"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["Home",1,"Home"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["Del",1,"Delete"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["PgUp",1,"PageUp"]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",1.75,"ShiftRight"],["↑",1,"ArrowUp"],["PgDn",1,"PageDown"]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1,"AltRight"],["Fn",1,"Fn"],["Ctrl",1,"ControlRight"],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"]]
+ ],
+ "usb": [],
+ "modes": [{"id":"win","label":"Windows"},{"id":"mac","label":"Mac"}],
+ "variants": "有线 RGB 版，17 种灯效，说明书封面写「AK680有线机械键盘」。用 Fn+Caps 换灯效的是这一版，用 Fn+\\ 换灯效的是单模版，另外列。",
+ "combos": [
+  {"k":["CapsLock"],"fn":true,"hold":0,"g":"light","t":"切换背光灯效","tEn":"Next effect","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowUp"],"fn":true,"hold":0,"g":"light","t":"背光调亮","tEn":"Backlight brighter","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowDown"],"fn":true,"hold":0,"g":"light","t":"背光调暗","tEn":"Backlight dimmer","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowLeft"],"fn":true,"hold":0,"g":"light","t":"灯效减慢","tEn":"Effect slower","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowRight"],"fn":true,"hold":0,"g":"light","t":"灯效加快","tEn":"Effect faster","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Tab"],"fn":true,"hold":0,"g":"light","t":"关闭背光","tEn":"Lighting off","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Space"],"fn":true,"hold":1,"g":"sys","t":"恢复出厂设置","tEn":"Factory reset","modes":["win","mac"],"danger":true,"src":[0],"sure":"manual"},
+  {"k":["Digit1","Digit2","Digit3","Digit4","Digit5","Digit6","Digit7","Digit8","Digit9","Digit0","Minus","Equal"],"fn":true,"hold":0,"g":"other","t":"输出 F1–F12","tEn":"F1–F12","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["Escape"],"fn":true,"hold":0,"g":"other","t":"输入 `","tEn":"Type `","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyY"],"fn":true,"hold":0,"g":"other","t":"输出 PrtSc","tEn":"Print Screen","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyU"],"fn":true,"hold":0,"g":"other","t":"输出 ScrLk","tEn":"Scroll Lock","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyI"],"fn":true,"hold":0,"g":"other","t":"输出 Pause","tEn":"Pause","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyN"],"fn":true,"hold":0,"g":"other","t":"输出 Delete","tEn":"Delete","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Comma"],"fn":true,"hold":0,"g":"other","t":"输出 PgDn","tEn":"Page Down","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyH"],"fn":true,"hold":0,"g":"other","t":"输出 Insert","tEn":"Insert","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyK"],"fn":true,"hold":0,"g":"other","t":"输出 PgUp","tEn":"Page Up","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyM"],"fn":true,"hold":0,"g":"other","t":"输出 Home","tEn":"Home","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyJ"],"fn":true,"hold":0,"g":"other","t":"输出 End","tEn":"End","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyW"],"fn":true,"hold":0,"g":"sys","t":"WASD和方向键互换","tEn":"Swap WASD and arrows","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["MetaLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定 Win 键","tEn":"Lock Win key","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlLeft"],"fn":true,"hold":0,"g":"sys","t":"副功能直接输出","tEn":"Second functions without Fn","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://25789609.s21i.faiusr.com/61/ABUIABA9GAAgzZXoygYoxtuzvwI.pdf","kind":"official-manual","note":"黑爵官网说明书「AK680 有线版」"},
+  {"url":"https://www.a-jazz.com/h-col-102.html","kind":"official-page","note":"黑爵官网说明书列表"}
+ ],
+ "conflicts": [],
+ "unknown": ["没看到官方实物图，配色是中性的白色","USB 编号没有查到公开出处"]
+}

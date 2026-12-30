@@ -6230,5 +6230,185 @@
 "Type 0": [
 "0 を入力",
 "0"
+],
+"Next screen view": [
+"画面の表示を切り替える",
+"表示 切替"
+],
+"Screen in Chinese": [
+"画面表示を中国語にする",
+"画面 中国語"
+],
+"Screen in English": [
+"画面表示を英語にする",
+"画面 英語"
+],
+"Swap letters and nav keys": [
+"文字キーと編集キーの機能を入れ替える",
+"編集キー"
+],
+"Second functions without Fn": [
+"副機能をFnなしで直接出力",
+"副機能を直接"
+],
+"Logo light on/off": [
+"ロゴライトをオン/オフ",
+"ロゴ灯 切替"
+],
+"Lights below screen": [
+"画面下のライトをオン/オフ",
+"画面下の灯"
+],
+"Web search": [
+"ウェブ検索",
+"Web検索"
+],
+"Screen settings": [
+"画面設定を開く/閉じる",
+"画面設定"
+],
+"Screen menu left": [
+"画面メニューを左へ",
+"画面 左へ"
+],
+"Screen menu right": [
+"画面メニューを右へ",
+"画面 右へ"
+],
+"Screen menu OK": [
+"画面メニューを決定",
+"画面 決定"
+],
+"Side light hue down": [
+"サイドライトの色相を下げる",
+"サイド色相 -"
+],
+"Side light hue up": [
+"サイドライトの色相を上げる",
+"サイド色相 +"
+],
+"Side light saturation down": [
+"サイドライトの彩度を下げる",
+"サイド彩度 -"
+],
+"Side light saturation up": [
+"サイドライトの彩度を上げる",
+"サイド彩度 +"
+],
+"Right keys become arrows": [
+"右下のキーを方向キーに切り替え",
+"右下を方向キー"
+],
+"Matrix display slower": [
+"ドットマトリクスの速度を下げる",
+"ドット 遅く"
+],
+"Matrix display faster": [
+"ドットマトリクスの速度を上げる",
+"ドット 速く"
+],
+"Battery on matrix display": [
+"ドットマトリクスに電池残量を表示",
+"電池残量表示"
+],
+"Pairing mode": [
+"ペアリングモードに入る",
+"ペアリング"
+],
+"Wired / wireless": [
+"有線と無線を切り替え",
+"有線/無線"
+],
+"Full-color backlight": [
+"フルカラーのバックライトにする",
+"フルカラー"
+],
+"Next matrix picture": [
+"ドット画面の画像を切り替える",
+"画像 切替"
+],
+"Matrix shows typed keys": [
+"ドット画面に入力した文字を表示",
+"入力 表示"
+],
+"Game lighting": [
+"ゲーム用ライト",
+"ゲーム灯"
+],
+"Type [": [
+"[ を入力",
+"["
+],
+"Type ]": [
+"] を入力",
+"]"
+],
+"Type ;": [
+"; を入力",
+";"
+],
+"Type '": [
+"' を入力",
+"'"
+],
+"F1–F6": [
+"F1〜F6",
+"F1〜F6"
+],
+"F1–F7": [
+"F1〜F7",
+"F1〜F7"
+],
+"Lightbox on/off": [
+"ライトボックスのオン/オフ",
+"ボックス 点灯"
+],
+"Standard actuation mode": [
+"標準の作動点モードに切り替える",
+"標準モード"
+],
+"Custom actuation mode": [
+"カスタム作動点モードに切り替える",
+"カスタム"
+],
+"Number 0": [
+"数字の 0 を入力",
+"0"
+],
+"Number 1": [
+"数字の 1 を入力",
+"1"
+],
+"Number 2": [
+"数字の 2 を入力",
+"2"
+],
+"Number 3": [
+"数字の 3 を入力",
+"3"
+],
+"Number 4": [
+"数字の 4 を入力",
+"4"
+],
+"Number 5": [
+"数字の 5 を入力",
+"5"
+],
+"Number 6": [
+"数字の 6 を入力",
+"6"
+],
+"Number 7": [
+"数字の 7 を入力",
+"7"
+],
+"Number 8": [
+"数字の 8 を入力",
+"8"
+],
+"Number 9": [
+"数字の 9 を入力",
+"9"
 ]
 }

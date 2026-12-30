@@ -26,6 +26,7 @@ for (const [f, k] of load('data/keyboards')) {
   });
   // A mode src/tidy.js does not know takes its shortcuts off the page. Phones are left out on purpose.
   const shown = new Set(tidy(k).modes.map(m => m.id)), PHONES = ['ios', 'android', 'and'];
+  for (const [i, c] of k.combos.entries()) for (const m of c.modes || []) if (!(k.modes || []).some(x => x.id === m)) e(`combo ${i} ${c.t} belongs to ${m}, which the file does not list under modes`);
   for (const m of k.modes || []) if (!shown.has(m.id) && !PHONES.includes(m.id)) e(`mode ${m.id} is not in src/tidy.js: its shortcuts would not show`);
   (k.usb || []).forEach(u => {
     if ((u.vid && !Number.isInteger(u.vid)) || (u.pid && !Number.isInteger(u.pid))) e('vid or pid is not a number');

@@ -6230,5 +6230,185 @@
 "Type 0": [
 "0 입력",
 "0"
+],
+"Next screen view": [
+"화면 표시 바꾸기",
+"화면 전환"
+],
+"Screen in Chinese": [
+"화면을 중국어로 표시",
+"화면 중국어"
+],
+"Screen in English": [
+"화면을 영어로 표시",
+"화면 영어"
+],
+"Swap letters and nav keys": [
+"문자 키와 편집 키 기능 전환",
+"편집 키"
+],
+"Second functions without Fn": [
+"Fn 없이 보조 기능 바로 입력",
+"보조 기능 직접"
+],
+"Logo light on/off": [
+"로고 조명 켜기/끄기",
+"로고등 전환"
+],
+"Lights below screen": [
+"화면 아래 조명 켜기/끄기",
+"화면 아래등"
+],
+"Web search": [
+"웹 검색",
+"웹 검색"
+],
+"Screen settings": [
+"화면 설정 열기/닫기",
+"화면 설정"
+],
+"Screen menu left": [
+"화면 메뉴 왼쪽으로",
+"화면 왼쪽"
+],
+"Screen menu right": [
+"화면 메뉴 오른쪽으로",
+"화면 오른쪽"
+],
+"Screen menu OK": [
+"화면 메뉴 확인",
+"화면 확인"
+],
+"Side light hue down": [
+"사이드 조명 색조 감소",
+"측면 색조 -"
+],
+"Side light hue up": [
+"사이드 조명 색조 증가",
+"측면 색조 +"
+],
+"Side light saturation down": [
+"사이드 조명 채도 감소",
+"측면 채도 -"
+],
+"Side light saturation up": [
+"사이드 조명 채도 증가",
+"측면 채도 +"
+],
+"Right keys become arrows": [
+"오른쪽 아래 키를 방향키로 전환",
+"방향키 전환"
+],
+"Matrix display slower": [
+"도트 매트릭스 속도 감소",
+"도트 느리게"
+],
+"Matrix display faster": [
+"도트 매트릭스 속도 증가",
+"도트 빠르게"
+],
+"Battery on matrix display": [
+"도트 매트릭스에 배터리 표시",
+"배터리 표시"
+],
+"Pairing mode": [
+"페어링 모드 진입",
+"페어링"
+],
+"Wired / wireless": [
+"유선/무선 전환",
+"유선/무선"
+],
+"Full-color backlight": [
+"풀컬러 백라이트로 변경",
+"풀컬러"
+],
+"Next matrix picture": [
+"도트 화면 그림 바꾸기",
+"그림 변경"
+],
+"Matrix shows typed keys": [
+"도트 화면에 입력 글자 표시",
+"입력 표시"
+],
+"Game lighting": [
+"게임 조명",
+"게임 조명"
+],
+"Type [": [
+"[ 입력",
+"["
+],
+"Type ]": [
+"] 입력",
+"]"
+],
+"Type ;": [
+"; 입력",
+";"
+],
+"Type '": [
+"' 입력",
+"'"
+],
+"F1–F6": [
+"F1–F6",
+"F1–F6"
+],
+"F1–F7": [
+"F1–F7",
+"F1–F7"
+],
+"Lightbox on/off": [
+"라이트 박스 켜기/끄기",
+"박스 켬/끔"
+],
+"Standard actuation mode": [
+"표준 작동점 모드로 전환",
+"표준 모드"
+],
+"Custom actuation mode": [
+"사용자 지정 작동점 모드로 전환",
+"사용자 모드"
+],
+"Number 0": [
+"숫자 0 입력",
+"0"
+],
+"Number 1": [
+"숫자 1 입력",
+"1"
+],
+"Number 2": [
+"숫자 2 입력",
+"2"
+],
+"Number 3": [
+"숫자 3 입력",
+"3"
+],
+"Number 4": [
+"숫자 4 입력",
+"4"
+],
+"Number 5": [
+"숫자 5 입력",
+"5"
+],
+"Number 6": [
+"숫자 6 입력",
+"6"
+],
+"Number 7": [
+"숫자 7 입력",
+"7"
+],
+"Number 8": [
+"숫자 8 입력",
+"8"
+],
+"Number 9": [
+"숫자 9 입력",
+"9"
 ]
 }

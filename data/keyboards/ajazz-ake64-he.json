@@ -1,0 +1,44 @@
+{
+ "id": "ajazz-ake64-he",
+ "brand": "黑爵",
+ "brandEn": "Ajazz",
+ "name": "黑爵 AKE64 HE",
+ "nameEn": "Ajazz AKE64 HE",
+ "aliases": ["黑爵AKE64HE","AKE64 磁轴"],
+ "type": "magnetic",
+ "layout": "60",
+ "keys": 64,
+ "knob": false,
+ "rows": [
+  [["Esc",1,"Escape"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"]],
+  [["Shift",2,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",1,"ShiftRight"],["↑",1,"ArrowUp"],["Del",1,"Delete"]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1,"AltRight"],["Fn",1,"Fn"],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"]]
+ ],
+ "usb": [],
+ "variants": "有线磁轴 RGB，64 键。",
+ "combos": [
+  {"k":["Backslash"],"fn":true,"hold":0,"g":"light","t":"切换背光灯效","tEn":"Next effect","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowUp"],"fn":true,"hold":0,"g":"light","t":"背光调亮","tEn":"Backlight brighter","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowDown"],"fn":true,"hold":0,"g":"light","t":"背光调暗","tEn":"Backlight dimmer","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowLeft"],"fn":true,"hold":0,"g":"light","t":"换灯效方向","tEn":"Effect direction","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowRight"],"fn":true,"hold":0,"g":"light","t":"换背光颜色","tEn":"Backlight color","danger":false,"src":[0],"sure":"manual"},
+  {"k":["BracketLeft"],"fn":true,"hold":0,"g":"light","t":"灯效减慢","tEn":"Effect slower","danger":false,"src":[0],"sure":"manual"},
+  {"k":["BracketRight"],"fn":true,"hold":0,"g":"light","t":"灯效加快","tEn":"Effect faster","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyX"],"fn":true,"hold":0,"g":"light","t":"开关背光","tEn":"Toggle backlight","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Space"],"fn":true,"hold":3,"g":"sys","t":"恢复出厂设置","tEn":"Factory reset","danger":true,"src":[0],"sure":"manual"},
+  {"k":["Digit1","Digit2","Digit3","Digit4","Digit5","Digit6","Digit7","Digit8","Digit9","Digit0","Minus","Equal"],"fn":true,"hold":0,"g":"other","t":"输出 F1–F12","tEn":"F1–F12","danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["Escape"],"fn":true,"hold":0,"g":"other","t":"输入 `","tEn":"Type `","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ShiftLeft","Escape"],"fn":true,"hold":0,"g":"other","t":"输入 ~","tEn":"Type ~","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyZ"],"fn":true,"hold":5,"g":"sys","t":"打开网页驱动","tEn":"Open web driver","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlLeft"],"fn":true,"hold":0,"g":"sys","t":"数字行变F键","tEn":"Number row as F keys","danger":false,"src":[0],"sure":"manual"},
+  {"k":["MetaLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定 Win 键","tEn":"Lock Win key","danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://25789609.s21i.faiusr.com/61/ABUIABA9GAAgyuzp2AYogLGGgwY.pdf","kind":"official-manual","note":"黑爵官网说明书「AKE64 HE」"},
+  {"url":"https://www.a-jazz.com/h-col-102.html","kind":"official-page","note":"黑爵官网说明书列表"}
+ ],
+ "conflicts": [],
+ "unknown": ["说明书没写切 Win/Mac 的组合键","没看到官方实物图，配色是中性的白灰","USB 编号没有查到公开出处"]
+}

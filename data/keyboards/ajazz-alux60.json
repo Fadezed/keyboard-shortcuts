@@ -1,0 +1,53 @@
+{
+ "id": "ajazz-alux60",
+ "brand": "黑爵",
+ "brandEn": "Ajazz",
+ "name": "黑爵 ALUX60",
+ "nameEn": "Ajazz ALUX60",
+ "aliases": ["黑爵ALUX60","ALUX60 TITAN","ALUX60 磁轴"],
+ "type": "magnetic",
+ "layout": "60",
+ "keys": 61,
+ "knob": false,
+ "rows": [
+  [["Esc",1,"Escape"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",2.75,"ShiftRight"]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1.25,"AltRight"],["Menu",1.25,"ContextMenu"],["Ctrl",1.25,"ControlRight"],["Fn",1.25,"Fn"]]
+ ],
+ "usb": [],
+ "modes": [{"id":"rgb","label":"RGB / TITAN 版"},{"id":"nbl","label":"无光版"}],
+ "variants": "有线磁轴，61 键，铝外壳，有 RGB、无光和 TITAN 三版。Win/Mac 用 Fn+S / Fn+A 切换。",
+ "combos": [
+  {"k":["Backslash"],"fn":true,"hold":0,"g":"light","t":"切换背光灯效","tEn":"Next effect","modes":["rgb"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Quote"],"fn":true,"hold":0,"g":"light","t":"背光调亮","tEn":"Backlight brighter","modes":["rgb"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Semicolon"],"fn":true,"hold":0,"g":"light","t":"背光调暗","tEn":"Backlight dimmer","modes":["rgb"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Comma"],"fn":true,"hold":0,"g":"light","t":"换灯效方向","tEn":"Effect direction","modes":["rgb"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Period"],"fn":true,"hold":0,"g":"light","t":"换背光颜色","tEn":"Backlight color","modes":["rgb"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["BracketLeft"],"fn":true,"hold":0,"g":"light","t":"灯效减慢","tEn":"Effect slower","modes":["rgb"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["BracketRight"],"fn":true,"hold":0,"g":"light","t":"灯效加快","tEn":"Effect faster","modes":["rgb"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyX"],"fn":true,"hold":0,"g":"light","t":"开关背光","tEn":"Toggle backlight","modes":["rgb"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Space"],"fn":true,"hold":3,"g":"sys","t":"恢复出厂设置","tEn":"Factory reset","modes":["rgb","nbl"],"danger":true,"src":[0],"sure":"manual"},
+  {"k":["Digit1","Digit2","Digit3","Digit4","Digit5","Digit6","Digit7","Digit8","Digit9","Digit0","Minus","Equal"],"fn":true,"hold":0,"g":"other","t":"输出 F1–F12","tEn":"F1–F12","modes":["rgb","nbl"],"danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["Escape"],"fn":true,"hold":0,"g":"other","t":"输入 `","tEn":"Type `","modes":["rgb","nbl"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ShiftLeft","Escape"],"fn":true,"hold":0,"g":"other","t":"输入 ~","tEn":"Type ~","modes":["rgb","nbl"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyA"],"fn":true,"hold":0,"g":"sys","t":"切到 Mac","tEn":"Mac mode","modes":["rgb","nbl"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyS"],"fn":true,"hold":0,"g":"sys","t":"切到 Windows","tEn":"Windows mode","modes":["rgb","nbl"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Slash"],"fn":true,"hold":0,"g":"other","t":"方向键 上","tEn":"Arrow up","modes":["rgb","nbl"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["AltRight"],"fn":true,"hold":0,"g":"other","t":"方向键 左","tEn":"Arrow left","modes":["rgb","nbl"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ContextMenu"],"fn":true,"hold":0,"g":"other","t":"方向键 下","tEn":"Arrow down","modes":["rgb","nbl"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlRight"],"fn":true,"hold":0,"g":"other","t":"方向键 右","tEn":"Arrow right","modes":["rgb","nbl"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlLeft"],"fn":true,"hold":0,"g":"sys","t":"数字行变F键","tEn":"Number row as F keys","modes":["rgb","nbl"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["MetaLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定 Win 键","tEn":"Lock Win key","modes":["rgb","nbl"],"danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://25789609.s21i.faiusr.com/61/ABUIABA9GAAgj5noygYojJORnAY.pdf","kind":"official-manual","note":"黑爵官网说明书「ALUX60 磁轴 RGB有线版 中文说明书」"},
+  {"url":"https://25789609.s21i.faiusr.com/61/ABUIABA9GAAgk5noygYokf3C6wU.pdf","kind":"official-manual","note":"黑爵官网说明书「ALUX60 磁轴 无光有线版 中文说明书」"},
+  {"url":"https://25789609.s21i.faiusr.com/61/ABUIABA9GAAgjpnoygYonZveiQU.pdf","kind":"official-manual","note":"黑爵官网说明书「ALUX60 TITAN 中文说明书」"},
+  {"url":"https://www.a-jazz.com/h-col-102.html","kind":"official-page","note":"黑爵官网说明书列表"},
+  {"url":"https://www.a-jazz.com/h-col-163.html","kind":"official-page","note":"黑爵官网键盘目录，实物图"}
+ ],
+ "conflicts": [],
+ "unknown": ["USB 编号没有查到公开出处"]
+}
