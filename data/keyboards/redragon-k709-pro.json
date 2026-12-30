@@ -1,0 +1,42 @@
+{
+ "id": "redragon-k709-pro",
+ "brand": "红龙",
+ "brandEn": "Redragon",
+ "name": "红龙 K709 PRO Nova Pro",
+ "nameEn": "Redragon K709 PRO Nova Pro",
+ "aliases": ["Redragon K709 PRO","K709 PRO","Nova Pro K709"],
+ "type": "mechanical",
+ "layout": "65",
+ "keys": 68,
+ "knob": false,
+ "rows": [
+  [["Esc",1,"Escape"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["",0.25],["Del",1,"Delete"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["",0.25],["`",1,"Backquote"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["",0.25],["PgUp",1,"PageUp"]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",1.75,"ShiftRight"],["",0.25],["↑",1,"ArrowUp"],["PgDn",1,"PageDown"]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1,"AltRight"],["Fn",1,"Fn"],["Ctrl",1,"ControlRight"],["",0.25],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"]]
+ ],
+ "usb": [],
+ "modes": [{"id":"win","label":"Windows"},{"id":"mac","label":"Mac"}],
+ "variants": "本文件对应三模的 K709 PRO（68 键）。键盘左侧有 Win/Mac 开关。有线版 K709 是另一页。",
+ "combos": [
+  {"k":["Digit1","Digit2","Digit3"],"fn":true,"hold":0,"g":"link","t":"切换蓝牙设备","tEn":"Switch BT device","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["Digit1","Digit2","Digit3"],"fn":true,"hold":3,"g":"link","t":"蓝牙配对","tEn":"Pair Bluetooth","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["Digit4"],"fn":true,"hold":3,"g":"link","t":"2.4G配对","tEn":"2.4G pairing","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Comma"],"fn":true,"hold":0,"g":"light","t":"换背光灯效","tEn":"Next backlight effect","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowLeft"],"fn":true,"hold":0,"g":"light","t":"灯效调慢","tEn":"Effect slower","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowRight"],"fn":true,"hold":0,"g":"light","t":"灯效调快","tEn":"Effect faster","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowUp"],"fn":true,"hold":0,"g":"light","t":"背光调亮","tEn":"Backlight brighter","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowDown"],"fn":true,"hold":0,"g":"light","t":"背光调暗","tEn":"Backlight dimmer","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Period"],"fn":true,"hold":0,"g":"light","t":"换背光颜色","tEn":"Backlight color","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Backspace"],"fn":true,"hold":0,"g":"light","t":"自定义灯光 开始/保存","tEn":"Record custom","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["MetaLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定/解锁Win键","tEn":"Lock/unlock Win key","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Escape"],"fn":true,"hold":3,"g":"sys","t":"恢复出厂设置","tEn":"Factory reset","modes":["win","mac"],"danger":true,"src":[0],"sure":"manual"},
+  {"k":["Fn"],"fn":false,"hold":0,"g":"sys","t":"双击：数字行和F1-F12互换","tEn":"Double-tap: F-row lock","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://www.redragonzone.com/fs/show/1762820939980340.pdf","kind":"official-manual","note":"Nova Pro 说明书：连接、灯效、Win/Mac F1-F12"}
+ ],
+ "conflicts": [],
+ "unknown": ["说明书写长按 Fn+Ins 看电量，但这把键盘没有 Ins 键，没有录","双击 Fn 进 F 键状态后的那张 Win/Mac F1-F12 功能表没录：数字键 1、2、3 同时是蓝牙键，说明书没说清实际怎么按","USB VID/PID 没找到可靠出处"]
+}

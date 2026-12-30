@@ -1,0 +1,38 @@
+{
+ "id": "rk-n99",
+ "brand": "RK",
+ "brandEn": "Royal Kludge",
+ "name": "RK N99",
+ "nameEn": "RK N99",
+ "aliases": ["RK N99","N99","Royal Kludge N99"],
+ "type": "mechanical",
+ "layout": "98",
+ "keys": 98,
+ "knob": true,
+ "rows": [
+  [["Esc",1,"Escape"],["",1],["F1",1,"F1"],["F2",1,"F2"],["F3",1,"F3"],["F4",1,"F4"],["",0.25],["F5",1,"F5"],["F6",1,"F6"],["F7",1,"F7"],["F8",1,"F8"],["",0.25],["F9",1,"F9"],["F10",1,"F10"],["F11",1,"F11"],["F12",1,"F12"],["",0.75],["Del",1,"Delete"],["",0.25],["*",1,"NumpadMultiply"],["/",1,"NumpadDivide"],["",2]],
+  [["`",1,"Backquote"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["",0.25],["Home",1,"Home"],["",0.25],["Num",1,"NumLock"],["-",1,"NumpadSubtract"],["",2]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["",0.25],["PgUp",1,"PageUp"],["",0.25],["7",1,"Numpad7"],["8",1,"Numpad8"],["9",1,"Numpad9"],["+",1,"NumpadAdd"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["",0.25],["PgDn",1,"PageDown"],["",0.25],["4",1,"Numpad4"],["5",1,"Numpad5"],["6",1,"Numpad6"],["",1]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",1.75,"ShiftRight"],["",0.25],["↑",1,"ArrowUp"],["",1.25],["1",1,"Numpad1"],["2",1,"Numpad2"],["3",1,"Numpad3"],["Enter",1,"NumpadEnter"]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1,"AltRight"],["Fn",1,"Fn"],["Ctrl",1,"ControlRight"],["",0.25],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"],["",0.25],["0",2,"Numpad0"],[".",1,"NumpadDecimal"],["",1]]
+ ],
+ "usb": [],
+ "modes": [{"id":"win","label":"Windows"}],
+ "variants": "本文件对应带大旋钮屏的 N99（98 键加旋钮）。旋钮短按进设置菜单、转动选择，平时转动调音量；Win/Mac、蓝牙和灯效在旋钮屏菜单里切换。快捷键表没分系统，本文件按 Windows 记。",
+ "combos": [
+  {"k":["Backslash"],"fn":true,"hold":0,"g":"light","t":"换背光灯效","tEn":"Next backlight effect","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Comma"],"fn":true,"hold":0,"g":"light","t":"换背光颜色","tEn":"Backlight color","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowUp"],"fn":true,"hold":0,"g":"light","t":"背光调亮","tEn":"Backlight brighter","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowDown"],"fn":true,"hold":0,"g":"light","t":"背光调暗","tEn":"Backlight dimmer","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowLeft"],"fn":true,"hold":0,"g":"light","t":"灯效调慢","tEn":"Effect slower","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowRight"],"fn":true,"hold":0,"g":"light","t":"灯效调快","tEn":"Effect faster","modes":["win"],"danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://en.rkgaming.com/media/images/20260512/20260512084509_1698.jpg","kind":"official-page","note":"官网产品详情图：背光组合键和旋钮"},
+  {"url":"https://en.rkgaming.com/product/69/","kind":"official-page","note":"官网产品页：型号"},
+  {"url":"https://en.rkgaming.com/media/images/20260318/20260318110340_4927.png","kind":"official-page","note":"官网产品图：配列"}
+ ],
+ "conflicts": [],
+ "unknown": ["系统切换、连接和 F 区的组合键","USB 和 2.4G 接收器的 VID/PID 没查到可靠来源，连接自动识别用不上"]
+}

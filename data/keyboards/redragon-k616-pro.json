@@ -1,0 +1,49 @@
+{
+ "id": "redragon-k616-pro",
+ "brand": "红龙",
+ "brandEn": "Redragon",
+ "name": "红龙 K616 PRO Fizz Pro",
+ "nameEn": "Redragon K616 PRO Fizz Pro",
+ "aliases": ["Redragon K616","K616 PRO","Fizz Pro K616"],
+ "type": "mechanical",
+ "layout": "60",
+ "keys": 61,
+ "knob": false,
+ "rows": [
+  [["Esc",1,"Escape"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",2.75,"ShiftRight"]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1.25,"AltRight"],["Fn",1.25,"Fn"],["Menu",1.25,"ContextMenu"],["Ctrl",1.25,"ControlRight"]]
+ ],
+ "usb": [],
+ "variants": "本文件对应三模的 K616 Fizz Pro（61 键）。键盘下侧开关选 2.4G / OFF / BT。",
+ "combos": [
+  {"k":["Escape"],"fn":true,"hold":0,"g":"other","t":"输入 ` ~","tEn":"Type ` ~","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit1"],"fn":true,"hold":0,"g":"other","t":"F1","tEn":"F1","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit2"],"fn":true,"hold":0,"g":"other","t":"F2","tEn":"F2","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit3"],"fn":true,"hold":0,"g":"other","t":"F3","tEn":"F3","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit4"],"fn":true,"hold":0,"g":"other","t":"F4","tEn":"F4","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit5"],"fn":true,"hold":0,"g":"other","t":"F5","tEn":"F5","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit6"],"fn":true,"hold":0,"g":"other","t":"F6","tEn":"F6","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit7"],"fn":true,"hold":0,"g":"other","t":"F7","tEn":"F7","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit8"],"fn":true,"hold":0,"g":"other","t":"F8","tEn":"F8","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit9"],"fn":true,"hold":0,"g":"other","t":"F9","tEn":"F9","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit0"],"fn":true,"hold":0,"g":"other","t":"F10","tEn":"F10","danger":false,"src":[0],"sure":"manual"},
+  {"k":["MetaLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定/解锁Win键","tEn":"Lock/unlock Win key","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyQ","KeyW","KeyE"],"fn":true,"hold":0,"g":"link","t":"切换蓝牙设备","tEn":"Switch BT device","danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["KeyR"],"fn":true,"hold":0,"g":"link","t":"切到2.4G","tEn":"Switch to 2.4G","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyP"],"fn":true,"hold":0,"g":"other","t":"PrtSc","tEn":"PrtSc","danger":false,"src":[0],"sure":"manual"},
+  {"k":["BracketLeft"],"fn":true,"hold":0,"g":"other","t":"Home","tEn":"Home","danger":false,"src":[0],"sure":"manual"},
+  {"k":["BracketRight"],"fn":true,"hold":0,"g":"other","t":"End","tEn":"End","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Semicolon"],"fn":true,"hold":0,"g":"other","t":"PgUp","tEn":"PgUp","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Quote"],"fn":true,"hold":0,"g":"other","t":"PgDn","tEn":"PgDn","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Period"],"fn":true,"hold":0,"g":"other","t":"Insert","tEn":"Insert","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Slash"],"fn":true,"hold":0,"g":"other","t":"Delete","tEn":"Delete","danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://www.redragonzone.com/fs/show/1782110555197627.pdf","kind":"official-manual","note":"K616 Fizz Pro 说明书"}
+ ],
+ "conflicts": [],
+ "unknown": ["说明书里要配第二个 Fn（FN2）的组合键（灯效、颜色、亮度、速度、方向键、恢复默认、录灯光）没有录：说明书没画键位，产品图上认不出哪个键是 FN2","USB VID/PID 没找到可靠出处"]
+}

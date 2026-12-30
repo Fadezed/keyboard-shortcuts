@@ -1,0 +1,50 @@
+{
+ "id": "redragon-k631",
+ "brand": "红龙",
+ "brandEn": "Redragon",
+ "name": "红龙 K631 Castor",
+ "nameEn": "Redragon K631 Castor",
+ "aliases": ["Redragon K631","K631 Castor","Castor K631"],
+ "type": "mechanical",
+ "layout": "65",
+ "keys": 68,
+ "knob": false,
+ "rows": [
+  [["Esc",1,"Escape"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["",0.25],["Del",1,"Delete"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["",0.25],["`",1,"Backquote"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["",0.25],["PgUp",1,"PageUp"]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",1.75,"ShiftRight"],["",0.25],["↑",1,"ArrowUp"],["PgDn",1,"PageDown"]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1,"AltRight"],["Fn",1,"Fn"],["Menu",1,"ContextMenu"],["",0.25],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"]]
+ ],
+ "usb": [],
+ "variants": "本文件对应有线的 K631 Castor（68 键）。三模的 K631 PRO 是另一页。",
+ "combos": [
+  {"k":["Digit1","Digit2","Digit3","Digit4","Digit5","Digit6","Digit7","Digit8","Digit9","Digit0","Minus","Equal"],"fn":true,"hold":0,"g":"other","t":"输出 F1–F12","tEn":"F1–F12","danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["Quote"],"fn":true,"hold":0,"g":"other","t":"Insert","tEn":"Insert","danger":false,"src":[0],"sure":"manual"},
+  {"k":["BracketLeft"],"fn":true,"hold":0,"g":"other","t":"Home","tEn":"Home","danger":false,"src":[0],"sure":"manual"},
+  {"k":["BracketRight"],"fn":true,"hold":0,"g":"other","t":"End","tEn":"End","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Semicolon"],"fn":true,"hold":0,"g":"other","t":"PrtSc","tEn":"PrtSc","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyZ"],"fn":true,"hold":0,"g":"media","t":"音量减","tEn":"Volume down","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyX"],"fn":true,"hold":0,"g":"media","t":"音量加","tEn":"Volume up","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyC"],"fn":true,"hold":0,"g":"media","t":"静音","tEn":"Mute","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyV"],"fn":true,"hold":0,"g":"media","t":"停止播放","tEn":"Stop","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyB"],"fn":true,"hold":0,"g":"media","t":"上一曲","tEn":"Previous track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyN"],"fn":true,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play/pause","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyM"],"fn":true,"hold":0,"g":"media","t":"下一曲","tEn":"Next track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Escape"],"fn":true,"hold":3,"g":"sys","t":"恢复出厂设置","tEn":"Factory reset","danger":true,"src":[0],"sure":"manual"},
+  {"k":["PageDown"],"fn":true,"hold":0,"g":"light","t":"换背光灯效","tEn":"Next backlight effect","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowUp"],"fn":true,"hold":0,"g":"light","t":"背光调亮","tEn":"Backlight brighter","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowDown"],"fn":true,"hold":0,"g":"light","t":"背光调暗","tEn":"Backlight dimmer","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Comma"],"fn":true,"hold":0,"g":"light","t":"灯效调慢","tEn":"Effect slower","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Period"],"fn":true,"hold":0,"g":"light","t":"灯效调快","tEn":"Effect faster","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Backspace"],"fn":true,"hold":0,"g":"light","t":"关掉背光","tEn":"Backlight off","danger":false,"src":[0],"sure":"manual"},
+  {"k":["MetaLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定/解锁Win键","tEn":"Lock/unlock Win key","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Tab"],"fn":true,"hold":0,"g":"light","t":"自定义灯光 开始/保存","tEn":"Record custom","danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://www.redragonzone.com/fs/show/1766198169219743.pdf","kind":"official-manual","note":"K631 说明书：组合键、灯效"},
+  {"url":"https://www.redragonzone.com/","kind":"official-page","note":"产品图（资料库编号 814）：→ 上的换颜色图标"}
+ ],
+ "conflicts": [],
+ "unknown": ["USB VID/PID 没找到可靠出处"]
+}

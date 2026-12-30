@@ -4,7 +4,7 @@
   "brandEn": "Akko",
   "name": "Akko 5108 V5",
   "nameEn": "Akko 5108 V5",
-  "aliases": ["5108 V5","Akko 5108 V5","5108V5"],
+  "aliases": ["5108 V5","Akko 5108 V5","5108V5","MG108B V2","Akko MG108B V2","MonsGeek MG108B V2"],
   "type": "mechanical",
   "layout": "100",
   "keys": 108,
@@ -19,7 +19,7 @@
   ],
   "usb": [],
   "modes": [{"id":"win","label":"Windows"},{"id":"mac","label":"Mac"}],
-  "variants": "本文件是 5108 V5 机械轴、美式 108 键。5108 V5 HE 磁轴版、5108B Plus、5108S、ISO 键位的都不适用。Win/Mac 和有线、2.4G、蓝牙都靠键盘背面的两个拨动开关切；先拨到蓝牙或 2.4G，再按对应的组合键。查电量也要在无线模式下按。只有有线的版本长按 Fn+O 切系统。联名款键帽图案不同，官网给的是同一本说明书。",
+  "variants": "本文件是 5108 V5 机械轴、美式 108 键。5108 V5 HE 磁轴版、5108B Plus、5108S、ISO 键位的都不适用。Win/Mac 和有线、2.4G、蓝牙都靠键盘背面的两个拨动开关切；先拨到蓝牙或 2.4G，再按对应的组合键。查电量也要在无线模式下按。只有有线的版本长按 Fn+O 切系统。联名款键帽图案不同，官网给的是同一本说明书。MG108B V2 用的是同一张说明书（标题写 5108 V5 | MG108B V2）。",
   "combos": [
     {"k":["F1"],"fn":true,"hold":0,"g":"other","t":"打开我的电脑","tEn":"My Computer","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
     {"k":["F2"],"fn":true,"hold":0,"g":"other","t":"打开邮箱","tEn":"Mail","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
@@ -73,7 +73,8 @@
     {"url":"https://file.akkogear.com/5108_V5.pdf","kind":"official-manual","note":"5108 V5 机械键盘说明书"},
     {"url":"https://en.akkogear.com/product/hatsune-miku-5108-v5-mechanical-keyboard/","kind":"official-page","note":"产品页：键位，小键盘上方印着静音、音量减、音量加"},
     {"url":"https://en.akkogear.com/product/bun-wonderland-5108-v5-mechanical-keyboard/","kind":"official-page","note":"产品页：配色"},
-    {"url":"https://file.akkogear.com/Akko-MOD007-V5-HE-User-Manual.pdf","kind":"official-manual","note":"同系列文字版说明书，用来对照图标"}
+    {"url":"https://file.akkogear.com/Akko-MOD007-V5-HE-User-Manual.pdf","kind":"official-manual","note":"同系列文字版说明书，用来对照图标"},
+  {"url":"https://file.akkogear.com/MG108BV2.pdf","kind":"official-manual","note":"MG108B V2 说明书：和 5108 V5 同一张键表"}
   ],
   "conflicts": [],
   "unknown": ["这本说明书只画图标，功能名对照同系列 MOD007 V5 说明书的文字版写","Mac 那一列印的是 Fn+F1 这种要按 Fn 的写法，照着记；同系列 5075 V5、5087 V5 印的是直接按 F1","配对说明书只写长按，没写几秒","小键盘上方第一颗键印的是图案，说明书也没标，画成 ●，按下去是什么没核实","Fn 第二层里有什么功能，说明书没写","右 Ctrl 变菜单键只画了四格图标，功能名照 Akko 3068B、MU01 说明书的文字写；说明书没分 Windows 和 Mac 写右 Ctrl 变菜单键，两边都列了","没有可靠出处的 USB 编号"]

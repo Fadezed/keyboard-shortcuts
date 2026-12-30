@@ -79,7 +79,8 @@
   {"url":"https://www.aulastar.com/faq/496.html","kind":"official-page","note":"F75 FAQ：蓝牙、2.4G 配对"},
   {"url":"http://www.kjjw.cc/aula-f75/","kind":"third-party","note":"快捷键网 F75 表格，作旁证"},
   {"url":"https://github.com/veekk/openaula","kind":"third-party","note":"Linux 工具 README 记录的 USB ID 和名称"},
-  {"url":"https://www.aulastar.com/uploads/soft/20261029/1-26102Z9430HU.pdf","kind":"official-manual","note":"F75 FN CTRL 版说明书：空格右边是 Fn、Ctrl，组合键图和标准版一致"}
+  {"url":"https://www.aulastar.com/uploads/soft/20261029/1-26102Z9430HU.pdf","kind":"official-manual","note":"F75 FN CTRL 版说明书：空格右边是 Fn、Ctrl，组合键图和标准版一致"},
+  {"url": "https://www.aulastar.com/uploads/soft/20261029/1-26102Z94255608.pdf", "kind": "official-manual", "note": "F75 AIT+FN 版多语种说明书：组合键图与本文件一致"}
  ],
  "conflicts": ["恢复出厂长按时长：官网韩文说明书写 3 秒，官网 F75 FAQ 写 5 秒（本文件只记长按）","换灯效：官方和快捷键网是 Fn+\\；搜索摘要里有一份第三方说明书写 Fn+V（原页面拒绝脚本访问，没打开核实）","Fn+R 切 iOS：快捷键网和 aulatechstore.com 有写；官方单张说明和韩文说明书只列了安卓、Windows、Mac","Fn+旋钮：英文说明写切换旋钮模式，韩文说明书写换灯效（第二组）"],
  "unknown": ["安卓模式下的 F1–F12 说明书另有一张表，没有录", "其他配色或固件批次是否另有差异","有线模式是否有 Fn 组合键（官方只写拨开关到中间）"]

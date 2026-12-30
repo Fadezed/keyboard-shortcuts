@@ -6598,5 +6598,529 @@
 "Recent apps": [
 "最近使ったアプリ",
 "最近のアプリ"
+],
+"Favorites": [
+"お気に入りを開く",
+"お気に入り"
+],
+"Restore and re-pair": [
+"初期設定に戻して再ペアリング",
+"初期化 再接続"
+],
+"Light position/off": [
+"点灯する場所を切り替える/消灯",
+"点灯 場所"
+],
+"SparkLink driver (Max)": [
+"SparkLinkのWebドライバーを開く（Max）",
+"ドライバー"
+],
+"SparkLink driver (Ultra)": [
+"SparkLinkのWebドライバーを開く（Ultra）",
+"ドライバー"
+],
+"Matrix display on/off": [
+"ドットマトリクスのオン/オフ",
+"ドット 切替"
+],
+"Matrix color": [
+"ドットマトリクスの色を切り替える",
+"ドット 色"
+],
+"Matrix mode": [
+"ドットマトリクスのモードを切り替える",
+"ドット モード"
+],
+"Key calibration": [
+"キーをキャリブレーションする",
+"キー 校正"
+],
+"Edge light effect": [
+"外周ライトのエフェクトを切り替える",
+"外周 効果"
+],
+"Edge light speed": [
+"外周ライトの速度を切り替える",
+"外周 速度"
+],
+"Edge light brightness": [
+"外周ライトの明るさを切り替える",
+"外周 明るさ"
+],
+"Edge light color": [
+"外周ライトの色を切り替える",
+"外周 色"
+],
+"Swap arrows and WASD": [
+"矢印キーとWASDを入れ替える",
+"WASD 矢印"
+],
+"Preset effect group": [
+"プリセットのライトエフェクトを切り替える",
+"効果 グループ"
+],
+"Arrow keys without Fn": [
+"Fnなしで矢印キーを使う",
+"矢印 固定"
+],
+"Number row / F-keys": [
+"数字キー列とFキー列を切り替える",
+"数字 Fキー"
+],
+"Swap Win and Alt": [
+"WinキーとAltキーを入れ替える",
+"Win/Alt 入替"
+],
+"Side light off": [
+"サイドライトを消す",
+"サイド 消灯"
+],
+"Ambient bar effect": [
+"ライトバーのエフェクトを切り替える",
+"バー 効果"
+],
+"Ambient bar bright": [
+"ライトバーの明るさを切り替える",
+"バー 明るさ"
+],
+"Next GIF effect": [
+"GIFアニメーションを切り替える",
+"GIF 切替"
+],
+"Side light block color": [
+"ライトバーの色ブロックの色を切り替える",
+"ブロック 色"
+],
+"Matrix test mode on/off": [
+"ドットマトリクスのテストモードのオン/オフ",
+"ドット テスト"
+],
+"Matrix test color": [
+"ドットマトリクスのテスト色を切り替える",
+"テスト 色"
+],
+"Matrix brighter": [
+"ドットマトリクスを明るくする",
+"ドット 明るく"
+],
+"Matrix dimmer": [
+"ドットマトリクスを暗くする",
+"ドット 暗く"
+],
+"Matrix faster": [
+"ドットマトリクスの動きを速くする",
+"ドット 速く"
+],
+"Matrix slower": [
+"ドットマトリクスの動きを遅くする",
+"ドット 遅く"
+],
+"Wheel light effect": [
+"ホイールライトのエフェクトを切り替える",
+"ホイール 効果"
+],
+"Wheel light speed": [
+"ホイールライトの速度を切り替える",
+"ホイール 速度"
+],
+"Wheel light brightness": [
+"ホイールライトの明るさを切り替える",
+"ホイール 明るさ"
+],
+"Wheel light color": [
+"ホイールライトの色を切り替える",
+"ホイール 色"
+],
+"Polling rate 1K/4K/8K": [
+"ポーリングレートを1K/4K/8Kで切り替える",
+"1K/4K/8K"
+],
+"RGB color test": [
+"RGBの色をテストする",
+"RGB テスト"
+],
+"Backlight + lightbox on/off": [
+"バックライトとライトボックスのオン/オフ",
+"全照明 切替"
+],
+"Custom lighting edit": [
+"カスタムライトを編集する",
+"ライト 編集"
+],
+"Restore default lighting": [
+"ライトの設定を初期状態に戻す",
+"ライト 初期化"
+],
+"Previous / game light 1": [
+"前の曲/ゲームライト1",
+"前の曲/ゲーム1"
+],
+"Next / game light 2": [
+"次の曲/ゲームライト2",
+"次の曲/ゲーム2"
+],
+"Win11 / firmware lighting": [
+"Win11のライト制御と本体ライトを切り替える",
+"Win11 照明"
+],
+"Display page up/left": [
+"キーボードのディスプレイで前のページに移動",
+"前ページ"
+],
+"Display page down/right": [
+"キーボードのディスプレイで次のページに移動",
+"次ページ"
+],
+"Restart display": [
+"キーボードのディスプレイを再起動",
+"画面 再起動"
+],
+"Reset display to factory": [
+"キーボードのディスプレイを初期化",
+"画面 初期化"
+],
+"Display backlight brighter": [
+"キーボードのディスプレイを明るくする",
+"画面 明るく"
+],
+"Display backlight dimmer": [
+"キーボードのディスプレイを暗くする",
+"画面 暗く"
+],
+"Motion wake on/off": [
+"動きによる復帰のオン/オフ",
+"動き 復帰"
+],
+"Charging indicator on/off": [
+"充電インジケーターのオン/オフ",
+"充電 表示"
+],
+"6-key/N-key rollover": [
+"6キー/Nキーロールオーバーを切り替える",
+"6KRO/NKRO"
+],
+"Battery powered mode": [
+"バッテリー駆動モード",
+"電池 モード"
+],
+"Screen menu up": [
+"画面メニューで上へ",
+"メニュー 上"
+],
+"Screen menu down": [
+"画面メニューで下へ",
+"メニュー 下"
+],
+"Screen menu OK / back": [
+"画面メニューで決定/戻る",
+"決定/戻る"
+],
+"Record M keys": [
+"Mキーのマクロを記録",
+"M 記録"
+],
+"Previous / macro 1": [
+"前の曲/マクロ1",
+"前の曲/M1"
+],
+"Play / macro 2": [
+"再生・一時停止/マクロ2",
+"再生/M2"
+],
+"Next / macro 3": [
+"次の曲/マクロ3",
+"次の曲/M3"
+],
+"Solid / breathe / pulse": [
+"点灯/ブリージング/パルスを切り替える",
+"点灯 切替"
+],
+"Brightness / rate +": [
+"明るさ/速さを上げる",
+"明/速 +"
+],
+"Brightness / rate -": [
+"明るさ/速さを下げる",
+"明/速 -"
+],
+"Solid / breathe / beat": [
+"点灯/ブリージング/鼓動を切り替える",
+"点灯 切替"
+],
+"Game light zones 1–8": [
+"ゲーム別ライト1–8",
+"ゲーム 1–8"
+],
+"Light test mode": [
+"ライトのテストモード",
+"ライト テスト"
+],
+"Sound light color": [
+"音楽連動ライトの色を切り替える",
+"音楽 色"
+],
+"Sound light mode": [
+"音楽連動ライトのモードを切り替える",
+"音楽 モード"
+],
+"Sound light on/off": [
+"音楽連動ライトのオン/オフ",
+"音楽 切替"
+],
+"GIF effect on/off": [
+"GIFライトエフェクトのオン/オフ",
+"GIF 切替"
+],
+"Switch wake mode": [
+"スリープからの復帰方法を切り替える",
+"復帰 方法"
+],
+"Dynamic RGB color": [
+"動くRGBの色を切り替える",
+"RGB 色"
+],
+"Swap wheel function": [
+"ホイールの操作を音量/画面メニューで切り替える",
+"ホイール 切替"
+],
+"Bluetooth 4": [
+"Bluetooth 4 に切り替える",
+"Bluetooth 4"
+],
+"Gaming light preset": [
+"ゲーム用ライトのプリセット",
+"ゲーム灯"
+],
+"Clear all macros": [
+"すべてのマクロを消去",
+"マクロ全消"
+],
+"Voice input": [
+"音声入力",
+"音声入力"
+],
+"Delete this macro": [
+"このキーのマクロを削除",
+"マクロ削除"
+],
+"Delete custom lights": [
+"カスタムライトをすべて削除",
+"ライト削除"
+],
+"Numpad *": [
+"テンキーの *",
+"テンキー*"
+],
+"Numpad /": [
+"テンキーの /",
+"テンキー/"
+],
+"All lights white": [
+"ライトをすべて白にする",
+"全白"
+],
+"Play macro G1–G6": [
+"マクロ G1–G6 を再生",
+"マクロ再生"
+],
+"Knob: backlight mode": [
+"ノブをバックライト調整に切り替え",
+"ノブ:ライト"
+],
+"Double-tap: F-row lock": [
+"2回押し：数字列と F1–F12 を切り替え",
+"F列切替"
+],
+"Custom light mode": [
+"カスタムライトモード",
+"カスタム灯"
+],
+"Knob: volume, press mute": [
+"ノブ：音量、押すとミュート",
+"音量/消音"
+],
+"Knob: volume, press menu": [
+"ノブ：音量、押すと画面メニュー",
+"音量/メニュー"
+],
+"F1–F10": [
+"F1–F10",
+"F1–F10"
+],
+"Anti-sleep on/off (2.4G only)": [
+"スリープ防止のオン/オフ（2.4Gのみ）",
+"スリープ防止"
+],
+"Win / Android": [
+"Windows/Androidモード",
+"Win/And"
+],
+"Pick a preset effect": [
+"プリセット発光を選ぶ",
+"発光選択"
+],
+"Office": [
+"Officeを開く",
+"Office"
+],
+"AI Copilot": [
+"AI Copilotを開く",
+"Copilot"
+],
+"Lock screen (Android / iOS)": [
+"画面ロック（Android/iOS）",
+"画面ロック"
+],
+"Polling rate 125–1000 Hz": [
+"ポーリングレートを 125〜1000Hz で切り替える",
+"レート"
+],
+"Open mail app": [
+"メールソフトを起動",
+"メール"
+],
+"Windows / Command": [
+"Windows / Command キー",
+"Win/Cmd"
+],
+"Open calculator": [
+"電卓を起動",
+"電卓"
+],
+"Stop playback": [
+"再生を停止",
+"停止"
+],
+"Swap Ctrl/Caps Lock": [
+"Ctrl と Caps Lock を入れ替える",
+"Ctrl入替"
+],
+"Shift": [
+"Shift キー",
+"Shift"
+],
+"Toggle key lock": [
+"キーロックの有効/無効",
+"キーロック"
+],
+"LED brightness (3 levels)": [
+"LED の明るさ（3段階）",
+"LED明るさ"
+],
+"Actuation point (3 levels)": [
+"オン位置を調整（3段階）",
+"APC"
+],
+"Control": [
+"Ctrl キー",
+"Ctrl"
+],
+"LED colour": [
+"LED の色を変更",
+"LED色"
+],
+"Save settings": [
+"現在の設定を保存",
+"設定保存"
+],
+"Open media player": [
+"メディアプレイヤーを起動",
+"プレイヤー"
+],
+"Help": [
+"Help キー",
+"Help"
+],
+"Delete (backspace)": [
+"Delete（後退削除）",
+"Delete"
+],
+"F14": [
+"F14",
+"F14"
+],
+"F15": [
+"F15",
+"F15"
+],
+"Battery level / charging light": [
+"バッテリー残量を表示/充電中のライトを切り替える",
+"残量 表示"
+],
+"2.4G connection": [
+"2.4G で接続",
+"2.4G 接続"
+],
+"Pair/switch BT device": [
+"Bluetooth 機器のペアリング/切り替え",
+"BT 機器"
+],
+"Swap number and F row": [
+"数字キー列と F キー列を入れ替える",
+"数字/F"
+],
+"GIF lighting on/off": [
+"GIF ライト効果のオン/オフ",
+"GIF 灯り"
+],
+"Cycle RGB effects": [
+"RGB ライト効果を順に切り替える",
+"RGB 効果"
+],
+"BT device 3": [
+"Bluetooth 機器 3",
+"BT 3"
+],
+"Switch operating system": [
+"OS を切り替える",
+"OS 切替"
+],
+"Wired USB": [
+"USB 有線接続に切り替える",
+"USB 有線"
+],
+"Lightbar color / off": [
+"ライトバーの色を切り替える/消す",
+"バー 色"
+],
+"Adjust breathing speed": [
+"呼吸の速さを調整する",
+"呼吸 速度"
+],
+"Side light single color": [
+"サイドライトの単色を切り替える",
+"サイド 単色"
+],
+"Lower side light effect": [
+"下側のサイドライトのエフェクトを切り替える",
+"下灯 効果"
+],
+"Upper side light color": [
+"上側のサイドライトの色を切り替える",
+"上灯 色"
+],
+"Lower side light color": [
+"下側のサイドライトの色を切り替える",
+"下灯 色"
+],
+"Custom backlight slot": [
+"カスタムバックライトに切り替える",
+"自作ライト"
+],
+"Record custom backlight": [
+"カスタムバックライトを記録する",
+"ライト 記録"
+],
+"Pick lighting slot": [
+"カスタム用のライトモードを選ぶ",
+"モード選択"
+],
+"Lower brightness": [
+"明るさを下げる",
+"明るさ−"
+],
+"Raise brightness": [
+"明るさを上げる",
+"明るさ+"
 ]
 }

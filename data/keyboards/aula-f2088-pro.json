@@ -19,12 +19,12 @@
  ],
  "usb": [],
  "modes": [{"id": "office", "label": "办公模式"}, {"id": "game", "label": "游戏模式"}],
- "variants": "本文件是有线、冰蓝光的 F2088 Pro（可拆磁吸上盖）。F2088 是混光、带手托的另一款，F2088 Air 是三模款，都没有按本文件算。右上角旋钮：长按 3 秒切换游戏模式（旋钮亮灯）和办公模式（旋钮不亮）；游戏模式短按换灯效，办公模式短按静音。",
+ "variants": "本文件是有线、冰蓝光、单色或混光的 F2088 Pro（可拆磁吸上盖）。F2088 是混光、带手托的另一款，F2088 Air 是三模款，都没有按本文件算。右上角旋钮：长按 3 秒切换游戏模式（旋钮亮灯）和办公模式（旋钮不亮）；游戏模式短按换灯效，办公模式短按静音。",
  "combos": [
   {"k":["ArrowUp"],"fn":true,"hold":0,"g":"light","t":"背光调亮","tEn":"Brightness up","danger":false,"src":[0,1],"sure":"manual"},
   {"k":["ArrowDown"],"fn":true,"hold":0,"g":"light","t":"背光调暗","tEn":"Brightness down","danger":false,"src":[0,1],"sure":"manual"},
-  {"k":["ArrowRight"],"fn":true,"hold":0,"g":"light","t":"灯效加速","tEn":"Faster effect","danger":false,"src":[0,1],"sure":"manual"},
-  {"k":["ArrowLeft"],"fn":true,"hold":0,"g":"light","t":"灯效减速","tEn":"Slower effect","danger":false,"src":[0,1],"sure":"manual"},
+  {"k":["ArrowRight"],"fn":true,"hold":0,"g":"light","t":"灯效加速","tEn":"Faster effect","danger":false,"src":[0,1,2],"sure":"manual"},
+  {"k":["ArrowLeft"],"fn":true,"hold":0,"g":"light","t":"灯效减速","tEn":"Slower effect","danger":false,"src":[0,1,2],"sure":"manual"},
   {"k":["Escape"],"fn":true,"hold":0,"g":"light","t":"恢复默认灯效","tEn":"Default lighting","danger":false,"src":[0,1],"sure":"manual"},
   {"k":["End"],"fn":true,"hold":0,"g":"light","t":"录制/保存自定义灯","tEn":"Record / save lighting","danger":false,"src":[0,1],"sure":"manual"},
   {"modes":["game"],"k":["M1"],"fn":false,"hold":true,"g":"light","t":"自定义灯效 1","tEn":"Custom effect 1","danger":false,"src":[0,1],"sure":"manual"},
@@ -49,12 +49,14 @@
   {"k":["F11"],"fn":true,"hold":0,"g":"media","t":"音量加","tEn":"Volume up","danger":false,"src":[0,1],"sure":"manual"},
   {"k":["F12"],"fn":true,"hold":0,"g":"sys","t":"锁定/解锁键盘","tEn":"Lock/unlock keyboard","danger":false,"src":[0,1],"sure":"manual"},
   {"k":["PrintScreen"],"fn":true,"hold":0,"g":"sys","t":"切换6键无冲","tEn":"6-key rollover","danger":false,"src":[0,1],"sure":"manual"},
-  {"k":["ScrollLock"],"fn":true,"hold":0,"g":"sys","t":"切换全键无冲","tEn":"N-key rollover","danger":false,"src":[0,1],"sure":"manual"}
+  {"k":["ScrollLock"],"fn":true,"hold":0,"g":"sys","t":"切换全键无冲","tEn":"N-key rollover","danger":false,"src":[0,1],"sure":"manual"},
+  {"k":["MetaLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定Win和菜单键","tEn":"Lock Win & Menu","danger":false,"src":[2],"sure":"manual"}
  ],
  "sources": [
   {"url":"https://item.jd.com/10104572341393.html","kind":"official-page","note":"狼蛛京东旗舰店 F2088Pro 微尘灰有线版详情图：Fn 键表、旋钮和 M1–M3 的用法"},
-  {"url":"https://item.jd.com/10101378404287.html","kind":"official-page","note":"狼蛛京东旗舰店 F2088Pro 主题版详情图，键表相同；另有 F2088 系列对比图"}
+  {"url":"https://item.jd.com/10101378404287.html","kind":"official-page","note":"狼蛛京东旗舰店 F2088Pro 主题版详情图，键表相同；另有 F2088 系列对比图"},
+  {"url":"https://www.aulastar.com/uploads/soft/20250521/1-250521143202246.pdf","kind":"official-manual","note":"F2088 Pro 多语种说明书：双模式、M1–M3、快捷键表（有 Fn+Win 锁键、左右调速方向）"}
  ],
  "conflicts": ["M1–M3 的顺序：详情页文字写“上一首/下一首/播放暂停”，键帽上印的是 M1 上一首、M2 播放暂停、M3 下一首，按键帽写"],
- "unknown": ["USB 编号（插线后的设备名是很多键盘共用的 USB Gaming Keyboard，不拿来认型号）", "有没有锁 Win 键的组合：F2088 有 Fn+Win，Pro 的键表里没写", "详情图只写左右调速度、上下调亮度，没写哪边是加；按右加左减、上加下减写"]
+ "unknown": ["USB 编号（插线后的设备名是很多键盘共用的 USB Gaming Keyboard，不拿来认型号）", "上下键调亮度只见于详情图，没写哪边是加；按上加下减写"]
 }

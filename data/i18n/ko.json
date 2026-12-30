@@ -6598,5 +6598,529 @@
 "Recent apps": [
 "최근 앱",
 "최근 앱"
+],
+"Favorites": [
+"즐겨찾기 열기",
+"즐겨찾기"
+],
+"Restore and re-pair": [
+"초기화 후 다시 페어링",
+"초기화·재연결"
+],
+"Light position/off": [
+"조명 위치 변경/끄기",
+"조명 위치"
+],
+"SparkLink driver (Max)": [
+"SparkLink 웹 드라이버 열기(Max)",
+"드라이버"
+],
+"SparkLink driver (Ultra)": [
+"SparkLink 웹 드라이버 열기(Ultra)",
+"드라이버"
+],
+"Matrix display on/off": [
+"도트 매트릭스 켜기/끄기",
+"도트 켬/끔"
+],
+"Matrix color": [
+"도트 매트릭스 색상 변경",
+"도트 색상"
+],
+"Matrix mode": [
+"도트 매트릭스 모드 변경",
+"도트 모드"
+],
+"Key calibration": [
+"키 보정",
+"키 보정"
+],
+"Edge light effect": [
+"테두리 조명 효과 변경",
+"테두리 효과"
+],
+"Edge light speed": [
+"테두리 조명 속도 변경",
+"테두리 속도"
+],
+"Edge light brightness": [
+"테두리 조명 밝기 변경",
+"테두리 밝기"
+],
+"Edge light color": [
+"테두리 조명 색상 변경",
+"테두리 색상"
+],
+"Swap arrows and WASD": [
+"방향키와 WASD 맞바꾸기",
+"WASD 교환"
+],
+"Preset effect group": [
+"기본 조명 효과 묶음 전환",
+"효과 묶음"
+],
+"Arrow keys without Fn": [
+"Fn 없이 방향키 쓰기",
+"방향키 고정"
+],
+"Number row / F-keys": [
+"숫자 키열/F키열 전환",
+"숫자⇄F키"
+],
+"Swap Win and Alt": [
+"Win 키와 Alt 키 맞바꾸기",
+"Win/Alt 교환"
+],
+"Side light off": [
+"측면 조명 끄기",
+"측면 끄기"
+],
+"Ambient bar effect": [
+"라이트 바 효과 변경",
+"바 효과"
+],
+"Ambient bar bright": [
+"라이트 바 밝기 변경",
+"바 밝기"
+],
+"Next GIF effect": [
+"GIF 효과 변경",
+"GIF 전환"
+],
+"Side light block color": [
+"라이트 바 색 블록 색상 변경",
+"블록 색상"
+],
+"Matrix test mode on/off": [
+"도트 매트릭스 테스트 모드 켜기/끄기",
+"도트 테스트"
+],
+"Matrix test color": [
+"도트 매트릭스 테스트 색상 변경",
+"테스트 색상"
+],
+"Matrix brighter": [
+"도트 매트릭스 밝게",
+"도트 밝게"
+],
+"Matrix dimmer": [
+"도트 매트릭스 어둡게",
+"도트 어둡게"
+],
+"Matrix faster": [
+"도트 매트릭스 빠르게",
+"도트 빠르게"
+],
+"Matrix slower": [
+"도트 매트릭스 느리게",
+"도트 느리게"
+],
+"Wheel light effect": [
+"휠 조명 효과 변경",
+"휠 효과"
+],
+"Wheel light speed": [
+"휠 조명 속도 변경",
+"휠 속도"
+],
+"Wheel light brightness": [
+"휠 조명 밝기 변경",
+"휠 밝기"
+],
+"Wheel light color": [
+"휠 조명 색상 변경",
+"휠 색상"
+],
+"Polling rate 1K/4K/8K": [
+"폴링 레이트 1K/4K/8K 전환",
+"1K/4K/8K"
+],
+"RGB color test": [
+"RGB 색상 테스트",
+"RGB 테스트"
+],
+"Backlight + lightbox on/off": [
+"백라이트와 라이트 박스 켜기/끄기",
+"전체 켬/끔"
+],
+"Custom lighting edit": [
+"사용자 조명 편집",
+"조명 편집"
+],
+"Restore default lighting": [
+"조명 설정 초기화",
+"조명 초기화"
+],
+"Previous / game light 1": [
+"이전 곡/게임 조명 1",
+"이전 곡/게임1"
+],
+"Next / game light 2": [
+"다음 곡/게임 조명 2",
+"다음 곡/게임2"
+],
+"Win11 / firmware lighting": [
+"Win11 조명/펌웨어 조명 전환",
+"Win11 조명"
+],
+"Display page up/left": [
+"미니 화면 이전 페이지",
+"이전 페이지"
+],
+"Display page down/right": [
+"미니 화면 다음 페이지",
+"다음 페이지"
+],
+"Restart display": [
+"미니 화면 다시 시작",
+"화면 재시작"
+],
+"Reset display to factory": [
+"미니 화면 공장 초기화",
+"화면 초기화"
+],
+"Display backlight brighter": [
+"미니 화면 밝게",
+"화면 밝게"
+],
+"Display backlight dimmer": [
+"미니 화면 어둡게",
+"화면 어둡게"
+],
+"Motion wake on/off": [
+"움직임 감지 깨우기 켜기/끄기",
+"움직임 감지"
+],
+"Charging indicator on/off": [
+"충전 표시등 켜기/끄기",
+"충전 표시"
+],
+"6-key/N-key rollover": [
+"6키/무한 동시 입력 전환",
+"6키/무한"
+],
+"Battery powered mode": [
+"배터리 사용 모드",
+"배터리 모드"
+],
+"Screen menu up": [
+"화면 메뉴 위로",
+"메뉴 위"
+],
+"Screen menu down": [
+"화면 메뉴 아래로",
+"메뉴 아래"
+],
+"Screen menu OK / back": [
+"화면 메뉴 확인/뒤로",
+"확인/뒤로"
+],
+"Record M keys": [
+"M 키 매크로 녹화",
+"M 녹화"
+],
+"Previous / macro 1": [
+"이전 곡/매크로 1",
+"이전 곡/M1"
+],
+"Play / macro 2": [
+"재생·일시 정지/매크로 2",
+"재생/M2"
+],
+"Next / macro 3": [
+"다음 곡/매크로 3",
+"다음 곡/M3"
+],
+"Solid / breathe / pulse": [
+"고정/숨쉬기/맥박 전환",
+"조명 전환"
+],
+"Brightness / rate +": [
+"밝기/속도 올리기",
+"밝기/속도 +"
+],
+"Brightness / rate -": [
+"밝기/속도 내리기",
+"밝기/속도 -"
+],
+"Solid / breathe / beat": [
+"고정/숨쉬기/박동 전환",
+"조명 전환"
+],
+"Game light zones 1–8": [
+"게임별 조명 1–8",
+"게임 1–8"
+],
+"Light test mode": [
+"조명 테스트 모드",
+"조명 테스트"
+],
+"Sound light color": [
+"음악 반응 조명 색상 변경",
+"음악 색상"
+],
+"Sound light mode": [
+"음악 반응 조명 모드 변경",
+"음악 모드"
+],
+"Sound light on/off": [
+"음악 반응 조명 켜기/끄기",
+"음악 켬/끔"
+],
+"GIF effect on/off": [
+"GIF 조명 효과 켜기/끄기",
+"GIF 전환"
+],
+"Switch wake mode": [
+"절전 해제 방식 전환",
+"해제 방식"
+],
+"Dynamic RGB color": [
+"동적 RGB 색상 전환",
+"RGB 색상"
+],
+"Swap wheel function": [
+"휠 기능을 음량/화면 메뉴로 전환",
+"휠 전환"
+],
+"Bluetooth 4": [
+"블루투스 4로 전환",
+"블루투스 4"
+],
+"Gaming light preset": [
+"게임 조명 프리셋",
+"게임 조명"
+],
+"Clear all macros": [
+"모든 매크로 지우기",
+"매크로 삭제"
+],
+"Voice input": [
+"음성 입력",
+"음성 입력"
+],
+"Delete this macro": [
+"이 키의 매크로 삭제",
+"매크로 삭제"
+],
+"Delete custom lights": [
+"사용자 조명 모두 삭제",
+"조명 삭제"
+],
+"Numpad *": [
+"숫자 패드 *",
+"숫자 *"
+],
+"Numpad /": [
+"숫자 패드 /",
+"숫자 /"
+],
+"All lights white": [
+"모든 조명 흰색",
+"전체 흰색"
+],
+"Play macro G1–G6": [
+"매크로 G1–G6 재생",
+"매크로 재생"
+],
+"Knob: backlight mode": [
+"노브를 백라이트 조절로 전환",
+"노브: 조명"
+],
+"Double-tap: F-row lock": [
+"두 번 누름: 숫자열과 F1–F12 전환",
+"F열 전환"
+],
+"Custom light mode": [
+"사용자 조명 모드",
+"사용자 조명"
+],
+"Knob: volume, press mute": [
+"노브: 볼륨, 누르면 음소거",
+"볼륨/음소거"
+],
+"Knob: volume, press menu": [
+"노브: 볼륨, 누르면 화면 메뉴",
+"볼륨/메뉴"
+],
+"F1–F10": [
+"F1–F10",
+"F1–F10"
+],
+"Anti-sleep on/off (2.4G only)": [
+"절전 방지 켜기/끄기(2.4G 전용)",
+"절전 방지"
+],
+"Win / Android": [
+"Windows/Android 모드",
+"Win/And"
+],
+"Pick a preset effect": [
+"프리셋 효과 선택",
+"프리셋 효과"
+],
+"Office": [
+"Office 열기",
+"Office"
+],
+"AI Copilot": [
+"AI Copilot 열기",
+"Copilot"
+],
+"Lock screen (Android / iOS)": [
+"화면 잠금(Android/iOS)",
+"화면 잠금"
+],
+"Polling rate 125–1000 Hz": [
+"폴링 레이트 125~1000Hz 전환",
+"폴링 레이트"
+],
+"Open mail app": [
+"메일 프로그램 실행",
+"메일"
+],
+"Windows / Command": [
+"Windows / Command 키",
+"Win/Cmd"
+],
+"Open calculator": [
+"계산기 실행",
+"계산기"
+],
+"Stop playback": [
+"재생 정지",
+"정지"
+],
+"Swap Ctrl/Caps Lock": [
+"Ctrl과 Caps Lock 바꾸기",
+"Ctrl 교체"
+],
+"Shift": [
+"Shift 키",
+"Shift"
+],
+"Toggle key lock": [
+"키 잠금 켜기/끄기",
+"키 잠금"
+],
+"LED brightness (3 levels)": [
+"LED 밝기 (3단계)",
+"LED 밝기"
+],
+"Actuation point (3 levels)": [
+"입력 지점 조정 (3단계)",
+"APC"
+],
+"Control": [
+"Ctrl 키",
+"Ctrl"
+],
+"LED colour": [
+"LED 색 변경",
+"LED 색"
+],
+"Save settings": [
+"현재 설정 저장",
+"설정 저장"
+],
+"Open media player": [
+"미디어 플레이어 실행",
+"플레이어"
+],
+"Help": [
+"Help 키",
+"Help"
+],
+"Delete (backspace)": [
+"Delete (앞 글자 지우기)",
+"Delete"
+],
+"F14": [
+"F14",
+"F14"
+],
+"F15": [
+"F15",
+"F15"
+],
+"Battery level / charging light": [
+"배터리 잔량 보기/충전 조명 전환",
+"배터리"
+],
+"2.4G connection": [
+"2.4G 모드 연결",
+"2.4G 연결"
+],
+"Pair/switch BT device": [
+"블루투스 기기 페어링/전환",
+"BT 기기"
+],
+"Swap number and F row": [
+"숫자 열과 F 열 바꾸기",
+"숫자/F"
+],
+"GIF lighting on/off": [
+"GIF 조명 효과 켜기/끄기",
+"GIF 조명"
+],
+"Cycle RGB effects": [
+"RGB 조명 효과 순환",
+"RGB 효과"
+],
+"BT device 3": [
+"블루투스 기기 3",
+"BT 3"
+],
+"Switch operating system": [
+"운영체제 전환",
+"OS 전환"
+],
+"Wired USB": [
+"USB 유선으로 전환",
+"USB 유선"
+],
+"Lightbar color / off": [
+"라이트바 색상 전환/끄기",
+"바 색상"
+],
+"Adjust breathing speed": [
+"호흡 속도 조절",
+"호흡 속도"
+],
+"Side light single color": [
+"측면 조명 단색 전환",
+"측면 단색"
+],
+"Lower side light effect": [
+"아래 측면 조명 효과 변경",
+"아래 효과"
+],
+"Upper side light color": [
+"위 측면 조명 색상 변경",
+"위 색상"
+],
+"Lower side light color": [
+"아래 측면 조명 색상 변경",
+"아래 색상"
+],
+"Custom backlight slot": [
+"사용자 백라이트로 전환",
+"사용자 조명"
+],
+"Record custom backlight": [
+"사용자 백라이트 녹화",
+"조명 녹화"
+],
+"Pick lighting slot": [
+"사용자 설정용 조명 모드 선택",
+"모드 선택"
+],
+"Lower brightness": [
+"밝기 낮추기",
+"밝기−"
+],
+"Raise brightness": [
+"밝기 높이기",
+"밝기+"
 ]
 }

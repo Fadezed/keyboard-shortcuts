@@ -1,0 +1,51 @@
+{
+ "id": "hhkb-lite2",
+ "brand": "HHKB",
+ "brandEn": "HHKB",
+ "name": "HHKB Lite2",
+ "nameEn": "HHKB Lite2",
+ "aliases": ["Happy Hacking Keyboard Lite2","PD-KB200","PD-KB200B","PD-KB200W"],
+ "type": "membrane",
+ "layout": "60",
+ "keys": 65,
+ "knob": false,
+ "rows": [
+  [["Esc",1,"Escape"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["\\",1,"Backslash"],["`",1,"Backquote"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["Delete",1.5,"Delete"]],
+  [["Control",1.75,"ControlLeft"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Return",2.25,"Enter"]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",1.75,"ShiftRight"],["Fn",1,"Fn"]],
+  [["",1],["Fn",1,"Fn"],["Alt",1,"AltLeft"],["◇",1,"MetaLeft"],["Space",6,"Space"],["◇",1,"MetaRight"],["Alt",1,"AltRight"],["",1],["↑",1,"ArrowUp"],["",1]],
+  [["",12],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"]]
+ ],
+ "usb": [],
+ "fixed": true,
+ "variants": "本文件是 Lite2 英文配列（PD-KB200），薄膜、有线。日文配列（PD-KB220）和 for Mac 版键帽不一样，不要套用。背面 DIP 开关可把 Delete 改成 BS、对调 Alt 和 ◇。",
+ "combos": [
+  {"k":["Digit1","Digit2","Digit3","Digit4","Digit5","Digit6","Digit7","Digit8","Digit9","Digit0","Minus","Equal"],"fn":true,"hold":0,"g":"other","t":"输出 F1–F12","tEn":"F1–F12","danger":false,"src":[1],"sure":"manual","each":true},
+  {"k":["KeyI"],"fn":true,"hold":0,"g":"screen","t":"截屏键","tEn":"Print Screen","danger":false,"src":[1],"sure":"manual"},
+  {"k":["KeyO"],"fn":true,"hold":0,"g":"other","t":"滚动锁定","tEn":"Scroll Lock","danger":false,"src":[1],"sure":"manual"},
+  {"k":["KeyP"],"fn":true,"hold":0,"g":"other","t":"暂停键","tEn":"Pause / Break","danger":false,"src":[1],"sure":"manual"},
+  {"k":["KeyK"],"fn":true,"hold":0,"g":"other","t":"Home","tEn":"Home","danger":false,"src":[1],"sure":"manual"},
+  {"k":["KeyL"],"fn":true,"hold":0,"g":"other","t":"上翻页","tEn":"Page Up","danger":false,"src":[1],"sure":"manual"},
+  {"k":["Comma"],"fn":true,"hold":0,"g":"other","t":"End","tEn":"End","danger":false,"src":[1],"sure":"manual"},
+  {"k":["Period"],"fn":true,"hold":0,"g":"other","t":"下翻页","tEn":"Page Down","danger":false,"src":[1],"sure":"manual"},
+  {"k":["BracketLeft"],"fn":true,"hold":0,"g":"other","t":"方向上","tEn":"Arrow up","danger":false,"src":[1],"sure":"manual"},
+  {"k":["Slash"],"fn":true,"hold":0,"g":"other","t":"方向下","tEn":"Arrow down","danger":false,"src":[1],"sure":"manual"},
+  {"k":["Semicolon"],"fn":true,"hold":0,"g":"other","t":"方向左","tEn":"Arrow left","danger":false,"src":[1],"sure":"manual"},
+  {"k":["Quote"],"fn":true,"hold":0,"g":"other","t":"方向右","tEn":"Arrow right","danger":false,"src":[1],"sure":"manual"},
+  {"k":["Tab"],"fn":true,"hold":0,"g":"other","t":"大写锁定","tEn":"Caps Lock","danger":false,"src":[1],"sure":"manual"},
+  {"k":["ArrowUp"],"fn":true,"hold":0,"g":"other","t":"上翻页","tEn":"Page Up","danger":false,"src":[1],"sure":"manual"},
+  {"k":["ArrowDown"],"fn":true,"hold":0,"g":"other","t":"下翻页","tEn":"Page Down","danger":false,"src":[1],"sure":"manual"},
+  {"k":["ArrowLeft"],"fn":true,"hold":0,"g":"other","t":"Home","tEn":"Home","danger":false,"src":[1],"sure":"manual"},
+  {"k":["ArrowRight"],"fn":true,"hold":0,"g":"other","t":"End","tEn":"End","danger":false,"src":[1],"sure":"manual"},
+  {"k":["Backslash"],"fn":true,"hold":0,"g":"other","t":"插入(Insert)","tEn":"Insert","danger":false,"src":[1],"sure":"manual"},
+  {"k":["Backquote"],"fn":true,"hold":0,"g":"other","t":"向后删除(Del)","tEn":"Forward delete","danger":false,"src":[1],"sure":"manual"},
+  {"k":["Delete"],"fn":true,"hold":0,"g":"other","t":"退格","tEn":"Backspace","danger":false,"src":[1],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://origin.pfultd.com/downloads/hhkb/manual/p1pa50951-0820_04.pdf","kind":"official-manual","note":"Lite2 取扱説明書：缩写含义和 DIP 开关"},
+  {"url":"https://happyhackingkb.com/jp/products/discontinued/hhkb_lite2/","kind":"official-page","note":"官方产品页照片：每个键侧面印的 Fn 功能"}
+ ],
+ "conflicts": [],
+ "unknown": ["没有可靠出处的 VID/PID","组合来自键帽侧面印字（官方照片）；说明书只列缩写的意思，没有逐键的表","Caps Lock 在部分系统下可能还要加 Shift"]
+}

@@ -1,0 +1,47 @@
+{
+ "id": "realforce-r2-pfu-tkl-jp",
+ "brand": "Realforce",
+ "brandEn": "Realforce",
+ "name": "Realforce R2 PFU 版 TKL 日文配列",
+ "nameEn": "Realforce R2 PFU Limited Edition TKL (JIS)",
+ "aliases": ["REALFORCE R2 PFU 日本語配列","R2TLSA-JP4","R2TLSA-JP4-IV","R2TLSA-JP4-BK"],
+ "type": "capacitive",
+ "layout": "80",
+ "keys": 91,
+ "knob": false,
+ "rows": [
+  [["Esc",1,"Escape"],["",1],["F1",1,"F1"],["F2",1,"F2"],["F3",1,"F3"],["F4",1,"F4"],["",0.5],["F5",1,"F5"],["F6",1,"F6"],["F7",1,"F7"],["F8",1,"F8"],["",0.5],["F9",1,"F9"],["F10",1,"F10"],["F11",1,"F11"],["F12",1,"F12"],["",0.25],["PrtSc",1,"PrintScreen"],["ScrLk",1,"ScrollLock"],["Pause",1,"Pause"]],
+  [["E/J",1,"Backquote"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["^",1,"Equal"],["¥",1,"IntlYen"],["Backspace",1,"Backspace"],["",0.25],["Ins",1,"Insert"],["Home",1,"Home"],["PgUp",1,"PageUp"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["@",1,"BracketLeft"],["[",1,"BracketRight"],["",1.5],["",0.25],["Del",1,"Delete"],["End",1,"End"],["PgDn",1,"PageDown"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],[":",1,"Quote"],["]",1,"Backslash"],["Enter",1.25,"Enter"],["",3.25]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["\\",1,"IntlRo"],["Shift",1.75,"ShiftRight"],["",1.25],["↑",1,"ArrowUp"],["",1]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1,"MetaLeft"],["Alt",1.25,"AltLeft"],["無変換",1.25,"NonConvert"],["Space",4.25,"Space"],["変換",1.25,"Convert"],["Kana",1.25,"KanaMode"],["Alt",1.25,"AltRight"],["Fn",1,"Fn"],["Ctrl",1.25,"ControlRight"],["",0.25],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"]]
+ ],
+ "usb": [],
+ "variants": "本文件是 PFU 限定版 R2 无数字键区日文配列（R2TLSA-JP4，91 键，象牙白和黑色）。英文配列另有一页；for Mac 版不要套用。",
+ "combos": [
+  {"k":["F1"],"fn":true,"hold":0,"g":"other","t":"打开浏览器","tEn":"Open web browser","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F2"],"fn":true,"hold":0,"g":"other","t":"打开邮件程序","tEn":"Open mail app","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F3"],"fn":true,"hold":0,"g":"other","t":"打开计算器","tEn":"Open calculator","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F4"],"fn":true,"hold":0,"g":"media","t":"打开媒体播放器","tEn":"Open media player","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F5"],"fn":true,"hold":0,"g":"media","t":"上一首","tEn":"Previous track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F6"],"fn":true,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play/pause","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F7"],"fn":true,"hold":0,"g":"media","t":"下一首","tEn":"Next track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F8"],"fn":true,"hold":0,"g":"media","t":"停止播放","tEn":"Stop playback","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F9"],"fn":true,"hold":0,"g":"sys","t":"保存当前设置","tEn":"Save settings","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F11"],"fn":true,"hold":0,"g":"sys","t":"对调 Ctrl 和 CapsLock","tEn":"Swap Ctrl/Caps Lock","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F12"],"fn":true,"hold":0,"g":"sys","t":"按键锁定开关","tEn":"Toggle key lock","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Insert"],"fn":true,"hold":0,"g":"light","t":"换指示灯颜色","tEn":"LED colour","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Delete"],"fn":true,"hold":0,"g":"light","t":"指示灯亮度(3档)","tEn":"LED brightness (3 levels)","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowLeft"],"fn":true,"hold":0,"g":"media","t":"静音","tEn":"Mute","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowDown"],"fn":true,"hold":0,"g":"media","t":"音量减","tEn":"Volume down","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowRight"],"fn":true,"hold":0,"g":"media","t":"音量加","tEn":"Volume up","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowUp"],"fn":true,"hold":0,"g":"other","t":"调触发点(APC 3档)","tEn":"Actuation point (3 levels)","danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://www.pfu.ricoh.com/rfkeyboard/support/","kind":"official-page","note":"常见问题 Q3：Fn 功能表和方向键侧面的图标"},
+  {"url":"https://www.pfu.ricoh.com/rfkeyboard/","kind":"official-page","note":"官方产品照片：键位和键帽侧面印字"}
+ ],
+ "conflicts": [],
+ "unknown": ["没有可靠出处的 VID/PID","F9 存的是指示灯颜色和亮度、Ctrl/CapsLock 对调、按键锁定、触发点设置","键帽侧面的小键盘数字和菜单图标不是功能表里写的 Fn 组合，没收","按键锁定出厂默认锁的是 Win 键和半角/全角键（说明页注 3）"]
+}

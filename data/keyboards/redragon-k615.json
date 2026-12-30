@@ -1,0 +1,49 @@
+{
+ "id": "redragon-k615",
+ "brand": "红龙",
+ "brandEn": "Redragon",
+ "name": "红龙 K615 Elise",
+ "nameEn": "Redragon K615 Elise",
+ "aliases": ["Redragon K615","K615 Elise","Elise K615"],
+ "type": "mechanical",
+ "layout": "60",
+ "keys": 61,
+ "knob": false,
+ "rows": [
+  [["Esc",1,"Escape"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",2.75,"ShiftRight"]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1.25,"AltRight"],["Fn",1.25,"Fn"],["FN2",1.25,"Fn2"],["Ctrl",1.25,"ControlRight"]]
+ ],
+ "usb": [],
+ "variants": "本文件对应有线的 K615 Elise（61 键，彩虹背光）。右下角有两个功能键，Fn 就是说明书的 FN1，菜单键位置是 FN2。",
+ "combos": [
+  {"k":["Escape"],"fn":true,"hold":0,"g":"other","t":"输入 `","tEn":"Type `","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ShiftLeft","Escape"],"fn":true,"hold":0,"g":"other","t":"输入 ~","tEn":"Type ~","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit1","Digit2","Digit3","Digit4","Digit5","Digit6","Digit7","Digit8","Digit9","Digit0","Minus","Equal"],"fn":true,"hold":0,"g":"other","t":"输出 F1–F12","tEn":"F1–F12","danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["KeyA"],"fn":true,"hold":0,"g":"other","t":"←","tEn":"Left arrow","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyS"],"fn":true,"hold":0,"g":"other","t":"↓","tEn":"Down arrow","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyD"],"fn":true,"hold":0,"g":"other","t":"→","tEn":"Right arrow","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyW"],"fn":true,"hold":0,"g":"other","t":"↑","tEn":"Up arrow","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyP"],"fn":true,"hold":0,"g":"other","t":"PrtSc","tEn":"PrtSc","danger":false,"src":[0],"sure":"manual"},
+  {"k":["BracketLeft"],"fn":true,"hold":0,"g":"other","t":"Home","tEn":"Home","danger":false,"src":[0],"sure":"manual"},
+  {"k":["BracketRight"],"fn":true,"hold":0,"g":"other","t":"End","tEn":"End","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Semicolon"],"fn":true,"hold":0,"g":"other","t":"PgUp","tEn":"PgUp","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Quote"],"fn":true,"hold":0,"g":"other","t":"PgDn","tEn":"PgDn","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Period"],"fn":true,"hold":0,"g":"other","t":"Insert","tEn":"Insert","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Slash"],"fn":true,"hold":0,"g":"other","t":"Delete","tEn":"Delete","danger":false,"src":[0],"sure":"manual"},
+  {"k":["MetaLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定/解锁Win键","tEn":"Lock/unlock Win key","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit9"],"fn":true,"hold":0,"g":"light","t":"换背光灯效","tEn":"Next backlight effect","via":"Fn2","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit0"],"fn":true,"hold":0,"g":"light","t":"关掉背光","tEn":"Backlight off","via":"Fn2","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Minus"],"fn":true,"hold":0,"g":"light","t":"背光调暗","tEn":"Backlight dimmer","via":"Fn2","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Equal"],"fn":true,"hold":0,"g":"light","t":"背光调亮","tEn":"Backlight brighter","via":"Fn2","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Backspace"],"fn":true,"hold":0,"g":"light","t":"开始/保存录灯光","tEn":"Record lighting","via":"Fn2","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Backspace"],"fn":true,"hold":5,"g":"light","t":"删除全部自定义灯光","tEn":"Delete custom lights","danger":true,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://www.redragonzone.com/fs/show/1766125246935145.pdf","kind":"official-manual","note":"Elise Rainbow 说明书：FN1、FN2 组合键、录灯光"}
+ ],
+ "conflicts": ["说明书同时写了 Fn+Esc 输出 ` 和 Fn+Esc 恢复出厂（没写要不要长按），两条撞在一起，按前者录；要恢复出厂试长按 Fn+Esc"],
+ "unknown": ["USB VID/PID 没找到可靠出处"]
+}

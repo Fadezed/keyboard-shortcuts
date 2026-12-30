@@ -1,0 +1,51 @@
+{
+ "id": "cougar-700k",
+ "brand": "骨伽",
+ "brandEn": "Cougar",
+ "name": "骨伽 700K",
+ "nameEn": "Cougar 700K",
+ "aliases": ["Cougar 700K Mechanical"],
+ "type": "mechanical",
+ "layout": "100",
+ "keys": 123,
+ "knob": false,
+ "rows": [
+  [["",2.2],["MR",0.8,"MacroRecord"],["",0.1],["M1",0.8,"M1"],["",0.15],["M2",0.8,"M2"],["",0.15],["M3",0.8,"M3"],["",10.2],["亮度",0.8,"LightKey"],["",0.15],["锁",0.8,"WinLockKey"],["",1.65],["播放",0.8,"MediaPlayPause"],["",0.15],["■",0.8,"MediaStop"],["",0.15],["⏮",0.8,"MediaTrackPrevious"],["",0.15],["⏭",0.8,"MediaTrackNext"],["",0.7]],
+  [["G1",1,"G1"],["",0.25],["Esc",1,"Escape"],["",1],["F1",1,"F1"],["F2",1,"F2"],["F3",1,"F3"],["F4",1,"F4"],["",0.5],["F5",1,"F5"],["F6",1,"F6"],["F7",1,"F7"],["F8",1,"F8"],["",0.5],["F9",1,"F9"],["F10",1,"F10"],["F11",1,"F11"],["F12",1,"F12"],["",0.25],["PrtSc",1,"PrintScreen"],["ScrLk",1,"ScrollLock"],["Pause",1,"Pause"],["",0.25],["静音",1.3,"AudioVolumeMute"],["音量-",1.35,"AudioVolumeDown"],["音量+",1.35,"AudioVolumeUp"]],
+  [["G2",1,"G2"],["",0.25],["`",1,"Backquote"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["",0.25],["Ins",1,"Insert"],["Home",1,"Home"],["PgUp",1,"PageUp"],["",0.25],["Num",1,"NumLock"],["/",1,"NumpadDivide"],["*",1,"NumpadMultiply"],["-",1,"NumpadSubtract"]],
+  [["G3",1,"G3"],["",0.25],["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["",0.25],["Del",1,"Delete"],["End",1,"End"],["PgDn",1,"PageDown"],["",0.25],["7",1,"Numpad7"],["8",1,"Numpad8"],["9",1,"Numpad9"],["+",1,"NumpadAdd"]],
+  [["G4",1,"G4"],["",0.25],["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["",3.25],["",0.25],["4",1,"Numpad4"],["5",1,"Numpad5"],["6",1,"Numpad6"],["",1]],
+  [["G5",1,"G5"],["",0.25],["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",2.75,"ShiftRight"],["",1.25],["↑",1,"ArrowUp"],["",1],["",0.25],["1",1,"Numpad1"],["2",1,"Numpad2"],["3",1,"Numpad3"],["Ent",1,"NumpadEnter"]],
+  [["",1.25],["Ctrl",1.5,"ControlLeft"],["Fn",1.5,"Fn"],["Alt",1.5,"AltLeft"],["Space",2.9,"Space"],["G6",2.6,"G6"],["Alt",1.25,"AltRight"],["Win",1.25,"MetaRight"],["Menu",1.25,"ContextMenu"],["Ctrl",1.25,"ControlRight"],["",0.25],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"],["",0.25],["0",2,"Numpad0"],[".",1,"NumpadDecimal"],["",1]]
+ ],
+ "usb": [],
+ "modes": [{"id":"win","label":"Windows"}],
+ "variants": "本文件是有线机械全尺寸的 700K（Cherry MX），左侧 G1–G5，空格右半截是 G6。700K EVO 是另外的型号。Fn 在左 Ctrl 右边。宏：按 MR，选宏键，输入内容，再按 MR 结束。逐键背光：按 Fn+MR，再按各个键开关它的灯，按 MR 结束。重复率 1x、2x、4x、8x 是每秒 10、20、40、80 个字。",
+ "combos": [
+  {"k":["MediaPlayPause"],"fn":false,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play / pause","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["MediaStop"],"fn":false,"hold":0,"g":"media","t":"停止","tEn":"Stop","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["MediaTrackPrevious"],"fn":false,"hold":0,"g":"media","t":"上一曲","tEn":"Previous track","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["MediaTrackNext"],"fn":false,"hold":0,"g":"media","t":"下一曲","tEn":"Next track","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["AudioVolumeMute"],"fn":false,"hold":0,"g":"media","t":"静音","tEn":"Mute","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["AudioVolumeDown"],"fn":false,"hold":0,"g":"media","t":"音量减","tEn":"Volume down","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["AudioVolumeUp"],"fn":false,"hold":0,"g":"media","t":"音量加","tEn":"Volume up","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["MacroRecord"],"fn":false,"hold":0,"g":"other","t":"录制宏","tEn":"Record macro","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["M1","M2","M3"],"fn":false,"hold":0,"g":"sys","t":"选配置1-3","tEn":"Switch profile 1–3","modes":["win"],"danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["M1","M2","M3"],"fn":true,"hold":0,"g":"sys","t":"恢复这个配置","tEn":"Restore profile","modes":["win"],"danger":true,"src":[0],"sure":"manual","each":true},
+  {"k":["F1"],"fn":true,"hold":0,"g":"sys","t":"按键重复 1 倍速","tEn":"Repeat rate 1x","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F2"],"fn":true,"hold":0,"g":"sys","t":"按键重复 2 倍速","tEn":"Repeat rate 2x","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F3"],"fn":true,"hold":0,"g":"sys","t":"按键重复 4 倍速","tEn":"Repeat rate 4x","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F4"],"fn":true,"hold":0,"g":"sys","t":"重复率8倍","tEn":"Repeat rate 8x","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["LightKey"],"fn":false,"hold":0,"g":"light","t":"循环背光亮度","tEn":"Cycle backlight brightness","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["LightKey"],"fn":true,"hold":0,"g":"light","t":"换灯效","tEn":"Switch lighting effect","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["MacroRecord"],"fn":true,"hold":0,"g":"light","t":"录自定义背光","tEn":"Record custom lighting","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["WinLockKey"],"fn":false,"hold":0,"g":"sys","t":"锁 Win 键","tEn":"Lock Win key","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ScrollLock"],"fn":true,"hold":0,"g":"sys","t":"6 键无冲","tEn":"6-key rollover","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Pause"],"fn":true,"hold":0,"g":"sys","t":"全键无冲","tEn":"N-key rollover","modes":["win"],"danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://cougargaming.com/fileadmin/downloads/USERS_MANUAL/700K.pdf","kind":"official-manual","note":"官方说明书：实物图、独立键、重复率、背光、宏、无冲切换、恢复配置"}
+ ],
+ "conflicts": [],
+ "unknown": ["没有可靠出处的 VID/PID"]
+}

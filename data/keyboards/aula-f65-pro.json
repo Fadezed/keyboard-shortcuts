@@ -1,0 +1,62 @@
+{
+ "id": "aula-f65-pro",
+ "brand": "狼蛛",
+ "brandEn": "AULA",
+ "name": "狼蛛 F65 Pro",
+ "nameEn": "AULA F65 Pro",
+ "aliases": ["AULA F65 Pro","F65 Pro","EPOMAKER x AULA F65 Pro"],
+ "type": "mechanical",
+ "layout": "65",
+ "keys": 66,
+ "knob": true,
+ "rows": [
+  [["Esc",1,"Escape"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["",1]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["Del",1,"Delete"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["PgUp",1,"PageUp"]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",1.75,"ShiftRight"],["↑",1,"ArrowUp"],["PgDn",1,"PageDown"]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1.25,"AltRight"],["Fn",1.25,"Fn"],["",0.5],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"]]
+ ],
+ "usb": [
+  {"vid":null,"pid":null,"productName":"AULA F65 PRO 5.0","via":"bt","source":"https://www.aulastar.com/uploads/soft/20260612/1-26061216241A62.pdf"},
+  {"vid":null,"pid":null,"productName":"AULA F65 PRO 3.0","via":"bt","source":"https://www.aulastar.com/uploads/soft/20260612/1-26061216241A62.pdf"}
+ ],
+ "modes": [{"id":"win","label":"Windows"},{"id":"mac","label":"Mac"}],
+ "variants": "本文件对应 EPOMAKER x AULA F65 Pro（67 键加旋钮）。连接方式用开关选有线、蓝牙或 2.4G。旋钮默认调音量、按下静音；Fn+按旋钮换成 Home 键功能；默认功能下长按 3 秒切换游戏/办公模式（游戏模式转动调亮度、按下换灯效）。旋钮模块可以换成一颗 Home 键。F65 是别的型号。键盘没有单独的 F 区：按 Fn+左 Ctrl 把数字排换成 F1-F12 排以后，Windows 下再按 Fn 加这一排是资源管理器、浏览器、邮箱、计算器、背光亮度和媒体控制；Mac 下直接按是屏幕亮度、切换任务、程序坞、背光亮度和媒体控制。",
+ "combos": [
+  {"k":["Escape"],"fn":true,"hold":0,"g":"sys","t":"恢复默认设置","tEn":"Restore defaults","modes":["win","mac"],"danger":true,"src":[0],"sure":"manual"},
+  {"k":["KeyA"],"fn":true,"hold":0,"g":"sys","t":"切到安卓","tEn":"Android mode","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyS"],"fn":true,"hold":0,"g":"sys","t":"切到 Windows","tEn":"Windows mode","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyD"],"fn":true,"hold":0,"g":"sys","t":"切到 Mac","tEn":"Mac mode","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["MetaLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定/解锁Win键","tEn":"Lock/unlock Win key","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyB"],"fn":true,"hold":0,"g":"link","t":"看电量","tEn":"Battery level","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyK"],"fn":true,"hold":0,"g":"other","t":"Home","tEn":"Home","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyL"],"fn":true,"hold":0,"g":"other","t":"End","tEn":"End","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyU"],"fn":true,"hold":0,"g":"other","t":"PrtSc","tEn":"PrtSc","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyI"],"fn":true,"hold":0,"g":"other","t":"ScrLk","tEn":"ScrLk","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyO"],"fn":true,"hold":0,"g":"other","t":"Pause","tEn":"Pause","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Delete"],"fn":true,"hold":0,"g":"other","t":"Insert","tEn":"Insert","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["PageUp"],"fn":true,"hold":0,"g":"other","t":"输入 `","tEn":"Type `","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["PageDown"],"fn":true,"hold":0,"g":"other","t":"输入 ~","tEn":"Type ~","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Backspace"],"fn":true,"hold":0,"g":"light","t":"开关背光","tEn":"Backlight on/off","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Backslash"],"fn":true,"hold":0,"g":"light","t":"换背光灯效","tEn":"Next backlight effect","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Enter"],"fn":true,"hold":0,"g":"light","t":"换背光颜色","tEn":"Backlight color","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowUp"],"fn":true,"hold":0,"g":"light","t":"背光调亮","tEn":"Backlight brighter","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowDown"],"fn":true,"hold":0,"g":"light","t":"背光调暗","tEn":"Backlight dimmer","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowLeft"],"fn":true,"hold":0,"g":"light","t":"灯效调慢","tEn":"Effect slower","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowRight"],"fn":true,"hold":0,"g":"light","t":"灯效调快","tEn":"Effect faster","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyQ","KeyW","KeyE"],"fn":true,"hold":0,"g":"link","t":"切换蓝牙设备","tEn":"Switch BT device","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["KeyQ","KeyW","KeyE"],"fn":true,"hold":3,"g":"link","t":"蓝牙配对","tEn":"Pair Bluetooth","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["KeyR"],"fn":true,"hold":0,"g":"link","t":"切到2.4G","tEn":"Switch to 2.4G","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyR"],"fn":true,"hold":true,"g":"link","t":"2.4G配对","tEn":"2.4G pairing","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlLeft"],"fn":true,"hold":0,"g":"sys","t":"数字排与F排互换","tEn":"Swap number and F row","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ShiftRight"],"fn":true,"hold":0,"g":"side","t":"换灯条灯效","tEn":"Side light effect","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Comma"],"fn":true,"hold":0,"g":"side","t":"循环灯条速度","tEn":"Cycle side speed","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Period"],"fn":true,"hold":0,"g":"side","t":"循环灯条亮度","tEn":"Cycle side brightness","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Slash"],"fn":true,"hold":0,"g":"side","t":"换灯条颜色","tEn":"Side light color","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://www.aulastar.com/uploads/soft/20260612/1-26061216241A62.pdf","kind":"official-manual","note":"EPOMAKER x AULA F65 Pro 多语种快速指南：组合键表、旋钮、连接"}
+ ],
+ "conflicts": [],
+ "unknown": ["数字排换成 F 排以后的那张功能表只写在本文件的说明里，没按组合键收录","恢复默认设置要不要长按","配色是估的：没有实物图，配列照说明书线稿","USB 和 2.4G 接收器的 VID/PID 没查到可靠来源，连接自动识别用不上"]
+}
