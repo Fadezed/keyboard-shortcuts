@@ -1,0 +1,53 @@
+{
+ "id": "bloody-ms68",
+ "brand": "血手幽灵",
+ "brandEn": "Bloody",
+ "name": "MS68",
+ "nameEn": "Bloody MS68",
+ "aliases": ["Bloody MS68","血手幽灵 MS68","A4Tech Bloody MS68"],
+ "type": "magnetic",
+ "layout": "65",
+ "keys": 68,
+ "knob": false,
+ "rows": [
+  [["Esc",1,"Escape"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["Bloody",1,"BloodyKey"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["Del",1,"Delete"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["PgUp",1,"PageUp"]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",1.75,"ShiftRight"],["↑",1,"ArrowUp"],["PgDn",1,"PageDown"]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1,"AltRight"],["Fn",1,"Fn"],["Ctrl",1,"ControlRight"],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"]]
+ ],
+ "usb": [],
+ "variants": "有线 USB。68 键磁轴键盘。",
+ "combos": [
+  {"k":["Escape"],"fn":true,"hold":0,"g":"other","t":"输入 `","tEn":"Type `","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit1","Digit2","Digit3","Digit4","Digit5","Digit6","Digit7","Digit8","Digit9","Digit0","Minus","Equal"],"fn":true,"hold":0,"g":"other","t":"输出 F1–F12","tEn":"F1–F12","danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["KeyK"],"fn":true,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play/pause","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyL"],"fn":true,"hold":0,"g":"media","t":"静音","tEn":"Mute","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Semicolon"],"fn":true,"hold":0,"g":"media","t":"音量减小","tEn":"Volume down","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Quote"],"fn":true,"hold":0,"g":"media","t":"音量增大","tEn":"Volume up","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyP","BracketLeft","BracketRight"],"fn":true,"hold":0,"g":"other","t":"切换配置","tEn":"Switch profile","danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["Backspace"],"fn":true,"hold":0,"g":"light","t":"自定义游戏灯光","tEn":"Custom game lighting","danger":false,"src":[0],"sure":"manual"},
+  {"k":["BloodyKey"],"fn":false,"hold":0,"g":"light","t":"切换背光灯效","tEn":"Next effect","danger":false,"src":[0],"sure":"manual"},
+  {"k":["BloodyKey"],"fn":true,"hold":0,"g":"sys","t":"打开网页驱动","tEn":"Open web driver","danger":false,"src":[0],"sure":"manual"},
+  {"k":["BloodyKey"],"fn":true,"hold":3,"g":"sys","t":"恢复出厂设置","tEn":"Factory reset","danger":true,"src":[0],"sure":"manual"},
+  {"k":["Delete"],"fn":true,"hold":0,"g":"other","t":"输出 Print Screen","tEn":"Print Screen","danger":false,"src":[0],"sure":"manual"},
+  {"k":["PageUp"],"fn":true,"hold":0,"g":"other","t":"输出 Home","tEn":"Home","danger":false,"src":[0],"sure":"manual"},
+  {"k":["PageDown"],"fn":true,"hold":0,"g":"other","t":"输出 End","tEn":"End","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Enter"],"fn":true,"hold":0,"g":"other","t":"输出 Scroll Lock","tEn":"Scroll Lock","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Period"],"fn":true,"hold":0,"g":"other","t":"输出 Insert","tEn":"Insert","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Slash"],"fn":true,"hold":0,"g":"other","t":"输出 Pause","tEn":"Pause","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ShiftRight"],"fn":true,"hold":0,"g":"light","t":"换背光颜色","tEn":"Backlight color","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowUp"],"fn":true,"hold":0,"g":"light","t":"背光调亮","tEn":"Backlight brighter","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowDown"],"fn":true,"hold":0,"g":"light","t":"背光调暗","tEn":"Backlight dimmer","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowLeft"],"fn":true,"hold":0,"g":"light","t":"灯效减慢","tEn":"Effect slower","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowRight"],"fn":true,"hold":0,"g":"light","t":"灯效加快","tEn":"Effect faster","danger":false,"src":[0],"sure":"manual"},
+  {"k":["MetaLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定 Win 键","tEn":"Lock Win key","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Space"],"fn":true,"hold":0,"g":"other","t":"打开菜单键","tEn":"Menu key","danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://www.bloody.com/en/manuals/pdf/EN/MS68-EN.pdf","kind":"official-manual","note":"血手幽灵官网说明书「MS68-EN」"},
+  {"url":"https://www.bloody.com/en/uploadfile/image/20260806/20260806092025_94473.png","kind":"official-page","note":"官网产品图（认布局和配色）"}
+ ],
+ "conflicts": ["说明书一处写用 Bloody 键切灯效，另一处写「Fn+Shift」，这里按快捷键表：Fn+右 Shift 换颜色"],
+ "unknown": ["USB 编号没有查到公开出处"]
+}

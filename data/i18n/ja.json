@@ -7122,5 +7122,121 @@
 "Raise brightness": [
 "明るさを上げる",
 "明るさ+"
+],
+"Clear lighting setting": [
+"発光設定を消去",
+"発光消去"
+],
+"Previous macro profile": [
+"前のマクロ設定",
+"前の設定"
+],
+"Next macro profile": [
+"次のマクロ設定",
+"次の設定"
+],
+"Switch macro profile": [
+"マクロ設定を切替",
+"マクロ"
+],
+"Switch actuation level": [
+"作動点の段階を切替",
+"作動点"
+],
+"Cycle rapid trigger": [
+"ラピッドトリガー切替",
+"RT切替"
+],
+"Rapid trigger 0.3 mm": [
+"ラピッドトリガー0.3mm",
+"RT 0.3"
+],
+"Rapid trigger 0.8 mm": [
+"ラピッドトリガー0.8mm",
+"RT 0.8"
+],
+"Rapid trigger off": [
+"ラピッドトリガーOFF",
+"RT OFF"
+],
+"Toggle light bar": [
+"ライトバーのオン/オフ",
+"ライトバー"
+],
+"Set auto-fire keys": [
+"自動射撃キーを設定",
+"自動射撃"
+],
+"Set turbo keys": [
+"連射キーを設定",
+"連射設定"
+],
+"Clear auto and turbo keys": [
+"自動射撃と連射を消去",
+"連射消去"
+],
+"Browser home (when locked)": [
+"ブラウザのホーム（ロック時）",
+"ホーム"
+],
+"Lock number row as F keys": [
+"数字キー列を F キーに固定/解除",
+"F固定"
+],
+"Mute (when locked)": [
+"ミュート（ロック時）",
+"ミュート"
+],
+"Next track (when locked)": [
+"次の曲（ロック時）",
+"次の曲"
+],
+"Open My Computer (when locked)": [
+"マイコンピュータを開く（ロック時）",
+"PC"
+],
+"Open calculator (when locked)": [
+"電卓を起動（ロック時）",
+"電卓"
+],
+"Open mail app (when locked)": [
+"メールソフトを起動（ロック時）",
+"メール"
+],
+"Open media player (when locked)": [
+"メディアプレイヤーを起動（ロック時）",
+"プレイヤー"
+],
+"Play/pause (when locked)": [
+"再生/一時停止（ロック時）",
+"再生/停止"
+],
+"Previous track (when locked)": [
+"前の曲（ロック時）",
+"前の曲"
+],
+"Screen brighter (when locked)": [
+"画面を明るく（ロック時）",
+"輝度＋"
+],
+"Screen dimmer (when locked)": [
+"画面を暗く（ロック時）",
+"輝度−"
+],
+"Stop playback (when locked)": [
+"再生を停止（ロック時）",
+"停止"
+],
+"Volume down (when locked)": [
+"音量を下げる（ロック時）",
+"音量−"
+],
+"Volume up (when locked)": [
+"音量を上げる（ロック時）",
+"音量＋"
+],
+"Light bar rhythm mode": [
+"ライトバーのリズムモード",
+"リズム"
 ]
 }
