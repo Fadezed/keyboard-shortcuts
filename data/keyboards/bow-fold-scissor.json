@@ -1,0 +1,57 @@
+{
+ "id": "bow-fold-scissor",
+ "brand": "航世",
+ "brandEn": "BOW",
+ "name": "航世 双折叠剪刀脚键盘",
+ "nameEn": "BOW bi-fold scissor keyboard",
+ "aliases": ["BOW 双折叠剪刀脚键盘","航世双折叠键盘"],
+ "type": "scissor",
+ "layout": "60",
+ "keys": 66,
+ "knob": false,
+ "rows": [
+  [["`",0.85,"Backquote"],["1",0.85,"Digit1"],["2",0.85,"Digit2"],["3",0.85,"Digit3"],["4",0.85,"Digit4"],["5",0.85,"Digit5"],["6",0.85,"Digit6"],["",0.75],["7",0.85,"Digit7"],["8",0.85,"Digit8"],["9",0.85,"Digit9"],["0",0.85,"Digit0"],["-",0.85,"Minus"],["=",0.85,"Equal"],["Del",0.85,"Delete"],["",0.4],["Back",0.85,"Backspace"]],
+  [["Tab",0.75,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1.2,"KeyT"],["",0.75],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",0.75,"BracketLeft"],["]",0.75,"BracketRight"],["\\",0.7,"Backslash"]],
+  [["Caps",1,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",0.95,"KeyG"],["",0.75],["H",1.2,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",0.75,"Semicolon"],["'",0.75,"Quote"],["Enter",1.5,"Enter"]],
+  [["Shift",1.75,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1.2,"KeyV"],["",0.75],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",0.75,"Period"],["↑",0.75,"ArrowUp"],["Shift",1.7,"ShiftRight"]],
+  [["Ctrl",1,"ControlLeft"],["Fn",1,"Fn"],["Win",1,"MetaLeft"],["Alt",1,"AltLeft"],["Space",1.95,"Space"],["",0.75],[" ",2,"Space2"],["Alt",1,"AltRight"],["Ctrl",1,"ControlRight"],["←",0.75,"ArrowLeft"],["↓",0.75,"ArrowDown"],["→",0.75,"ArrowRight"],["/",0.95,"Slash"]]
+ ],
+ "usb": [
+  {"vid":null,"pid":null,"productName":"BOW","via":"bt","source":"官方说明书","shared":true}
+ ],
+ "variants": "三个蓝牙通道，对折，左侧有电源开关和 Connect 键。说明书没写具体型号。配对：先按 Fn+A、S 或 D 打开通道，再按 Connect 键。Windows 下 Fn+Shift 加第一行的键输出 Esc 和 F1–F12。",
+ "combos": [
+  {"k":["Backquote"],"fn":true,"hold":0,"g":"other","t":"打开主页","tEn":"Home page","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit1"],"fn":true,"hold":0,"g":"other","t":"搜索","tEn":"Search","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit2"],"fn":true,"hold":0,"g":"other","t":"全选","tEn":"Select all","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit3"],"fn":true,"hold":0,"g":"other","t":"复制","tEn":"Copy","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit4"],"fn":true,"hold":0,"g":"other","t":"粘贴","tEn":"Paste","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit5"],"fn":true,"hold":0,"g":"other","t":"剪切","tEn":"Cut","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit6"],"fn":true,"hold":0,"g":"media","t":"上一曲","tEn":"Previous track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit7"],"fn":true,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play/pause","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit8"],"fn":true,"hold":0,"g":"media","t":"下一曲","tEn":"Next track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit9"],"fn":true,"hold":0,"g":"media","t":"音量减小","tEn":"Volume down","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit0"],"fn":true,"hold":0,"g":"media","t":"音量增大","tEn":"Volume up","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Minus"],"fn":true,"hold":0,"g":"other","t":"返回","tEn":"Back","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Delete"],"fn":true,"hold":0,"g":"screen","t":"锁屏","tEn":"Lock screen","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlLeft"],"fn":true,"hold":0,"g":"other","t":"屏幕键盘","tEn":"On-screen keyboard","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyQ"],"fn":true,"hold":0,"g":"sys","t":"切到 iOS","tEn":"iOS mode","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyW"],"fn":true,"hold":0,"g":"sys","t":"切到安卓","tEn":"Android mode","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyE"],"fn":true,"hold":0,"g":"sys","t":"切到 Windows","tEn":"Windows mode","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyR"],"fn":true,"hold":0,"g":"sys","t":"切到 Mac","tEn":"Mac mode","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyT"],"fn":true,"hold":0,"g":"sys","t":"切到鸿蒙","tEn":"HarmonyOS mode","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyA"],"fn":true,"hold":0,"g":"link","t":"切到蓝牙1","tEn":"Bluetooth 1","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyS"],"fn":true,"hold":0,"g":"link","t":"切到蓝牙2","tEn":"Bluetooth 2","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyD"],"fn":true,"hold":0,"g":"link","t":"切到蓝牙3","tEn":"Bluetooth 3","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowUp"],"fn":true,"hold":0,"g":"other","t":"输出 Page Up","tEn":"Page Up","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowDown"],"fn":true,"hold":0,"g":"other","t":"输出 Page Down","tEn":"Page Down","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowLeft"],"fn":true,"hold":0,"g":"other","t":"输出 Home","tEn":"Home","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowRight"],"fn":true,"hold":0,"g":"other","t":"输出 End","tEn":"End","danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://www.bow.cn/Upfiles/down/%E5%8F%8C%E6%8A%98%E5%8F%A0%E5%89%AA%E5%88%80%E8%84%9A%E9%94%AE%E7%9B%98%E8%AF%B4%E6%98%8E%E4%B9%A6(1)(1)(2).pdf","kind":"official-manual","note":"航世官网说明书「双折叠剪刀脚键盘说明书(1)(1)(2)」"},
+  {"url":"https://www.bow.cn/download/shuomingshuxiazai.html","kind":"official-page","note":"航世官网说明书下载页"}
+ ],
+ "conflicts": ["返回键（Fn+-）说明书 MacOS 一栏是空的，屏幕键盘（Fn+Ctrl）MacOS 和鸿蒙两栏是空的","Fn+Shift 加数字键输出 Esc、F1–F12 只在 Windows 下有"],
+ "unknown": ["说明书没写型号，官网在售的几款折叠键盘键位都和它对不上","说明书只有线稿，配色是中性的灰"]
+}

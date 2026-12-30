@@ -1,0 +1,50 @@
+{
+ "id": "bow-hb199",
+ "brand": "航世",
+ "brandEn": "BOW",
+ "name": "航世 HB199",
+ "nameEn": "BOW HB199",
+ "aliases": ["BOW HB199","HB199 超薄折叠蓝牙键盘"],
+ "type": "scissor",
+ "layout": "60",
+ "keys": 60,
+ "knob": false,
+ "rows": [
+  [["`",0.9,"Backquote"],["1",0.9,"Digit1"],["2",0.9,"Digit2"],["3",0.9,"Digit3"],["4",0.9,"Digit4"],["5",0.9,"Digit5"],["6",0.9,"Digit6"],["7",0.9,"Digit7"],["8",0.9,"Digit8"],["9",0.9,"Digit9"],["0",0.9,"Digit0"],["-",0.9,"Minus"],["Backspace",1.45,"Backspace"]],
+  [["Tab",0.75,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",0.75,"BracketLeft"],["]",0.75,"BracketRight"]],
+  [["Caps",1,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["Enter",1.25,"Enter"]],
+  [["Shift",1.5,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",0.75,"Comma"],[".",0.75,"Period"],["/",0.75,"Slash"],["Shift",1.5,"ShiftRight"]],
+  [["Ctrl",1,"ControlLeft"],["Fn",1,"Fn"],["Win",1,"MetaLeft"],["Alt",1,"AltLeft"],["Space",4.25,"Space"],["Alt",1,"AltRight"],["←",1,"ArrowLeft"],["↑",0.5,"ArrowUp"],["↓",0.5,"ArrowDown"],["→",1,"ArrowRight"]]
+ ],
+ "usb": [],
+ "variants": "三蓝牙，三折叠。",
+ "combos": [
+  {"k":["Backquote"],"fn":true,"hold":0,"g":"sys","t":"锁定/解锁 Fn","tEn":"Fn lock on/off","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit1"],"fn":true,"hold":0,"g":"screen","t":"屏幕调暗","tEn":"Screen dimmer","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit2"],"fn":true,"hold":0,"g":"screen","t":"屏幕调亮","tEn":"Screen brighter","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit3"],"fn":true,"hold":0,"g":"other","t":"主页面","tEn":"Home screen","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit4"],"fn":true,"hold":0,"g":"other","t":"鼠标右键","tEn":"Mouse right click","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit5"],"fn":true,"hold":0,"g":"other","t":"返回","tEn":"Back","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit6"],"fn":true,"hold":0,"g":"media","t":"上一曲","tEn":"Previous track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit7"],"fn":true,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play/pause","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit8"],"fn":true,"hold":0,"g":"media","t":"下一曲","tEn":"Next track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit9"],"fn":true,"hold":0,"g":"media","t":"静音","tEn":"Mute","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit0"],"fn":true,"hold":0,"g":"media","t":"音量减小","tEn":"Volume down","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Minus"],"fn":true,"hold":0,"g":"media","t":"音量增大","tEn":"Volume up","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Backspace"],"fn":true,"hold":0,"g":"other","t":"输出 Delete","tEn":"Delete","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyB"],"fn":true,"hold":0,"g":"link","t":"切到蓝牙1","tEn":"Bluetooth 1","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyO"],"fn":true,"hold":0,"g":"link","t":"切到蓝牙2","tEn":"Bluetooth 2","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyW"],"fn":true,"hold":0,"g":"link","t":"切到蓝牙3","tEn":"Bluetooth 3","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyC"],"fn":true,"hold":0,"g":"link","t":"蓝牙配对","tEn":"Bluetooth pairing","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowUp"],"fn":true,"hold":0,"g":"other","t":"输出 Page Up","tEn":"Page Up","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowDown"],"fn":true,"hold":0,"g":"other","t":"输出 Page Down","tEn":"Page Down","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowLeft"],"fn":true,"hold":0,"g":"other","t":"输出 Home","tEn":"Home","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowRight"],"fn":true,"hold":0,"g":"other","t":"输出 End","tEn":"End","danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://www.bow.cn/attached/image/20240318/20240318152143714371.jpg","kind":"official-page","note":"航世官网产品页里的功能图或实物图"},
+  {"url":"https://www.bow.cn/products/hb199-chaobozhediewuxiansanlanyajianpan.html","kind":"official-page","note":"航世官网产品页"}
+ ],
+ "conflicts": [],
+ "unknown": ["没写配对要按多久","Ctrl 上的放大镜和右 Alt 上的电量图标，官网标注没写，没有收","` 键上还印着 Esc，1–0、- 和 Tab 上还印着 F1–F12，官网没写怎么输出","USB 编号没有查到公开出处"]
+}

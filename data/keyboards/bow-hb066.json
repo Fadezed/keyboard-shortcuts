@@ -1,0 +1,51 @@
+{
+ "id": "bow-hb066",
+ "brand": "航世",
+ "brandEn": "BOW",
+ "name": "航世 HB066",
+ "nameEn": "BOW HB066",
+ "aliases": ["BOW HB066","HB066 折叠蓝牙键盘"],
+ "type": "scissor",
+ "layout": "60",
+ "keys": 64,
+ "knob": false,
+ "rows": [
+  [["`",1,"Backquote"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Back",1,"Backspace"]],
+  [["Tab",0.75,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.25,"Backslash"]],
+  [["Caps",1,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2,"Enter"]],
+  [["Shift",1.5,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",2.5,"ShiftRight"]],
+  [["Fn",1,"Fn"],["Ctrl",1,"ControlLeft"],["Win",1,"MetaLeft"],["Alt",1,"AltLeft"],["Space",5,"Space"],["Alt",1,"AltRight"],["Win",1,"MetaRight"],["←",1,"ArrowLeft"],["↑",0.5,"ArrowUp"],["↓",0.5,"ArrowDown"],["→",1,"ArrowRight"]]
+ ],
+ "usb": [],
+ "variants": "蓝牙 3.0 单模，三折叠。",
+ "combos": [
+  {"k":["Backquote"],"fn":true,"hold":0,"g":"other","t":"打开主页","tEn":"Home page","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit1"],"fn":true,"hold":0,"g":"other","t":"搜索","tEn":"Search","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit2"],"fn":true,"hold":0,"g":"other","t":"全选","tEn":"Select all","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit3"],"fn":true,"hold":0,"g":"other","t":"复制","tEn":"Copy","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit4"],"fn":true,"hold":0,"g":"other","t":"粘贴","tEn":"Paste","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit5"],"fn":true,"hold":0,"g":"other","t":"剪切","tEn":"Cut","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit6"],"fn":true,"hold":0,"g":"media","t":"上一曲","tEn":"Previous track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit7"],"fn":true,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play/pause","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit8"],"fn":true,"hold":0,"g":"media","t":"下一曲","tEn":"Next track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit9"],"fn":true,"hold":0,"g":"media","t":"音量减小","tEn":"Volume down","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit0"],"fn":true,"hold":0,"g":"media","t":"音量增大","tEn":"Volume up","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Equal"],"fn":true,"hold":0,"g":"other","t":"输出 Delete","tEn":"Delete","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyQ"],"fn":true,"hold":0,"g":"sys","t":"切到安卓","tEn":"Android mode","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyW"],"fn":true,"hold":0,"g":"sys","t":"切到 Windows","tEn":"Windows mode","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyE"],"fn":true,"hold":0,"g":"sys","t":"切到 iOS","tEn":"iOS mode","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyC"],"fn":true,"hold":0,"g":"link","t":"蓝牙配对","tEn":"Bluetooth pairing","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlLeft"],"fn":true,"hold":0,"g":"other","t":"屏幕键盘","tEn":"On-screen keyboard","danger":false,"src":[0],"sure":"manual"},
+  {"k":["MetaLeft"],"fn":true,"hold":0,"g":"other","t":"返回","tEn":"Back","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowUp"],"fn":true,"hold":0,"g":"other","t":"输出 Page Up","tEn":"Page Up","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowDown"],"fn":true,"hold":0,"g":"other","t":"输出 Page Down","tEn":"Page Down","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowLeft"],"fn":true,"hold":0,"g":"other","t":"输出 Home","tEn":"Home","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowRight"],"fn":true,"hold":0,"g":"other","t":"输出 End","tEn":"End","danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://www.bow.cn/attached/image/20240318/20240318152570137013.jpg","kind":"official-page","note":"航世官网产品页里的功能图或实物图"},
+  {"url":"https://www.bow.cn/products/bowhangshihb066-zhedielanyajianpan.html","kind":"official-page","note":"航世官网产品页"}
+ ],
+ "conflicts": [],
+ "unknown": ["官网没有文字键表，按键帽上的图标记；全选、复制、粘贴、剪切四个图标和航世折叠键盘说明书里的一致","` 键上还印着 Esc，数字键上还印着 F1–F12，官网没写怎么输出","没写配对要按多久","USB 编号没有查到公开出处"]
+}

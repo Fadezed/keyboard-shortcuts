@@ -1,0 +1,48 @@
+{
+ "id": "fnatic-ministreak",
+ "brand": "Fnatic",
+ "brandEn": "Fnatic",
+ "name": "Fnatic miniSTREAK",
+ "nameEn": "Fnatic miniSTREAK",
+ "aliases": ["Fnatic mini STREAK"],
+ "type": "mechanical",
+ "layout": "80",
+ "keys": 91,
+ "knob": false,
+ "rows": [
+  [["",15.6],["麦克风",0.8,"MicMute"],["Fna",0.8,"GameMode"],["静音",0.8,"AudioVolumeMute"],["",0.25]],
+  [["Esc",1,"Escape"],["",0.2],["FnL",0.6,"FnLock"],["",0.2],["F1",1,"F1"],["F2",1,"F2"],["F3",1,"F3"],["F4",1,"F4"],["",0.5],["F5",1,"F5"],["F6",1,"F6"],["F7",1,"F7"],["F8",1,"F8"],["",0.5],["F9",1,"F9"],["F10",1,"F10"],["F11",1,"F11"],["F12",1,"F12"],["",0.25],["PrtSc",1,"PrintScreen"],["ScrLk",1,"ScrollLock"],["Pause",1,"Pause"]],
+  [["`",1,"Backquote"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["",0.25],["Ins",1,"Insert"],["Home",1,"Home"],["PgUp",1,"PageUp"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["",0.25],["Del",1,"Delete"],["End",1,"End"],["PgDn",1,"PageDown"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["",3.25]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",2.75,"ShiftRight"],["",1.25],["↑",1,"ArrowUp"],["",1]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1.25,"AltRight"],["Fn",1.25,"Fn"],["Menu",1.25,"ContextMenu"],["Ctrl",1.25,"ControlRight"],["",0.25],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"]]
+ ],
+ "usb": [],
+ "modes": [{"id":"win","label":"Windows"}],
+ "variants": "本文件是 87 键有线的 miniSTREAK，按美式布局画（官方正面图是英式，功能键位置一样）。全尺寸的 STREAK 是另外的型号。录宏：按住 Fnatic 键 5 秒，闪红后按要录的键，再按 Fnatic 键变黄，按要存到的键，再按 Fnatic 键保存。三个小键一起按，开关 BIOS 模式。背面小孔用针按住 10 秒以上是复位。Fn+F5 进灯效设置后，用 ←/→ 换灯效。",
+ "combos": [
+  {"k":["MicMute"],"fn":false,"hold":0,"g":"media","t":"麦克风静音","tEn":"Mute microphone","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["GameMode"],"fn":false,"hold":0,"g":"sys","t":"游戏模式(锁 Win)","tEn":"Game mode (Win lock)","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["GameMode"],"fn":false,"hold":5,"g":"other","t":"开始录宏","tEn":"Start macro recording","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["AudioVolumeMute"],"fn":false,"hold":0,"g":"media","t":"静音","tEn":"Mute","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["FnLock"],"fn":false,"hold":0,"g":"sys","t":"Fn 锁定开关","tEn":"Fn lock","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F5"],"fn":true,"hold":0,"g":"light","t":"灯效设置","tEn":"Lighting mode","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F6"],"fn":true,"hold":0,"g":"light","t":"调背光亮度","tEn":"Change brightness","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F7"],"fn":true,"hold":0,"g":"media","t":"音量减","tEn":"Volume down","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F8"],"fn":true,"hold":0,"g":"media","t":"音量加","tEn":"Volume up","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F10"],"fn":true,"hold":0,"g":"media","t":"上一曲","tEn":"Previous track","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F11"],"fn":true,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play / pause","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F12"],"fn":true,"hold":0,"g":"media","t":"下一曲","tEn":"Next track","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Pause"],"fn":true,"hold":0,"g":"sys","t":"切换配置","tEn":"Cycle profiles","modes":["win"],"danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://help.fnatic.com/support/solutions/articles/77000483982-ministreak-quick-guide","kind":"official-page","note":"官方快速指南：比赛模式、录宏、Fn 锁、亮度、灯效"},
+  {"url":"https://fnatic.com/products/mini-streak-rgb-tenkeyless-silent-red","kind":"official-page","note":"官方正面图：键位和键帽图标"},
+  {"url":"https://help.fnatic.com/support/solutions/articles/77000304083-how-do-i-change-profile-on-the-ministreak-","kind":"official-page","note":"官方帮助：换配置"},
+  {"url":"https://help.fnatic.com/support/solutions/articles/77000304065-how-do-i-enter-the-bios-uefi-mode-","kind":"official-page","note":"官方帮助：BIOS 模式"},
+  {"url":"https://help.fnatic.com/support/solutions/articles/77000302978-how-do-i-reset-my-ministreak-streak-keyboard-","kind":"official-page","note":"官方帮助：背面小孔复位"}
+ ],
+ "conflicts": [],
+ "unknown": ["F1–F4 上印着方框数字 1–4，F9 上的图标看不准，都没有文字说明，没收","没有可靠出处的 VID/PID"]
+}

@@ -1,0 +1,60 @@
+{
+ "id": "bow-g62d",
+ "brand": "航世",
+ "brandEn": "BOW",
+ "name": "航世 G62D",
+ "nameEn": "BOW G62D",
+ "aliases": ["G62D 双模机械键盘","BOW G62D 68 键"],
+ "type": "mechanical",
+ "layout": "65",
+ "keys": 68,
+ "knob": false,
+ "rows": [
+  [["Esc",1,"Escape"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["Home",1,"Home"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["Del",1,"Delete"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["PgUp",1,"PageUp"]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",1.75,"ShiftRight"],["↑",1,"ArrowUp"],["PgDn",1,"PageDown"]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1,"AltRight"],["Fn",1,"Fn"],["Ctrl",1,"ControlRight"],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"]]
+ ],
+ "usb": [
+  {"vid":null,"pid":null,"productName":"BOW5.0","via":"bt","source":"官方说明书","shared":true}
+ ],
+ "variants": "2.4G 和蓝牙 5.0 双模，68 键，装两节 7 号电池。",
+ "combos": [
+  {"k":["Digit1","Digit2","Digit3","Digit4","Digit5","Digit6","Digit7","Digit8","Digit9","Digit0","Minus","Equal"],"fn":true,"hold":0,"g":"other","t":"输出 F1–F12","tEn":"F1–F12","danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["KeyQ"],"fn":true,"hold":0,"g":"screen","t":"屏幕调暗","tEn":"Screen dimmer","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyW"],"fn":true,"hold":0,"g":"screen","t":"屏幕调亮","tEn":"Screen brighter","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyE"],"fn":true,"hold":0,"g":"other","t":"多窗口显示","tEn":"Task View","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyR"],"fn":true,"hold":0,"g":"media","t":"上一曲","tEn":"Previous track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyT"],"fn":true,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play/pause","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyY"],"fn":true,"hold":0,"g":"media","t":"下一曲","tEn":"Next track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyU"],"fn":true,"hold":0,"g":"media","t":"静音","tEn":"Mute","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyI"],"fn":true,"hold":0,"g":"media","t":"音量减小","tEn":"Volume down","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyO"],"fn":true,"hold":0,"g":"media","t":"音量增大","tEn":"Volume up","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyP"],"fn":true,"hold":0,"g":"other","t":"搜索","tEn":"Search","danger":false,"src":[0],"sure":"manual"},
+  {"k":["BracketLeft"],"fn":true,"hold":0,"g":"other","t":"切换应用","tEn":"App switcher","danger":false,"src":[0],"sure":"manual"},
+  {"k":["BracketRight"],"fn":true,"hold":0,"g":"other","t":"切换输入语言","tEn":"Switch language","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Home"],"fn":true,"hold":0,"g":"other","t":"输出 Insert","tEn":"Insert","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Delete"],"fn":true,"hold":0,"g":"other","t":"输出 End","tEn":"End","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyJ"],"fn":true,"hold":0,"g":"other","t":"输出 Print Screen","tEn":"Print Screen","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyK"],"fn":true,"hold":0,"g":"other","t":"输出 Scroll Lock","tEn":"Scroll Lock","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyL"],"fn":true,"hold":0,"g":"other","t":"输出 Pause","tEn":"Pause","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyZ"],"fn":true,"hold":0,"g":"sys","t":"切到 Mac","tEn":"Mac mode","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyX"],"fn":true,"hold":0,"g":"sys","t":"切到 Windows","tEn":"Windows mode","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyC"],"fn":true,"hold":0,"g":"sys","t":"切到 iOS","tEn":"iOS mode","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyV"],"fn":true,"hold":0,"g":"sys","t":"切到安卓","tEn":"Android mode","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyA","KeyS","KeyD"],"fn":true,"hold":0,"g":"link","t":"切换蓝牙设备","tEn":"Switch device","danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["KeyA","KeyS","KeyD"],"fn":true,"hold":3,"g":"link","t":"蓝牙配对","tEn":"Bluetooth pairing","danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["KeyF"],"fn":true,"hold":0,"g":"link","t":"切到 2.4G","tEn":"Switch to 2.4G","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyF"],"fn":true,"hold":3,"g":"link","t":"2.4G 配对","tEn":"2.4G pairing","danger":false,"src":[0],"sure":"manual"},
+  {"k":["MetaLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定 Win 键","tEn":"Lock Win key","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Space"],"fn":true,"hold":0,"g":"sys","t":"恢复出厂设置","tEn":"Factory reset","danger":true,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://www.bow.cn/Upfiles/down/G62D%20%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf","kind":"official-manual","note":"航世官网说明书「G62D 说明书」"},
+  {"url":"https://www.bow.cn/download/shuomingshuxiazai.html","kind":"official-page","note":"航世官网说明书下载页"},
+  {"url":"https://www.bow.cn/products/bow-g62drechabawuxianjixiejianpanshuangmulanyawaijiebijibendiannaogongzhouchazhou61jian68jian.html","kind":"official-page","note":"航世官网产品页"}
+ ],
+ "conflicts": ["任务视图这一键，说明书 Mac 一栏写「任务中心」，其余写「多屏显示」","锁 Win 键说明书只在 Windows 一栏列了"],
+ "unknown": ["恢复出厂说明书只写「恢复出厂设置」，没写要按几秒"]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "bow-hb168",
+ "brand": "航世",
+ "brandEn": "BOW",
+ "name": "航世 HB168",
+ "nameEn": "BOW HB168",
+ "aliases": ["BOW HB168","HB168 折叠智能触控键盘"],
+ "type": "scissor",
+ "layout": "60",
+ "keys": 64,
+ "knob": false,
+ "rows": [
+  [["`",1.75,"Backquote"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["",1],["7",1.5,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",1.5,"Backspace"]],
+  [["Tab",2.25,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1.5,"KeyT"],["",1],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1,"Backslash"]],
+  [["Caps",2.5,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1.25,"KeyG"],["",1],["H",1.25,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",1.75,"Enter"]],
+  [["Shift",2.75,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["",1],["N",2,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["↑",1,"ArrowUp"],["Shift",1,"ShiftRight"]],
+  [["Ctrl",1,"ControlLeft"],["Fn",1,"Fn"],["Win",1,"MetaLeft"],["Alt",1,"AltLeft"],["Space",3.75,"Space"],["",1],[" ",4,"Space2"],["Alt",1,"AltRight"],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"]]
+ ],
+ "usb": [],
+ "variants": "三蓝牙，对折，右侧小触摸板。",
+ "combos": [
+  {"k":["Digit1"],"fn":true,"hold":0,"g":"screen","t":"屏幕调暗","tEn":"Screen dimmer","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit2"],"fn":true,"hold":0,"g":"screen","t":"屏幕调亮","tEn":"Screen brighter","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit4"],"fn":true,"hold":0,"g":"media","t":"静音","tEn":"Mute","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit5"],"fn":true,"hold":0,"g":"media","t":"音量减小","tEn":"Volume down","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit6"],"fn":true,"hold":0,"g":"media","t":"音量增大","tEn":"Volume up","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit7"],"fn":true,"hold":0,"g":"screen","t":"锁屏","tEn":"Lock screen","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit8"],"fn":true,"hold":0,"g":"other","t":"返回","tEn":"Back","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit9"],"fn":true,"hold":0,"g":"other","t":"回主屏幕","tEn":"Home screen","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit0"],"fn":true,"hold":0,"g":"other","t":"最近使用的应用","tEn":"Recent apps","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Backspace"],"fn":true,"hold":0,"g":"other","t":"输出 Delete","tEn":"Delete","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyQ"],"fn":true,"hold":0,"g":"link","t":"切到蓝牙1","tEn":"Bluetooth 1","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyW"],"fn":true,"hold":0,"g":"link","t":"切到蓝牙2","tEn":"Bluetooth 2","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyE"],"fn":true,"hold":0,"g":"link","t":"切到蓝牙3","tEn":"Bluetooth 3","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowUp"],"fn":true,"hold":0,"g":"other","t":"输出 Page Up","tEn":"Page Up","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowDown"],"fn":true,"hold":0,"g":"other","t":"输出 Page Down","tEn":"Page Down","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowLeft"],"fn":true,"hold":0,"g":"other","t":"输出 Home","tEn":"Home","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowRight"],"fn":true,"hold":0,"g":"other","t":"输出 End","tEn":"End","danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://www.bow.cn/attached/image/20250329/20250329165091049104.jpg","kind":"official-page","note":"航世官网产品页里的功能图或实物图"},
+  {"url":"https://www.bow.cn/products/yihuaweiguanfangshouquanyibow-hb168zhediezhinengchukonglanyajianpanshiyongyuhuaweifeifandaishi.html","kind":"official-page","note":"航世官网产品页"}
+ ],
+ "conflicts": [],
+ "unknown": ["` 键上还印着 Esc，官网没写怎么输出", "官网没有文字键表，按键帽上的图标记","3 键的播放样图标和 - 键的图标太小，分不清，没有收","产品页没写配对要按哪个键、按多久","USB 编号没有查到公开出处"]
+}

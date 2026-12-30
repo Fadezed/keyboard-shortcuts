@@ -6502,5 +6502,101 @@
 "F10": [
 "F10",
 "F10"
+],
+"Rainbow 1": [
+"첫 번째 무지개 효과",
+"무지개 1"
+],
+"Rainbow 2": [
+"두 번째 무지개 효과",
+"무지개 2"
+],
+"Rhythm effect": [
+"리듬 조명 효과",
+"리듬"
+],
+"Key light color": [
+"키 조명 색상 전환",
+"키 조명 색"
+],
+"Custom lighting 1–5": [
+"사용자 조명 1–5 선택",
+"사용자 조명"
+],
+"Wave / static": [
+"웨이브와 항상 켜짐 전환",
+"웨이브/고정"
+],
+"Competition mode": [
+"대회 모드로 전환하고 Win 키 끄기",
+"대회 모드"
+],
+"Backdrop color": [
+"배경색 변경",
+"배경색"
+],
+"Previous profile": [
+"이전 프로필로 전환",
+"이전 프로필"
+],
+"AULA website": [
+"AULA 공식 사이트 열기",
+"공식 사이트"
+],
+"Indicator effect": [
+"표시등 효과 변경",
+"표시등 효과"
+],
+"Ambient bar speed": [
+"라이트 바 속도 변경",
+"바 속도"
+],
+"Ambient bar color": [
+"라이트 바 색상 변경",
+"바 색상"
+],
+"Backlight and lightbox": [
+"백라이트와 라이트 박스 켜기/끄기",
+"전체 켬/끔"
+],
+"Profile 0": [
+"프로필 0",
+"프로필 0"
+],
+"Display on/off": [
+"미니 화면 켜기/끄기",
+"화면 켬/끔"
+],
+"Light on/off (low power)": [
+"조명 켜기/끄기(절전)",
+"조명 켬/끔"
+],
+"Rear light on/off": [
+"뒷면 무드등 켜기/끄기",
+"뒷면 조명"
+],
+"Side lights on/off": [
+"양쪽 측면 조명 켜기/끄기",
+"측면 조명"
+],
+"Ring light on/off": [
+"링 조명 켜기/끄기",
+"링 조명"
+],
+"Ring light effect": [
+"링 조명 효과 전환",
+"링 효과"
+],
+"Desktop (Mac)": [
+"데스크톱 보기(Mac)",
+"데스크톱"
+],
+"HarmonyOS mode": [
+"HarmonyOS로 전환",
+"HarmonyOS"
+],
+"Recent apps": [
+"최근 앱",
+"최근 앱"
 ]
 }

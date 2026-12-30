@@ -1,0 +1,36 @@
+{
+ "id": "machenike-k600",
+ "brand": "机械师",
+ "brandEn": "Machenike",
+ "name": "机械师 K600",
+ "nameEn": "Machenike K600",
+ "aliases": ["K600-B100W","K600 100 键","机械师 K600 普鲁士蓝"],
+ "type": "mechanical",
+ "layout": "100",
+ "keys": 100,
+ "knob": false,
+ "rows": [
+  [["Esc",1,"Escape"],["F1",1,"F1"],["F2",1,"F2"],["F3",1,"F3"],["F4",1,"F4"],["F5",1,"F5"],["F6",1,"F6"],["F7",1,"F7"],["F8",1,"F8"],["F9",1,"F9"],["F10",1,"F10"],["F11",1,"F11"],["F12",1,"F12"],["Ins",1,"Insert"],["Del",1,"Delete"],["",0.5],["Home",1,"Home"],["End",1,"End"],["PgUp",1,"PageUp"],["PgDn",1,"PageDown"]],
+  [["`",1,"Backquote"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["",0.5],["Num",1,"NumLock"],["/",1,"NumpadDivide"],["*",1,"NumpadMultiply"],["-",1,"NumpadSubtract"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["",0.5],["7",1,"Numpad7"],["8",1,"Numpad8"],["9",1,"Numpad9"],["+",1,"NumpadAdd"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["",0.5],["4",1,"Numpad4"],["5",1,"Numpad5"],["6",1,"Numpad6"],["",1]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",1.75,"ShiftRight"],["",0.25],["↑",1,"ArrowUp"],["",0.25],["1",1,"Numpad1"],["2",1,"Numpad2"],["3",1,"Numpad3"],["Ent",1,"NumpadEnter"]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1,"AltRight"],["Fn",1,"Fn"],["Ctrl",1,"ControlRight"],["",0.25],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"],["",0.25],["0",1,"Numpad0"],[".",1,"NumpadDecimal"],["",1]]
+ ],
+ "usb": [],
+ "variants": "100 键，有蓝牙双模（白光）和三模（RGB）两种，配列一样。另有 68 键的 K600-B68W，官网没写它的组合键，没有收。",
+ "combos": [
+  {"k":["Insert"],"fn":true,"hold":0,"g":"light","t":"切换背光灯效","tEn":"Next effect","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyI"],"fn":true,"hold":0,"g":"other","t":"输出 Print Screen","tEn":"Print Screen","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyO"],"fn":true,"hold":0,"g":"other","t":"输出 Scroll Lock","tEn":"Scroll Lock","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyP"],"fn":true,"hold":0,"g":"other","t":"输出 Pause","tEn":"Pause","danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://cdn.machenike.com/upload/ueditor/image/20210626/60d6863628535.png","kind":"official-page","note":"机械师官网产品页里的功能图或实物图"},
+  {"url":"https://cdn.machenike.com/upload/ueditor/image/20210626/60d6863ba54e9.png","kind":"official-page","note":"机械师官网产品页里的功能图或实物图"},
+  {"url":"https://cdn.machenike.com/upload/ueditor/image/20210626/60d686399fe42.png","kind":"official-page","note":"机械师官网产品页里的功能图或实物图"},
+  {"url":"https://www.machenike.com/product/140.html","kind":"official-page","note":"机械师官网产品页"}
+ ],
+ "conflicts": [],
+ "unknown": ["官网写支持 12 个多媒体键，没列每个键的功能","蓝牙配对的按键官网没写","官网没有写恢复出厂的组合键","USB 编号没有查到公开出处"]
+}

@@ -1,0 +1,52 @@
+{
+ "id": "bow-g88u",
+ "brand": "航世",
+ "brandEn": "BOW",
+ "name": "航世 G88U / G68S",
+ "nameEn": "BOW G88U / G68S",
+ "aliases": ["BOW G68S","BOW G88U","G88U 机械键盘-68键","G68S 热插拔机械键盘"],
+ "type": "mechanical",
+ "layout": "65",
+ "keys": 68,
+ "knob": false,
+ "rows": [
+  [["Esc",1,"Escape"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["Home",1,"Home"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["Del",1,"Delete"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["PgUp",1,"PageUp"]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",1.75,"ShiftRight"],["↑",1,"ArrowUp"],["PgDn",1,"PageDown"]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1,"AltRight"],["Fn",1,"Fn"],["Ctrl",1,"ControlRight"],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"]]
+ ],
+ "usb": [],
+ "variants": "有线，68 键，混彩背光 20 种灯效。官网标题写 G68S，产品图和参数表写 G88U。",
+ "combos": [
+  {"k":["Escape"],"fn":true,"hold":0,"g":"other","t":"输出 `","tEn":"Type `","danger":false,"src":[1],"sure":"manual"},
+  {"k":["Digit1","Digit2","Digit3","Digit4","Digit5","Digit6","Digit7","Digit8","Digit9","Digit0","Minus","Equal"],"fn":true,"hold":0,"g":"other","t":"输出 F1–F12","tEn":"F1–F12","danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["KeyQ"],"fn":true,"hold":0,"g":"other","t":"打开主页","tEn":"Home page","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyW"],"fn":true,"hold":0,"g":"other","t":"打开我的电脑","tEn":"My Computer","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyE"],"fn":true,"hold":0,"g":"other","t":"打开邮箱","tEn":"Mail","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyR"],"fn":true,"hold":0,"g":"media","t":"打开播放器","tEn":"Media player","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyT"],"fn":true,"hold":0,"g":"other","t":"打开计算器","tEn":"Calculator","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyY"],"fn":true,"hold":0,"g":"other","t":"搜索","tEn":"Search","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyU"],"fn":true,"hold":0,"g":"other","t":"输出 Print Screen","tEn":"Print Screen","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyI"],"fn":true,"hold":0,"g":"other","t":"输出 Scroll Lock","tEn":"Scroll Lock","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyO"],"fn":true,"hold":0,"g":"other","t":"输出 Pause","tEn":"Pause","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyJ"],"fn":true,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play/pause","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyK"],"fn":true,"hold":0,"g":"media","t":"上一曲","tEn":"Previous track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyL"],"fn":true,"hold":0,"g":"media","t":"下一曲","tEn":"Next track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyM"],"fn":true,"hold":0,"g":"media","t":"静音","tEn":"Mute","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Comma"],"fn":true,"hold":0,"g":"media","t":"音量减小","tEn":"Volume down","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Period"],"fn":true,"hold":0,"g":"media","t":"音量增大","tEn":"Volume up","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Home"],"fn":true,"hold":0,"g":"other","t":"输出 Insert","tEn":"Insert","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Delete"],"fn":true,"hold":0,"g":"other","t":"输出 End","tEn":"End","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Backspace"],"fn":true,"hold":0,"g":"light","t":"开关背光","tEn":"Toggle backlight","danger":false,"src":[0],"sure":"manual"},
+  {"k":["MetaLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定 Win 键","tEn":"Lock Win key","danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://www.bow.cn/attached/image/20240318/20240318165861006100.jpg","kind":"official-page","note":"航世官网产品页里的功能图或实物图"},
+  {"url":"https://www.bow.cn/attached/image/20240318/20240318165867246724.jpg","kind":"official-page","note":"航世官网产品页里的功能图或实物图"},
+  {"url":"https://www.bow.cn/attached/image/20240318/20240318165893799379.jpg","kind":"official-page","note":"航世官网产品页里的功能图或实物图"},
+  {"url":"https://www.bow.cn/products/bow-g68srechabajixiejianpanyouxianxiaoxingpianxiewaijiebijibendiannaogongzhouchazhou61jian68jian.html","kind":"official-page","note":"航世官网产品页"}
+ ],
+ "conflicts": ["上一曲和下一曲：官网文字表写 Fn+H 上一曲、Fn+K 下一曲；实物键帽上 H 没有图标，K 是上一曲、L 是下一曲，按键帽记"],
+ "unknown": ["分号、引号、方向键上还印着太阳图标，\\ 和空格上也有图标，官网没写各是什么功能，没有收","USB 编号没有查到公开出处"]
+}

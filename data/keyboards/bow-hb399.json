@@ -1,0 +1,46 @@
+{
+ "id": "bow-hb399",
+ "brand": "航世",
+ "brandEn": "BOW",
+ "name": "航世 HB399",
+ "nameEn": "BOW HB399",
+ "aliases": ["BOW HB399","HB399 折叠蓝牙键盘"],
+ "type": "scissor",
+ "layout": "60",
+ "keys": 65,
+ "knob": false,
+ "rows": [
+  [["`",1,"Backquote"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["",0.5],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",1.5,"Backspace"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["",0.5],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1,"Backslash"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["",0.5],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",1.75,"Enter"]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["",0.5],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",2.25,"ShiftRight"]],
+  [["Ctrl",1,"ControlLeft"],["Fn",1,"Fn"],["Win",1,"MetaLeft"],["Alt",1,"AltLeft"],["Space",2.75,"Space"],["",0.5],[" ",2.75,"Space2"],["Alt",1,"AltRight"],["Ctrl",1,"ControlRight"],["←",1,"ArrowLeft"],["↑",0.5,"ArrowUp"],["↓",0.5,"ArrowDown"],["→",1,"ArrowRight"]]
+ ],
+ "usb": [],
+ "variants": "蓝牙单模，对折，图案键帽。",
+ "combos": [
+  {"k":["Backquote"],"fn":true,"hold":0,"g":"other","t":"打开主页","tEn":"Home page","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit1"],"fn":true,"hold":0,"g":"other","t":"搜索","tEn":"Search","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit2"],"fn":true,"hold":0,"g":"other","t":"全选","tEn":"Select all","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit3"],"fn":true,"hold":0,"g":"other","t":"复制","tEn":"Copy","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit4"],"fn":true,"hold":0,"g":"other","t":"粘贴","tEn":"Paste","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit5"],"fn":true,"hold":0,"g":"other","t":"剪切","tEn":"Cut","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit6"],"fn":true,"hold":0,"g":"media","t":"上一曲","tEn":"Previous track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit7"],"fn":true,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play/pause","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit8"],"fn":true,"hold":0,"g":"media","t":"下一曲","tEn":"Next track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit9"],"fn":true,"hold":0,"g":"media","t":"音量减小","tEn":"Volume down","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit0"],"fn":true,"hold":0,"g":"media","t":"音量增大","tEn":"Volume up","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Minus"],"fn":true,"hold":0,"g":"other","t":"返回","tEn":"Back","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Equal"],"fn":true,"hold":0,"g":"other","t":"输出 Delete","tEn":"Delete","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyQ"],"fn":true,"hold":0,"g":"sys","t":"切到安卓","tEn":"Android mode","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyW"],"fn":true,"hold":0,"g":"sys","t":"切到 Windows","tEn":"Windows mode","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyE"],"fn":true,"hold":0,"g":"sys","t":"切到 iOS","tEn":"iOS mode","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyC"],"fn":true,"hold":0,"g":"link","t":"蓝牙配对","tEn":"Bluetooth pairing","danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://www.bow.cn/attached/image/20250329/2025032916330694694.jpg","kind":"official-page","note":"航世官网产品页里的功能图或实物图"},
+  {"url":"https://www.bow.cn/products/bow-hb399zhediewuxianlanyajianpanshubiaolihesongnanshengnvshengchuangyishiyongxiaolipinbiyiliwu.html","kind":"official-page","note":"航世官网产品页"}
+ ],
+ "conflicts": [],
+ "unknown": ["官网没有文字键表，按键帽上的图标记；全选、复制、粘贴、剪切四个图标和航世折叠键盘说明书里的一致","` 键上还印着 Esc，数字键上还印着 F1–F12，官网没写怎么输出","没写配对要按多久","Ctrl 键上的键盘样图标太小，没有收","USB 编号没有查到公开出处"]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "bow-hb320",
+ "brand": "航世",
+ "brandEn": "BOW",
+ "name": "航世 HB320",
+ "nameEn": "BOW HB320",
+ "aliases": ["BOW HB320","HB320 大尺寸折叠蓝牙键盘"],
+ "type": "scissor",
+ "layout": "100",
+ "keys": 105,
+ "knob": false,
+ "rows": [
+  [["Esc",1.5,"Escape"],["F1",1,"F1"],["F2",1,"F2"],["F3",1,"F3"],["F4",1,"F4"],["F5",1,"F5"],["F6",1,"F6"],["F7",1,"F7"],["F8",1,"F8"],["F9",1,"F9"],["F10",1,"F10"],["F11",1,"F11"],["F12",1,"F12"],["Del",1,"Delete"],["",0.5],["⚙",1,"KeyA1"],["BT",1,"ConnBT1"],["BT",1,"ConnBT2"],["BT",1,"ConnBT3"],["▣",1,"KeyA4"]],
+  [["`",1,"Backquote"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["◉",1,"Screenshot"],["Num",1,"NumLock"],["/",1,"NumpadDivide"],["*",1,"NumpadMultiply"],["-",1,"NumpadSubtract"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["Home",1,"Home"],["7",1,"Numpad7"],["8",1,"Numpad8"],["9",1,"Numpad9"],["+",1,"NumpadAdd"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["End",1,"End"],["4",1,"Numpad4"],["5",1,"Numpad5"],["6",1,"Numpad6"],["",1]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",2.75,"ShiftRight"],["PgUp",1,"PageUp"],["1",1,"Numpad1"],["2",1,"Numpad2"],["3",1,"Numpad3"],["Ent",1,"NumpadEnter"]],
+  [["Ctrl",1,"ControlLeft"],["Fn",1,"Fn"],["Win",1,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",5.5,"Space"],["Alt",1.25,"AltRight"],["Win",1,"MetaRight"],["←",1,"ArrowLeft"],["↑",0.5,"ArrowUp"],["↓",0.5,"ArrowDown"],["→",1,"ArrowRight"],["PgDn",1,"PageDown"],["0",2,"Numpad0"],[".",1,"NumpadDecimal"],["",1]]
+ ],
+ "usb": [],
+ "variants": "三蓝牙，三折叠，带数字键区，右上独立键切三台设备。",
+ "combos": [
+  {"k":["Escape"],"fn":true,"hold":0,"g":"sys","t":"锁定/解锁 Fn","tEn":"Fn lock on/off","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F1"],"fn":true,"hold":0,"g":"screen","t":"屏幕调暗","tEn":"Screen dimmer","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F2"],"fn":true,"hold":0,"g":"screen","t":"屏幕调亮","tEn":"Screen brighter","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F3"],"fn":true,"hold":0,"g":"other","t":"多窗口显示","tEn":"Task View","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F6"],"fn":true,"hold":0,"g":"other","t":"搜索","tEn":"Search","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F7"],"fn":true,"hold":0,"g":"media","t":"上一曲","tEn":"Previous track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F8"],"fn":true,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play/pause","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F9"],"fn":true,"hold":0,"g":"media","t":"下一曲","tEn":"Next track","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F10"],"fn":true,"hold":0,"g":"media","t":"静音","tEn":"Mute","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F11"],"fn":true,"hold":0,"g":"media","t":"音量减小","tEn":"Volume down","danger":false,"src":[0],"sure":"manual"},
+  {"k":["F12"],"fn":true,"hold":0,"g":"media","t":"音量增大","tEn":"Volume up","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ConnBT1"],"fn":false,"hold":0,"g":"link","t":"切到蓝牙1","tEn":"Bluetooth 1","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ConnBT2"],"fn":false,"hold":0,"g":"link","t":"切到蓝牙2","tEn":"Bluetooth 2","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ConnBT3"],"fn":false,"hold":0,"g":"link","t":"切到蓝牙3","tEn":"Bluetooth 3","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Screenshot"],"fn":false,"hold":0,"g":"other","t":"截图","tEn":"Screenshot","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyA1"],"fn":false,"hold":0,"g":"other","t":"打开设置","tEn":"Settings","danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://www.bow.cn/attached/image/20240318/20240318172647554755.jpg","kind":"official-page","note":"航世官网产品页里的功能图或实物图"},
+  {"url":"https://www.bow.cn/products/bow-hb320-daichicunzhediewuxianlanyajianpan.html","kind":"official-page","note":"航世官网产品页"}
+ ],
+ "conflicts": ["右上三个圆形图标太小看不清数字，按页面「三蓝牙」和左右顺序记成蓝牙 1、2、3"],
+ "unknown": ["官网没有文字键表，按键帽上的图标记","F4、F5 和最右上键的图标官网没写是什么，没有收","小键盘回车键下半截还印着等号，官网没写怎么输出","产品页没写配对要按哪个键、按多久","太阳图标在原图标注里只写“亮度”，页面没提背光，按屏幕亮度记","USB 编号没有查到公开出处"]
+}

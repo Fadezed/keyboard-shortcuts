@@ -17,7 +17,7 @@
   [["Ctrl", 1.25, "ControlLeft"], ["Win", 1.25, "MetaLeft"], ["Alt", 1.25, "AltLeft"], ["Space", 6.25, "Space"], ["Alt", 1, "AltRight"], ["Fn", 1, "Fn"], ["Ctrl", 1, "ControlRight"], ["←", 1, "ArrowLeft"], ["↓", 1, "ArrowDown"], ["→", 1, "ArrowRight"]]
  ],
  "usb": [],
- "variants": "本文件对应有线 USB-C 的 MADE68 Pro+（官方说明书写作 MADE68 PRO+ / ULTRA+，两款共用）。不适用：不带加号的 MADE68 Pro / Ultra（说明书不同，有 Fn+S 切换系统等）、MADE68 Air、MADE68 V2 和初代 MADE68。键位改过后以驱动里的设置为准。",
+ "variants": "本文件对应有线 USB-C 的 MADE68 Pro+（官方说明书写作 MADE68 PRO+ / ULTRA+，两款共用）。不适用：不带加号的 MADE68 Pro / Ultra（各有一页，键表不同）、MADE68 Air、MADE68 Ultra V2 和初代 MADE68。键位改过后以驱动里的设置为准。",
  "combos": [
   {"k": ["Digit1"], "fn": true, "hold": 0, "g": "other", "t": "F1", "tEn": "F1", "danger": false, "src": [0], "sure": "manual"},
   {"k": ["Digit2"], "fn": true, "hold": 0, "g": "other", "t": "F2", "tEn": "F2", "danger": false, "src": [0], "sure": "manual"},

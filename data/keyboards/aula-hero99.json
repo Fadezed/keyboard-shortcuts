@@ -1,0 +1,53 @@
+{
+ "id": "aula-hero99",
+ "brand": "狼蛛",
+ "brandEn": "AULA",
+ "name": "狼蛛 HERO 99",
+ "nameEn": "AULA HERO 99",
+ "aliases": ["AULA HERO99","HERO99","AULA HERO 99 HE"],
+ "type": "magnetic",
+ "layout": "98",
+ "keys": 101,
+ "knob": false,
+ "rows": [
+  [["Esc",1,"Escape"],["",1],["F1",1,"F1"],["F2",1,"F2"],["F3",1,"F3"],["F4",1,"F4"],["",0.5],["F5",1,"F5"],["F6",1,"F6"],["F7",1,"F7"],["F8",1,"F8"],["",0.5],["F9",1,"F9"],["F10",1,"F10"],["F11",1,"F11"],["F12",1,"F12"],["",0.25],["Del",1,"Delete"],["",0.25],["PrtSc",1,"PrintScreen"],["ScrLk",1,"ScrollLock"],["Home",1,"Home"],["End",1,"End"]],
+  [["`",1,"Backquote"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"],["",0.25],["Ins",1,"Insert"],["",0.25],["Num",1,"NumLock"],["/",1,"NumpadDivide"],["*",1,"NumpadMultiply"],["-",1,"NumpadSubtract"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"],["",0.25],["PgUp",1,"PageUp"],["",0.25],["7",1,"Numpad7"],["8",1,"Numpad8"],["9",1,"Numpad9"],["+",1,"NumpadAdd"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"],["",0.25],["PgDn",1,"PageDown"],["",0.25],["4",1,"Numpad4"],["5",1,"Numpad5"],["6",1,"Numpad6"],["",1]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",1.75,"ShiftRight"],["↑",1,"ArrowUp"],["",1.5],["1",1,"Numpad1"],["2",1,"Numpad2"],["3",1,"Numpad3"],["Enter",1,"NumpadEnter"]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Fn",1.25,"Fn"],["Ctrl",1.25,"ControlRight"],["",0.5],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"],["",0.5],["0",2,"Numpad0"],[".",1,"NumpadDecimal"],["",1]]
+ ],
+ "usb": [],
+ "modes": [],
+ "variants": "本文件对应有线磁轴 HERO 99（101 键，顶部带灯箱）。三个配置文件在说明书里编号是 0、1、2。",
+ "combos": [
+  {"k":["KeyA"],"fn":true,"hold":0,"g":"sys","t":"切到 Windows","tEn":"Windows mode","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyS"],"fn":true,"hold":0,"g":"sys","t":"切到 Mac","tEn":"Mac mode","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ShiftLeft"],"fn":true,"hold":0,"g":"side","t":"换灯箱灯效","tEn":"Lightbox effect","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyZ"],"fn":true,"hold":0,"g":"side","t":"循环灯箱速度","tEn":"Lightbox speed","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyX"],"fn":true,"hold":0,"g":"side","t":"换灯箱颜色","tEn":"Lightbox color","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyC"],"fn":true,"hold":0,"g":"side","t":"循环灯箱亮度","tEn":"Lightbox brightness","danger":false,"src":[0],"sure":"manual"},
+  {"k":["MetaLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定/解锁Win键","tEn":"Lock/unlock Win key","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Space"],"fn":true,"hold":0,"g":"sys","t":"恢复默认设置","tEn":"Restore defaults","danger":true,"src":[0],"sure":"manual"},
+  {"k":["Semicolon"],"fn":true,"hold":0,"g":"side","t":"换灯条颜色","tEn":"Side light color","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Quote"],"fn":true,"hold":0,"g":"side","t":"切换灯条灯光","tEn":"Side light bar","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ShiftRight"],"fn":true,"hold":0,"g":"side","t":"换灯条灯效","tEn":"Side light effect","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Slash"],"fn":true,"hold":0,"g":"side","t":"循环灯条速度","tEn":"Cycle side speed","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Delete"],"fn":true,"hold":0,"g":"light","t":"换背光颜色","tEn":"Backlight color","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Home"],"fn":true,"hold":0,"g":"other","t":"Pause","tEn":"Pause","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Insert"],"fn":true,"hold":0,"g":"light","t":"开关背光和灯箱","tEn":"Backlight and lightbox","danger":false,"src":[0],"sure":"manual"},
+  {"k":["PageUp"],"fn":true,"hold":0,"g":"light","t":"换背光灯效","tEn":"Next backlight effect","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowUp"],"fn":true,"hold":0,"g":"light","t":"背光调亮","tEn":"Backlight brighter","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowDown"],"fn":true,"hold":0,"g":"light","t":"背光调暗","tEn":"Backlight dimmer","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowLeft"],"fn":true,"hold":0,"g":"light","t":"灯效调慢","tEn":"Effect slower","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowRight"],"fn":true,"hold":0,"g":"light","t":"灯效调快","tEn":"Effect faster","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyN"],"fn":true,"hold":0,"g":"sys","t":"切到配置文件0","tEn":"Profile 0","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyM"],"fn":true,"hold":0,"g":"sys","t":"切到配置文件1","tEn":"Profile 1","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Comma"],"fn":true,"hold":0,"g":"sys","t":"切到配置文件2","tEn":"Profile 2","danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://www.aulastar.com/uploads/soft/20261029/1-26102Z94621612.pdf","kind":"official-manual","note":"HERO99 多语种说明书：Fn 组合键图、背光说明"}
+ ],
+ "conflicts": ["亮度和速度：英文正文印成 FN+1、FN+{、FN+1、FN+→（箭头字体错乱），按 ↑ ↓ ← → 收录"],
+ "unknown": ["Fn+'：说明书只写“切换灯条灯光”，没说是开关还是换灯效","Fn+空格恢复默认要不要长按","说明书没写 Fn+F1-F12","有线 VID/PID"]
+}
