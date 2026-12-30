@@ -1,0 +1,904 @@
+{
+ "id": "jzao-jz990",
+ "brand": "京造",
+ "brandEn": "J.ZAO",
+ "name": "京造 JZ990",
+ "nameEn": "J.ZAO JZ990",
+ "aliases": [
+  "京东京造 JZ990",
+  "JZ990",
+  "JZ 990",
+  "WKB603",
+  "京东京造 WKB603"
+ ],
+ "type": "mechanical",
+ "layout": "98",
+ "keys": 99,
+ "knob": true,
+ "usb": [
+  {
+   "vid": null,
+   "pid": null,
+   "productName": "WKB603",
+   "via": "bt",
+   "source": "实物蓝牙名；京东商品页标题把 WKB603 和 JZ990 写在一起"
+  }
+ ],
+ "modes": [
+  {
+   "id": "win",
+   "label": "Windows"
+  },
+  {
+   "id": "mac",
+   "label": "Mac"
+  }
+ ],
+ "variants": "99 键带旋钮的 JZ990，蓝牙名 WKB603，和 JZ990 Pro 的键位不一样。",
+ "rows": [
+  [
+   [
+    "Esc",
+    1,
+    "Escape"
+   ],
+   [
+    "",
+    1
+   ],
+   [
+    "F1",
+    1,
+    "F1"
+   ],
+   [
+    "F2",
+    1,
+    "F2"
+   ],
+   [
+    "F3",
+    1,
+    "F3"
+   ],
+   [
+    "F4",
+    1,
+    "F4"
+   ],
+   [
+    "",
+    0.5
+   ],
+   [
+    "F5",
+    1,
+    "F5"
+   ],
+   [
+    "F6",
+    1,
+    "F6"
+   ],
+   [
+    "F7",
+    1,
+    "F7"
+   ],
+   [
+    "F8",
+    1,
+    "F8"
+   ],
+   [
+    "",
+    0.5
+   ],
+   [
+    "F9",
+    1,
+    "F9"
+   ],
+   [
+    "F10",
+    1,
+    "F10"
+   ],
+   [
+    "F11",
+    1,
+    "F11"
+   ],
+   [
+    "F12",
+    1,
+    "F12"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "Pause",
+    1,
+    "Pause"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "ScrLk",
+    1,
+    "ScrollLock"
+   ],
+   [
+    "计算器",
+    1,
+    "LaunchApp2"
+   ],
+   [
+    "",
+    2
+   ]
+  ],
+  [
+   [
+    "`",
+    1,
+    "Backquote"
+   ],
+   [
+    "1",
+    1,
+    "Digit1"
+   ],
+   [
+    "2",
+    1,
+    "Digit2"
+   ],
+   [
+    "3",
+    1,
+    "Digit3"
+   ],
+   [
+    "4",
+    1,
+    "Digit4"
+   ],
+   [
+    "5",
+    1,
+    "Digit5"
+   ],
+   [
+    "6",
+    1,
+    "Digit6"
+   ],
+   [
+    "7",
+    1,
+    "Digit7"
+   ],
+   [
+    "8",
+    1,
+    "Digit8"
+   ],
+   [
+    "9",
+    1,
+    "Digit9"
+   ],
+   [
+    "0",
+    1,
+    "Digit0"
+   ],
+   [
+    "-",
+    1,
+    "Minus"
+   ],
+   [
+    "=",
+    1,
+    "Equal"
+   ],
+   [
+    "Backspace",
+    2,
+    "Backspace"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "Ins",
+    1,
+    "Insert"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "Num",
+    1,
+    "NumLock"
+   ],
+   [
+    "/",
+    1,
+    "NumpadDivide"
+   ],
+   [
+    "*",
+    1,
+    "NumpadMultiply"
+   ],
+   [
+    "-",
+    1,
+    "NumpadSubtract"
+   ]
+  ],
+  [
+   [
+    "Tab",
+    1.5,
+    "Tab"
+   ],
+   [
+    "Q",
+    1,
+    "KeyQ"
+   ],
+   [
+    "W",
+    1,
+    "KeyW"
+   ],
+   [
+    "E",
+    1,
+    "KeyE"
+   ],
+   [
+    "R",
+    1,
+    "KeyR"
+   ],
+   [
+    "T",
+    1,
+    "KeyT"
+   ],
+   [
+    "Y",
+    1,
+    "KeyY"
+   ],
+   [
+    "U",
+    1,
+    "KeyU"
+   ],
+   [
+    "I",
+    1,
+    "KeyI"
+   ],
+   [
+    "O",
+    1,
+    "KeyO"
+   ],
+   [
+    "P",
+    1,
+    "KeyP"
+   ],
+   [
+    "[",
+    1,
+    "BracketLeft"
+   ],
+   [
+    "]",
+    1,
+    "BracketRight"
+   ],
+   [
+    "\\",
+    1.5,
+    "Backslash"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "Del",
+    1,
+    "Delete"
+   ],
+   [
+    "",
+    0.25
+   ],
+   [
+    "7",
+    1,
+    "Numpad7"
+   ],
+   [
+    "8",
+    1,
+    "Numpad8"
+   ],
+   [
+    "9",
+    1,
+    "Numpad9"
+   ],
+   [
+    "+",
+    1,
+    "NumpadAdd"
+   ]
+  ],
+  [
+   [
+    "Caps",
+    1.75,
+    "CapsLock"
+   ],
+   [
+    "A",
+    1,
+    "KeyA"
+   ],
+   [
+    "S",
+    1,
+    "KeyS"
+   ],
+   [
+    "D",
+    1,
+    "KeyD"
+   ],
+   [
+    "F",
+    1,
+    "KeyF"
+   ],
+   [
+    "G",
+    1,
+    "KeyG"
+   ],
+   [
+    "H",
+    1,
+    "KeyH"
+   ],
+   [
+    "J",
+    1,
+    "KeyJ"
+   ],
+   [
+    "K",
+    1,
+    "KeyK"
+   ],
+   [
+    "L",
+    1,
+    "KeyL"
+   ],
+   [
+    ";",
+    1,
+    "Semicolon"
+   ],
+   [
+    "'",
+    1,
+    "Quote"
+   ],
+   [
+    "Enter",
+    2.25,
+    "Enter"
+   ],
+   [
+    "",
+    1.5
+   ],
+   [
+    "4",
+    1,
+    "Numpad4"
+   ],
+   [
+    "5",
+    1,
+    "Numpad5"
+   ],
+   [
+    "6",
+    1,
+    "Numpad6"
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  [
+   [
+    "Shift",
+    2.25,
+    "ShiftLeft"
+   ],
+   [
+    "Z",
+    1,
+    "KeyZ"
+   ],
+   [
+    "X",
+    1,
+    "KeyX"
+   ],
+   [
+    "C",
+    1,
+    "KeyC"
+   ],
+   [
+    "V",
+    1,
+    "KeyV"
+   ],
+   [
+    "B",
+    1,
+    "KeyB"
+   ],
+   [
+    "N",
+    1,
+    "KeyN"
+   ],
+   [
+    "M",
+    1,
+    "KeyM"
+   ],
+   [
+    ",",
+    1,
+    "Comma"
+   ],
+   [
+    ".",
+    1,
+    "Period"
+   ],
+   [
+    "/",
+    1,
+    "Slash"
+   ],
+   [
+    "Shift",
+    1.75,
+    "ShiftRight"
+   ],
+   [
+    "↑",
+    1,
+    "ArrowUp"
+   ],
+   [
+    "",
+    1.5
+   ],
+   [
+    "1",
+    1,
+    "Numpad1"
+   ],
+   [
+    "2",
+    1,
+    "Numpad2"
+   ],
+   [
+    "3",
+    1,
+    "Numpad3"
+   ],
+   [
+    "Enter",
+    1,
+    "NumpadEnter"
+   ]
+  ],
+  [
+   [
+    "Ctrl",
+    1.25,
+    "ControlLeft"
+   ],
+   [
+    "Win",
+    1.25,
+    "MetaLeft"
+   ],
+   [
+    "Alt",
+    1.25,
+    "AltLeft"
+   ],
+   [
+    "Space",
+    6.25,
+    "Space"
+   ],
+   [
+    "Alt",
+    1,
+    "AltRight"
+   ],
+   [
+    "Fn",
+    1,
+    "Fn"
+   ],
+   [
+    "Ctrl",
+    1,
+    "ControlRight"
+   ],
+   [
+    "←",
+    1,
+    "ArrowLeft"
+   ],
+   [
+    "↓",
+    1,
+    "ArrowDown"
+   ],
+   [
+    "→",
+    1,
+    "ArrowRight"
+   ],
+   [
+    "",
+    0.5
+   ],
+   [
+    "0",
+    2,
+    "Numpad0"
+   ],
+   [
+    ".",
+    1,
+    "NumpadDecimal"
+   ],
+   [
+    "",
+    1
+   ]
+  ]
+ ],
+ "combos": [
+  {
+   "k": [
+    "F1"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "screen",
+   "t": "屏幕调暗",
+   "tEn": "Screen dimmer",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2
+   ],
+   "sure": "one"
+  },
+  {
+   "k": [
+    "F2"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "screen",
+   "t": "屏幕调亮",
+   "tEn": "Screen brighter",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2
+   ],
+   "sure": "one"
+  },
+  {
+   "k": [
+    "F3"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "切换窗口",
+   "tEn": "Switch windows",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2
+   ],
+   "sure": "one"
+  },
+  {
+   "k": [
+    "F4"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "other",
+   "t": "打开应用列表",
+   "tEn": "App list",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2
+   ],
+   "sure": "one"
+  },
+  {
+   "k": [
+    "F5"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "背光调暗",
+   "tEn": "Backlight dimmer",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2
+   ],
+   "sure": "one"
+  },
+  {
+   "k": [
+    "F6"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "light",
+   "t": "背光调亮",
+   "tEn": "Backlight brighter",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2
+   ],
+   "sure": "one"
+  },
+  {
+   "k": [
+    "F7"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "上一曲",
+   "tEn": "Previous track",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2
+   ],
+   "sure": "one"
+  },
+  {
+   "k": [
+    "F8"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "播放/暂停",
+   "tEn": "Play/pause",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2
+   ],
+   "sure": "one"
+  },
+  {
+   "k": [
+    "F9"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "下一曲",
+   "tEn": "Next track",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2
+   ],
+   "sure": "one"
+  },
+  {
+   "k": [
+    "F10"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "静音",
+   "tEn": "Mute",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2
+   ],
+   "sure": "one"
+  },
+  {
+   "k": [
+    "F11"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "音量减",
+   "tEn": "Volume down",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2
+   ],
+   "sure": "one"
+  },
+  {
+   "k": [
+    "F12"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "音量加",
+   "tEn": "Volume up",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2
+   ],
+   "sure": "one"
+  },
+  {
+   "k": [
+    "KeyW"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "sys",
+   "t": "切到 Windows",
+   "tEn": "Windows mode",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    2
+   ],
+   "sure": "one"
+  },
+  {
+   "k": [
+    "KeyM"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "sys",
+   "t": "切到 Mac",
+   "tEn": "Mac mode",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    2
+   ],
+   "sure": "one"
+  },
+  {
+   "k": [
+    "MetaLeft"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "sys",
+   "t": "锁定或解锁 Win",
+   "tEn": "Lock / unlock Win key",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    2
+   ],
+   "sure": "one"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://item.jd.com/100052640314.html",
+   "kind": "third-party",
+   "note": "搜索结果里的京东商品标题：WKB603 和 JZ990 写在一起（页面没打开）"
+  },
+  {
+   "url": "https://post.smzdm.com/p/ad9l7pxk/",
+   "kind": "third-party",
+   "note": "用户评测：99 配列、计算器键、音量旋钮、三种连接"
+  },
+  {
+   "url": "https://fnkeys.app/zh/jzao-jz990/",
+   "kind": "third-party",
+   "note": "一把实物 JZ990 的正面照片：组合键按键帽上印的图标和字认的"
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "组合键只按实物键帽上印的图标和 Win / Mac 字样认的，没找到官方说明书",
+  "蓝牙切换、灯效等没印在键帽上的组合没有录",
+  "Mac 模式下 F1–F12 怎么用没有核实"
+ ]
+}
