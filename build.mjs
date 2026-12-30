@@ -70,7 +70,7 @@ const nameOf = (k, lang) => lang === 'zh' ? k.name : k.nameEn;
 const words = k => { const w = [k.name, k.nameEn, ...(k.aliases || [])], bare = (k.usb || []).some(u => u.maybe) ? '' : k.nameEn.replace(k.brandEn + ' ', ''); return [...new Set([...w, ...(bare.length > 3 && /\d| /.test(bare) && !w.some(x => x.toLowerCase() === bare.toLowerCase()) ? [bare] : [])])]; };
 
 // Who makes this and where to write. The comments keep Cloudflare from putting its own script around the address.
-const ME = [['GitHub', 'https://github.com/Fadezed/keyboard-shortcuts', solid('github')], ['X', 'https://x.com/FadeZed', solid('x')], ['Email', 'mailto:zed@fadezed.com', icon('mail')]];
+const ME = [['GitHub', 'https://github.com/Fadezed/keyboard-shortcuts', solid('github')], ['X', 'https://x.com/FadeZed', solid('x')], ['Email', 'mailto:contact@fnkeys.app', icon('mail')]];
 // Ads by Google. The account number is public; running a copy of this site, put your own here or empty it. A place without a unit number is left out of the page.
 // ADS_PREVIEW=1 draws the empty places, to see where they stand.
 const ADS = { account:'ca-pub-9427610171318822', units:{ board:'', list:'' } }, PREVIEW = process.env.ADS_PREVIEW === '1';
@@ -173,7 +173,7 @@ ${view({ lang, h:'', hidden:true })}
     if (indexed) urls.push(path);
   }
 }
-const MAIL = '<!--email_off--><a href="mailto:zed@fadezed.com">zed@fadezed.com</a><!--/email_off-->', LINK = { ads:'https://adssettings.google.com', choices:'https://www.aboutads.info/choices/', partner:'https://policies.google.com/technologies/partner-sites' };
+const MAIL = '<!--email_off--><a href="mailto:contact@fnkeys.app">contact@fnkeys.app</a><!--/email_off-->', LINK = { ads:'https://adssettings.google.com', choices:'https://www.aboutads.info/choices/', partner:'https://policies.google.com/technologies/partner-sites' };
 for (const lang of Object.keys(PATH)) {
   const p = PRIVACY[lang], fill = s => esc(s).replace('{mail}', MAIL).replace(/\{(\w+)\}/g, (_, k) => `<a href="${LINK[k]}" target="_blank" rel="noopener">${esc(p.links[Object.keys(LINK).indexOf(k)])}</a>`);
   out(`${PATH[lang]}privacy/index.html`, shell({ lang, at:'privacy/', title:`${p.title} | fnkeys`, description:p.description, page:'none', indexed:false, body:`<main><article class="prose"><h1>${esc(p.title)}</h1>${p.parts.map(([h, s]) => `<h2>${esc(h)}</h2><p>${fill(s)}</p>`).join('')}<p>${esc(p.updated)}</p></article></main>` }));
