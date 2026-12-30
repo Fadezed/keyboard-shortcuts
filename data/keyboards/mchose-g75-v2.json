@@ -1136,6 +1136,222 @@
   },
   {
    "k": [
+    "F1"
+   ],
+   "fn": false,
+   "hold": 0,
+   "g": "screen",
+   "t": "屏幕调暗",
+   "tEn": "Screen dimmer",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F2"
+   ],
+   "fn": false,
+   "hold": 0,
+   "g": "screen",
+   "t": "屏幕调亮",
+   "tEn": "Screen brighter",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F3"
+   ],
+   "fn": false,
+   "hold": 0,
+   "g": "other",
+   "t": "切换窗口",
+   "tEn": "Switch windows",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F4"
+   ],
+   "fn": false,
+   "hold": 0,
+   "g": "other",
+   "t": "显示桌面",
+   "tEn": "Show desktop",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F5"
+   ],
+   "fn": false,
+   "hold": 0,
+   "g": "other",
+   "t": "语音，长按呼出 Siri",
+   "tEn": "Voice, hold for Siri",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F6"
+   ],
+   "fn": false,
+   "hold": 0,
+   "g": "screen",
+   "t": "截图",
+   "tEn": "Screenshot",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F7"
+   ],
+   "fn": false,
+   "hold": 0,
+   "g": "media",
+   "t": "上一曲",
+   "tEn": "Previous track",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F8"
+   ],
+   "fn": false,
+   "hold": 0,
+   "g": "media",
+   "t": "播放/暂停",
+   "tEn": "Play / pause",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F9"
+   ],
+   "fn": false,
+   "hold": 0,
+   "g": "media",
+   "t": "下一曲",
+   "tEn": "Next track",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F10"
+   ],
+   "fn": false,
+   "hold": 0,
+   "g": "media",
+   "t": "静音",
+   "tEn": "Mute",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F11"
+   ],
+   "fn": false,
+   "hold": 0,
+   "g": "media",
+   "t": "音量减",
+   "tEn": "Volume down",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "F12"
+   ],
+   "fn": false,
+   "hold": 0,
+   "g": "media",
+   "t": "音量加",
+   "tEn": "Volume up",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
     "F1",
     "F2",
     "F3",
