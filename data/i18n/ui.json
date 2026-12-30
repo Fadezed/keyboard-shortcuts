@@ -155,9 +155,9 @@
   "{name} は判別できませんでした。機種名で検索してください",
   "{name}: 알 수 없는 키보드입니다. 모델을 검색하세요"
  ],
- "That is a wireless receiver. Plug in the cable and try again": [
-  "ワイヤレスのレシーバーです。ケーブルをつないでもう一度お試しください",
-  "무선 수신기입니다. 케이블을 꽂고 다시 시도하세요"
+ "A receiver does not say which keyboard it is for. Search for the model": [
+  "レシーバーからは機種がわかりません。機種名で検索してください",
+  "수신기만으로는 모델을 알 수 없습니다. 모델을 검색하세요"
  ],
  "Pick your keyboard": [
   "お使いのキーボードを選択",

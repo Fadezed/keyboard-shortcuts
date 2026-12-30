@@ -301,7 +301,7 @@ const picked = key => 'pick:' + key;   // which model the user searched out for 
 function known(d, fresh) {
   const m = match(d, MODELS), saved = !fresh && store.get(picked(keyOf(d))), id = MODELS.some(x => x.id === saved) ? saved : m.id;
   const mode = id && (MODELS.find(x => x.id === id).usb.find(u => u.vid === d.vendorId && u.pid === d.productId)?.mode || /wireless/i.test(d.productName) && 'wireless');
-  return { ...m, id, mode };
+  return { ...m, id, mode, before:fresh && store.get(picked(keyOf(d))) };
 }
 /* A name that says it is something else: 'own' for the laptop's keyboard, 'other' for the rest. */
 const notIt = ({ productName:n = '' }) => /internal keyboard/i.test(n) ? 'own' : !/keyboard|键盘/i.test(n) && /\b(mouse|headset|headphones?|earbuds|webcam|camera|display|speakers?|gamepad|trackpad|touchpad)\b|鼠标|耳机/i.test(n) ? 'other' : '';
@@ -319,13 +319,15 @@ async function identify(list, mine) {
   }
   // A VIA board that stays silent (often: on Bluetooth) may still be one we know by name.
   await load(); if (now !== turn) return;
-  const { id, mode } = known(d, !mine && location.hash === '#pick');   // "change keyboard", then identify: start over
+  const { id, mode, before } = known(d, !mine && location.hash === '#pick');   // "change keyboard", then identify: start over
   pickFor = keyOf(d);
   if (id) { isMine(pickFor, id); tab('kb:found', id); if (mode) store.set('mode:' + id, mode); go(id); return; }
   only(null);
   if (failed) ask(failed);
-  // A receiver only ever gives its own name; on the cable the keyboard gives the model's.
-  else { ask(/receiver|dongle|接收器|2\.4 ?g/i.test(name) ? L('这是无线接收器，插上数据线再识别', 'That is a wireless receiver. Plug in the cable and try again') : L('没认出 {name}，搜一下型号', '{name} is new to us. Search for the model', name), { lost:true }); $('find').focus(); }
+  // A receiver only ever gives its own name.
+  else { ask(/receiver|dongle|接收器|2\.4 ?g/i.test(name) ? L('接收器不报型号，搜一下你的键盘', 'A receiver does not say which keyboard it is for. Search for the model') : L('没认出 {name}，搜一下型号', '{name} is new to us. Search for the model', name), { lost:true }); $('find').focus(); }
+  // Starting over with a device they searched for before: that search again, one click from the same model and open to another.
+  const old = !failed && before && document.querySelector(`[data-model="${before}"] b`); if (old) { $('find').value = old.textContent; $('find').oninput(); }
 }
 
 if (page === 'hub') {
