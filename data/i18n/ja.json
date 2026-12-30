@@ -7258,5 +7258,45 @@
 "Exit light setting": [
 "ライト設定を終了",
 "設定終了"
+],
+"Power saving mode": [
+"省電力モード",
+"省電力"
+],
+"Second light on/off": [
+"サブライトをオン/オフ",
+"サブ灯"
+],
+"Second light brighter": [
+"サブライトを明るく",
+"サブ灯 明"
+],
+"Second light dimmer": [
+"サブライトを暗く",
+"サブ灯 暗"
+],
+"Light color": [
+"ライトの色を変える",
+"ライト色"
+],
+"Right Alt as Win": [
+"右AltをWinキーにする",
+"右Alt→Win"
+],
+"Caps Lock as Ctrl": [
+"CapsをCtrlにする",
+"Caps→Ctrl"
+],
+"Front light color": [
+"前面ライトの色を変える",
+"前面色"
+],
+"Digits 1–0": [
+"数字1–0を入力",
+"数字1–0"
+],
+"Cycle saturation": [
+"彩度を順に切り替える",
+"彩度"
 ]
 }

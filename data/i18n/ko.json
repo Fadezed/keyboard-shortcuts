@@ -7258,5 +7258,45 @@
 "Exit light setting": [
 "조명 설정 종료",
 "설정 종료"
+],
+"Power saving mode": [
+"절전 모드",
+"절전"
+],
+"Second light on/off": [
+"보조 조명 켜기/끄기",
+"보조등"
+],
+"Second light brighter": [
+"보조 조명 밝게",
+"보조등 밝게"
+],
+"Second light dimmer": [
+"보조 조명 어둡게",
+"보조등 어둡게"
+],
+"Light color": [
+"조명 색상 변경",
+"조명색"
+],
+"Right Alt as Win": [
+"오른쪽 Alt를 Win 키로",
+"오른Alt→Win"
+],
+"Caps Lock as Ctrl": [
+"Caps를 Ctrl로",
+"Caps→Ctrl"
+],
+"Front light color": [
+"전면 조명 색상 변경",
+"전면색"
+],
+"Digits 1–0": [
+"숫자 1–0 입력",
+"숫자 1–0"
+],
+"Cycle saturation": [
+"채도 순환",
+"채도"
 ]
 }

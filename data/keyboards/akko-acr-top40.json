@@ -1,0 +1,49 @@
+{
+ "id": "akko-acr-top40",
+ "brand": "Akko",
+ "brandEn": "Akko",
+ "name": "Akko ACR TOP40",
+ "nameEn": "Akko ACR TOP40",
+ "aliases": ["ACR TOP40","TOP40","Akko TOP40"],
+ "type": "mechanical",
+ "layout": "40",
+ "keys": 45,
+ "knob": false,
+ "rows": [
+  [["Esc",1,"Escape"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["Backspace",1.75,"Backspace"]],
+  [["Tab",1.25,"Tab"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["Enter",1.5,"Enter"]],
+  [["Shift",1.75,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["↑",1,"ArrowUp"],["",1,"Action1"]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",2.25,"Space"],["Space",2.75,"SpaceRight"],["Fn",1,"Fn"],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"]]
+ ],
+ "usb": [],
+ "modes": [{"id":"win","label":"Windows"},{"id":"mac","label":"Mac"}],
+ "variants": "40% QMK 套件，没有数字排。第三排最右一颗没标字。 Mac 下左 Win 当 Option、左右 Alt 当 Command。",
+ "combos": [
+  {"k":["KeyQ","KeyW","KeyE","KeyR","KeyT","KeyY","KeyU","KeyI","KeyO","KeyP"],"fn":true,"hold":0,"g":"other","t":"输出数字 1–0","tEn":"Digits 1–0","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["Backspace"],"fn":true,"hold":0,"g":"other","t":"向后删除（Del）","tEn":"Delete","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyH"],"fn":true,"hold":0,"g":"other","t":"输出 PgUp","tEn":"Page Up","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyJ"],"fn":true,"hold":0,"g":"other","t":"输出 PgDn","tEn":"Page Down","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyK"],"fn":true,"hold":0,"g":"other","t":"输出 Home","tEn":"Home","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyL"],"fn":true,"hold":0,"g":"other","t":"输出 End","tEn":"End","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyC"],"fn":true,"hold":0,"g":"other","t":"打开计算器","tEn":"Calculator","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyM"],"fn":true,"hold":0,"g":"media","t":"静音","tEn":"Mute","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Comma"],"fn":true,"hold":0,"g":"media","t":"音量减","tEn":"Volume down","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Period"],"fn":true,"hold":0,"g":"media","t":"音量加","tEn":"Volume up","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["MetaLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定/解锁Win键","tEn":"Lock/unlock Win key","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Escape"],"fn":true,"hold":5,"g":"sys","t":"恢复出厂设置","tEn":"Factory reset","modes":["win","mac"],"danger":true,"src":[0],"sure":"manual"},
+  {"k":["KeyB"],"fn":true,"hold":0,"g":"sys","t":"切换 Win/Mac","tEn":"Switch Win / Mac","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowUp"],"fn":true,"hold":0,"g":"light","t":"背光调亮","tEn":"Backlight brighter","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowDown"],"fn":true,"hold":0,"g":"light","t":"背光调暗","tEn":"Backlight dimmer","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowLeft"],"fn":true,"hold":0,"g":"light","t":"循环切换灯效速度","tEn":"Cycle effect speed","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ArrowRight"],"fn":true,"hold":0,"g":"light","t":"循环切换颜色饱和度","tEn":"Cycle saturation","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Semicolon"],"fn":true,"hold":0,"g":"light","t":"开关背光","tEn":"Backlight on/off","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Enter"],"fn":true,"hold":0,"g":"light","t":"切换背光灯效","tEn":"Next effect","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://file.akkogear.com/TOP40_usermanual.pdf","kind":"official-manual","note":"说明书：组合键和灯光"},
+  {"url":"https://en.akkogear.com/product/acr-top-40/","kind":"official-page","note":"产品页：配列和配色"},
+  {"url":"https://en.akkogear.com/download/","kind":"official-page","note":"Akko 官网下载页，说明书从这里列出"}
+ ],
+ "conflicts": [],
+ "unknown": ["第三排最右那颗键默认是什么","USB VID/PID"]
+}

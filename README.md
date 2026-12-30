@@ -5,7 +5,7 @@
   <a href="https://fnkeys.app/"><img src="assets/og-en.png" width="760" alt="A keyboard drawn on the page, with its backlight and Bluetooth shortcuts marked on the keys"></a>
 </div>
 
-Which keys change the backlight? How do you pair a second device? Click once and the page tells you, for the keyboard in front of you. 1539 models so far, plus the shortcuts of macOS, Windows, WeChat, DingTalk, Feishu, VS Code, Photoshop and Excel. In English, Chinese, Japanese and Korean, whichever your browser asks for.
+Which keys change the backlight? How do you pair a second device? Click once and the page tells you, for the keyboard in front of you. 1585 models so far, plus the shortcuts of macOS, Windows, WeChat, DingTalk, Feishu, VS Code, Photoshop and Excel. In English, Chinese, Japanese and Korean, whichever your browser asks for.
 
 ## What it can identify
 
