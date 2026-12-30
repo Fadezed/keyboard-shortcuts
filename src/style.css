@@ -27,7 +27,7 @@ main{padding-bottom:64px}[data-page=hub] main{padding-bottom:30px}
 .top>a:first-child{font-size:23px;font-weight:800;letter-spacing:-.04em}
 /* The mark is the key on the site's icon. */
 .top>a:first-child{gap:.2em;line-height:1}.top i{display:grid;place-items:center;height:1.42em;padding:0 .36em .1em;border-radius:.36em;font-style:normal;letter-spacing:-.03em;color:#23282c;background:linear-gradient(#ffdc5c,#f4c62c);box-shadow:inset 0 .05em 0 #fff8,inset 0 -.1em .04em #c8960a,0 .07em .1em #0005}.top>a:first-child:active i{transform:translateY(1px)}
-.foot nav{margin-left:auto;display:flex;gap:4px;margin-right:-12px}.foot nav a{justify-content:center;width:44px}.foot nav svg{width:20px;height:20px}.solid{fill:currentColor;stroke:none}
+.foot span a{color:var(--muted);font-weight:550}.foot nav{margin-left:auto;display:flex;gap:4px;margin-right:-12px}.foot nav a{justify-content:center;width:44px}.foot nav svg{width:20px;height:20px}.solid{fill:currentColor;stroke:none}
 #mine{margin-left:auto;white-space:nowrap}#mine[aria-current]{color:var(--link)}
 @media(max-width:380.98px){#mine span{display:none}}
 .lang{position:relative;font-size:14px;font-weight:650}
@@ -321,3 +321,7 @@ kbd.fn{background:var(--wash);border-color:color-mix(in srgb,var(--accent) 30%,#
 @media(max-width:560.98px) and (min-height:560px){#board{position:sticky;top:0;z-index:2;background:var(--paper);margin-inline:-20px;padding:8px 20px 14px;box-shadow:0 1px var(--line)}.filter{min-height:58px}}
 @media(hover:none){.say.idle{visibility:hidden}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+.prose{max-width:68ch;margin:28px auto 56px;line-height:1.7}.prose h1{font-size:30px;line-height:1.25;margin:0 0 30px;text-align:left}.prose h2{font-size:17px;margin:28px 0 6px}.prose p{margin:0}.prose p:last-child{margin-top:32px;color:var(--muted)}.prose a{color:var(--link);text-decoration:none}
+/* The height is held before the ad arrives, so nothing on the page moves. */
+.ad{display:grid;place-items:center;height:90px;margin:34px auto 0;max-width:970px;overflow:hidden}.ad ins{display:block;width:100%;height:100%}.ad-list{height:250px}
+@media(max-width:760px){.ad{height:100px}.ad-list{height:280px}}

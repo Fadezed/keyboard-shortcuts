@@ -1,0 +1,146 @@
+{
+ "zh": {
+  "title": "隐私政策",
+  "description": "fnkeys 怎么处理你的信息：不用注册，键盘信息留在你的电脑里。",
+  "parts": [
+   [
+    "键盘信息",
+    "点“识别键盘”后，浏览器会让你选一个设备，网页读它的名字、编号、键位和灯光设置，用来找到对应的型号。你在网页上点灯光键时，网页会把灯光设置发给键盘。这些信息都不离开你的电脑。"
+   ],
+   [
+    "存在你浏览器里的东西",
+    "识别过的键盘的名字、编号、对应的型号和选过的模式，存在浏览器的本地存储里，下次能直接打开；选过的语言存在一个 Cookie 里。清除网站数据就会一起删掉。"
+   ],
+   [
+    "访问记录",
+    "和多数网站一样，服务器和 Cloudflare 会记下访问时间、页面地址、IP 地址和浏览器类型，用来统计访问量和防攻击。"
+   ],
+   [
+    "广告",
+    "本站可能展示 Google 提供的广告。包括 Google 在内的第三方供应商会使用 Cookie，根据你以前访问本站或其他网站的情况投放广告。Google 使用广告 Cookie，让它和它的合作伙伴能根据你访问本站和其他网站的情况向你投放广告。你可以在{ads}里关闭个性化广告，或在{choices}停用其他供应商的个性化广告。Google 怎么使用这些数据，见{partner}。"
+   ],
+   [
+    "外部链接",
+    "官方说明书等链接会打开别的网站，那里按它们自己的政策处理信息。"
+   ],
+   [
+    "联系",
+    "有问题写信到{mail}。"
+   ]
+  ],
+  "updated": "更新于 2026 年 12 月 30 日",
+  "links": [
+   "Google 广告设置",
+   "aboutads.info",
+   "Google 的说明"
+  ]
+ },
+ "en": {
+  "title": "Privacy policy",
+  "description": "How fnkeys handles your information: no account, and what we read from your keyboard stays on your computer.",
+  "parts": [
+   [
+    "Your keyboard",
+    "When you press “Identify my keyboard”, the browser asks you to pick a device. The page reads its name, its ID numbers, its keys and its light settings to find the matching model. When you press a light key on the page, the page sends that light setting to the keyboard. None of this leaves your computer."
+   ],
+   [
+    "What is kept in your browser",
+    "The names and ID numbers of keyboards you have identified, the models they matched and the modes you chose are kept in the browser's local storage, so they open right away next time. The language you chose is kept in a cookie. Clearing the site's data removes all of it."
+   ],
+   [
+    "Visit logs",
+    "Like most websites, our server and Cloudflare record the time, the page address, the IP address and the browser type of each visit, to count visits and to stop attacks."
+   ],
+   [
+    "Ads",
+    "This site may show ads from Google. Third-party vendors, including Google, use cookies to serve ads based on your earlier visits to this website or other websites. Google's use of advertising cookies enables it and its partners to serve ads to you based on your visits to this site and other sites on the Internet. You can turn off personalized advertising in {ads}, or opt out of other vendors' personalized advertising at {choices}. See {partner} for how Google uses this data."
+   ],
+   [
+    "Links to other sites",
+    "Official manuals and other links open other websites, which follow their own policies."
+   ],
+   [
+    "Contact",
+    "Questions? Write to {mail}."
+   ]
+  ],
+  "updated": "Updated December 30, 2026",
+  "links": [
+   "Google Ads Settings",
+   "aboutads.info",
+   "Google's explanation"
+  ]
+ },
+ "ja": {
+  "title": "プライバシーポリシー",
+  "description": "fnkeys での情報の取り扱い。登録は不要で、キーボードの情報はお使いのパソコンの外に出ません。",
+  "parts": [
+   [
+    "キーボードの情報",
+    "「キーボードを判別」を押すと、ブラウザーがデバイスの選択を求めます。ページは型番を探すために、名前、ID 番号、キーとライトの設定を読み取ります。ページ上でライトのキーを押すと、その設定をキーボードに送ります。これらの情報がパソコンの外に出ることはありません。"
+   ],
+   [
+    "ブラウザーに保存するもの",
+    "識別したキーボードの名前、ID 番号、対応する型番、選んだモードは、次回すぐに開けるようブラウザーのローカルストレージに保存します。選んだ言語は Cookie に保存します。サイトのデータを消去すると、すべて削除されます。"
+   ],
+   [
+    "アクセス記録",
+    "多くのサイトと同じく、サーバーと Cloudflare がアクセス日時、ページのアドレス、IP アドレス、ブラウザーの種類を記録します。アクセス数の集計と攻撃の防止に使います。"
+   ],
+   [
+    "広告",
+    "当サイトは Google の広告を表示することがあります。Google を含む第三者配信事業者は Cookie を使用し、当サイトや他のサイトへの過去のアクセス情報に基づいて広告を配信します。Google は広告 Cookie を使用し、Google とそのパートナーが当サイトや他のサイトへのアクセス情報に基づいて広告を配信できるようにします。パーソナライズ広告は{ads}で、他の事業者のものは{choices}で無効にできます。Google によるデータの使い方は{partner}をご覧ください。"
+   ],
+   [
+    "外部リンク",
+    "公式マニュアルなどのリンク先は別のサイトです。情報の取り扱いは各サイトの方針に従います。"
+   ],
+   [
+    "お問い合わせ",
+    "ご質問は{mail}までお送りください。"
+   ]
+  ],
+  "updated": "2026年12月30日更新",
+  "links": [
+   "Google の広告設定",
+   "aboutads.info",
+   "Google の説明"
+  ]
+ },
+ "ko": {
+  "title": "개인정보처리방침",
+  "description": "fnkeys의 정보 처리 방식입니다. 가입이 필요 없고, 키보드 정보는 사용자의 컴퓨터 밖으로 나가지 않습니다.",
+  "parts": [
+   [
+    "키보드 정보",
+    "‘내 키보드 찾기’를 누르면 브라우저가 장치를 고르라고 합니다. 페이지는 모델을 찾기 위해 이름, ID 번호, 키와 조명 설정을 읽습니다. 페이지에서 조명 키를 누르면 그 설정을 키보드로 보냅니다. 이 정보는 컴퓨터 밖으로 나가지 않습니다."
+   ],
+   [
+    "브라우저에 저장되는 것",
+    "식별한 키보드의 이름, ID 번호, 해당 모델, 선택한 모드는 다음에 바로 열 수 있도록 브라우저의 로컬 저장소에 저장됩니다. 선택한 언어는 쿠키에 저장됩니다. 사이트 데이터를 지우면 모두 삭제됩니다."
+   ],
+   [
+    "방문 기록",
+    "대부분의 웹사이트처럼 서버와 Cloudflare가 방문 시각, 페이지 주소, IP 주소, 브라우저 종류를 기록합니다. 방문 수 집계와 공격 방지에 사용합니다."
+   ],
+   [
+    "광고",
+    "이 사이트는 Google 광고를 표시할 수 있습니다. Google을 포함한 제3자 공급업체는 쿠키를 사용해 이 사이트나 다른 사이트의 이전 방문 기록을 바탕으로 광고를 게재합니다. Google은 광고 쿠키를 사용하여 Google과 파트너가 이 사이트와 다른 사이트의 방문 기록을 바탕으로 광고를 게재할 수 있게 합니다. 맞춤 광고는 {ads}에서, 다른 공급업체의 맞춤 광고는 {choices}에서 끌 수 있습니다. Google의 데이터 사용 방식은 {partner}에서 볼 수 있습니다."
+   ],
+   [
+    "외부 링크",
+    "공식 설명서 등의 링크는 다른 웹사이트를 엽니다. 정보 처리는 각 사이트의 방침을 따릅니다."
+   ],
+   [
+    "문의",
+    "궁금한 점은 {mail}로 보내 주세요."
+   ]
+  ],
+  "updated": "2026년 12월 30일 업데이트",
+  "links": [
+   "Google 광고 설정",
+   "aboutads.info",
+   "Google의 설명"
+  ]
+ }
+}

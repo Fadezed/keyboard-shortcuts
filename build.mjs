@@ -71,8 +71,14 @@ const words = k => { const w = [k.name, k.nameEn, ...(k.aliases || [])], bare = 
 
 // Who makes this and where to write. The comments keep Cloudflare from putting its own script around the address.
 const ME = [['GitHub', 'https://github.com/Fadezed/keyboard-shortcuts', solid('github')], ['X', 'https://x.com/FadeZed', solid('x')], ['Email', 'mailto:zed@fadezed.com', icon('mail')]];
+// Ads by Google. The account number is public; running a copy of this site, put your own here or empty it. A place without a unit number is left out of the page.
+// ADS_PREVIEW=1 draws the empty places, to see where they stand.
+const ADS = { account:'ca-pub-9427610171318822', units:{ board:'', list:'' } }, PREVIEW = process.env.ADS_PREVIEW === '1';
+const ad = (lang, at) => ADS.units[at] || PREVIEW ? `<aside class="ad ad-${at}" aria-label="${say(lang, '广告', 'Ads')}">${PREVIEW ? '' : `<ins class="adsbygoogle" data-ad-client="${ADS.account}" data-ad-slot="${ADS.units[at]}"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({})</script>`}</aside>` : '';
+const adScript = Object.values(ADS.units).some(Boolean) ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADS.account}" crossorigin="anonymous"></script>` : '';
+const PRIVACY = read('data/privacy.json');
 const logo = lang => `<a href="${PATH[lang]}" aria-label="fnkeys"><i>fn</i>keys</a>`;
-const foot = lang => `<footer class="top foot"><nav aria-label="${say(lang, '联系方式', 'Contact')}"><!--email_off-->${ME.map(([name, url, mark]) => `<a href="${url}"${url.startsWith('http') ? ' target="_blank"' : ''} rel="${name === 'GitHub' ? '' : 'me '}noopener"${(n => ` aria-label="${n}" title="${n}"`)(name === 'Email' ? say(lang, '邮箱', name) : name)}>${mark}</a>`).join('')}<!--/email_off--></nav></footer>`;
+const foot = lang => `<footer class="top foot"><span><a href="${PATH[lang]}privacy/">${PRIVACY[lang].title}</a></span><nav aria-label="${say(lang, '联系方式', 'Contact')}"><!--email_off-->${ME.map(([name, url, mark]) => `<a href="${url}"${url.startsWith('http') ? ' target="_blank"' : ''} rel="${name === 'GitHub' ? '' : 'me '}noopener"${(n => ` aria-label="${n}" title="${n}"`)(name === 'Email' ? say(lang, '邮箱', name) : name)}>${mark}</a>`).join('')}<!--/email_off--></nav></footer>`;
 
 function shell({ lang, at = '', title, description, body, page, indexed = true, ld, id }) {
   const skin = SKINS[id] || PLAIN, url = SITE + PATH[lang] + at;
@@ -85,6 +91,7 @@ function shell({ lang, at = '', title, description, body, page, indexed = true, 
 <meta name="description" content="${esc(description)}">
 ${indexed ? `<link rel="canonical" href="${url}">` : '<meta name="robots" content="noindex,follow">'}
 ${indexed === 'both' ? `<link rel="alternate" hreflang="en" href="${SITE}${PATH.en}${at}"><link rel="alternate" hreflang="zh-CN" href="${SITE}${PATH.zh}${at}"><link rel="alternate" hreflang="x-default" href="${SITE}${PATH.en}${at}">` : ''}
+${ADS.account ? `<meta name="google-adsense-account" content="${ADS.account}">` : ''}${page === 'model' ? adScript : ''}
 <meta name="theme-color" content="${look(skin).paper}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${url}"><meta property="og:type" content="website"><meta property="og:image" content="${SITE}${PATH.en}og-${lang === 'zh' ? 'zh' : 'en'}.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
@@ -100,13 +107,13 @@ ${page === 'none' ? '' : `<script src="${JS[lang]}" defer></script>
 </html>
 `;
 }
-const view = ({ lang, h, boardHtml = '', filter = '', list = '', source = '', hidden, ratio, lit }) => `<section id="view"${hidden ? ' hidden' : ''}>
+const view = ({ lang, h, ads, boardHtml = '', filter = '', list = '', source = '', hidden, ratio, lit }) => `<section id="view"${hidden ? ' hidden' : ''}>
 <div class="bar">${h ? `<h1 id="name">${esc(h)}</h1>` : '<h2 id="name" role="heading" aria-level="1"></h2>'}<div class="say idle" id="say" aria-live="polite">${boardHtml ? esc(T[lang].fnHint) : ''}</div><div class="seg" id="seg" hidden></div><a class="txt" id="swap" href="${PATH[lang]}#pick">${icon('swap')}${say(lang, '换键盘', 'Change keyboard')}</a></div>
 <div class="tabs" id="tabs"></div>
 <div class="tools"><div class="filter" id="filter">${filter}</div><div class="reach" id="reach" aria-live="polite">${hidden ? '' : lit ? say(lang, '在电脑的 Chrome 或 Edge 里能控制灯光', 'Its lights can be controlled in Chrome or Edge on a computer') : say(lang, '只能查看，要在键盘上按', 'For looking up only. Press them on the keyboard')}</div></div>
 <div class="kb" id="board" aria-hidden="true"${ratio ? ` style="--ratio:${ratio.toFixed(2)}"` : ''}>${boardHtml}</div>
-<div class="groups" id="groups">${list}</div>
-${source}</section>`;
+${ads ? ad(lang, 'board') : ''}<div class="groups" id="groups">${list}</div>
+${ads ? ad(lang, 'list') : ''}${source}</section>`;
 
 // What people shop by: a scissor board is sold as a membrane one.
 const TYPES = [['mechanical', '机械', 'Mechanical'], ['magnetic', '磁轴', 'Magnetic'], ['membrane', '薄膜', 'Membrane'], ['capacitive', '静电容', 'Capacitive']], typeOf = k => k.type === 'scissor' ? 'membrane' : k.type;
@@ -162,10 +169,16 @@ ${view({ lang, h:'', hidden:true })}
     out(path + 'index.html', shell({ lang, at:`${k.id}/`, page:'model', id:k.id, indexed,
       title:say(lang, '{name} 快捷键：{list}', '{name} Shortcuts: {list}').replace('{name}', name).replace('{list}', topics.slice(0, 3).join(COMMA[lang])),
       description:say(lang, '{name} 的快捷键，标在键盘图上：{list}。按一下键就能看到它的功能。', 'Shortcuts of the {name}, on a picture of the keyboard: {list}.').replace('{name}', name).replace('{list}', topics.join(COMMA[lang])),
-      body:`<main>${view({ lang, lit:!!k.lights, h:name + say(lang, ' 快捷键', ' shortcuts'), ratio:layout.cols / layout.rows, boardHtml:board({ skin:SKINS[k.id], layout:shown, held:fnKeys(combos), marks:kbMarks(combos, lang, layout.cols, os) }), filter:kbFilter(combos, '', lang), list:kbList(combos, shown, lang, os), source })}</main><script type="application/json" id="kb">${data(page)}</script>` }));
+      body:`<main>${view({ lang, ads:true, lit:!!k.lights, h:name + say(lang, ' 快捷键', ' shortcuts'), ratio:layout.cols / layout.rows, boardHtml:board({ skin:SKINS[k.id], layout:shown, held:fnKeys(combos), marks:kbMarks(combos, lang, layout.cols, os) }), filter:kbFilter(combos, '', lang), list:kbList(combos, shown, lang, os), source })}</main><script type="application/json" id="kb">${data(page)}</script>` }));
     if (indexed) urls.push(path);
   }
 }
+const MAIL = '<!--email_off--><a href="mailto:zed@fadezed.com">zed@fadezed.com</a><!--/email_off-->', LINK = { ads:'https://adssettings.google.com', choices:'https://www.aboutads.info/choices/', partner:'https://policies.google.com/technologies/partner-sites' };
+for (const lang of Object.keys(PATH)) {
+  const p = PRIVACY[lang], fill = s => esc(s).replace('{mail}', MAIL).replace(/\{(\w+)\}/g, (_, k) => `<a href="${LINK[k]}" target="_blank" rel="noopener">${esc(p.links[Object.keys(LINK).indexOf(k)])}</a>`);
+  out(`${PATH[lang]}privacy/index.html`, shell({ lang, at:'privacy/', title:`${p.title} | fnkeys`, description:p.description, page:'none', indexed:false, body:`<main><article class="prose"><h1>${esc(p.title)}</h1>${p.parts.map(([h, s]) => `<h2>${esc(h)}</h2><p>${fill(s)}</p>`).join('')}<p>${esc(p.updated)}</p></article></main>` }));
+}
+if (ADS.account) out('/ads.txt', `google.com, ${ADS.account.slice(3)}, DIRECT, f08c47fec0942fa0\n`);
 for (const f of readdirSync('assets')) copyFileSync('assets/' + f, 'dist' + PATH.en + f);
 out('/404.html', shell({ lang:'en', title:'Page not found', description:'This page does not exist.', page:'none', indexed:false, body:`<main><section id="start"><h1>This page does not exist</h1><p style="text-align:center"><a class="txt" href="/">All keyboards</a></p></section></main>` }));
 out('/robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
