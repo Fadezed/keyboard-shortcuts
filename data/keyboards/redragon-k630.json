@@ -1,0 +1,47 @@
+{
+ "id": "redragon-k630",
+ "brand": "红龙",
+ "brandEn": "Redragon",
+ "name": "红龙 K630 Dragonborn",
+ "nameEn": "Redragon K630 Dragonborn",
+ "aliases": ["Redragon K630","K630 Dragonborn","Dragonborn K630"],
+ "type": "mechanical",
+ "layout": "60",
+ "keys": 61,
+ "knob": false,
+ "rows": [
+  [["Esc",1,"Escape"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",2.75,"ShiftRight"]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1.25,"AltRight"],["Fn",1.25,"Fn"],["Menu",1.25,"ContextMenu"],["Ctrl",1.25,"ControlRight"]]
+ ],
+ "usb": [],
+ "variants": "本文件对应有线的 K630 Dragonborn（61 键）。三模版本和 K630 PRO 没有单独核对。",
+ "combos": [
+  {"k":["Digit1","Digit2","Digit3","Digit4","Digit5","Digit6","Digit7","Digit8","Digit9","Digit0","Minus","Equal"],"fn":true,"hold":0,"g":"other","t":"输出 F1–F12","tEn":"F1–F12","danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["BracketLeft"],"fn":true,"hold":0,"g":"other","t":"Insert","tEn":"Insert","danger":false,"src":[0],"sure":"manual"},
+  {"k":["BracketRight"],"fn":true,"hold":0,"g":"other","t":"Delete","tEn":"Delete","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Semicolon"],"fn":true,"hold":0,"g":"other","t":"Home","tEn":"Home","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Quote"],"fn":true,"hold":0,"g":"other","t":"End","tEn":"End","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Period"],"fn":true,"hold":0,"g":"other","t":"PgUp","tEn":"PgUp","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Slash"],"fn":true,"hold":0,"g":"other","t":"PgDn","tEn":"PgDn","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyA"],"fn":true,"hold":0,"g":"other","t":"←","tEn":"Left arrow","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyW"],"fn":true,"hold":0,"g":"other","t":"↑","tEn":"Up arrow","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyS"],"fn":true,"hold":0,"g":"other","t":"↓","tEn":"Down arrow","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyD"],"fn":true,"hold":0,"g":"other","t":"→","tEn":"Right arrow","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Escape"],"fn":true,"hold":0,"g":"other","t":"输入 ` ~","tEn":"Type ` ~","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Escape"],"fn":true,"hold":3,"g":"sys","t":"恢复出厂设置","tEn":"Factory reset","danger":true,"src":[0],"sure":"manual"},
+  {"k":["AltRight"],"fn":true,"hold":0,"g":"light","t":"换背光灯效","tEn":"Next backlight effect","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyM"],"fn":true,"hold":0,"g":"light","t":"循环背光亮度","tEn":"Cycle brightness","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Comma"],"fn":true,"hold":0,"g":"light","t":"循环灯效速度","tEn":"Cycle effect speed","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Space"],"fn":true,"hold":0,"g":"light","t":"自定义灯光模式","tEn":"Custom light mode","danger":false,"src":[0],"sure":"manual"},
+  {"k":["MetaLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定/解锁Win键","tEn":"Lock/unlock Win key","danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://www.redragonzone.com/fs/show/1766197194702870.pdf","kind":"official-manual","note":"K630 说明书：组合键"},
+  {"url":"https://www.redragonzone.com/","kind":"official-page","note":"产品图（资料库编号 813）：另一批次的键帽字样"}
+ ],
+ "conflicts": ["有些批次（K630RGB-1）产品图上的键帽字样和说明书不一样：P 是 PrtSc、[ ] 是 Home / End、; ' 是 PgUp / PgDn、. / 是 Insert / Delete。这里按说明书录"],
+ "unknown": ["USB VID/PID 没找到可靠出处"]
+}

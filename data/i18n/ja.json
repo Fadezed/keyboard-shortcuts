@@ -6601,7 +6601,7 @@
 ],
 "Favorites": [
 "お気に入りを開く",
-"お気に入り"
+"お気に 入り"
 ],
 "Restore and re-pair": [
 "初期設定に戻して再ペアリング",
@@ -6893,7 +6893,7 @@
 ],
 "Clear all macros": [
 "すべてのマクロを消去",
-"マクロ全消"
+"マクロ 全消"
 ],
 "Voice input": [
 "音声入力",
@@ -7238,5 +7238,25 @@
 "Light bar rhythm mode": [
 "ライトバーのリズムモード",
 "リズム"
+],
+"Macro profile M1–M4": [
+"マクロプロファイル M1–M4",
+"M1–M4"
+],
+"Knob: backlight mode on/off": [
+"ノブ：バックライト/音量を切り替え",
+"ノブ切替"
+],
+"White light test": [
+"白色点灯テスト",
+"白テスト"
+],
+"Pick color": [
+"カスタム中に色を選ぶ",
+"色選択"
+],
+"Exit light setting": [
+"ライト設定を終了",
+"設定終了"
 ]
 }

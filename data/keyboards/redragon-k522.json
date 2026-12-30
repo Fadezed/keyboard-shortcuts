@@ -1,0 +1,49 @@
+{
+ "id": "redragon-k522",
+ "brand": "红龙",
+ "brandEn": "Redragon",
+ "name": "红龙 K522 Shiva 61",
+ "nameEn": "Redragon K522 Shiva 61",
+ "aliases": ["Redragon K522","K522 Shiva","Shiva K522"],
+ "type": "membrane",
+ "layout": "60",
+ "keys": 71,
+ "knob": false,
+ "rows": [
+  [["G1",1,"G1"],["G2",1,"G2"],["G3",1,"G3"],["G4",1,"G4"],["Rec",1,"MacroRecord"],["",0.5],["♫",1,"MediaSelect"],["■",1,"MediaStop"],["⏮",1,"MediaTrackPrevious"],["⏯",1,"MediaPlayPause"],["⏭",1,"MediaTrackNext"]],
+  [["Esc",1,"Escape"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",2,"Backspace"]],
+  [["Tab",1.5,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.5,"Backslash"]],
+  [["Caps",1.75,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.25,"Enter"]],
+  [["Shift",2.25,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",2.75,"ShiftRight"]],
+  [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1.25,"AltRight"],["Fn",1.25,"Fn"],["Menu",1.25,"ContextMenu"],["Ctrl",1.25,"ControlRight"]]
+ ],
+ "usb": [],
+ "variants": "本文件对应有线薄膜的 K522 Shiva（61 键加 G1–G4 和媒体键）。G1–G4 没录宏时等于 F1–F4。",
+ "combos": [
+  {"k":["ShiftRight"],"fn":true,"hold":0,"g":"light","t":"换背光灯效","tEn":"Next backlight effect","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Enter"],"fn":true,"hold":0,"g":"light","t":"换背光颜色","tEn":"Backlight color","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Backspace"],"fn":true,"hold":0,"g":"light","t":"自定义灯光 开始/保存","tEn":"Record custom","danger":false,"src":[0],"sure":"manual"},
+  {"k":["AltRight","ControlRight"],"fn":true,"hold":0,"g":"light","t":"调灯效速度","tEn":"Effect speed","danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["KeyN","KeyM"],"fn":true,"hold":0,"g":"light","t":"调背光亮度","tEn":"Backlight brightness","danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["Digit1","Digit2","Digit3","Digit4","Digit5","Digit6","Digit7","Digit8","Digit9","Digit0","Minus","Equal"],"fn":true,"hold":0,"g":"other","t":"输出 F1–F12","tEn":"F1–F12","danger":false,"src":[0],"sure":"manual","each":true},
+  {"k":["MacroRecord"],"fn":true,"hold":5,"g":"sys","t":"清掉全部宏","tEn":"Clear all macros","danger":true,"src":[0],"sure":"manual"},
+  {"k":["MetaLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定/解锁Win键","tEn":"Lock/unlock Win key","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Escape"],"fn":true,"hold":0,"g":"other","t":"输入 ` ~","tEn":"Type ` ~","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyP"],"fn":true,"hold":0,"g":"other","t":"PrtSc","tEn":"PrtSc","danger":false,"src":[0],"sure":"manual"},
+  {"k":["BracketLeft"],"fn":true,"hold":0,"g":"other","t":"Insert","tEn":"Insert","danger":false,"src":[0],"sure":"manual"},
+  {"k":["BracketRight"],"fn":true,"hold":0,"g":"other","t":"Delete","tEn":"Delete","danger":false,"src":[0],"sure":"manual"},
+  {"k":["KeyL"],"fn":true,"hold":0,"g":"other","t":"Pause","tEn":"Pause","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Semicolon"],"fn":true,"hold":0,"g":"other","t":"Home","tEn":"Home","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Quote"],"fn":true,"hold":0,"g":"other","t":"End","tEn":"End","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Comma"],"fn":true,"hold":0,"g":"other","t":"ScrLk","tEn":"ScrLk","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Period"],"fn":true,"hold":0,"g":"other","t":"PgUp","tEn":"PgUp","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Slash"],"fn":true,"hold":0,"g":"other","t":"PgDn","tEn":"PgDn","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Tab"],"fn":true,"hold":3,"g":"sys","t":"恢复出厂设置","tEn":"Factory reset","danger":true,"src":[0],"sure":"manual"},
+  {"k":["Fn"],"fn":false,"hold":0,"g":"sys","t":"双击：数字行和F1-F12互换","tEn":"Double-tap: F-row lock","danger":false,"src":[0],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://www.redragonzone.com/fs/show/1766393781118776.pdf","kind":"official-manual","note":"K522 说明书：布局图、灯效、宏、组合键"}
+ ],
+ "conflicts": [],
+ "unknown": ["官网这一页的产品图挂的是一把全尺寸键盘，配列按说明书里的图画","USB VID/PID 没找到可靠出处"]
+}

@@ -7238,5 +7238,25 @@
 "Light bar rhythm mode": [
 "라이트 바 리듬 모드",
 "리듬"
+],
+"Macro profile M1–M4": [
+"매크로 프로필 M1–M4",
+"M1–M4"
+],
+"Knob: backlight mode on/off": [
+"노브: 백라이트/음량 전환",
+"노브 전환"
+],
+"White light test": [
+"흰색 조명 테스트",
+"흰색 테스트"
+],
+"Pick color": [
+"사용자 설정 중 색 선택",
+"색 선택"
+],
+"Exit light setting": [
+"조명 설정 종료",
+"설정 종료"
 ]
 }
