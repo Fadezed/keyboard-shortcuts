@@ -631,14 +631,10 @@
   ]
  ],
  "usb": [
-  {
-   "vid": 13364,
-   "pid": 2400,
-   "productName": "Keychron V6 Max",
-   "via": "usb",
-   "source": "https://raw.githubusercontent.com/Keychron/qmk_firmware/2025q3/keyboards/keychron/v6_max/ansi_encoder/keyboard.json"
-  }
- ],
+    {"vid": 13364, "pid": 2400, "productName": "Keychron V6 Max", "via": "usb", "source": "https://raw.githubusercontent.com/Keychron/qmk_firmware/2025q3/keyboards/keychron/v6_max/ansi_encoder/keyboard.json"},
+    {"vid": 13364, "pid": 2401, "productName": "Keychron V6 Max", "via": "usb", "source": "https://raw.githubusercontent.com/Keychron/qmk_firmware/2025q3/keyboards/keychron/v6_max/iso_encoder/keyboard.json"},
+    {"vid": 13364, "pid": 2402, "productName": "Keychron V6 Max", "via": "usb", "source": "https://raw.githubusercontent.com/Keychron/qmk_firmware/2025q3/keyboards/keychron/v6_max/jis_encoder/keyboard.json"}
+  ],
  "modes": [
   {
    "id": "win",
@@ -649,7 +645,7 @@
    "label": "Mac"
   }
  ],
- "variants": "本文件是 V6 Max 美式配列（带旋钮，2.4G+蓝牙+有线）的出厂默认键位。V6、V6 8K、V6 Ultra 8K 是不同键盘。右上角 ○△□✕ 四个键出厂是 F13–F16，可以自己改。旋钮：转动调音量，按下静音，按住 Fn 转动调背光亮度，按住 Fn 按下开关背光（出厂默认）。Mac 档 F 键默认出屏幕/媒体功能，按 Fn 出 F1–F12；Windows 档默认出 F1–F12，按 Fn 出屏幕/媒体功能。用 VIA 或 Keychron Launcher 改过键的以实际为准。",
+ "variants": "本文件是 V6 Max 美式配列（带旋钮，2.4G+蓝牙+有线）的出厂默认键位。V6、V6 8K、V6 Ultra 8K 是不同键盘。右上角 ○△□✕ 四个键出厂是 F13–F16，可以自己改。旋钮：转动调音量，按下静音，按住 Fn 转动调背光亮度，按住 Fn 按下开关背光（出厂默认）。Mac 档 F 键默认出屏幕/媒体功能，按 Fn 出 F1–F12；Windows 档默认出 F1–F12，按 Fn 出屏幕/媒体功能。用 VIA 或 Keychron Launcher 改过键的以实际为准。ISO、日式配列的 Fn 组合键和美式相同（按官方固件）。",
  "combos": [
   {
    "k": [

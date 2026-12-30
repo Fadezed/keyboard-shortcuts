@@ -503,14 +503,10 @@
   ]
  ],
  "usb": [
-  {
-   "vid": 13364,
-   "pid": 640,
-   "productName": "Keychron K8 Pro",
-   "via": "usb",
-   "source": "https://raw.githubusercontent.com/Keychron/qmk_firmware/wireless_playground/keyboards/keychron/k8_pro/ansi/rgb/info.json"
-  }
- ],
+    {"vid": 13364, "pid": 640, "productName": "Keychron K8 Pro", "via": "usb", "source": "https://raw.githubusercontent.com/Keychron/qmk_firmware/wireless_playground/keyboards/keychron/k8_pro/ansi/rgb/info.json"},
+    {"vid": 13364, "pid": 641, "productName": "Keychron K8 Pro", "via": "usb", "source": "https://raw.githubusercontent.com/Keychron/qmk_firmware/2025q3/keyboards/keychron/k8_pro/iso/rgb/keyboard.json"},
+    {"vid": 13364, "pid": 642, "productName": "Keychron K8 Pro", "via": "usb", "source": "https://raw.githubusercontent.com/Keychron/qmk_firmware/2025q3/keyboards/keychron/k8_pro/jis/rgb/keyboard.json"}
+  ],
  "modes": [
   {
    "id": "mac",
@@ -521,7 +517,7 @@
    "label": "Windows/Android"
   }
  ],
- "variants": "本文件是 K8 Pro 美式配列 RGB 版的出厂默认键位。白光版（PID 0x0283）固件里没有 Fn+Q/A/W/S/E/D/R/F/T/G 这些灯光组合；K8（非 Pro）、K8 Max、K8 HE 是别的型号。用 VIA 改过键位的以实际设置为准。",
+ "variants": "本文件是 K8 Pro 美式配列 RGB 版的出厂默认键位。白光版（PID 0x0283）固件里没有 Fn+Q/A/W/S/E/D/R/F/T/G 这些灯光组合；K8（非 Pro）、K8 Max、K8 HE 是别的型号。用 VIA 改过键位的以实际设置为准。ISO、日式配列的 Fn 组合键和美式相同（按官方固件）。",
  "combos": [
   {
    "k": [

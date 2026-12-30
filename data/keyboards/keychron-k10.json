@@ -615,7 +615,9 @@
    ]
   ]
  ],
- "usb": [],
+ "usb": [
+    {"vid": 13364, "pid": 3488, "productName": "Keychron K10 Version 2", "via": "usb", "source": "https://raw.githubusercontent.com/Keychron/qmk_firmware/wls_2025q1/keyboards/keychron/k10_version_2/ansi/rgb/keyboard.json"}
+  ],
  "modes": [
   {
    "id": "win",

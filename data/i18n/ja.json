@@ -5998,5 +5998,33 @@
 "LED test": [
 "LED テスト",
 "LED検査"
+],
+"Halo light effect": [
+"リングライトのエフェクトを切り替える",
+"リング 効果"
+],
+"Halo light color": [
+"リングライトの色を変更",
+"リング 色"
+],
+"Halo light brighter": [
+"リングライトを明るくする",
+"リング 明るさ+"
+],
+"Halo light dimmer": [
+"リングライトを暗くする",
+"リング 明るさ−"
+],
+"Halo light speed": [
+"リングライトの速度を調整",
+"リング 速度"
+],
+"Turn off auto sleep": [
+"自動スリープをオフにする",
+"自動 スリープ オフ"
+],
+"Turn on auto sleep": [
+"自動スリープをオンにする",
+"自動 スリープ オン"
 ]
 }

@@ -631,14 +631,10 @@
   ]
  ],
  "usb": [
-  {
-   "vid": 13364,
-   "pid": 672,
-   "productName": "Keychron K10 Pro",
-   "via": "usb",
-   "source": "https://raw.githubusercontent.com/Keychron/qmk_firmware/wireless_playground/keyboards/keychron/k10_pro/ansi/rgb/info.json"
-  }
- ],
+    {"vid": 13364, "pid": 672, "productName": "Keychron K10 Pro", "via": "usb", "source": "https://raw.githubusercontent.com/Keychron/qmk_firmware/wireless_playground/keyboards/keychron/k10_pro/ansi/rgb/info.json"},
+    {"vid": 13364, "pid": 673, "productName": "Keychron K10 Pro", "via": "usb", "source": "https://raw.githubusercontent.com/Keychron/qmk_firmware/wls_2025q1/keyboards/keychron/k10_pro/iso/rgb/keyboard.json"},
+    {"vid": 13364, "pid": 674, "productName": "Keychron K10 Pro", "via": "usb", "source": "https://raw.githubusercontent.com/Keychron/qmk_firmware/wls_2025q1/keyboards/keychron/k10_pro/jis/rgb/keyboard.json"}
+  ],
  "modes": [
   {
    "id": "win",
@@ -649,7 +645,7 @@
    "label": "Mac"
   }
  ],
- "variants": "本文件是 K10 Pro 美式配列 RGB 版（蓝牙+有线）的出厂默认键位。白光版没有色调、饱和度这类调色功能；K10（V1/V2）、K10 Max、K10 HE 是不同键盘。右上角 ○△□✕ 四个键出厂是 F13–F16，可以自己改。Mac 档 F 键默认出屏幕/媒体功能，按 Fn 出 F1–F12；Windows 档默认出 F1–F12，按 Fn 出屏幕/媒体功能。用 VIA 或 Keychron Launcher 改过键的以实际为准。",
+ "variants": "本文件是 K10 Pro 美式配列 RGB 版（蓝牙+有线）的出厂默认键位。白光版没有色调、饱和度这类调色功能；K10（V1/V2）、K10 Max、K10 HE 是不同键盘。右上角 ○△□✕ 四个键出厂是 F13–F16，可以自己改。Mac 档 F 键默认出屏幕/媒体功能，按 Fn 出 F1–F12；Windows 档默认出 F1–F12，按 Fn 出屏幕/媒体功能。用 VIA 或 Keychron Launcher 改过键的以实际为准。ISO、日式配列的 Fn 组合键和美式相同（按官方固件）。",
  "combos": [
   {
    "k": [

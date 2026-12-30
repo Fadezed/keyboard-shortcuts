@@ -502,21 +502,13 @@
   ]
  ],
  "usb": [
-  {
-   "vid": 13364,
-   "pid": 289,
-   "productName": "Keychron Q3",
-   "via": "keyboard",
-   "source": "https://raw.githubusercontent.com/Keychron/qmk_firmware/2025q3/keyboards/keychron/q3/ansi_encoder/keyboard.json"
-  },
-  {
-   "vid": 13364,
-   "pid": 288,
-   "productName": "Keychron Q3",
-   "via": "keyboard",
-   "source": "https://raw.githubusercontent.com/Keychron/qmk_firmware/2025q3/keyboards/keychron/q3/ansi/keyboard.json"
-  }
- ],
+    {"vid": 13364, "pid": 289, "productName": "Keychron Q3", "via": "keyboard", "source": "https://raw.githubusercontent.com/Keychron/qmk_firmware/2025q3/keyboards/keychron/q3/ansi_encoder/keyboard.json"},
+    {"vid": 13364, "pid": 288, "productName": "Keychron Q3", "via": "keyboard", "source": "https://raw.githubusercontent.com/Keychron/qmk_firmware/2025q3/keyboards/keychron/q3/ansi/keyboard.json"},
+    {"vid": 13364, "pid": 290, "productName": "Keychron Q3", "via": "keyboard", "source": "https://raw.githubusercontent.com/Keychron/qmk_firmware/2025q3/keyboards/keychron/q3/iso/keyboard.json"},
+    {"vid": 13364, "pid": 291, "productName": "Keychron Q3", "via": "keyboard", "source": "https://raw.githubusercontent.com/Keychron/qmk_firmware/2025q3/keyboards/keychron/q3/iso_encoder/keyboard.json"},
+    {"vid": 13364, "pid": 292, "productName": "Keychron Q3", "via": "keyboard", "source": "https://raw.githubusercontent.com/Keychron/qmk_firmware/2025q3/keyboards/keychron/q3/jis/keyboard.json"},
+    {"vid": 13364, "pid": 293, "productName": "Keychron Q3", "via": "keyboard", "source": "https://raw.githubusercontent.com/Keychron/qmk_firmware/2025q3/keyboards/keychron/q3/jis_encoder/keyboard.json"}
+  ],
  "modes": [
   {
    "id": "win",
@@ -527,7 +519,7 @@
    "label": "Mac"
   }
  ],
- "variants": "本文件是 Q3 美式配列旋钮版（有线）的出厂默认键位。不带旋钮的版本在官方固件里除了没有旋钮，键位相同。Q3 Pro、Q3 Max、Q3 HE、Q3 Ultra 8K 是不同键盘。旋钮：转动调音量，按下静音，按住 Fn 转动调背光亮度，按住 Fn 按下开关背光（出厂默认）。Mac 档 F 键默认出屏幕/媒体功能，按 Fn 出 F1–F12；Windows 档默认出 F1–F12，按 Fn 出屏幕/媒体功能。用 VIA 或 Keychron Launcher 改过键的以实际为准。",
+ "variants": "本文件是 Q3 美式配列旋钮版（有线）的出厂默认键位。不带旋钮的版本在官方固件里除了没有旋钮，键位相同。Q3 Pro、Q3 Max、Q3 HE、Q3 Ultra 8K 是不同键盘。旋钮：转动调音量，按下静音，按住 Fn 转动调背光亮度，按住 Fn 按下开关背光（出厂默认）。Mac 档 F 键默认出屏幕/媒体功能，按 Fn 出 F1–F12；Windows 档默认出 F1–F12，按 Fn 出屏幕/媒体功能。用 VIA 或 Keychron Launcher 改过键的以实际为准。ISO、日式配列的 Fn 组合键和美式相同（按官方固件）。",
  "combos": [
   {
    "k": [

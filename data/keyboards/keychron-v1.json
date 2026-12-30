@@ -478,14 +478,13 @@
   ]
  ],
  "usb": [
-  {
-   "vid": 13364,
-   "pid": 785,
-   "productName": "Keychron V1",
-   "via": "keyboard",
-   "source": "https://raw.githubusercontent.com/Keychron/qmk_firmware/master/keyboards/keychron/v1/ansi_encoder/keyboard.json"
-  }
- ],
+    {"vid": 13364, "pid": 785, "productName": "Keychron V1", "via": "keyboard", "source": "https://raw.githubusercontent.com/Keychron/qmk_firmware/master/keyboards/keychron/v1/ansi_encoder/keyboard.json"},
+    {"vid": 13364, "pid": 784, "productName": "Keychron V1", "via": "keyboard", "source": "https://raw.githubusercontent.com/Keychron/qmk_firmware/2025q3/keyboards/keychron/v1/ansi/keyboard.json"},
+    {"vid": 13364, "pid": 786, "productName": "Keychron V1", "via": "keyboard", "source": "https://raw.githubusercontent.com/Keychron/qmk_firmware/2025q3/keyboards/keychron/v1/iso/keyboard.json"},
+    {"vid": 13364, "pid": 787, "productName": "Keychron V1", "via": "keyboard", "source": "https://raw.githubusercontent.com/Keychron/qmk_firmware/2025q3/keyboards/keychron/v1/iso_encoder/keyboard.json"},
+    {"vid": 13364, "pid": 788, "productName": "Keychron V1", "via": "keyboard", "source": "https://raw.githubusercontent.com/Keychron/qmk_firmware/2025q3/keyboards/keychron/v1/jis/keyboard.json"},
+    {"vid": 13364, "pid": 789, "productName": "Keychron V1", "via": "keyboard", "source": "https://raw.githubusercontent.com/Keychron/qmk_firmware/2025q3/keyboards/keychron/v1/jis_encoder/keyboard.json"}
+  ],
  "modes": [
   {
    "id": "win",
@@ -496,7 +495,7 @@
    "label": "Mac"
   }
  ],
- "variants": "本文件是初代 V1 旋钮版（有线，ANSI），出厂默认键位；用 VIA/Launcher 改过键以实际为准。旋钮：转动调音量，按下静音，按住 Fn 转动调背光亮度（官方固件默认键位）。无旋钮版右上角多一个按键；V1 Max、V1 Ultra、ISO 版不适用。Mac 档 F 键默认出屏幕/媒体功能，Windows 档默认出 F1–F12。",
+ "variants": "本文件是初代 V1 旋钮版（有线，ANSI），出厂默认键位；用 VIA/Launcher 改过键以实际为准。旋钮：转动调音量，按下静音，按住 Fn 转动调背光亮度（官方固件默认键位）。无旋钮版右上角多一个按键；V1 Max、V1 Ultra 不适用。Mac 档 F 键默认出屏幕/媒体功能，Windows 档默认出 F1–F12。ISO、日式配列的 Fn 组合键和美式相同（按官方固件）。",
  "combos": [
   {
    "k": [

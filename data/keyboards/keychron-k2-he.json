@@ -446,14 +446,10 @@
   ]
  ],
  "usb": [
-  {
-   "vid": 13364,
-   "pid": 3616,
-   "productName": "Keychron K2 HE",
-   "via": "usb",
-   "source": "https://raw.githubusercontent.com/Keychron/qmk_firmware/2025q3/keyboards/keychron/k2_he/ansi/keyboard.json"
-  }
- ],
+    {"vid": 13364, "pid": 3616, "productName": "Keychron K2 HE", "via": "usb", "source": "https://raw.githubusercontent.com/Keychron/qmk_firmware/2025q3/keyboards/keychron/k2_he/ansi/keyboard.json"},
+    {"vid": 13364, "pid": 3617, "productName": "Keychron K2 HE", "via": "usb", "source": "https://raw.githubusercontent.com/Keychron/qmk_firmware/2025q3/keyboards/keychron/k2_he/iso/keyboard.json"},
+    {"vid": 13364, "pid": 3618, "productName": "Keychron K2 HE", "via": "usb", "source": "https://raw.githubusercontent.com/Keychron/qmk_firmware/2025q3/keyboards/keychron/k2_he/jis/keyboard.json"}
+  ],
  "modes": [
   {
    "id": "win",
@@ -464,7 +460,7 @@
    "label": "Mac"
   }
  ],
- "variants": "本文件是 K2 HE 美式配列（磁轴，2.4G+蓝牙+有线）的出厂默认键位。K2、K2 Pro、K2 Max 是机械轴，没有磁轴配置切换。Mac 档 F 键默认出屏幕/媒体功能，按 Fn 出 F1–F12；Windows 档默认出 F1–F12，按 Fn 出屏幕/媒体功能。用 Keychron Launcher 改过键的以实际为准。",
+ "variants": "本文件是 K2 HE 美式配列（磁轴，2.4G+蓝牙+有线）的出厂默认键位。K2、K2 Pro、K2 Max 是机械轴，没有磁轴配置切换。Mac 档 F 键默认出屏幕/媒体功能，按 Fn 出 F1–F12；Windows 档默认出 F1–F12，按 Fn 出屏幕/媒体功能。用 Keychron Launcher 改过键的以实际为准。ISO、日式配列的 Fn 组合键和美式相同（按官方固件）。",
  "combos": [
   {
    "k": [

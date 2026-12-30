@@ -4,7 +4,7 @@
  "brandEn": "Apple",
  "name": "妙控键盘（带触控 ID）",
  "nameEn": "Magic Keyboard with Touch ID",
- "aliases": ["Magic Keyboard with Touch ID", "妙控键盘", "苹果键盘"],
+ "aliases": ["Magic Keyboard with Touch ID", "妙控键盘", "苹果键盘", "A2449"],
  "type": "scissor",
  "layout": "75",
  "keys": 78,
@@ -17,9 +17,12 @@
   [["Shift", 2.25, "ShiftLeft"], ["Z", 1, "KeyZ"], ["X", 1, "KeyX"], ["C", 1, "KeyC"], ["V", 1, "KeyV"], ["B", 1, "KeyB"], ["N", 1, "KeyN"], ["M", 1, "KeyM"], [",", 1, "Comma"], [".", 1, "Period"], ["/", 1, "Slash"], ["Shift", 2.25, "ShiftRight"]],
   [["fn", 1, "Fn"], ["control", 1, "ControlLeft"], ["option", 1, "AltLeft"], ["command", 1.25, "MetaLeft"], ["Space", 5, "Space"], ["command", 1.25, "MetaRight"], ["option", 1, "AltRight"], ["◄", 1, "ArrowLeft"], ["▲", 0.5, "ArrowUp"], ["▼", 0.5, "ArrowDown"], ["►", 1, "ArrowRight"]]
  ],
- "usb": [],
+ "usb": [
+  {"vid":1452,"pid":666,"via":"usb","source":"https://raw.githubusercontent.com/torvalds/linux/master/drivers/hid/hid-ids.h"},
+  {"vid":1452,"pid":801,"via":"usb","source":"https://raw.githubusercontent.com/torvalds/linux/master/drivers/hid/hid-ids.h"}
+ ],
  "modes": [{"id": "mac", "label": "macOS"}],
- "variants": "本文件是紧凑版、带触控 ID 的妙控键盘。没有触控 ID 的款式，右上角是锁定键，按一下同样是锁屏。更早的款式顶排图标可能不同，没有核对。带数字小键盘的是另一份。",
+ "variants": "本文件是紧凑版、带触控 ID 的妙控键盘。2021 年的 Lightning 接口款和 2024 年的 USB-C 款按键相同。右上角是锁定键或推出键的款式、带数字小键盘的款式都是另外的文件。",
  "combos": [
   {"k": ["F1"], "fn": false, "hold": 0, "g": "screen", "t": "屏幕调暗", "tEn": "Screen dimmer", "danger": false, "src": [0], "sure": "manual", "fixed": true},
   {"k": ["F2"], "fn": false, "hold": 0, "g": "screen", "t": "屏幕调亮", "tEn": "Screen brighter", "danger": false, "src": [0], "sure": "manual", "fixed": true},
@@ -35,6 +38,7 @@
   {"k": ["F11"], "fn": false, "hold": 0, "g": "media", "t": "音量减", "tEn": "Volume down", "danger": false, "src": [0], "sure": "manual", "fixed": true},
   {"k": ["F12"], "fn": false, "hold": 0, "g": "media", "t": "音量加", "tEn": "Volume up", "danger": false, "src": [0], "sure": "manual", "fixed": true},
   {"k": ["TouchID"], "fn": false, "hold": 0, "g": "sys", "t": "锁定屏幕", "tEn": "Lock screen", "danger": false, "src": [0], "sure": "manual", "fixed": true},
+  {"k": ["F11"], "fn": true, "hold": 0, "g": "other", "t": "显示桌面", "tEn": "Show desktop", "modes": ["mac"], "danger": false, "src": [1], "sure": "manual"},
   {"k": ["F1", "F2", "F3", "F4", "F5", "F6", "F7", "F8", "F9", "F10", "F12"], "fn": true, "hold": 0, "g": "sys", "t": "当普通 F 键用", "tEn": "Standard function key", "danger": false, "src": [2], "sure": "manual", "each": true, "fixed": true},
   {"k": ["KeyE"], "fn": true, "hold": 0, "g": "other", "t": "表情与符号", "tEn": "Emoji & symbols", "danger": false, "src": [1], "sure": "manual", "fixed": true},
   {"k": ["KeyH"], "fn": true, "hold": 0, "g": "other", "t": "显示桌面", "tEn": "Show desktop", "danger": false, "src": [1], "sure": "manual", "fixed": true},
@@ -58,5 +62,5 @@
   {"url": "https://support.apple.com/en-us/102439", "kind": "official-page", "note": "顶排键当标准功能键用"}
  ],
  "conflicts": [],
- "unknown": ["单按 Fn（地球仪）键打开表情面板，也能改成切换输入法或听写，要在“系统设置 › 键盘”里选", "Fn+F11 官方表也写着显示桌面，和“当普通 F11 用”是同一个动作", "接到 iPad 或 Windows 上哪些键有效，官方没有完整表", "没有官方 VID/PID"]
+ "unknown": ["单按 Fn（地球仪）键打开表情面板，也能改成切换输入法或听写，要在“系统设置 › 键盘”里选", "接到 iPad 或 Windows 上哪些键有效，官方没有完整表", "USB 编号取自 Linux 内核里的苹果设备表，只列美式布局"]
 }

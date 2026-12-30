@@ -5998,5 +5998,33 @@
 "LED test": [
 "LED 테스트",
 "LED 검사"
+],
+"Halo light effect": [
+"할로 라이트 효과 변경",
+"할로 효과"
+],
+"Halo light color": [
+"할로 라이트 색상 변경",
+"할로 색상"
+],
+"Halo light brighter": [
+"할로 라이트 밝게",
+"할로 밝게"
+],
+"Halo light dimmer": [
+"할로 라이트 어둡게",
+"할로 어둡게"
+],
+"Halo light speed": [
+"할로 라이트 속도 조절",
+"할로 속도"
+],
+"Turn off auto sleep": [
+"자동 절전 끄기",
+"자동절전 끔"
+],
+"Turn on auto sleep": [
+"자동 절전 켜기",
+"자동절전 켬"
 ]
 }

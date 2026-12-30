@@ -1,0 +1,46 @@
+{
+ "id": "microsoft-designer-compact-keyboard",
+ "brand": "微软",
+ "brandEn": "Microsoft",
+ "name": "Designer 紧凑型键盘",
+ "nameEn": "Designer Compact Keyboard",
+ "aliases": ["Microsoft Designer Compact Keyboard","微软设计师紧凑型键盘","微软 Designer 紧凑键盘"],
+ "type": "scissor",
+ "layout": "75",
+ "keys": 79,
+ "knob": false,
+ "rows": [
+  [["Esc",1.15,"Escape"],["F1",0.94,"F1"],["F2",0.94,"F2"],["F3",0.94,"F3"],["F4",0.94,"F4"],["F5",0.94,"F5"],["F6",0.94,"F6"],["F7",0.94,"F7"],["F8",0.94,"F8"],["F9",0.94,"F9"],["F10",0.94,"F10"],["F11",0.94,"F11"],["F12",0.94,"F12"],["锁屏",0.94,"LockScreen"],["Del",1.13,"Delete"]],
+  [["`",1,"Backquote"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",1.5,"Backspace"]],
+  [["Tab",1.25,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.25,"Backslash"]],
+  [["Caps",1.4,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",2.1,"Enter"]],
+  [["Shift",1.9,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",2.6,"ShiftRight"]],
+  [["Ctrl",1.25,"ControlLeft"],["Fn",1,"Fn"],["Win",1,"MetaLeft"],["Alt",1,"AltLeft"],["Space",5.25,"Space"],["Alt",1,"AltRight"],["表情",1,"EmojiKey"],["◄",1,"ArrowLeft"],["▲",0.5,"ArrowUp"],["▼",0.5,"ArrowDown"],["►",1,"ArrowRight"]]
+ ],
+ "usb": [],
+ "modes": [{"id":"win","label":"Windows"}],
+ "variants": "蓝牙键盘，最多记住三台设备。单独的数字小键盘是另外卖的配件。",
+ "combos": [
+  {"k":["F2"],"fn":false,"hold":0,"g":"media","t":"静音","tEn":"Mute","modes":["win"],"danger":false,"src":[1,2],"sure":"manual"},
+  {"k":["F3"],"fn":false,"hold":0,"g":"media","t":"音量减","tEn":"Volume down","modes":["win"],"danger":false,"src":[1,2],"sure":"manual"},
+  {"k":["F4"],"fn":false,"hold":0,"g":"media","t":"音量加","tEn":"Volume up","modes":["win"],"danger":false,"src":[1,2],"sure":"manual"},
+  {"k":["F5"],"fn":false,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play / pause","modes":["win"],"danger":false,"src":[1,2],"sure":"manual"},
+  {"k":["F7"],"fn":false,"hold":0,"g":"other","t":"搜索","tEn":"Search","modes":["win"],"danger":false,"src":[1,2],"sure":"manual"},
+  {"k":["F8"],"fn":false,"hold":0,"g":"screen","t":"截图工具","tEn":"Snipping Tool","modes":["win"],"danger":false,"src":[1,2],"sure":"manual"},
+  {"k":["F9"],"fn":false,"hold":0,"g":"other","t":"Home","tEn":"Home","modes":["win"],"danger":false,"src":[1,2],"sure":"manual"},
+  {"k":["F10"],"fn":false,"hold":0,"g":"other","t":"End","tEn":"End","modes":["win"],"danger":false,"src":[1,2],"sure":"manual"},
+  {"k":["F11"],"fn":false,"hold":0,"g":"other","t":"上翻页","tEn":"Page up","modes":["win"],"danger":false,"src":[1,2],"sure":"manual"},
+  {"k":["F12"],"fn":false,"hold":0,"g":"other","t":"下翻页","tEn":"Page down","modes":["win"],"danger":false,"src":[1,2],"sure":"manual"},
+  {"k":["F1"],"fn":false,"hold":0,"g":"link","t":"切换蓝牙设备","tEn":"Switch device","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F1"],"fn":false,"hold":5,"g":"link","t":"蓝牙配对","tEn":"Bluetooth pairing","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["EmojiKey"],"fn":false,"hold":0,"g":"other","t":"打开表情面板","tEn":"Emoji panel","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["LockScreen"],"fn":false,"hold":0,"g":"sys","t":"锁定电脑屏幕","tEn":"Lock PC","modes":["win"],"danger":false,"src":[1],"sure":"manual"}
+ ],
+ "sources": [
+  {"url":"https://support.microsoft.com/en-us/surface/accessories/mouse-keyboard/use-microsoft-designer-compact-keyboard","kind":"official-manual","note":"微软官方使用说明：配对、切换设备、表情键"},
+  {"url":"https://support.microsoft.com/en-us/surface/media/546181c8-3ab2-5150-3ef5-3efb634f27c1.png","kind":"official-page","note":"微软官方产品图：整把键盘"},
+  {"url":"https://support.microsoft.com/en-us/surface/accessories/cover-keyboard/special-keys-and-function-keys-for-surface-keyboards-or-type-covers","kind":"official-manual","note":"微软官方：Surface 键盘和专业键盘盖的特殊键、功能键说明（每个图标做什么、Fn 怎么切换）"}
+ ],
+ "conflicts": [],
+ "unknown": ["F 键上的图标是看官方产品图认的，这款的说明没有逐键列出","F6 的图标看不清是什么，没有列","顶排怎么变回 F1–F12，这款的说明没写，没有列","表情键要 Windows 11 才有用","Del 键左下角还印着小字 Ins，怎么按出来官方没写，没有列","USB 的 VID/PID 没有查到"]
+}

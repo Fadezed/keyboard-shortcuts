@@ -447,14 +447,10 @@
   ]
  ],
  "usb": [
-  {
-   "vid": 13364,
-   "pid": 560,
-   "productName": "Keychron K3 Pro",
-   "via": "usb",
-   "source": "https://raw.githubusercontent.com/Keychron/qmk_firmware/wireless_playground/keyboards/keychron/k3_pro/ansi/rgb/info.json"
-  }
- ],
+    {"vid": 13364, "pid": 560, "productName": "Keychron K3 Pro", "via": "usb", "source": "https://raw.githubusercontent.com/Keychron/qmk_firmware/wireless_playground/keyboards/keychron/k3_pro/ansi/rgb/info.json"},
+    {"vid": 13364, "pid": 561, "productName": "Keychron K3 Pro", "via": "usb", "source": "https://raw.githubusercontent.com/Keychron/qmk_firmware/wls_2025q1/keyboards/keychron/k3_pro/iso/rgb/keyboard.json"},
+    {"vid": 13364, "pid": 562, "productName": "Keychron K3 Pro", "via": "usb", "source": "https://raw.githubusercontent.com/Keychron/qmk_firmware/wls_2025q1/keyboards/keychron/k3_pro/jis/rgb/keyboard.json"}
+  ],
  "modes": [
   {
    "id": "win",
@@ -465,7 +461,7 @@
    "label": "Mac"
   }
  ],
- "variants": "本文件是 K3 Pro 美式配列 RGB 版（矮轴，蓝牙+有线）的出厂默认键位。白光版没有色调、饱和度这类调色功能；K3（V2/V3）、K3 Max 是不同键盘。Mac 档 F 键默认出屏幕/媒体功能，按 Fn 出 F1–F12；Windows 档默认出 F1–F12，按 Fn 出屏幕/媒体功能。用 VIA 或 Keychron Launcher 改过键的以实际为准。",
+ "variants": "本文件是 K3 Pro 美式配列 RGB 版（矮轴，蓝牙+有线）的出厂默认键位。白光版没有色调、饱和度这类调色功能；K3（V2/V3）、K3 Max 是不同键盘。Mac 档 F 键默认出屏幕/媒体功能，按 Fn 出 F1–F12；Windows 档默认出 F1–F12，按 Fn 出屏幕/媒体功能。用 VIA 或 Keychron Launcher 改过键的以实际为准。ISO、日式配列的 Fn 组合键和美式相同（按官方固件）。",
  "combos": [
   {
    "k": [

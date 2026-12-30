@@ -1,0 +1,50 @@
+{
+ "id": "microsoft-surface-pro-12-inch-keyboard",
+ "brand": "微软",
+ "brandEn": "Microsoft",
+ "name": "Surface Pro 键盘（12 英寸）",
+ "nameEn": "Surface Pro 12-inch Keyboard",
+ "aliases": ["Surface Pro 12 英寸键盘","Surface Pro 12 Keyboard"],
+ "type": "scissor",
+ "layout": "75",
+ "keys": 79,
+ "knob": false,
+ "rows": [
+  [["Esc",1.12,"Escape"],["F1",0.92,"F1"],["F2",0.92,"F2"],["F3",0.92,"F3"],["F4",0.92,"F4"],["F5",0.92,"F5"],["F6",0.92,"F6"],["F7",0.92,"F7"],["F8",0.92,"F8"],["F9",0.92,"F9"],["F10",0.92,"F10"],["F11",0.92,"F11"],["F12",0.92,"F12"],["锁屏",0.92,"LockScreen"],["Del",1.07,"Delete"]],
+  [["`",0.8,"Backquote"],["1",1,"Digit1"],["2",1,"Digit2"],["3",1,"Digit3"],["4",1,"Digit4"],["5",1,"Digit5"],["6",1,"Digit6"],["7",1,"Digit7"],["8",1,"Digit8"],["9",1,"Digit9"],["0",1,"Digit0"],["-",1,"Minus"],["=",1,"Equal"],["Backspace",1.35,"Backspace"]],
+  [["Tab",1.05,"Tab"],["Q",1,"KeyQ"],["W",1,"KeyW"],["E",1,"KeyE"],["R",1,"KeyR"],["T",1,"KeyT"],["Y",1,"KeyY"],["U",1,"KeyU"],["I",1,"KeyI"],["O",1,"KeyO"],["P",1,"KeyP"],["[",1,"BracketLeft"],["]",1,"BracketRight"],["\\",1.1,"Backslash"]],
+  [["Caps",1.4,"CapsLock"],["A",1,"KeyA"],["S",1,"KeyS"],["D",1,"KeyD"],["F",1,"KeyF"],["G",1,"KeyG"],["H",1,"KeyH"],["J",1,"KeyJ"],["K",1,"KeyK"],["L",1,"KeyL"],[";",1,"Semicolon"],["'",1,"Quote"],["Enter",1.75,"Enter"]],
+  [["Shift",2,"ShiftLeft"],["Z",1,"KeyZ"],["X",1,"KeyX"],["C",1,"KeyC"],["V",1,"KeyV"],["B",1,"KeyB"],["N",1,"KeyN"],["M",1,"KeyM"],[",",1,"Comma"],[".",1,"Period"],["/",1,"Slash"],["Shift",2.15,"ShiftRight"]],
+  [["Ctrl",1.2,"ControlLeft"],["Fn",1,"Fn"],["Win",1,"MetaLeft"],["Alt",1,"AltLeft"],["Space",4.75,"Space"],["Alt",1,"AltRight"],["助手",1,"ContextMenu"],["◄",1,"ArrowLeft"],["▲",0.6,"ArrowUp"],["▼",0.6,"ArrowDown"],["►",1,"ArrowRight"]]
+ ],
+ "usb": [],
+ "modes": [{"id":"win","label":"Windows"}],
+ "variants": "顶排平时是媒体功能；按一下 Fn（灯亮）后变成 F1–F12，再按一下变回来。本文件是 Surface Pro 12 英寸专用的键盘，比 13 英寸款多一个锁屏键。",
+ "combos": [
+  {"k":["F1"],"fn":false,"hold":0,"g":"media","t":"麦克风静音","tEn":"Mute microphone","modes":["win"],"danger":false,"src":[0,1],"sure":"manual"},
+  {"k":["F2"],"fn":false,"hold":0,"g":"media","t":"静音","tEn":"Mute","modes":["win"],"danger":false,"src":[0,1],"sure":"manual"},
+  {"k":["F3"],"fn":false,"hold":0,"g":"media","t":"音量减","tEn":"Volume down","modes":["win"],"danger":false,"src":[0,1],"sure":"manual"},
+  {"k":["F4"],"fn":false,"hold":0,"g":"media","t":"音量加","tEn":"Volume up","modes":["win"],"danger":false,"src":[0,1],"sure":"manual"},
+  {"k":["F5"],"fn":false,"hold":0,"g":"light","t":"背光亮度循环","tEn":"Cycle backlight level","modes":["win"],"danger":false,"src":[0,1],"sure":"manual"},
+  {"k":["F6"],"fn":false,"hold":0,"g":"screen","t":"屏幕调暗","tEn":"Screen dimmer","modes":["win"],"danger":false,"src":[0,1],"sure":"manual"},
+  {"k":["F7"],"fn":false,"hold":0,"g":"screen","t":"屏幕调亮","tEn":"Screen brighter","modes":["win"],"danger":false,"src":[0,1],"sure":"manual"},
+  {"k":["F8"],"fn":false,"hold":0,"g":"screen","t":"截图工具","tEn":"Snipping Tool","modes":["win"],"danger":false,"src":[0,1],"sure":"manual"},
+  {"k":["F9"],"fn":false,"hold":0,"g":"other","t":"Home","tEn":"Home","modes":["win"],"danger":false,"src":[0,1],"sure":"manual"},
+  {"k":["F10"],"fn":false,"hold":0,"g":"other","t":"End","tEn":"End","modes":["win"],"danger":false,"src":[0,1],"sure":"manual"},
+  {"k":["F11"],"fn":false,"hold":0,"g":"other","t":"上翻页","tEn":"Page up","modes":["win"],"danger":false,"src":[0,1],"sure":"manual"},
+  {"k":["F12"],"fn":false,"hold":0,"g":"other","t":"下翻页","tEn":"Page down","modes":["win"],"danger":false,"src":[0,1],"sure":"manual"},
+  {"k":["LockScreen"],"fn":false,"hold":0,"g":"sys","t":"锁定电脑屏幕","tEn":"Lock PC","modes":["win"],"danger":false,"src":[2],"sure":"manual"},
+  {"k":["ContextMenu"],"fn":false,"hold":0,"g":"other","t":"打开 Copilot","tEn":"Copilot key","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["ContextMenu"],"fn":true,"hold":0,"g":"other","t":"右键菜单","tEn":"Context menu","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["MetaLeft"],"fn":false,"hold":0,"g":"other","t":"开始菜单","tEn":"Start menu","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Fn"],"fn":false,"hold":0,"g":"sys","t":"切换F键/媒体键","tEn":"Lock function keys","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F1","F2","F3","F4","F5","F6","F7","F8","F9","F10","F11","F12"],"fn":true,"hold":0,"g":"sys","t":"当普通 F 键用","tEn":"Standard function key","modes":["win"],"danger":false,"src":[0],"sure":"manual","each":true}
+ ],
+ "sources": [
+  {"url":"https://support.microsoft.com/en-us/surface/accessories/cover-keyboard/special-keys-and-function-keys-for-surface-keyboards-or-type-covers","kind":"official-manual","note":"微软官方：Surface 键盘和专业键盘盖的特殊键、功能键说明（每个图标做什么、Fn 怎么切换）"},
+  {"url":"https://support.microsoft.com/en-us/surface/media/surface-pro-12-inch-keyboard.png","kind":"official-page","note":"微软官方产品图：键盘正面"},
+  {"url":"https://support.microsoft.com/en-us/surface/accessories/cover-keyboard/learn-more-about-surface-pro-keyboards-and-type-covers","kind":"official-page","note":"微软官方：各款键盘和适用的 Surface 对照"}
+ ],
+ "conflicts": [],
+ "unknown": ["F 键上的图标是看官方产品图认的，功能按官方图标说明填","Copilot 没开或当地不能用时，这个键打开的是 Windows 搜索","部分机型可以在 Surface 应用里改顶排和 Copilot 键的功能，改过就和这里不同","Del 键左下角还印着小字 Ins，怎么按出来官方没写，没有列","USB 的 VID/PID 没有查到"]
+}
