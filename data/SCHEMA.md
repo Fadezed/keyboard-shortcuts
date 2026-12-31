@@ -35,3 +35,4 @@ One UTF-8 JSON file per model. `t` is the Chinese text and `tEn` the English one
 - `sure`: `manual` the official manual or page says so; `two` two independent third parties agree; `one` a single third party. What sources disagree on goes in `conflicts`, not in `combos`.
 - Factory reset and clearing a pairing get `danger: true`.
 - `t` and `tEn` are short and in your own words, not copied from the source.
+- `s` and `sEn`: shorter words for the keycap, only when `t` or `tEn` does not fit on it. `n`: what the list shows for the keys, only when their names one by one are too long.

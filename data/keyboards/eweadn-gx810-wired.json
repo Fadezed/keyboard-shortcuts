@@ -33,7 +33,7 @@
   {"k":["F11"],"fn":true,"hold":0,"g":"other","t":"打开此电脑","tEn":"My computer","danger":false,"src":[0],"sure":"manual"},
   {"k":["F12"],"fn":true,"hold":0,"g":"sys","t":"锁定/解锁键盘","tEn":"Lock keyboard","danger":false,"src":[0],"sure":"manual"},
   {"k":["MetaLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定 Win 键","tEn":"Lock Win key","danger":false,"src":[0],"sure":"manual"},
-  {"k":["Delete"],"fn":true,"hold":0,"g":"light","t":"背光常亮/呼吸/关","tEn":"Backlight steady / breathe / off","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Delete"],"fn":true,"hold":0,"g":"light","t":"背光常亮/呼吸/关","s":"常亮/呼吸/关","tEn":"Backlight steady / breathe / off","danger":false,"src":[0],"sure":"manual"},
   {"k":["ContextMenu"],"fn":false,"hold":0,"g":"light","t":"开关背光","tEn":"Backlight on/off","danger":false,"src":[0],"sure":"manual"},
   {"k":["PageUp"],"fn":true,"hold":0,"g":"light","t":"背光调亮","tEn":"Backlight brighter","danger":false,"src":[0],"sure":"manual"},
   {"k":["PageDown"],"fn":true,"hold":0,"g":"light","t":"背光调暗","tEn":"Backlight dimmer","danger":false,"src":[0],"sure":"manual"},

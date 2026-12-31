@@ -634,6 +634,7 @@
    "hold": true,
    "g": "link",
    "t": "蓝牙1配对",
+   "s": "配对 1",
    "tEn": "Pair Bluetooth 1",
    "danger": false,
    "src": [
@@ -649,6 +650,7 @@
    "hold": true,
    "g": "link",
    "t": "蓝牙2配对",
+   "s": "配对 2",
    "tEn": "Pair Bluetooth 2",
    "danger": false,
    "src": [
@@ -664,6 +666,7 @@
    "hold": true,
    "g": "link",
    "t": "蓝牙3配对",
+   "s": "配对 3",
    "tEn": "Pair Bluetooth 3",
    "danger": false,
    "src": [

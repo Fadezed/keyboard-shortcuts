@@ -30,7 +30,7 @@
   {"k":["F11"],"fn":true,"hold":0,"g":"sys","t":"锁定/解锁键盘","tEn":"Lock keyboard","danger":false,"src":[0],"sure":"manual"},
   {"k":["F12"],"fn":true,"hold":0,"g":"sys","t":"锁定 Win 键","tEn":"Lock Win key","danger":false,"src":[0],"sure":"manual"},
   {"k":["KeyW"],"fn":true,"hold":0,"g":"sys","t":"WASD和方向键互换","tEn":"Swap WASD and arrows","danger":false,"src":[0],"sure":"manual"},
-  {"k":["Escape"],"fn":true,"hold":0,"g":"light","t":"背光常亮/呼吸/关","tEn":"Backlight steady / breathe / off","danger":false,"src":[0],"sure":"manual"}
+  {"k":["Escape"],"fn":true,"hold":0,"g":"light","t":"背光常亮/呼吸/关","s":"常亮/呼吸/关","tEn":"Backlight steady / breathe / off","danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
   {"url":"https://file.eweadn.cn/product-pdf/GX330%E8%AF%B4%E6%98%8E%E4%B9%A6%E5%85%AB%E5%9B%BD-%E5%89%8D%E8%A1%8C%E8%80%85-%E8%BD%AC%E6%9B%B2.pdf","kind":"official-manual","note":"官网“GX330”说明书：组合键和按键图"}

@@ -29,7 +29,7 @@
   {"k":["MediaPlayPause"],"fn":false,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play / pause","danger":false,"src":[0],"sure":"manual"},
   {"k":["MediaTrackNext"],"fn":false,"hold":0,"g":"media","t":"下一曲","tEn":"Next track","danger":false,"src":[0],"sure":"manual"},
   {"k":["SoundKey","Knob"],"fn":false,"hold":0,"g":"media","t":"静音开关","tEn":"Mute","danger":false,"src":[0],"sure":"manual"},
-  {"k":["LightKey","Knob"],"fn":false,"hold":0,"g":"light","t":"全亮/仅宏键/关灯","tEn":"Full / macro / off","danger":false,"src":[0],"sure":"manual"},
+  {"k":["LightKey","Knob"],"fn":false,"hold":0,"g":"light","t":"全亮/仅宏键/关灯","s":"切换背光","tEn":"Full / macro / off","danger":false,"src":[0],"sure":"manual"},
   {"k":["CPG","Knob"],"fn":false,"hold":0,"g":"light","t":"切换灯效","tEn":"Next effect","danger":false,"src":[0],"sure":"manual"},
   {"k":["LightKey","KeyR"],"fn":false,"hold":0,"g":"light","t":"红色背光","tEn":"Red light","danger":false,"src":[0],"sure":"manual"},
   {"k":["LightKey","KeyB"],"fn":false,"hold":0,"g":"light","t":"蓝色背光","tEn":"Blue light","danger":false,"src":[0],"sure":"manual"},
@@ -41,7 +41,7 @@
   {"k":["LightKey","KeyO"],"fn":false,"hold":0,"g":"light","t":"橙色背光","tEn":"Orange light","danger":false,"src":[0],"sure":"manual"},
   {"k":["MR"],"fn":false,"hold":0,"g":"other","t":"开始录宏","tEn":"Start macro record","danger":false,"src":[0],"sure":"manual"},
   {"k":["ME"],"fn":false,"hold":0,"g":"other","t":"取消录宏","tEn":"Cancel macro","danger":false,"src":[0],"sure":"manual"},
-  {"k":["M1","M2","M3","M4","M5","M6","M7","M8","M9","M10","M11","M12","MA","MB","MC"],"fn":false,"hold":0,"g":"other","t":"播放宏","tEn":"Play macro","danger":false,"src":[0],"sure":"manual","each":true}
+  {"k":["M1","M2","M3","M4","M5","M6","M7","M8","M9","M10","M11","M12","MA","MB","MC"],"fn":false,"hold":0,"g":"other","n":"M1–M12 / MA / MB / MC","t":"播放宏","tEn":"Play macro","danger":false,"src":[0],"sure":"manual","each":true}
  ],
  "sources": [
   {"url":"https://file.cherry.cn/keypads/MX%209.0.pdf","kind":"official-manual","note":"说明书 64410086-04（G80-3980）：键位图、旋钮、灯光、录宏"},

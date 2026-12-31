@@ -23,7 +23,7 @@
  "combos": [
   {"k":["F1"],"fn":true,"hold":0,"g":"other","t":"后退","tEn":"Back","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
   {"k":["F2"],"fn":true,"hold":0,"g":"other","t":"前进","tEn":"Fwd","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
-  {"k":["F3"],"fn":true,"hold":0,"g":"other","t":"打开浏览器主页","tEn":"Home page","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["F3"],"fn":true,"hold":0,"g":"other","t":"打开浏览器主页","s":"主页","tEn":"Home page","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
   {"k":["F4"],"fn":true,"hold":0,"g":"other","t":"打开邮箱","tEn":"Mail","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
   {"k":["F5"],"fn":true,"hold":0,"g":"other","t":"打开播放器","tEn":"Media player","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
   {"k":["F6"],"fn":true,"hold":0,"g":"media","t":"播放/暂停","tEn":"Play / pause","modes":["win"],"danger":false,"src":[0],"sure":"manual"},

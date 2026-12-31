@@ -1,11 +1,22 @@
 #!/bin/sh
-# Every check over every model, side by side. Prints only what failed; the exit code says whether anything did.
+# Every check over every model. Prints only what failed; the exit code says whether anything did.
+# The pages are cut into many small parts, each well within its 100 seconds, and only JOBS of them run at a time.
 cd "$(dirname "$0")/.." || exit 1
-export EXTRA=$(ls data/keyboards | grep -v '^melgeek-o2.json' | sed 's/.json//' | paste -sd, -)
-OUT=$(mktemp -d); bad=0; pids=
-run() { n=$1; shift; "$@" > "$OUT/$n" 2>&1 & pids="$pids $!:$n"; }
-run data node test/data.mjs; run match node test/match.mjs; run en node test/en.mjs; run ja env LANG_DIR=ja/ node test/en.mjs; run ko env LANG_DIR=ko/ node test/en.mjs; run skins node test/skins.mjs; run keys node test/keys.mjs; run shape node test/shape.mjs; run lights node test/lights.mjs
-for i in $(seq 12); do run flows$i env PART=$i/12 node test/e2e.mjs; done
-for p in $pids; do wait "${p%%:*}" || { bad=1; echo "FAILED: ${p#*:}"; grep -E '✗|Error' "$OUT/${p#*:}" || tail -5 "$OUT/${p#*:}"; }; done
-[ $bad = 0 ] && echo 'everything passed'
+PARTS=${PARTS:-240}; export EXTRA=$(ls data/keyboards | grep -v '^melgeek-o2.json' | sed 's/.json//' | paste -sd, -)
+# The browsers keep their folders in here too, so one that was killed leaves nothing either.
+export MAIN=$$ OUT=$(mktemp -d); export TMPDIR="$OUT/tmp"; mkdir "$TMPDIR" || exit 1
+{
+  echo 'data node test/data.mjs'; echo 'match node test/match.mjs'; echo 'skins node test/skins.mjs'; echo 'keys node test/keys.mjs'; echo 'shape node test/shape.mjs'; echo 'lights node test/lights.mjs'
+  echo 'en node test/en.mjs'; echo 'ja env LANG_DIR=ja/ node test/en.mjs'; echo 'ko env LANG_DIR=ko/ node test/en.mjs'
+  for i in $(seq "$PARTS"); do echo "flows$i env PART=$i/$PARTS node test/e2e.mjs"; done
+} > "$OUT/list"
+[ -n "$EXTRA" ] && [ "$PARTS" -gt 0 ] && [ "${JOBS:=8}" -gt 0 ] && [ $(wc -l < "$OUT/list") -eq $((PARTS + 9)) ] || { echo 'FAILED: could not list the checks'; rm -r "$OUT"; exit 1; }
+# A group of its own, so that stopping this stops the checks and their browsers. If this is killed outright, no further check starts.
+set -m
+xargs -P "$JOBS" -L 1 sh -c '[ $(ps -o ppid= -p $PPID) = $MAIN ] || exit 255; n=$1; shift; "$@" > "$OUT/$n.log" 2>&1 && : > "$OUT/$n.ok"' - < "$OUT/list" & all=$!
+trap 'trap "" INT TERM HUP; kill -TERM -$all; wait $all; sleep 1; rm -r "$OUT"; exit 1' INT TERM HUP
+wait $all; bad=0
+for n in $(cut -d" " -f1 "$OUT/list"); do [ -f "$OUT/$n.ok" ] || { bad=1; echo "FAILED: $n"; grep -E '✗|Error' "$OUT/$n.log" || tail -5 "$OUT/$n.log"; }; done
+rm -r "$TMPDIR"
+if [ $bad = 0 ]; then rm -r "$OUT"; echo 'everything passed'; else echo "logs: $OUT"; fi
 exit $bad

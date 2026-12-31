@@ -32,7 +32,7 @@
   {"k":["F10"],"fn":true,"hold":0,"g":"other","t":"打开浏览器主页","tEn":"Browser home","danger":false,"src":[0],"sure":"manual"},
   {"k":["F11"],"fn":true,"hold":0,"g":"sys","t":"锁定/解锁键盘","tEn":"Lock keyboard","danger":false,"src":[0],"sure":"manual"},
   {"k":["F12"],"fn":true,"hold":0,"g":"other","t":"打开计算器","tEn":"Calculator","danger":false,"src":[0],"sure":"manual"},
-  {"k":["Escape"],"fn":true,"hold":0,"g":"light","t":"背光常亮/呼吸/关","tEn":"Backlight steady / breathe / off","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Escape"],"fn":true,"hold":0,"g":"light","t":"背光常亮/呼吸/关","s":"常亮/呼吸/关","tEn":"Backlight steady / breathe / off","danger":false,"src":[0],"sure":"manual"},
   {"k":["MetaLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定 Win 键","tEn":"Lock Win key","danger":false,"src":[0],"sure":"manual"},
   {"k":["KeyW"],"fn":true,"hold":0,"g":"sys","t":"WASD和方向键互换","tEn":"Swap WASD and arrows","danger":false,"src":[0],"sure":"manual"}
  ],
