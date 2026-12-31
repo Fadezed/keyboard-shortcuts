@@ -1562,6 +1562,7 @@ export const SKINS = {
   'akko-acr75':{ shape:'tall', case:['#cfd6de', '#cfd6de'], plate:'#cfd6de', caps:{ base:['#f4f6f8', '#3f4a58'] }, on:{}, accent:'#6a8ab0' },
   'akko-acr-pro-75':{ shape:'tall', case:['#232325', '#232325'], plate:'#232325', caps:{ base:['#2b2b2e', '#e6e6ea'], p:['#efc3c3', '#3a2020'] }, on:{ p:'esc Enter' }, accent:'#d88a8a' },
   'akko-air01':{ shape:'tall', case:['#77797e', '#77797e'], plate:'#77797e', caps:{ base:['#222225', '#dcdce0'] }, on:{}, accent:'#8a8a92' },
+  'akko-linx-68':{ shape:'flat metal', case:['#dcdcdc', '#b4b5b6'], plate:'#c9caca', caps:{ base:['#f6f6f6', '#3a3b3d'] }, on:{}, accent:'#c4501c', parts:[['knob', -.28, -.28, 1.42, 1.42, '#cfd0d0'], ['panel', 0, 1.34, 1.24, .1, '#ff7a2a'], ['screen', 0, 1.57, 1.24, 3.43]] },
   'akko-mineral-01':{ shape:'tall metal', case:['#3b3d40', '#212325'], plate:'#1b1c1e', caps:{ base:['#f0efe8', '#3b4046'] }, on:{}, accent:'#4d7391' },
   'akko-3068s':{ shape:'tall', case:['#eceef0', '#eceef0'], plate:'#eceef0', caps:{ base:['#f8f9fa', '#565b66'] }, on:{}, accent:'#d878c8' },
   'akko-mod008':{ shape:'tall', case:['#d6d8dc', '#d6d8dc'], plate:'#d6d8dc', caps:{ base:['#f2f3f5', '#3a3d44'] }, on:{}, accent:'#8a8f9a', parts:[['knob', 15.02, 0.02, 0.96, 0.96]] },

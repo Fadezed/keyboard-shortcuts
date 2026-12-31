@@ -1,0 +1,674 @@
+{
+ "id": "akko-linx-68",
+ "brand": "Akko",
+ "brandEn": "Akko",
+ "name": "Akko Linx 68",
+ "nameEn": "Akko Linx 68",
+ "aliases": [
+  "Linx 68",
+  "Linx68",
+  "Akko Linx 68 Low Profile"
+ ],
+ "type": "mechanical",
+ "layout": "65",
+ "keys": 68,
+ "knob": true,
+ "rows": [
+  [
+   [
+    "",
+    1.55
+   ],
+   [
+    "Esc",
+    1,
+    "Escape"
+   ],
+   [
+    "1",
+    1,
+    "Digit1"
+   ],
+   [
+    "2",
+    1,
+    "Digit2"
+   ],
+   [
+    "3",
+    1,
+    "Digit3"
+   ],
+   [
+    "4",
+    1,
+    "Digit4"
+   ],
+   [
+    "5",
+    1,
+    "Digit5"
+   ],
+   [
+    "6",
+    1,
+    "Digit6"
+   ],
+   [
+    "7",
+    1,
+    "Digit7"
+   ],
+   [
+    "8",
+    1,
+    "Digit8"
+   ],
+   [
+    "9",
+    1,
+    "Digit9"
+   ],
+   [
+    "0",
+    1,
+    "Digit0"
+   ],
+   [
+    "-",
+    1,
+    "Minus"
+   ],
+   [
+    "=",
+    1,
+    "Equal"
+   ],
+   [
+    "Backspace",
+    2,
+    "Backspace"
+   ],
+   [
+    "Del",
+    1,
+    "Delete"
+   ]
+  ],
+  [
+   [
+    "",
+    1.55
+   ],
+   [
+    "Tab",
+    1.5,
+    "Tab"
+   ],
+   [
+    "Q",
+    1,
+    "KeyQ"
+   ],
+   [
+    "W",
+    1,
+    "KeyW"
+   ],
+   [
+    "E",
+    1,
+    "KeyE"
+   ],
+   [
+    "R",
+    1,
+    "KeyR"
+   ],
+   [
+    "T",
+    1,
+    "KeyT"
+   ],
+   [
+    "Y",
+    1,
+    "KeyY"
+   ],
+   [
+    "U",
+    1,
+    "KeyU"
+   ],
+   [
+    "I",
+    1,
+    "KeyI"
+   ],
+   [
+    "O",
+    1,
+    "KeyO"
+   ],
+   [
+    "P",
+    1,
+    "KeyP"
+   ],
+   [
+    "[",
+    1,
+    "BracketLeft"
+   ],
+   [
+    "]",
+    1,
+    "BracketRight"
+   ],
+   [
+    "\\",
+    1.5,
+    "Backslash"
+   ],
+   [
+    "Ins",
+    1,
+    "Insert"
+   ]
+  ],
+  [
+   [
+    "",
+    1.55
+   ],
+   [
+    "Caps",
+    1.75,
+    "CapsLock"
+   ],
+   [
+    "A",
+    1,
+    "KeyA"
+   ],
+   [
+    "S",
+    1,
+    "KeyS"
+   ],
+   [
+    "D",
+    1,
+    "KeyD"
+   ],
+   [
+    "F",
+    1,
+    "KeyF"
+   ],
+   [
+    "G",
+    1,
+    "KeyG"
+   ],
+   [
+    "H",
+    1,
+    "KeyH"
+   ],
+   [
+    "J",
+    1,
+    "KeyJ"
+   ],
+   [
+    "K",
+    1,
+    "KeyK"
+   ],
+   [
+    "L",
+    1,
+    "KeyL"
+   ],
+   [
+    ";",
+    1,
+    "Semicolon"
+   ],
+   [
+    "'",
+    1,
+    "Quote"
+   ],
+   [
+    "Enter",
+    2.25,
+    "Enter"
+   ],
+   [
+    "Home",
+    1,
+    "Home"
+   ]
+  ],
+  [
+   [
+    "",
+    1.55
+   ],
+   [
+    "Shift",
+    2.25,
+    "ShiftLeft"
+   ],
+   [
+    "Z",
+    1,
+    "KeyZ"
+   ],
+   [
+    "X",
+    1,
+    "KeyX"
+   ],
+   [
+    "C",
+    1,
+    "KeyC"
+   ],
+   [
+    "V",
+    1,
+    "KeyV"
+   ],
+   [
+    "B",
+    1,
+    "KeyB"
+   ],
+   [
+    "N",
+    1,
+    "KeyN"
+   ],
+   [
+    "M",
+    1,
+    "KeyM"
+   ],
+   [
+    ",",
+    1,
+    "Comma"
+   ],
+   [
+    ".",
+    1,
+    "Period"
+   ],
+   [
+    "/",
+    1,
+    "Slash"
+   ],
+   [
+    "Shift",
+    1.75,
+    "ShiftRight"
+   ],
+   [
+    "↑",
+    1,
+    "ArrowUp"
+   ],
+   [
+    "End",
+    1,
+    "End"
+   ]
+  ],
+  [
+   [
+    "",
+    1.55
+   ],
+   [
+    "Ctrl",
+    1.25,
+    "ControlLeft"
+   ],
+   [
+    "opt|start",
+    1.25,
+    "MetaLeft"
+   ],
+   [
+    "cmd|alt",
+    1.25,
+    "AltLeft"
+   ],
+   [
+    "Space",
+    6.25,
+    "Space"
+   ],
+   [
+    "cmd|alt",
+    1,
+    "AltRight"
+   ],
+   [
+    "Fn",
+    1,
+    "Fn"
+   ],
+   [
+    "opt|ctrl",
+    1,
+    "ControlRight"
+   ],
+   [
+    "←",
+    1,
+    "ArrowLeft"
+   ],
+   [
+    "↓",
+    1,
+    "ArrowDown"
+   ],
+   [
+    "→",
+    1,
+    "ArrowRight"
+   ]
+  ]
+ ],
+ "usb": [
+  {
+   "vid": 14574,
+   "pid": 89,
+   "productName": null,
+   "via": "usb",
+   "source": "https://linxos.akkogear.com/"
+  },
+  {
+   "vid": 14574,
+   "pid": 96,
+   "productName": null,
+   "via": "2.4g",
+   "source": "https://linxos.akkogear.com/"
+  }
+ ],
+ "modes": [
+  {
+   "id": "win",
+   "label": "Windows"
+  },
+  {
+   "id": "mac",
+   "label": "Mac"
+  }
+ ],
+ "variants": "矮轴三模，左上角是大旋钮，旋钮下面是竖屏，都没画成按键。键帽按 Mac 印（opt / cmd / cmd / opt），Windows 下依次是 Win、Alt、Alt、Ctrl，照官方网页驱动的默认键位。同系列的 Linx 75、Linx 98 键位不同，不适用。旋钮：长按 3–5 秒开机，无线时长按 5 秒关机，转动选择、按下确认、双击返回。",
+ "combos": [
+  {
+   "k": [
+    "Digit1"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "screen",
+   "t": "屏幕调暗",
+   "tEn": "Screen dimmer",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Digit2"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "screen",
+   "t": "屏幕调亮",
+   "tEn": "Screen brighter",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Digit7"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "上一曲",
+   "tEn": "Previous track",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Digit8"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "播放/暂停",
+   "tEn": "Play / pause",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Digit9"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "media",
+   "t": "下一曲",
+   "tEn": "Next track",
+   "modes": [
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "Digit1",
+    "Digit2",
+    "Digit3",
+    "Digit4",
+    "Digit5",
+    "Digit6",
+    "Digit7",
+    "Digit8",
+    "Digit9",
+    "Digit0",
+    "Minus",
+    "Equal"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "sys",
+   "t": "输出 F1–F12",
+   "tEn": "F1–F12",
+   "modes": [
+    "win"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual",
+   "each": true
+  },
+  {
+   "k": [
+    "KeyU"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "link",
+   "t": "切到有线",
+   "tEn": "Wired mode",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyY"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "link",
+   "t": "切到 2.4G",
+   "tEn": "Switch to 2.4G",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0,
+    1
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyE"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "link",
+   "t": "切到蓝牙1",
+   "tEn": "Bluetooth 1",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyR"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "link",
+   "t": "切到蓝牙2",
+   "tEn": "Bluetooth 2",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyT"
+   ],
+   "fn": true,
+   "hold": 0,
+   "g": "link",
+   "t": "切到蓝牙3",
+   "tEn": "Bluetooth 3",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  },
+  {
+   "k": [
+    "KeyO"
+   ],
+   "fn": true,
+   "hold": 3,
+   "g": "sys",
+   "t": "切换 Win/Mac",
+   "tEn": "Switch Win / Mac",
+   "modes": [
+    "win",
+    "mac"
+   ],
+   "danger": false,
+   "src": [
+    0
+   ],
+   "sure": "manual"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://en.akkogear.com/product/linx-68-low-profile-mechanical-keyboard/",
+   "kind": "official-page",
+   "note": "产品页：Mac 和 Windows 两个标签分别写了数字排的用法，另有连接、系统切换、旋钮说明和正面图"
+  },
+  {
+   "url": "https://linxos.akkogear.com/",
+   "kind": "official-page",
+   "note": "官方网页驱动：Linx 68 的有线和 2.4G 设备编号、默认键位，升级步骤里写了 Fn+U、Fn+Y"
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "官网下载页还没有 Linx 68 的说明书 PDF（2026-12-31 查）",
+  "蓝牙和 2.4G 怎么配对没写",
+  "灯光组合键没写，官方只说用网页驱动调",
+  "Mac 下 Fn+1 / 2 官方文字只写“亮度”，哪个调暗、哪个调亮是看键帽上的小太阳和大太阳图标",
+  "Mac 下 Fn+3 / 4 / 5 / 6 / 0 / - / = 键帽上有图标（调度中心、搜索、听写、勿扰、静音、音量），官方文字没写，没录",
+  "网页驱动的通用升级提示里有“蓝牙模式下长按 Fn+Esc+Backspace 5 秒复位”，没写明适用哪款，没录"
+ ]
+}
