@@ -109,7 +109,7 @@ h1,h2{margin:0}
 }
 
 .txt{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:14px;font-weight:650}
-.models{display:grid;gap:28px min(3.5%,44px);margin-inline:auto;padding-top:26px}
+.models{display:grid;reading-flow:grid-order;gap:28px min(3.5%,44px);margin-inline:auto;padding-top:26px}
 .sift .filter [aria-pressed=true],.sift .filter [aria-pressed=true]:hover{background:#4a5157;color:#fff}.sift .filter button{transition:color .16s,background .16s}.sift .filter [aria-pressed=true]::after{display:none}
 .sift{display:grid;gap:6px;padding-top:12px}.sift .filter{flex-wrap:wrap;justify-content:center;min-height:0}
 #brands:not(.open) .rest:not([aria-pressed=true]),#brands.open #more{display:none}#more svg{width:15px;margin-right:-4px}

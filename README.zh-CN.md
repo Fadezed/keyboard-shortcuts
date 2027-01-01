@@ -45,6 +45,7 @@ npm run dev
 | `data/` | 键盘和软件的数据 |
 | `src/render.js` | 画键盘和列表，构建时和网页里都用它 |
 | `src/match.js` | 判断设备是哪个型号 |
+| `src/search.js` | 判断搜到哪些型号 |
 | `src/hid.js` | 读 VIA 键盘的键位 |
 | `src/lights.js` | 点灯光键时改 VIA、Vial 键盘的灯 |
 | `src/skins.js` | 每款键盘的样子 |

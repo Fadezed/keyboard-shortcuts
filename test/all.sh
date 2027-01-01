@@ -6,11 +6,11 @@ PARTS=${PARTS:-240}; export EXTRA=$(ls data/keyboards | grep -v '^melgeek-o2.jso
 # The browsers keep their folders in here too, so one that was killed leaves nothing either.
 export MAIN=$$ OUT=$(mktemp -d); export TMPDIR="$OUT/tmp"; mkdir "$TMPDIR" || exit 1
 {
-  echo 'data node test/data.mjs'; echo 'match node test/match.mjs'; echo 'skins node test/skins.mjs'; echo 'keys node test/keys.mjs'; echo 'shape node test/shape.mjs'; echo 'lights node test/lights.mjs'
+  echo 'data node test/data.mjs'; echo 'match node test/match.mjs'; echo 'search node test/search.mjs'; echo 'skins node test/skins.mjs'; echo 'keys node test/keys.mjs'; echo 'shape node test/shape.mjs'; echo 'lights node test/lights.mjs'
   echo 'en node test/en.mjs'; echo 'ja env LANG_DIR=ja/ node test/en.mjs'; echo 'ko env LANG_DIR=ko/ node test/en.mjs'
   for i in $(seq "$PARTS"); do echo "flows$i env PART=$i/$PARTS node test/e2e.mjs"; done
 } > "$OUT/list"
-[ -n "$EXTRA" ] && [ "$PARTS" -gt 0 ] && [ "${JOBS:=8}" -gt 0 ] && [ $(wc -l < "$OUT/list") -eq $((PARTS + 9)) ] || { echo 'FAILED: could not list the checks'; rm -r "$OUT"; exit 1; }
+[ -n "$EXTRA" ] && [ "$PARTS" -gt 0 ] && [ "${JOBS:=8}" -gt 0 ] && [ $(wc -l < "$OUT/list") -eq $((PARTS + 10)) ] || { echo 'FAILED: could not list the checks'; rm -r "$OUT"; exit 1; }
 # A group of its own, so that stopping this stops the checks and their browsers. If this is killed outright, no further check starts.
 set -m
 xargs -P "$JOBS" -L 1 sh -c '[ $(ps -o ppid= -p $PPID) = $MAIN ] || exit 255; n=$1; shift; "$@" > "$OUT/$n.log" 2>&1 && : > "$OUT/$n.ok"' - < "$OUT/list" & all=$!

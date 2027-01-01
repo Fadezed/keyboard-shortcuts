@@ -1,7 +1,7 @@
 // Which model a connected device is, or null: when in doubt the user searches, the site does not guess. The name decides first: several boards share one receiver chip and its ids.
 // 05AC is Apple's id. Many Chinese boards and some Keychrons borrow it (05AC:024F), so it says nothing about the model.
 const BORROWED = new Set([0x05ac]);
-const text = s => String(s || '').toLowerCase().replace(/[\s_·-]+/g, '');
+export const text = s => String(s || '').toLowerCase().replace(/[\s_·-]+/g, '');
 export function match(d, models) {
   const name = text(d.productName), none = { id:null };
   // A name two generations share.

@@ -45,6 +45,7 @@ I look after this in my spare time, so an answer may take a while or not come at
 | `data/` | The keyboards and the apps |
 | `src/render.js` | Draws the board and the lists, in the build and in the browser |
 | `src/match.js` | Decides which model a device is |
+| `src/search.js` | Decides which models a search finds |
 | `src/hid.js` | Reads the key map of a VIA keyboard |
 | `src/lights.js` | Changes the lights of a VIA or Vial keyboard when you click one of its light keys |
 | `src/skins.js` | What each keyboard looks like |

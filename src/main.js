@@ -1,7 +1,8 @@
 import { T, WORDS, word, tx, esc, icon, boardFor, flow, board, kbCombos, kbMarks, fnKeys, kbList, kbSay, kbFilter, modKeys, appItems, appMarks, appList, bestHeld, itemChips, isMod, plainMod, keyName, same } from './render.js';
 import { VIA, isVia, protoOf, readVia, FULL_ROWS } from './hid.js';
 import { lights } from './lights.js';
-import { match } from './match.js';
+import { match, text } from './match.js';
+import { search } from './search.js';
 import { PLAIN } from './look.js';
 import APPS from 'virtual:apps';
 import OWN_WORDS from 'virtual:words';
@@ -276,6 +277,8 @@ function show() {
   const cards = [...document.querySelectorAll('[data-model]')].map(el => ({ el, ...el.dataset })), left = cards.filter(c => !among || among.includes(c.model));
   const fits = (c, by) => !sift[by] || c[by] === sift[by];
   cards.forEach(c => { c.el.hidden = !(left.includes(c) && Object.keys(sift).every(by => fits(c, by))); });
+  // In the order the search gives: what was asked for by name can stand further down the page.
+  left.forEach(c => { c.el.style.order = among ? among.indexOf(c.model) : ''; });
   // A choice that would leave nothing is not offered.
   const few = hot && !among && !Object.values(sift).some(Boolean); $('models-list').classList.toggle('few', few); $('hot').setAttribute('aria-pressed', few); $('hot').hidden = !!among;
   $('sift').querySelectorAll('[data-by]').forEach(b => { const { by, id } = b.dataset, others = Object.keys(sift).filter(o => o !== by); b.setAttribute('aria-pressed', by ? sift[by] === id : !few && !among && others.every(o => !sift[o])); b.hidden = by === 'lit' && !navigator.hid || whole && !!by && sift[by] !== id && !left.some(c => c[by] === id && others.every(o => fits(c, o))); });
@@ -339,8 +342,7 @@ if (page === 'hub') {
   for (const on of ['pointerdown', 'focusin', 'keydown']) document.addEventListener(on, e => { if (!$('start').classList.contains('picking') && (on === 'keydown' ? e.key === 'Escape' : !e.target.closest('#picks,#go,#diy,#all'))) $('picks').hidden = true; });
   const lost = e => { console.warn(e); only(null); ask(L('没认出来，搜一下型号', 'Not one we recognise. Search for the model'), { lost:true }); };
   $('go').onclick = $('diy').onclick = () => choose(false).catch(lost); $('all').onclick = () => choose(true).catch(lost);
-  const text = s => s.toLowerCase().replace(/[\s_·-]+/g, '');
-  $('find').oninput = async () => { await load(); if ($('find').parentNode.hidden) return; const q = text($('find').value); only(q ? MODELS.filter(m => m.words.some(w => text(w).includes(q))).map(m => m.id) : null, true); };
+  $('find').oninput = async () => { await load(); if ($('find').parentNode.hidden) return; const q = $('find').value; only(text(q) ? search(q, MODELS) : null, true); };
   $('more').onclick = () => { wide = true; show(); document.querySelector('#brands .rest:not([hidden])').focus(); };
   $('sift').onclick = e => { const b = e.target.closest('[data-by]'); if (!b) return; if (failed) failed = false; const { by, id } = b.dataset; if (by) sift[by] = sift[by] === id ? '' : id; else { unsift(); hot = false; $('find').value = ''; among = null; } show(); };
   $('hot').onclick = () => { unsift(); hot = true; wide = false; show(); };
