@@ -7298,5 +7298,47 @@
 "Cycle saturation": [
 "彩度を順に切り替える",
 "彩度"
+],
+"Hold the Pair, Fast key mapping and Profile buttons for 5 seconds": [
+"本体のペアリング・高速マッピング・プロファイルの 3 つのボタンを 5 秒押し続ける"
+],
+"Hold Fn + Esc for 3 seconds, let go, then press F1, F3 and F5 in turn": [
+"Fn + Esc を 3 秒押して離し、F1、F3、F5 を順に押す"
+],
+"Press the small hole R underneath once with a pen tip or paper clip, then connect again": [
+"裏面の小さな穴 R をペン先かクリップで 1 回押し、接続し直す"
+],
+"Hold the small hole R underneath for 3 seconds with a pen tip or paper clip": [
+"裏面の小さな穴 R をペン先かクリップで 3 秒押す"
+],
+"Press the small hole under the middle foot with a pen tip or paper clip": [
+"裏面の中央のゴム足の下にある小さな穴をペン先かクリップで押す"
+],
+"Press the small hole under the right foot with a pen tip or paper clip": [
+"裏面の右のゴム足の下にある小さな穴をペン先かクリップで押す"
+],
+"Press the reset button underneath, next to the power switch, with a pen tip or paper clip": [
+"裏面の電源スイッチ横にあるリセットボタンをペン先かクリップで押す"
+],
+"Press Fn + Esc, then hold 1 + 3 + 5 for 10 seconds": [
+"Fn + Esc を押し、次に 1 + 3 + 5 を同時に 10 秒押し続ける"
+],
+"Press Fn + Esc, then hold F1 + F3 + F5 for 10 seconds": [
+"Fn + Esc を押し、次に F1 + F3 + F5 を同時に 10 秒押し続ける"
+],
+"Hold Fn + Esc for 3 seconds, then F1 + F3 + F5 for 10 seconds": [
+"Fn + Esc を 3 秒押し、次に F1 + F3 + F5 を同時に 10 秒押し続ける"
+],
+"With the cable in, press Esc, O, Esc, O, Esc, B in turn, then unplug it and plug it back in": [
+"ケーブルをつないだまま Esc、O、Esc、O、Esc、B を順に押し、抜いて差し直す"
+],
+"Unplug it, hold Backspace and Fn while you plug it back in and a few seconds longer. Then in Wootility: Help → Troubleshoot, pick your layout, Restore": [
+"ケーブルを抜き、Backspace と Fn を押したまま差し直して数秒待つ。その後 Wootility の Help → Troubleshoot で配列を選び、Restore を押す"
+],
+"Unplug it, hold Pause and → while you plug it back in and a few seconds longer. Then in Wootility: Help → Troubleshoot, pick your layout, Restore": [
+"ケーブルを抜き、Pause と → を押したまま差し直して数秒待つ。その後 Wootility の Help → Troubleshoot で配列を選び、Restore を押す"
+],
+"Unplug it, hold Mode and the numpad Enter while you plug it back in and a few seconds longer. Then in Wootility: Help → Troubleshoot, pick your layout, Restore": [
+"ケーブルを抜き、Mode とテンキーの Enter を押したまま差し直して数秒待つ。その後 Wootility の Help → Troubleshoot で配列を選び、Restore を押す"
 ]
 }

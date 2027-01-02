@@ -32,11 +32,12 @@
   {"k":["Knob"],"fn":false,"hold":0,"g":"media","t":"静音","tEn":"Mute","danger":false,"src":[1],"sure":"manual"},
   {"k":["Knob"],"fn":false,"hold":1.5,"g":"other","t":"选旋钮模式","tEn":"Knob mode select","danger":false,"src":[1],"sure":"manual"}
  ],
+ "reset": {"how": "插着线依次按 Esc、O、Esc、O、Esc、B，再拔线重插", "howEn": "With the cable in, press Esc, O, Esc, O, Esc, B in turn, then unplug it and plug it back in", "src": [2]},
  "sources": [
   {"url":"https://www.logitech.com/content/dam/support/g-keyboards/g316-x-rapid-arena-edition/g316-x-rapid-arena-edition-en-cn.pdf","kind":"official-manual","note":"G316 X RAPID ARENA EDITION 说明书第 4–7 页：旋钮模式和 6 个 Fn 快捷键"},
   {"url":"https://support.logi.com/hc/en-us/articles/43247684871703","kind":"official-page","note":"旋钮的四种模式"},
   {"url":"https://support.logi.com/hc/en-us/articles/43330696355607","kind":"official-page","note":"恢复出厂的按键顺序"}
  ],
  "conflicts": ["切换配置：说明书写 Fn+1 / Fn+2，支持页 43302243935383 写 Fn+F7 / Fn+F8；这里按说明书。"],
- "unknown": ["恢复出厂：插着线依次按 Esc、O、Esc、O、Esc、B，再拔线重插；这是一串按键，不是组合键，所以没放进键位表。","游戏模式是机身右侧的单独开关，不在键盘图里","没有可靠出处的产品编号"]
+ "unknown": ["游戏模式是机身右侧的单独开关，不在键盘图里","没有可靠出处的产品编号"]
 }

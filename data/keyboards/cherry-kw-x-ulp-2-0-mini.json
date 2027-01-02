@@ -39,10 +39,11 @@
   {"k":["KeyW"],"fn":true,"hold":0,"g":"sys","t":"切到 Windows","tEn":"Windows mode","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
   {"k":["KeyM"],"fn":true,"hold":0,"g":"sys","t":"切到 Mac","tEn":"Mac mode","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"}
  ],
+ "reset": {"how": "用笔尖或回形针按底部右脚垫下的小孔", "howEn": "Press the small hole under the right foot with a pen tip or paper clip", "src": [0]},
  "sources": [
   {"url":"https://pim.cherry-world.net/downloads/downloads/63728/64410223-00-kwxulpmini-17spr-web.pdf","kind":"official-manual","note":"说明书：按键编号说明、配对、Fn 锁、Win/Mac 模式、樱桃键"},
-  {"url":"https://www.cherry.de/en-gb/product/kw-x-ulp-2-0-mini","kind":"official","note":"产品页正面图：数出每一排的键"}
+  {"url":"https://www.cherry.de/en-gb/product/kw-x-ulp-2-0-mini","kind":"official-page","note":"产品页正面图：数出每一排的键"}
  ],
  "conflicts": [],
- "unknown": ["USB 厂商号和 PID 没找到公开出处，留空","恢复出厂不是组合键：用笔尖按右脚垫下的小孔，会清掉配对","右边四个键上还印着 Home、End、Pause 和截图，说明书没写怎么按出来"]
+ "unknown": ["USB 厂商号和 PID 没找到公开出处，留空","右边四个键上还印着 Home、End、Pause 和截图，说明书没写怎么按出来"]
 }

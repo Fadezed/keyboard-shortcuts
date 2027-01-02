@@ -70,7 +70,7 @@
   {"k":["MetaLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定 Win 键","tEn":"Win key lock","danger":false,"src":[0],"sure":"manual"},
   {"k":["KeyH"],"fn":true,"hold":0,"g":"light","t":"打字响应灯效","tEn":"Reactive effect","danger":false,"src":[0],"sure":"manual"},
   {"k":["Delete"],"fn":true,"hold":0,"g":"sys","t":"切换 6 键/全键无冲","tEn":"Toggle 6KRO/NKRO","danger":false,"src":[0],"sure":"manual"},
-  {"k":["ControlRight"],"fn":true,"hold":true,"g":"sys","t":"切换 USB 2.0/3.0","tEn":"Switch USB 2.0 / 3.0","danger":false,"src":[0],"sure":"manual"},
+  {"k":["ControlRight"],"fn":true,"hold":3,"g":"sys","t":"切换 USB 2.0/3.0","tEn":"Switch USB 2.0 / 3.0","danger":false,"src":[0],"sure":"manual"},
   {"k":["AltLeft"],"fn":true,"hold":5,"g":"sys","t":"移动 Fn 键位置","tEn":"Move the Fn key","danger":false,"src":[0],"sure":"manual"},
   {"k":["Backspace"],"fn":true,"hold":2,"g":"sys","t":"恢复出厂设置","tEn":"Factory reset","danger":true,"src":[0],"sure":"manual"}
  ],
@@ -80,6 +80,6 @@
   {"url":"https://www.cherry.cn/kbgame-6190.html","kind":"official-page","note":"洪流联名产品图"},
   {"url":"https://www.cherry.cn/kbgame-6359.html","kind":"official-page","note":"VITALITY 产品图，核对配列"}
  ],
- "conflicts": ["Fn+右 Ctrl 切换 USB 2.0/3.0：国际版说明书写按 3 秒，中国版写按 2 秒，这里只写长按"],
+ "conflicts": ["Fn+右 Ctrl 切换 USB 2.0/3.0：国际版说明书写按 3 秒，中国版写按 2 秒，按较长的记"],
  "unknown": ["USB 编号没有查到出处"]
 }

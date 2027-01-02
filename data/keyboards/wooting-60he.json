@@ -44,11 +44,12 @@
     {"k":["KeyD"],"fn":true,"hold":0,"g":"other","t":"End","tEn":"End","modes":["win"],"danger":false,"src":[0,1],"sure":"manual"},
     {"k":["CapsLock","MetaLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定/解锁Win键","tEn":"Lock/unlock Win key","modes":["win"],"danger":false,"src":[0,1],"sure":"manual"}
   ],
+  "reset": {"how": "拔线，按住 Backspace 和 Fn 再插回去，过几秒松开；然后在 Wootility 的 Help → Troubleshoot 里选键位布局，点 Restore", "howEn": "Unplug it, hold Backspace and Fn while you plug it back in and a few seconds longer. Then in Wootility: Help → Troubleshoot, pick your layout, Restore", "src": [2]},
   "sources": [
     {"url":"https://wooting.io/quickstart/keyboard/wooting-60he/prebuilt","kind":"official-page","note":"官方快速上手：配置档、方向键、媒体键、亮度、锁 Win 键和 Fn 总图"},
     {"url":"https://wooting-website.ams3.cdn.digitaloceanspaces.com/products/keyboards/60HE/quickstart/modes-and-shortcuts/fn1.webp","kind":"official-page","note":"同一页里的 Fn 层总图"},
     {"url":"https://help.wooting.io/article/90-how-to-restore-reset-my-wooting-one-or-wooting-two-flaretech","kind":"official-page","note":"官方恢复出厂办法（插线时按住两个角上的键，再用 Wootility）"}
   ],
   "conflicts": ["切换配置档：文字写 O、P、[、] 四个键，总图只标了 P、[、] 上的 A1–A3，按文字收"],
-  "unknown": ["Fn+Caps 是第二层（Fn2），锁 Win 键要 Fn、Caps、Win 一起按","恢复出厂不是组合键：拔线后按住 Backspace 和 Fn 再插线进入恢复模式，然后在 Wootility 里点恢复","没有可靠出处的 VID/PID"]
+  "unknown": ["Fn+Caps 是第二层（Fn2），锁 Win 键要 Fn、Caps、Win 一起按","没有可靠出处的 VID/PID"]
 }

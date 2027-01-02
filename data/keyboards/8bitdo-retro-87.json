@@ -35,11 +35,12 @@
     {"k":["F8"],"fn":true,"hold":0,"g":"light","t":"切换背光灯效","tEn":"Next effect","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
     {"k":["F12"],"fn":true,"hold":0,"g":"media","t":"静音","tEn":"Mute","modes":["win"],"danger":false,"src":[0],"sure":"manual"}
   ],
+  "reset": {"how": "同时按住面板上的配对键、快速映射键和配置键 5 秒", "howEn": "Hold the Pair, Fast key mapping and Profile buttons for 5 seconds", "src": [0]},
   "sources": [
     {"url":"https://download.8bitdo.com/Manual/PC-Peripherals/Retro-87-Mechanical-Keyboard.pdf","kind":"official-manual","note":"Retro 87 说明书：Fn 组合、配对、恢复出厂"},
     {"url":"https://support.8bitdo.com/","kind":"official-page","note":"官方支持页，说明书链接出处"},
     {"url":"https://www.8bitdo.com/retro-87-mechanical-keyboard-xbox/","kind":"official-page","note":"官方产品页：键位和配色"}
   ],
   "conflicts": [],
-  "unknown": ["面板上的配对键长按 3 秒重新配对；恢复出厂是配对、映射、配置三个按钮一起按 5 秒。都是面板按钮，不是键盘组合，没收","截图、录屏、开关麦克风发的是 Win+Alt 组合，说明书注明部分功能只有 Windows 能用","右边的 A、B 是可编程键，没有标准键码，文件里用 SuperA / SuperB","没有可靠出处的 VID/PID"]
+  "unknown": ["面板上的配对键长按 3 秒重新配对，是面板按钮，不是键盘组合，没收","截图、录屏、开关麦克风发的是 Win+Alt 组合，说明书注明部分功能只有 Windows 能用","右边的 A、B 是可编程键，没有标准键码，文件里用 SuperA / SuperB","没有可靠出处的 VID/PID"]
 }

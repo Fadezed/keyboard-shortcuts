@@ -32,8 +32,8 @@
   {"url":"https://pim.cherry-world.net/downloads/downloads/63569/64410134-02-16spr-kw9100slim-web.pdf","kind":"official-manual","note":"KW 9100 SLIM 说明书：按键图和编号说明"},
   {"url":"https://pim.cherry-world.net/downloads/downloads/63504/64410116-03-15spr-dw9100slim-web.pdf","kind":"official-manual","note":"DW 9100 SLIM 说明书"},
   {"url":"https://pim.cherry-world.net/downloads/downloads/63446/64410092-02-17spr-dw9500slim-web.pdf","kind":"official-manual","note":"DW 9500 SLIM 说明书"},
-  {"url":"https://www.cherry.de/en-gb/product/dw-9000-slim","kind":"official","note":"DW 9000 SLIM 资料：同样六个快捷键"},
-  {"url":"https://www.cherry.cn/kboffice-6417.html","kind":"official","note":"中国官网产品图：美式键位"}
+  {"url":"https://www.cherry.de/en-gb/product/dw-9000-slim","kind":"official-page","note":"DW 9000 SLIM 资料：同样六个快捷键"},
+  {"url":"https://www.cherry.cn/kboffice-6417.html","kind":"official-page","note":"中国官网产品图：美式键位"}
  ],
  "conflicts": [],
  "unknown": ["USB 厂商号和 PID 没找到公开出处，留空"]

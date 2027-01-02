@@ -31,7 +31,7 @@ npm run dev
 
 ## 加一款键盘
 
-1. 写一份 `data/keyboards/<id>.json`，格式见 [`data/SCHEMA.zh-CN.md`](data/SCHEMA.zh-CN.md)。每个快捷键都要写出处：说明书、官方页面，或者两篇说法一致的评测。
+1. 写一份 `data/keyboards/<id>.json`，格式见 [`data/SCHEMA.zh-CN.md`](data/SCHEMA.zh-CN.md)。每个快捷键都要写出处：说明书、官方页面，或者两篇说法一致的评测。只有一篇评测的，页面上会标“待核实”。
 2. 在 `src/skins.js` 里写它的样子：外壳和键帽的颜色，照实物来。
 3. 把 id 加进 `data/list.json` 的 `order`，`index` 不用动。`top` 是首页先显示的热门款。
 4. 跑 `npm run check && npm run dev`，看过没问题就提 PR。

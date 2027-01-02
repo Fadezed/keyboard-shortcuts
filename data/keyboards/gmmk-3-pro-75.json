@@ -46,9 +46,10 @@
     {"k":["KeyX"],"fn":true,"hold":0,"g":"light","t":"换背光颜色","tEn":"Backlight color","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
     {"k":["KeyZ"],"fn":true,"hold":0,"g":"light","t":"切换要调的灯区","tEn":"Cycle light zone","modes":["win"],"danger":false,"src":[0],"sure":"manual"}
   ],
+  "reset": {"how": "先按住 Fn + Esc 3 秒，再把 F1、F3、F5 三个键同时按住 10 秒", "howEn": "Hold Fn + Esc for 3 seconds, then F1 + F3 + F5 for 10 seconds", "src": [0]},
   "sources": [
     {"url":"https://www.gloriousgaming.com/pages/guide-gmmk-3-pro","kind":"official-page","note":"Glorious 官方 GMMK 3 Pro 使用指南：75%/100% 的 Fn 组合、旋钮、恢复出厂"}
   ],
-  "conflicts": ["Fn+↑ / Fn+↓ 调亮度：指南写 ↑ 变暗、↓ 变亮，和 GMMK 2 正好相反，疑似印反，没放进组合"],
-  "unknown": ["恢复出厂：先按 Fn+Esc，再同时按住 F1+F3+F5 十秒。分两步，格式表达不了，没收进组合","没有可靠出处的 VID/PID"]
+  "conflicts": ["恢复出厂的时长：网页写按 Fn+Esc 再按住 F1+F3+F5 10 秒，同一页挂的说明书写先按住 Fn+Esc 3 秒再按住后三键 2 秒，两步都取较长的","Fn+↑ / Fn+↓ 调亮度：指南写 ↑ 变暗、↓ 变亮，和 GMMK 2 正好相反，疑似印反，没放进组合"],
+  "unknown": ["没有可靠出处的 VID/PID"]
 }

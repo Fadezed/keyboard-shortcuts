@@ -37,7 +37,7 @@
  ],
  "sources": [
   {"url":"https://pim.cherry-world.net/downloads/downloads/63153/6440516-11-15spr-g84-4400-web.pdf","kind":"official-manual","note":"说明书：Fn 加带框字符、Fn+F11、Fn+F12"},
-  {"url":"https://www.cherry.de/en-gb/product/g84-4400","kind":"official","note":"产品正面图：键帽上带框的字、键位"}
+  {"url":"https://www.cherry.de/en-gb/product/g84-4400","kind":"official-page","note":"产品正面图：键帽上带框的字、键位"}
  ],
  "conflicts": [],
  "unknown": ["USB 厂商号和 PID 没找到公开出处，留空"]

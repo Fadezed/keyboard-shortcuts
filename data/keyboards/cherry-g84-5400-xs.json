@@ -37,8 +37,8 @@
  ],
  "sources": [
   {"url":"https://pim.cherry-world.net/downloads/downloads/63162/6440539-08-15spr-xs-keyboards-web.pdf","kind":"official-manual","note":"XS 系列说明书：带框字符、数字键常开"},
-  {"url":"https://www.cherry.de/en-gb/product/g84-5500-xs","kind":"official","note":"G84-5500 XS 产品图：美式键帽，带框的字"},
-  {"url":"https://www.cherry.de/en-gb/product/g84-5400-xs","kind":"official","note":"G84-5400 XS 产品图"}
+  {"url":"https://www.cherry.de/en-gb/product/g84-5500-xs","kind":"official-page","note":"G84-5500 XS 产品图：美式键帽，带框的字"},
+  {"url":"https://www.cherry.de/en-gb/product/g84-5400-xs","kind":"official-page","note":"G84-5400 XS 产品图"}
  ],
  "conflicts": [],
  "unknown": ["G84-5500 XS 的 USB 编号没找到公开出处"]

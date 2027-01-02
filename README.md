@@ -31,7 +31,7 @@ Node 22 or later. `npm run check` checks the data and needs no browser. `npm tes
 
 ## Add a keyboard
 
-1. Write `data/keyboards/<id>.json`, in the shape of [`data/SCHEMA.md`](data/SCHEMA.md). Every shortcut names its source: the manual, the maker's page, or two reviews that agree.
+1. Write `data/keyboards/<id>.json`, in the shape of [`data/SCHEMA.md`](data/SCHEMA.md). Every shortcut names its source: the manual, the maker's page, or two reviews that agree. One with a single review behind it is marked "unconfirmed" on the page.
 2. Give it a look in `src/skins.js`: the colours of the case and the keycaps, as on the real thing.
 3. Add the id to `order` in `data/list.json`, and leave `index` as it is. `top` lists the popular ones the home page shows first.
 4. Run `npm run check && npm run dev`, then open a pull request.

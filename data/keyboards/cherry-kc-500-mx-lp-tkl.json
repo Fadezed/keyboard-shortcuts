@@ -34,7 +34,7 @@
  ],
  "sources": [
   {"url":"https://pim.cherry-world.net/downloads/downloads/63721/64410207-00-de-en-fr-es-it-nl-sv-no-dk-fi-pl-cs-sk-sl-hr-2zh-ko-kc500mx-lp-tkl-web.pdf","kind":"official-manual","note":"说明书：按键编号说明、Fn 锁、Win 锁、恢复出厂"},
-  {"url":"https://www.cherry.cn/kboffice-6396.html","kind":"official","note":"中国官网产品图：美式键位"}
+  {"url":"https://www.cherry.cn/kboffice-6396.html","kind":"official-page","note":"中国官网产品图：美式键位"}
  ],
  "conflicts": [],
  "unknown": ["USB 厂商号和 PID 没找到公开出处，留空"]

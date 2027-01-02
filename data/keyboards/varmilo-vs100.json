@@ -26,11 +26,11 @@
  "variants": "108 键全尺寸，数字区上方是静音、音量减、音量加和 F13。连接开关在右后侧，从左到右是有线 / 蓝牙 / 2.4G。Mac 模式下 Win 是 Option、Alt 是 Command，按 F1–F13 要加 Fn。VA100 是别的型号，另有一页。",
  "combos": [
   {"k":["Digit1"],"fn":true,"hold":0,"g":"link","t":"切到蓝牙1","tEn":"Bluetooth 1","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
-  {"k":["Digit1"],"fn":true,"hold":true,"g":"link","t":"蓝牙1重新配对","tEn":"Re-pair Bluetooth 1","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit1"],"fn":true,"hold":5,"g":"link","t":"蓝牙1重新配对","tEn":"Re-pair Bluetooth 1","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
   {"k":["Digit2"],"fn":true,"hold":0,"g":"link","t":"切到蓝牙2","tEn":"Bluetooth 2","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
-  {"k":["Digit2"],"fn":true,"hold":true,"g":"link","t":"蓝牙2重新配对","tEn":"Re-pair Bluetooth 2","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit2"],"fn":true,"hold":5,"g":"link","t":"蓝牙2重新配对","tEn":"Re-pair Bluetooth 2","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
   {"k":["Digit3"],"fn":true,"hold":0,"g":"link","t":"切到蓝牙3","tEn":"Bluetooth 3","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
-  {"k":["Digit3"],"fn":true,"hold":true,"g":"link","t":"蓝牙3重新配对","tEn":"Re-pair Bluetooth 3","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
+  {"k":["Digit3"],"fn":true,"hold":5,"g":"link","t":"蓝牙3重新配对","tEn":"Re-pair Bluetooth 3","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
   {"k":["Digit4"],"fn":true,"hold":5,"g":"link","t":"2.4G 重新配对","tEn":"Re-pair 2.4G","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
   {"k":["Tab"],"fn":true,"hold":5,"g":"sys","t":"切换 Win/Mac","tEn":"Switch Windows / Mac","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
   {"k":["KeyD"],"fn":true,"hold":5,"g":"sys","t":"恢复出厂设置","tEn":"Factory reset","modes":["win","mac"],"danger":true,"src":[0],"sure":"manual"},
@@ -75,6 +75,6 @@
   {"url":"https://varmilo-1322972174.cos.ap-shanghai.myqcloud.com/20/18065/pdf/178832678809153a80f2e997d004f3a0134c08ad9487e.pdf","kind":"official-manual","note":"VS100 三模 RGB 说明书 Ver1.1（中英）：键位图、蓝牙和 2.4G、灯光、多媒体、系统切换、Mac 键表"},
   {"url":"https://www.varmilo.cn/394565-394565.html","kind":"official-page","note":"阿米洛中国官网技术支持页，说明书从这里下"}
  ],
- "conflicts": ["重新配对蓝牙要按多久：同一份说明书中文写长按 5 秒，英文写 3 秒，所以只标长按"],
+ "conflicts": ["重新配对蓝牙要按多久：同一份说明书中文写长按 5 秒，英文写 3 秒，按较长的记"],
  "unknown": ["USB 的 VID/PID：官方没有公布","Mac 模式下直接按 F10–F13 是什么，说明书没列"]
 }

@@ -48,10 +48,11 @@
     {"k":["KeyX"],"fn":true,"hold":0,"g":"light","t":"换背光颜色","tEn":"Backlight color","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
     {"k":["KeyZ"],"fn":true,"hold":0,"g":"light","t":"切换要调的灯区","tEn":"Cycle light zone","modes":["win"],"danger":false,"src":[0],"sure":"manual"}
   ],
+  "reset": {"how": "先按 Fn + Esc，再把 1、3、5 三个键同时按住 10 秒", "howEn": "Press Fn + Esc, then hold 1 + 3 + 5 for 10 seconds", "src": [0]},
   "sources": [
     {"url":"https://www.gloriousgaming.com/pages/guide-gmmk2-65","kind":"official-page","note":"Glorious 官方 GMMK 2 65% 使用指南：全部 Fn 组合、恢复出厂"},
     {"url":"https://raw.githubusercontent.com/qmk/qmk_firmware/master/keyboards/gmmk/gmmk2/p65/ansi/keyboard.json","kind":"official-page","note":"Glorious 自己维护的 QMK 定义：USB 编号、每个键的位置和宽度"}
   ],
   "conflicts": [],
-  "unknown": ["恢复出厂：先按 Fn+Esc，再同时按住 1+3+5 十秒。分两步，格式表达不了，没收进组合"]
+  "unknown": []
 }

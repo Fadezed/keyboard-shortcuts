@@ -16,7 +16,9 @@ const LANGS = { en:['en', 'English'], zh:['zh-CN', '中文'], ja:['ja', '日本�
 const read = f => JSON.parse(readFileSync(f, 'utf8'));
 const load = d => readdirSync(d).filter(f => f.endsWith('.json')).map(f => read(`${d}/${f}`));
 const { top, order, index } = read('data/list.json');
-const all = load('data/keyboards').map(tidy);
+// The maker's own word for what the page says: one that a shortcut was taken from and that still opens. Firmware is for programmers.
+const officialOf = k => { const used = new Set(k.combos.flatMap(c => c.src || [])), own = k.sources.filter((s, i) => /^official-/.test(s.kind) && used.has(i) && !s.gone && !/github(usercontent)?\.com/.test(s.url)); return own.find(s => s.kind === 'official-manual') || own[0]; };
+const all = load('data/keyboards').map(k => ({ ...tidy(k), official:officialOf(k) }));
 for (const id of order) if (!SKINS[id]) throw new Error('no look for ' + id);
 const inOrder = order.map(id => all.find(k => k.id === id) || (() => { throw new Error('no data for ' + id); })());
 // Brands in the order they first appear in the list, each brand's boards together.
@@ -73,6 +75,9 @@ const words = k => { const w = [k.name, k.nameEn, ...(k.aliases || [])], bare = 
 
 // Who makes this and where to write. The comments keep Cloudflare from putting its own script around the address.
 const ME = [['GitHub', 'https://github.com/Fadezed/keyboard-shortcuts', solid('github')], ['X', 'https://x.com/FadeZed', solid('x')], ['Email', 'mailto:contact@fnkeys.app', icon('mail')]];
+// A letter with the model in it already. The comments do the same here.
+const write = (label, subject, body, id) => `<!--email_off--><a class="txt"${id ? ` id="${id}"` : ''} href="mailto:contact@fnkeys.app?subject=${encodeURIComponent('fnkeys: ' + subject)}${body ? '&amp;body=' + encodeURIComponent(body + '\n\n') : ''}">${label}</a><!--/email_off-->`;
+
 // Ads by Google. The account number is public; running a copy of this site, put your own here or empty it. A place without a unit number is left out of the page.
 // ADS_PREVIEW=1 draws the empty places, to see where they stand.
 const ADS = { account:'ca-pub-9427610171318822', units:{ board:'', list:'' } }, PREVIEW = process.env.ADS_PREVIEW === '1';
@@ -150,9 +155,10 @@ for (const lang of ['zh', 'en', 'ja', 'ko']) {
   const description = say(lang, '点一下，认出接在电脑上的键盘，在键盘图上看它的 Fn 组合键：背光、灯条、蓝牙配对、Mac 和 Windows 切换。收录 {n} 款键盘，也能查微信、钉钉、飞书、VS Code、Excel 的快捷键。', 'Click once to identify the keyboard you have plugged in and see its Fn shortcuts on a picture of it: backlight, Bluetooth pairing, Mac and Windows. {n} models.').replace('{n}', n);
   const body = `<main>
 <section id="start"><h1 id="ask" aria-live="polite">${h1}</h1>
-<div class="acts"><div class="deck"><button class="cap go" id="go" type="button" hidden><span>${icon('keyboard')}<b>${say(lang, '识别键盘', 'Identify my keyboard')}</b></span></button><p id="elsewhere" hidden>${say(lang, '识别键盘请用 Chrome 或 Edge 打开', 'Open this page in Chrome or Edge to identify your keyboard')}</p><label class="find">${icon('search')}<input id="find" type="search" autocomplete="off" spellcheck="false" placeholder="${say(lang, '搜型号', 'Search for a model')}" aria-label="${say(lang, '搜型号', 'Search for a model')}"></label><button class="cap" id="generic" type="button"><span>${say(lang, '软件快捷键', 'App shortcuts')}</span></button><button class="cap" id="all" type="button" hidden><span>${say(lang, '没看到我的键盘，列出全部设备', 'Not in the list? Show every device')}</span></button></div><script>document.getElementById(navigator.hid?'go':'elsewhere').hidden=!navigator.hid&&!matchMedia('(hover:hover) and (pointer:fine)').matches</script></div>
+<div class="acts"><div class="deck"><button class="cap go" id="go" type="button" hidden><span>${icon('keyboard')}<b>${say(lang, '识别键盘', 'Identify my keyboard')}</b></span></button><p id="elsewhere" hidden>${say(lang, '识别键盘请用 Chrome 或 Edge 打开', 'Open this page in Chrome or Edge to identify your keyboard')}</p><label class="find">${icon('search')}<input id="find" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search" placeholder="${say(lang, '搜型号', 'Search for a model')}" aria-label="${say(lang, '搜型号', 'Search for a model')}"></label><button class="cap" id="generic" type="button"><span>${say(lang, '软件快捷键', 'App shortcuts')}</span></button><button class="cap" id="all" type="button" hidden><span>${say(lang, '没看到我的键盘，列出全部设备', 'Not in the list? Show every device')}</span></button></div><script>document.getElementById(navigator.hid?'go':'elsewhere').hidden=!navigator.hid&&!matchMedia('(hover:hover) and (pointer:fine)').matches</script></div>
 ${picks(lang)}
-<p id="nobody" hidden>${say(lang, '还没有这个型号', 'We do not have this model yet')}</p>
+<p class="unseen" id="count" role="status"></p>
+<div id="nobody" hidden><p>${say(lang, '还没有这个型号', 'We do not have this model yet')}</p>${write(say(lang, '写信告诉我', 'Tell me about it'), 'missing model', '', 'ask-for')}</div>
 ${sift}
 <nav class="models few" id="models-list" data-rest="${hashed('models-' + lang, 'json', JSON.stringify({ cards:cardList.slice(carried.length).join(''), models:idx }))}" aria-label="${say(lang, '键盘型号', 'Keyboards')}">${cardList.slice(0, carried.length).join('\n')}</nav></section>
 ${view({ lang, h:'', hidden:true })}
@@ -164,16 +170,17 @@ ${view({ lang, h:'', hidden:true })}
   for (const k of lang === 'zh' ? models : models.map(inEnglish).map(k => ({ ...k, combos:k.combos.map(c => own(lang, c)), modes:k.modes.map(m => m.labelEn ? { ...m, labelEn:say(lang, m.label, m.labelEn) } : m) }))) {
     const name = nameOf(k, lang), { modes } = k, os = (modes.find(m => m.id === 'win' && modes[0].id !== 'hhk') || modes[0]).id;
     const layout = flow(k.rows), shown = boardFor({ ...k, layout }, os), combos = kbCombos(k, os, shown);
-    const topics = Object.entries(TOPICS).filter(([g]) => k.combos.some(c => g === 'os' ? /^切.*(Mac|Win)/.test(c.t) : g === 'reset' ? c.g !== 'light' && /^恢复/.test(c.t) : c.g === g)).map(([, t]) => say(lang, ...t));
-    // No link to what no longer opens.
-    const open = k.sources.filter(s => !s.gone), official = open.find(s => s.kind === 'official-manual') || open.find(s => s.kind === 'official-page');
-    const source = official ? `<p id="source"><a class="txt" href="${esc(official.url)}" rel="noopener" target="_blank">${official.kind === 'official-manual' ? say(lang, '官方说明书', 'Official manual') : say(lang, '官方说明', 'Official guide')}</a></p>` : '';
-    const path = `${PATH[lang]}${k.id}/`, indexed = lang === 'zh' && index.includes(k.id);
-    const page = { name:k.name, nameEn:k.nameEn, layout, modes, combos:k.combos, fixed:k.fixed, rightWin:k.rightWin, skin:SKINS[k.id], ...(k.lights && { lights:true, usb:(k.usb || []).filter(u => u.vid).map(u => u.vid + ':' + u.pid) }) };
+    const reset = k.reset && (lang === 'zh' ? k.reset.how : own(lang, { tEn:k.reset.howEn }).tEn);
+    const topics = Object.entries(TOPICS).filter(([g]) => g === 'reset' && reset || k.combos.some(c => g === 'os' ? /^切.*(Mac|Win)/.test(c.t) : g === 'reset' ? c.g !== 'light' && /^恢复/.test(c.t) : c.g === g)).map(([, t]) => say(lang, ...t));
+    const path = `${PATH[lang]}${k.id}/`, { official } = k;
+    const source = `<p id="source">${official ? `<a class="txt" href="${esc(official.url)}" rel="noopener" target="_blank">${official.kind === 'official-manual' ? say(lang, '官方说明书', 'Official manual') : say(lang, '官方说明', 'Official guide')}</a>` : ''}${write(say(lang, '报错', 'Report a mistake'), k.nameEn, SITE + path)}</p>`;
+    const indexed = lang === 'zh' && index.includes(k.id);
+    const page = { name:k.name, nameEn:k.nameEn, layout, modes, combos:k.combos, reset, fixed:k.fixed, rightWin:k.rightWin, skin:SKINS[k.id], ...(k.lights && { lights:true, usb:(k.usb || []).filter(u => u.vid).map(u => u.vid + ':' + u.pid) }) };
     out(path + 'index.html', shell({ lang, at:`${k.id}/`, page:'model', id:k.id, indexed,
-      title:say(lang, '{name} 快捷键：{list}', '{name} Shortcuts: {list}').replace('{name}', name).replace('{list}', topics.slice(0, 3).join(COMMA[lang])),
-      description:say(lang, '{name} 的快捷键，标在键盘图上：{list}。按一下键就能看到它的功能。', 'Shortcuts of the {name}, on a picture of the keyboard: {list}.').replace('{name}', name).replace('{list}', topics.join(COMMA[lang])),
-      body:`<main>${view({ lang, ads:true, lit:!!k.lights, h:name + say(lang, ' 快捷键', ' shortcuts'), ratio:layout.cols / layout.rows, boardHtml:board({ skin:SKINS[k.id], layout:shown, held:fnKeys(combos), marks:kbMarks(combos, lang, layout.cols, os) }), filter:kbFilter(combos, '', lang), list:kbList(combos, shown, lang, os), source })}</main><script type="application/json" id="kb">${data(page)}</script>` }));
+      // A few boards have none of the usual subjects: nothing to list then.
+      title:(topics.length ? say(lang, '{name} 快捷键：{list}', '{name} Shortcuts: {list}') : say(lang, '{name} 快捷键', '{name} Shortcuts')).replace('{name}', name).replace('{list}', topics.slice(0, 3).join(COMMA[lang])),
+      description:(topics.length ? say(lang, '{name} 的快捷键，标在键盘图上：{list}。按一下键就能看到它的功能。', 'Shortcuts of the {name}, on a picture of the keyboard: {list}.') : say(lang, '{name} 的快捷键，标在键盘图上。按一下键就能看到它的功能。', 'Shortcuts of the {name}, on a picture of the keyboard.')).replace('{name}', name).replace('{list}', topics.join(COMMA[lang])),
+      body:`<main>${view({ lang, ads:true, lit:!!k.lights, h:name + say(lang, ' 快捷键', ' shortcuts'), ratio:layout.cols / layout.rows, boardHtml:board({ skin:SKINS[k.id], layout:shown, held:fnKeys(combos), marks:kbMarks(combos, lang, layout.cols, os) }), filter:kbFilter(combos, '', lang, reset), list:kbList(combos, shown, lang, os, reset), source })}</main><script type="application/json" id="kb">${data(page)}</script>` }));
     if (indexed) urls.push(path);
   }
 }
@@ -184,7 +191,7 @@ for (const lang of Object.keys(PATH)) {
 }
 if (ADS.account) out('/ads.txt', `google.com, ${ADS.account.slice(3)}, DIRECT, f08c47fec0942fa0\n`);
 for (const f of readdirSync('assets')) copyFileSync('assets/' + f, 'dist' + PATH.en + f);
-out('/404.html', shell({ lang:'en', title:'Page not found', description:'This page does not exist.', page:'none', indexed:false, body:`<main><section id="start"><h1>This page does not exist</h1><p style="text-align:center"><a class="txt" href="/">All keyboards</a></p></section></main>` }));
+for (const lang of Object.keys(PATH)) { const none = say(lang, '没有这个页面', 'This page does not exist'); out(PATH[lang] + '404.html', shell({ lang, title:none, description:none, page:'none', indexed:false, body:`<main><section id="start"><h1>${none}</h1><p style="text-align:center"><a class="txt" href="${PATH[lang]}">${say(lang, '全部键盘', 'All keyboards')}</a></p></section></main>` })); }
 out('/robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 out('/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `<url><loc>${SITE}${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 if (missing.size) { console.error([...missing].join('\n')); throw new Error(`${missing.size} phrases without a translation in data/i18n`); }

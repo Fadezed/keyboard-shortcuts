@@ -22,7 +22,7 @@
  "variants": "81 键磁轴，Fn 在右侧、↑ 的右边，不在空格旁。按住 Fn 时 Tab 亮绿灯是 Mac 模式。机械轴的迷你洛75 Pro 有蓝牙和 2.4G，键表不一样，另有一页。",
  "combos": [
   {"k":["Tab"],"fn":true,"hold":5,"g":"sys","t":"切换 Win/Mac","tEn":"Switch Windows / Mac","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
-  {"k":["KeyD"],"fn":true,"hold":true,"g":"sys","t":"恢复出厂设置","tEn":"Factory reset","modes":["win","mac"],"danger":true,"src":[0],"sure":"manual"},
+  {"k":["KeyD"],"fn":true,"hold":5,"g":"sys","t":"恢复出厂设置","tEn":"Factory reset","modes":["win","mac"],"danger":true,"src":[0],"sure":"manual"},
   {"k":["ShiftLeft"],"fn":true,"hold":0,"g":"light","t":"上一个灯效","tEn":"Previous effect","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
   {"k":["ShiftRight"],"fn":true,"hold":0,"g":"light","t":"下一个灯效","tEn":"Next effect","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
   {"k":["BracketLeft"],"fn":true,"hold":0,"g":"light","t":"上一个背光颜色","tEn":"Previous color","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"},
@@ -68,6 +68,6 @@
   {"url":"https://wds-service-1258344699.file.myqcloud.com/20/18065/pdf/1748338883183563cc433223db7ea547f5a8041c2807a.pdf","kind":"official-manual","note":"Minilo75HE 说明书（中英）：键位图、Logo 灯、Windows / Mac 多媒体键、系统切换、恢复出厂"},
   {"url":"https://www.varmilo.cn/394565-394565.html","kind":"official-page","note":"阿米洛中国官网技术支持页，说明书从这里下"}
  ],
- "conflicts": ["恢复出厂要按多久：同一份说明书中文写长按 5 秒，英文写 3 秒，所以只标长按"],
+ "conflicts": ["恢复出厂要按多久：同一份说明书中文写长按 5 秒，英文写 3 秒，按较长的记"],
  "unknown": ["USB 的 VID/PID：官方没有公布","Logo 灯组合里的 Alt、Shift 说明书没写左右，图上按左边标","指示灯那段提到 Win 键锁定，但没写用哪个组合键，没收"]
 }

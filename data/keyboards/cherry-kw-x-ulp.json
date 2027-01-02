@@ -40,9 +40,10 @@
   {"k": ["F8"], "fn": false, "hold": 0, "g": "other", "t": "打开浏览器主页", "tEn": "Browser home", "danger": false, "src": [0], "sure": "manual"},
   {"k": ["F12"], "fn": false, "hold": 0, "g": "other", "t": "打开邮件", "tEn": "Email", "danger": false, "src": [0], "sure": "manual"}
  ],
+ "reset": {"how": "用笔尖或回形针按底部中间脚垫下的小孔", "howEn": "Press the small hole under the middle foot with a pen tip or paper clip", "src": [0]},
  "sources": [
   {"url": "https://pim.cherry-world.net/downloads/downloads/63606/64410152-00-17spr-kw-x-ulp-web.pdf", "kind": "official-manual", "note": "官方说明书第 1 页英文部分和按键图"}
  ],
  "conflicts": [],
- "unknown": ["恢复出厂不是组合键：用笔尖按底部中间脚垫下的小孔，会一起清掉配对", "CHERRY 键也用颜色显示电量，看电量要不要另外的按法说明书没写", "USB 厂商号和 PID 没找到官方出处，留空"]
+ "unknown": ["CHERRY 键也用颜色显示电量，看电量要不要另外的按法说明书没写", "USB 厂商号和 PID 没找到官方出处，留空"]
 }

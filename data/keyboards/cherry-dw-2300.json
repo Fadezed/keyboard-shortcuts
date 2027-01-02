@@ -32,7 +32,7 @@
  ],
  "sources": [
   {"url":"https://pim.cherry-world.net/downloads/downloads/63641/64410167-02-18spr-dw2300-web.pdf","kind":"official-manual","note":"说明书：重新连接（Esc+K）"},
-  {"url":"https://www.cherry.cn/desktop_wireless-6268.html","kind":"official","note":"中国官网产品图：键帽上的图标、美式键位"}
+  {"url":"https://www.cherry.cn/desktop_wireless-6268.html","kind":"official-page","note":"中国官网产品图：键帽上的图标、美式键位"}
  ],
  "conflicts": [],
  "unknown": ["USB 厂商号和 PID 没找到公开出处，留空","F1、F8–F11 的功能官方没有文字说明"]

@@ -11,7 +11,8 @@ for (const [f, k] of load('data/keyboards')) {
   for (const p of ['name', 'nameEn', 'rows', 'combos', 'sources']) if (!k[p]?.length) e('no ' + p);
   if (!['mechanical', 'magnetic', 'membrane', 'scissor', 'capacitive'].includes(k.type)) e('type ' + k.type); if (!k.brand || !k.brandEn) e('no brand');
   if (!/^[a-z0-9-]+$/.test(k.id)) e('id'); k.sources.forEach(s => s.kind === 'photo' ? s.url && e('photo with a url') : /^https?:\/\//.test(s.url) || e('source url ' + s.url));
-  k.sources.forEach(s => { if (s.gone && !/^20\d\d-\d\d-\d\d$/.test(s.gone)) e('gone is not a day: ' + s.gone); });
+  k.sources.forEach(s => { if (!['official-manual', 'official-page', 'scan', 'review', 'third-party', 'photo'].includes(s.kind)) e('source kind ' + s.kind); if (s.gone && !/^20\d\d-\d\d-\d\d$/.test(s.gone)) e('gone is not a day: ' + s.gone); });
+  if (/[\u4e00-\u9fff]/.test(k.nameEn)) e('Chinese in the English name');
   const L = flow(k.rows), codes = L.keys.map(x => x.code), dup = codes.filter((c, i) => codes.indexOf(c) !== i && c !== 'Fn'); // some boards have two Fn keys
   if (untold(k).length) e('no English for the key ' + untold(k));
   if (dup.length) e('key twice: ' + dup); if (!codes.includes('Fn') && k.combos.some(c => c.fn !== false)) e('no Fn key');
@@ -35,6 +36,7 @@ for (const [f, k] of load('data/keyboards')) {
     const id = u.vid && `${u.vid}:${u.pid}`; if (!id || u.shared) return;
     if (ids.has(id) && ids.get(id) !== k.id) e(`usb id ${id} is also on ${ids.get(id)}: mark both shared`); ids.set(id, k.id);
   });
+  if (k.reset && !(k.reset.how && k.reset.howEn && k.reset.src?.length && k.reset.src.every(s => /^official/.test(k.sources[s]?.kind)))) e('reset needs how, howEn and an official source'); if (k.reset && k.combos.some(c => /恢复出厂/.test(c.t))) e('reset and a combination that resets: keep one');
   if (k.lights) { if (!/^https:\/\//.test(k.lights)) e('lights is not a link'); k.combos.filter(c => c.g === 'light' && actOf(c.t) === undefined).forEach(c => e(`light key "${c.t}": tidy.js does not know what it does`)); }
   const n = s => k.combos.filter(c => c.sure === s).length;
   console.log(`${k.id.padEnd(22)} ${String(codes.length).padStart(3)} keys  ${String(k.combos.length).padStart(3)} combos  manual ${n('manual')} two ${n('two')} one ${n('one')}  conflicts ${k.conflicts?.length || 0}  usb ${k.usb?.filter(u => u.vid).length || 0}`);

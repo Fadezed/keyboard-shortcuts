@@ -36,10 +36,11 @@
   {"k":["Action4"],"fn":false,"hold":0,"g":"light","t":"背光调亮","tEn":"Backlight brighter","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
   {"k":["MetaLeft","LockScreen"],"fn":false,"hold":0,"g":"sys","t":"锁定/解锁 Win 键","tEn":"Lock/unlock Win key","modes":["win"],"danger":false,"src":[0],"sure":"manual"}
  ],
+ "reset": {"how": "用笔尖或回形针按底部开关旁的重置键", "howEn": "Press the reset button underneath, next to the power switch, with a pen tip or paper clip", "src": [0]},
  "sources": [
   {"url":"https://pim.cherry-world.net/downloads/downloads/63732/64410226-01-17spr-stream-keyboard-ultimate-web.pdf","kind":"official-manual","note":"单键盘说明书：按键图、编号说明、配对、背光、Win 锁"},
   {"url":"https://pim.cherry-world.net/downloads/downloads/63714/64410204-01-17spr-stream-desktop-ultimate-web.pdf","kind":"official-manual","note":"套装说明书"}
  ],
  "conflicts": [],
- "unknown": ["USB 厂商号和 PID 没找到公开出处，留空","恢复出厂不是组合键：用笔尖按底部的小孔"]
+ "unknown": ["USB 厂商号和 PID 没找到公开出处，留空"]
 }

@@ -8,6 +8,7 @@
   "scripts": {
     "build": "node build.mjs",
     "check": "node test/data.mjs",
+    "quick": "sh test/quick.sh",
     "test": "sh test/all.sh",
     "dev": "node build.mjs && node test/serve.mjs"
   },

@@ -975,6 +975,24 @@
     },
     {
       "k": [
+        "F1"
+      ],
+      "fn": true,
+      "hold": 0,
+      "g": "other",
+      "t": "显示桌面",
+      "tEn": "Show desktop",
+      "modes": [
+        "win"
+      ],
+      "danger": false,
+      "src": [
+        0
+      ],
+      "sure": "manual"
+    },
+    {
+      "k": [
         "F2"
       ],
       "fn": true,
@@ -1418,7 +1436,7 @@
     }
   ],
   "conflicts": [
-    "Fn+F1（Windows 模式）：F87 官方说明书写 Desktop（桌面），快捷键网写“主页”",
+    "Fn+F1（Windows 模式）：F87 官方说明书写 Desktop（桌面），快捷键网写“主页”，按官方收",
     "Fn+←/→：F87 官方说明书表格里这两格是空的；F87 Pro 说明和快捷键网写灯效速度减/加（本文件按单一第三方收录）"
   ],
   "unknown": [

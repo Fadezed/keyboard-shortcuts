@@ -32,10 +32,11 @@
     {"k":["MetaLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定/解锁Win键","tEn":"Lock/unlock Win key","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
     {"k":["ModeKey","A1Key","A2Key","A3Key"],"fn":true,"hold":0,"g":"other","t":"切换配置档1-4","tEn":"Switch profile 1–4","modes":["win"],"danger":false,"src":[0],"sure":"manual","each":true}
   ],
+  "reset": {"how": "拔线，按住 Mode 和小键盘 Enter 再插回去，过几秒松开；然后在 Wootility 的 Help → Troubleshoot 里选键位布局，点 Restore", "howEn": "Unplug it, hold Mode and the numpad Enter while you plug it back in and a few seconds longer. Then in Wootility: Help → Troubleshoot, pick your layout, Restore", "src": [1]},
   "sources": [
     {"url":"https://wooting.io/quickstart/keyboard/wooting-two-he","kind":"official-page","note":"官方快速上手：配置档、媒体键、亮度、锁 Win 键（图和文字）"},
     {"url":"https://help.wooting.io/article/90-how-to-restore-reset-my-wooting-one-or-wooting-two-flaretech","kind":"official-page","note":"官方恢复出厂办法（插线时按住两个角上的键，再用 Wootility）"}
   ],
   "conflicts": [],
-  "unknown": ["A1、A2、A3、Mode 不配 Fn 单独按的作用这一页没写","恢复出厂不是组合键：拔线后按住 Mode 和小键盘 Enter 再插线进入恢复模式，然后在 Wootility 里点恢复","没有可靠出处的 VID/PID"]
+  "unknown": ["A1、A2、A3、Mode 不配 Fn 单独按的作用这一页没写","没有可靠出处的 VID/PID"]
 }

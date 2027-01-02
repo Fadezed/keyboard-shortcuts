@@ -42,7 +42,7 @@
  ],
  "sources": [
   {"url":"https://pim.cherry-world.net/downloads/downloads/63765/64420023-00-de-en-fr-es-it-nl-se-no-dk-fi-pl-cs-sk-si-hr-2zh-kr-kw300mx-web.pdf","kind":"official-manual","note":"说明书：按键编号说明、配对、Fn 锁、Mac 模式、旋钮、恢复出厂"},
-  {"url":"https://www.cherry.cn/kboffice-6394.html","kind":"official","note":"中国官网产品图：美式键位"}
+  {"url":"https://www.cherry.cn/kboffice-6394.html","kind":"official-page","note":"中国官网产品图：美式键位"}
  ],
  "conflicts": [],
  "unknown": ["USB 厂商号和 PID 没找到公开出处，留空","PgUp 键上还印着 Home、PgDn 键上还印着 End，说明书没写怎么按出来"]

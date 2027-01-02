@@ -674,7 +674,7 @@
     "Digit1"
    ],
    "fn": true,
-   "hold": true,
+   "hold": 5,
    "g": "link",
    "t": "蓝牙1重新配对",
    "tEn": "Re-pair Bluetooth 1",
@@ -712,7 +712,7 @@
     "Digit2"
    ],
    "fn": true,
-   "hold": true,
+   "hold": 5,
    "g": "link",
    "t": "蓝牙2重新配对",
    "tEn": "Re-pair Bluetooth 2",
@@ -750,7 +750,7 @@
     "Digit3"
    ],
    "fn": true,
-   "hold": true,
+   "hold": 5,
    "g": "link",
    "t": "蓝牙3重新配对",
    "tEn": "Re-pair Bluetooth 3",
@@ -1609,7 +1609,7 @@
   }
  ],
  "conflicts": [
-  "重新配对蓝牙要按多久：同一份说明书中文写长按 5 秒，英文写 3 秒，所以只标长按"
+  "重新配对蓝牙要按多久：同一份说明书中文写长按 5 秒，英文写 3 秒，按较长的记"
  ],
  "unknown": [
   "USB 的 VID/PID：官方没有公布"

@@ -39,9 +39,10 @@
   {"k":["ArrowRight"],"fn":true,"hold":0,"g":"media","t":"下一曲","tEn":"Next track","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
   {"k":["ControlLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定/解锁 Fn","tEn":"Fn lock on/off","modes":["win"],"danger":false,"src":[0],"sure":"manual"}
  ],
+ "reset": {"how": "用笔尖或回形针按住底部的小孔 R 3 秒", "howEn": "Hold the small hole R underneath for 3 seconds with a pen tip or paper clip", "src": [0]},
  "sources": [
   {"url":"https://pim.cherry-world.net/downloads/downloads/63620/64410160-01-17spr-kw9200mini-web.pdf","kind":"official-manual","note":"说明书：按键图、编号说明、配对、Fn 锁"}
  ],
  "conflicts": [],
- "unknown": ["USB 厂商号和 PID 没找到公开出处，留空","恢复出厂不是组合键：用笔尖按底部的小孔 3 秒"]
+ "unknown": ["USB 厂商号和 PID 没找到公开出处，留空"]
 }

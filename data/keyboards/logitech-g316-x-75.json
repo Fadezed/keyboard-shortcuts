@@ -33,11 +33,12 @@
   {"k":["Knob"],"fn":false,"hold":0,"g":"media","t":"静音","tEn":"Mute","danger":false,"src":[1],"sure":"manual"},
   {"k":["Knob"],"fn":false,"hold":1.5,"g":"other","t":"选旋钮模式","tEn":"Knob mode select","danger":false,"src":[1],"sure":"manual"}
  ],
+ "reset": {"how": "插着线依次按 Esc、O、Esc、O、Esc、B，再拔线重插", "howEn": "With the cable in, press Esc, O, Esc, O, Esc, B in turn, then unplug it and plug it back in", "src": [2]},
  "sources": [
   {"url":"https://www.logitech.com/content/dam/support/g-keyboards/g316-x-75/g316-x-75-amr.pdf","kind":"official-manual","note":"G316 X 75 说明书：7 个 Fn 快捷键和旋钮模式"},
   {"url":"https://www.logitech.com/content/dam/support/g-keyboards/g316-x-75/g316-x-75-amr.pdf","kind":"official-manual","note":"旋钮：长按 1.5 秒进入模式选择，音量模式按下静音"},
   {"url":"https://support.logi.com/hc/en-us/articles/42600773798935","kind":"official-page","note":"恢复出厂的按键顺序"}
  ],
  "conflicts": ["官网产品图上配置图标印在 1、2 键上，说明书的表写的是 Fn+F7 / Fn+F8；这里按说明书。"],
- "unknown": ["恢复出厂：插着线依次按 Esc、O、Esc、O、Esc、B，再拔线重插；这是一串按键，不是组合键，所以没放进键位表。","游戏模式是机身右侧的单独开关，不在键盘图里","没有可靠出处的产品编号"]
+ "unknown": ["游戏模式是机身右侧的单独开关，不在键盘图里","没有可靠出处的产品编号"]
 }

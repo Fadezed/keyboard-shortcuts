@@ -60,10 +60,11 @@
   {"k":["KeyW"],"fn":true,"hold":0,"g":"sys","t":"WASD和方向键互换","tEn":"Swap WASD and arrows","modes":["rgb","bl"],"danger":false,"src":[0],"sure":"manual"},
   {"k":["MetaLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定 Win 和菜单键","tEn":"Lock Win and Menu keys","modes":["rgb","bl"],"danger":false,"src":[0],"sure":"manual"}
  ],
+ "reset": {"how": "先按住 Fn + Esc 3 秒，松开后依次按 F1、F3、F5", "howEn": "Hold Fn + Esc for 3 seconds, let go, then press F1, F3 and F5 in turn", "src": [0]},
  "sources": [
   {"url":"https://25789609.s21i.faiusr.com/61/ABUIABA9GAAg7pfoygYo4t70Vg.pdf","kind":"official-manual","note":"黑爵官网说明书「AK873有线DIY」"},
   {"url":"https://www.a-jazz.com/h-col-102.html","kind":"official-page","note":"黑爵官网说明书列表"}
  ],
  "conflicts": [],
- "unknown": ["恢复默认要先按住 Fn+Esc 3 秒，松开后再按 Fn+F1、F3 或 F5，是两步操作，没放进键表","说明书没分 Windows 和 Mac 写多媒体键，Mac 上是否一样没写","没看到官方实物图，配色是中性的白灰","USB 编号没有查到公开出处"]
+ "unknown": ["说明书没分 Windows 和 Mac 写多媒体键，Mac 上是否一样没写","没看到官方实物图，配色是中性的白灰","USB 编号没有查到公开出处"]
 }

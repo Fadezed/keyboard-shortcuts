@@ -33,6 +33,7 @@
   {"k":["Knob"],"fn":false,"hold":0,"g":"media","t":"静音","tEn":"Mute","danger":false,"src":[1],"sure":"manual"},
   {"k":["Knob"],"fn":false,"hold":1.5,"g":"other","t":"选旋钮模式","tEn":"Knob mode select","danger":false,"src":[1],"sure":"manual"}
  ],
+ "reset": {"how": "插着线依次按 Esc、O、Esc、O、Esc、B，再拔线重插", "howEn": "With the cable in, press Esc, O, Esc, O, Esc, B in turn, then unplug it and plug it back in", "src": [3]},
  "sources": [
   {"url":"https://www.logitech.com/content/dam/support/g-keyboards/g316-x-98/g316-x-98-amr.pdf","kind":"official-manual","note":"G316 X 98 说明书：7 个 Fn 快捷键"},
   {"url":"https://support.logi.com/hc/en-us/articles/33889312134039","kind":"official-page","note":"旋钮的四种模式"},
@@ -40,5 +41,5 @@
   {"url":"https://support.logi.com/hc/en-us/articles/40743231059223","kind":"official-page","note":"恢复出厂的按键顺序"}
  ],
  "conflicts": [],
- "unknown": ["恢复出厂：插着线依次按 Esc、O、Esc、O、Esc、B，再拔线重插；这是一串按键，不是组合键，所以没放进键位表。","游戏模式是屏幕旁的单独开关，不在键盘图里","没有可靠出处的产品编号"]
+ "unknown": ["游戏模式是屏幕旁的单独开关，不在键盘图里","没有可靠出处的产品编号"]
 }

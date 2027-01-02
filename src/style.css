@@ -35,7 +35,7 @@ main{padding-bottom:64px}[data-page=hub] main{padding-bottom:30px}
 .lang div{position:absolute;z-index:5;right:-10px;top:42px;display:grid;min-width:132px;padding:6px;border-radius:12px;background:#fff;box-shadow:0 0 0 1px #1a232b14,0 14px 34px -10px #1a232b4d}
 .lang div a{padding:0 12px;border-radius:8px}.lang [aria-current]{color:var(--link)}
 @media(hover:hover){.lang summary:hover{color:var(--link)}.lang div a:hover{background:#1a232b0d}}
-:lang(ko) .key .f,:lang(ko) .row .t,:lang(ko) h1,:lang(ko) #elsewhere,:lang(ja) h1{word-break:keep-all}:lang(ja) h1{overflow-wrap:anywhere}
+:lang(ko) .key .f,:lang(ko) .row .t,:lang(ko) h1,:lang(ko) #elsewhere,:lang(ja) h1{word-break:keep-all}:lang(ja) h1{overflow-wrap:anywhere}:lang(ja) .key .f{word-break:keep-all;overflow-wrap:anywhere}
 .top a:hover,.txt:hover{color:var(--link)}
 h1,h2{margin:0}
 
@@ -73,7 +73,7 @@ h1,h2{margin:0}
 #find{width:232px;min-width:0;height:100%;border:0;padding:0;background:none;color:var(--ink);font-size:16px;font-weight:600;outline:0}
 #find::placeholder{color:#59626a}
 #find::-webkit-search-cancel-button{cursor:pointer}
-#all{flex:1 0 100%}
+#all{flex:1 0 100%;width:0;min-width:100%}
 /* Not recognised: the search is what to use next. */
 .lost .go{--cap:#4a5157;--print:#fff}.lost .find{background:#fff;box-shadow:inset 0 0 0 2.5px var(--accent)}
 
@@ -112,7 +112,7 @@ h1,h2{margin:0}
 
 .txt{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:14px;font-weight:650}
 .models{display:grid;reading-flow:grid-order;gap:28px min(3.5%,44px);margin-inline:auto;padding-top:26px}
-.sift .filter [aria-pressed=true],.sift .filter [aria-pressed=true]:hover{background:#4a5157;color:#fff}.sift .filter button{transition:color .16s,background .16s}.sift .filter [aria-pressed=true]::after{display:none}
+.sift .filter [aria-pressed=true],.sift .filter [aria-pressed=true]:hover{background:#4a5157;color:#fff}.sift .filter button{transition:color .16s,background .16s}.sift .filter [aria-pressed=true]::after{display:none}.sift .filter :disabled{opacity:.4;pointer-events:none}
 .sift{display:grid;gap:6px;padding-top:12px}.sift .filter{flex-wrap:wrap;justify-content:center;min-height:0}
 #brands:not(.open) .rest:not([aria-pressed=true]),#brands.open #more{display:none}#more svg{width:15px;margin-right:-4px}
 /* For a board someone built, which is on no list. */
@@ -123,6 +123,8 @@ h1,h2{margin:0}
 /* Where it would push the only row of keyboards out of the window; the yellow key reads such a board just as well. */
 @media(min-width:761px) and (max-width:1000.98px) and (max-height:693.98px),(min-width:1001px) and (max-width:1399.98px) and (max-height:661.98px),(min-width:1400px) and (max-height:616.98px){.tip{display:none}}
 .model{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+/* The whole list is 1586 cards: those out of sight wait. */
+@supports (overflow-clip-margin:14px){.models:not(.few) .model{content-visibility:auto;contain-intrinsic-size:auto 120px;overflow-clip-margin:14px}}
 .model>span{display:grid;place-items:center;width:100%;height:100px}
 .model :is(svg,img){width:auto;height:auto;max-width:100%;max-height:100px;overflow:visible;stroke:none;filter:drop-shadow(0 7px 6px #10181f33);transition:transform .2s}
 .model:hover :is(svg,img){transform:translateY(-4px)}
@@ -135,7 +137,8 @@ h1,h2{margin:0}
   [data-page=hub] .top{height:58px}#start>h1{font-size:clamp(28px,4vw,46px);padding-top:14px}.acts{padding:18px 0 8px}[data-page=hub] main{padding-bottom:20px}.models{row-gap:20px;padding-top:18px}
   .model{gap:10px}.model>span{height:84px}.model :is(svg,img){max-height:84px}
 }
-#nobody{font-size:19px;font-weight:650;text-align:center;margin:44px 0 0}
+#nobody{text-align:center;margin:44px 0 0}#nobody p{font-size:19px;font-weight:650;margin:0 0 6px}#nobody a{color:var(--link)}
+.unseen{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%)}
 
 /* Around the board */
 #view{padding-top:8px}
@@ -275,8 +278,8 @@ h1,h2{margin:0}
 
 /* The list */
 .groups{columns:4 260px;column-gap:3%;margin-top:38px}
-.g{break-inside:avoid;margin-bottom:30px;display:grid;grid-template-columns:minmax(96px,max-content) 1fr;column-gap:12px}
-.g h2,.row{grid-column:1/-1}
+.g{break-inside:avoid;padding-bottom:30px;display:grid;grid-template-columns:minmax(96px,max-content) 1fr;column-gap:12px}
+.g h2,.row,.reset{grid-column:1/-1}
 .g h2{display:flex;align-items:center;gap:10px;padding-bottom:11px;margin-bottom:6px;border-bottom:1px solid var(--line);font-size:17px;font-weight:700;line-height:1.4}
 .g h2 svg{width:20px;height:20px;color:var(--link)}
 .row{display:grid;grid-template-columns:96px 1fr;grid-template-columns:subgrid;align-items:center;min-height:38px;padding:4px 0;text-align:left;font-size:14px;border-radius:6px;break-inside:avoid;transition:background .12s,box-shadow .12s}
@@ -284,7 +287,7 @@ h1,h2{margin:0}
 .k{display:flex;align-items:center;gap:5px}
 .t svg{width:15px;height:15px;vertical-align:-2px;margin-right:4px}
 .row em{font-style:normal;font-size:12px;font-weight:500;color:var(--muted);white-space:nowrap;margin-left:7px}
-.row.danger .t{font-weight:700}
+.row.danger .t{font-weight:700}.reset{margin:0;padding:9px 0;font-size:14px;line-height:1.55}.reset b{display:block}
 .row.hit{background:var(--wash);box-shadow:0 0 0 4px var(--wash);color:var(--link)}.row.hit .t{text-shadow:.3px 0,-.3px 0}
 .row kbd{transition:transform .12s,box-shadow .12s}.row.hit kbd{transform:translateY(1px);box-shadow:none}
 @media(hover:hover){.row:hover{background:var(--wash);box-shadow:0 0 0 4px var(--wash)}}
@@ -293,7 +296,7 @@ kbd{flex:none;min-width:29px;padding:3px 6px;text-align:center;white-space:nowra
 kbd.fn{background:var(--wash);border-color:color-mix(in srgb,var(--accent) 30%,#fff);color:var(--link)}
 .say kbd{font-size:15px;line-height:22px;min-width:34px;padding-inline:8px}
 .then{font-weight:400}
-#source{margin:18px 0 0}
+#source{display:flex;flex-wrap:wrap;gap:0 24px;margin:18px 0 0}
 
 /* The bar has no room for the answer next to the name: it gets a line of its own. */
 @media(min-width:761px) and (max-width:1100.98px){.bar{flex-wrap:wrap}#name{flex:1}.say{order:1;flex:1 0 100%;justify-content:flex-start;min-height:36px}}
@@ -307,12 +310,13 @@ kbd.fn{background:var(--wash);border-color:color-mix(in srgb,var(--accent) 30%,#
   main,.top{padding-inline:20px}.top{height:56px;gap:20px}#start>h1{padding-top:24px}.top>a:first-child{font-size:20px}
   #elsewhere{width:100%;padding:4px 12px}
   .models{gap:22px 6%;padding-top:20px}.model{gap:10px;font-size:14px}.model>span{height:72px}.model :is(svg,img){max-height:72px}
+  .found :is(#sift,#generic){display:none}
   .sift{gap:0;padding-top:4px}.sift .filter{flex-wrap:nowrap;justify-content:flex-start;min-height:52px}
   #brands{-webkit-mask:linear-gradient(90deg,#000 calc(100% - 56px),#0000);mask:linear-gradient(90deg,#000 calc(100% - 56px),#0000)}#brands .rest:not([hidden]){display:inline-flex!important}#brands #more{display:none}
   .bar{flex-wrap:wrap;justify-content:space-between;gap:8px 14px}#name{width:100%;font-size:26px}.bar .txt{margin-left:auto}
   .say{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);flex:none}
   .tabs{gap:0;padding-inline:8px;background-size:100% 1px}.filter{padding-inline:20px}.tabs,.filter{margin-inline:-20px}.filter{gap:4px;min-height:66px}.filter button{min-height:44px;padding-inline:12px}
-  .groups{margin-top:26px}.row{font-size:15px;scroll-margin:220px 0 80px}kbd{font-size:13px;padding:4px 7px}
+  .groups{margin-top:26px}.reset{font-size:15px}.row{font-size:15px;scroll-margin:220px 0 80px}kbd{font-size:13px;padding:4px 7px}
 }
 @media(max-width:560.98px){
   .acts{padding:18px 0 12px}.deck{width:100%;padding:11px 11px 14px;border-radius:21px}.cap,.find{height:60px}.cap{flex:1}.cap span{padding-inline:10px}#all{height:auto;min-height:60px;white-space:normal}#all span{min-height:60px}.find{flex:1 0 100%}#find{width:100%}
@@ -328,3 +332,5 @@ kbd.fn{background:var(--wash);border-color:color-mix(in srgb,var(--accent) 30%,#
 /* The height is held before the ad arrives, so nothing on the page moves. */
 .ad{display:grid;place-items:center;height:90px;margin:34px auto 0;max-width:970px;overflow:hidden}.ad ins{display:block;width:100%;height:100%}.ad-list{height:250px}
 @media(max-width:760px){.ad{height:100px}.ad-list{height:280px}}
+/* Windows high contrast drops backgrounds and shadows, which is all that draws a key and marks a choice here. */
+@media(forced-colors:active){.key,.cap,.find{outline:1px solid ButtonBorder;outline-offset:-2px}.key.hit,.key.hold,[aria-pressed=true]:not(:focus-visible){outline:2px solid Highlight;outline-offset:-2px}}

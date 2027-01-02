@@ -35,11 +35,11 @@
   {"url":"https://pim.cherry-world.net/downloads/downloads/63215/6440622-06-18spr-dc2000-web.pdf","kind":"official-manual","note":"DC 2000 套装说明书"},
   {"url":"https://pim.cherry-world.net/downloads/downloads/63305/64410019-06-18spr-dw3000-web.pdf","kind":"official-manual","note":"DW 3000 套装说明书"},
   {"url":"https://pim.cherry-world.net/downloads/downloads/63694/64410198-00-18spr-kw3000-web-old.pdf","kind":"official-manual","note":"KW 3000 说明书"},
-  {"url":"https://www.cherry.de/en-gb/product/kc-1000-sc","kind":"official","note":"KC 1000 SC 产品图：右上角同样四个键"},
-  {"url":"https://www.cherry.de/en-gb/product/kc-1068","kind":"official","note":"KC 1068 产品图：机身印 KC 1000，右上角同样四个键"},
-  {"url":"https://www.cherry.de/en-gb/product/kc-1000-sc-taa","kind":"official","note":"KC 1000 SC-TAA 产品图：右上角同样四个键"},
-  {"url":"https://www.cherry.de/en-gb/product/secure-board-1-0","kind":"official","note":"SECURE BOARD 1.0 产品图：右上角同样四个键"},
-  {"url":"https://www.cherry.de/en-gb/product/smart-board-1150","kind":"official","note":"SMART BOARD 1150 产品图：右上角同样四个键"}
+  {"url":"https://www.cherry.de/en-gb/product/kc-1000-sc","kind":"official-page","note":"KC 1000 SC 产品图：右上角同样四个键"},
+  {"url":"https://www.cherry.de/en-gb/product/kc-1068","kind":"official-page","note":"KC 1068 产品图：机身印 KC 1000，右上角同样四个键"},
+  {"url":"https://www.cherry.de/en-gb/product/kc-1000-sc-taa","kind":"official-page","note":"KC 1000 SC-TAA 产品图：右上角同样四个键"},
+  {"url":"https://www.cherry.de/en-gb/product/secure-board-1-0","kind":"official-page","note":"SECURE BOARD 1.0 产品图：右上角同样四个键"},
+  {"url":"https://www.cherry.de/en-gb/product/smart-board-1150","kind":"official-page","note":"SMART BOARD 1150 产品图：右上角同样四个键"}
  ],
  "conflicts": [],
  "unknown": ["除 KC 1000 SC（046A:00A1）、SECURE BOARD 1.0（046A:01A2）、SMART BOARD 1150（046A:0201）外，USB 厂商号和 PID 没找到公开出处，留空"]

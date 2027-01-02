@@ -38,10 +38,11 @@
   {"k":["ArrowRight"],"fn":true,"hold":0,"g":"media","t":"下一曲","tEn":"Next track","modes":["win"],"danger":false,"src":[0],"sure":"manual"},
   {"k":["ControlLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定/解锁 Fn","tEn":"Fn lock on/off","modes":["win"],"danger":false,"src":[0],"sure":"manual"}
  ],
+ "reset": {"how": "用笔尖或回形针短按一下底部的小孔 R，再重新连接", "howEn": "Press the small hole R underneath once with a pen tip or paper clip, then connect again", "src": [0]},
  "sources": [
   {"url":"https://pim.cherry-world.net/downloads/downloads/63681/64410182-02-18spr-kw7100minibt-web-2.pdf","kind":"official-manual","note":"说明书：按键图、编号说明、配对、Fn 锁"},
-  {"url":"https://www.cherry.cn/kboffice-6354.html","kind":"official","note":"中国官网产品图：美式键位"}
+  {"url":"https://www.cherry.cn/kboffice-6354.html","kind":"official-page","note":"中国官网产品图：美式键位"}
  ],
  "conflicts": [],
- "unknown": ["USB 厂商号和 PID 没找到公开出处，留空","恢复出厂不是组合键：用笔尖按底部的小孔"]
+ "unknown": ["USB 厂商号和 PID 没找到公开出处，留空"]
 }

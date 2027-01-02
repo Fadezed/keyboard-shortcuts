@@ -9,7 +9,7 @@
    ],
    [
     "存在你浏览器里的东西",
-    "识别过的键盘的名字、编号、对应的型号和选过的模式，存在浏览器的本地存储里，下次能直接打开；选过的语言存在一个 Cookie 里。另外，刚认出的是哪个型号、上一个看过的键盘页的地址，会在当前标签页里临时记一下，最迟关掉标签页时删除。清除网站数据就会一起删掉。"
+    "识别过的键盘的名字、编号、对应的型号、选过的模式，以及你选的是 Mac 还是 Windows，存在浏览器的本地存储里，下次能直接打开；选过的语言存在一个 Cookie 里。另外，刚认出的是哪个型号、上一个看过的键盘页的地址、在网页上关灯前的灯光值，会在当前标签页里临时记一下，最迟关掉标签页时删除。清除网站数据就会一起删掉。"
    ],
    [
     "访问记录",
@@ -29,7 +29,7 @@
    ],
    [
     "联系",
-    "有问题写信到{mail}。"
+    "有问题写信到{mail}。在网页上识别过键盘后点“报错”或“写信告诉我”，邮件草稿里会带上键盘的名字和编号，发送前可以删掉。"
    ]
   ],
   "updated": "更新于 2027 年 1 月 2 日",
@@ -49,7 +49,7 @@
    ],
    [
     "What is kept in your browser",
-    "The names and ID numbers of keyboards you have identified, the models they matched and the modes you chose are kept in the browser's local storage, so they open right away next time. The language you chose is kept in a cookie. The browser also keeps a temporary record of which model it just identified and of the last keyboard page you visited. That record is cleared when you close the tab, if not sooner. Clearing the site's data removes all of it."
+    "The names and ID numbers of keyboards you have identified, the models they matched, the modes you chose and whether you chose Mac or Windows are kept in the browser's local storage, so they open right away next time. The language you chose is kept in a cookie. The browser also keeps a temporary record of which model it just identified, of the last keyboard page you visited and of how a light was set before you turned it off on the page. That record is cleared when you close the tab, if not sooner. Clearing the site's data removes all of it."
    ],
    [
     "Visit logs",
@@ -69,7 +69,7 @@
    ],
    [
     "Contact",
-    "Questions? Write to {mail}."
+    "Questions? Write to {mail}. If you press “Report a mistake” or “Tell me about it” after the page has identified your keyboard, the draft includes its name and ID numbers; you can delete them before you send it."
    ]
   ],
   "updated": "Updated January 2, 2027",
@@ -89,7 +89,7 @@
    ],
    [
     "ブラウザーに保存するもの",
-    "識別したキーボードの名前、ID 番号、対応する型番、選んだモードは、次回すぐに開けるようブラウザーのローカルストレージに保存します。選んだ言語は Cookie に保存します。このほか、判別したばかりの型番と、最後に開いたキーボードのページのアドレスを、現在のタブに一時的に記録します。この記録は、遅くともタブを閉じた時点で削除されます。サイトのデータを消去すると、すべて削除されます。"
+    "識別したキーボードの名前、ID 番号、対応する型番、選んだモード、Mac と Windows のどちらを選んだかは、次回すぐに開けるようブラウザーのローカルストレージに保存します。選んだ言語は Cookie に保存します。このほか、判別したばかりの型番と、最後に開いたキーボードのページのアドレス、ページ上でライトを消す前の設定値を、現在のタブに一時的に記録します。この記録は、遅くともタブを閉じた時点で削除されます。サイトのデータを消去すると、すべて削除されます。"
    ],
    [
     "アクセス記録",
@@ -109,7 +109,7 @@
    ],
    [
     "お問い合わせ",
-    "ご質問は{mail}までお送りください。"
+    "ご質問は{mail}までお送りください。キーボードを判別したあとに「間違いを報告」や「メールで知らせる」を押すと、メールの下書きにキーボードの名前と ID 番号が入ります。送信前に削除できます。"
    ]
   ],
   "updated": "2027年1月2日更新",
@@ -129,7 +129,7 @@
    ],
    [
     "브라우저에 저장되는 것",
-    "식별한 키보드의 이름, ID 번호, 해당 모델, 선택한 모드는 다음에 바로 열 수 있도록 브라우저의 로컬 저장소에 저장됩니다. 선택한 언어는 쿠키에 저장됩니다. 방금 확인한 모델과 마지막으로 방문한 키보드 페이지의 주소도 현재 탭에 임시로 기록됩니다. 이 임시 기록은 늦어도 탭을 닫을 때 삭제됩니다. 사이트 데이터를 지우면 모두 삭제됩니다."
+    "식별한 키보드의 이름, ID 번호, 해당 모델, 선택한 모드, Mac과 Windows 중 무엇을 선택했는지는 다음에 바로 열 수 있도록 브라우저의 로컬 저장소에 저장됩니다. 선택한 언어는 쿠키에 저장됩니다. 방금 확인한 모델, 마지막으로 방문한 키보드 페이지의 주소, 페이지에서 조명을 끄기 전의 설정값도 현재 탭에 임시로 기록됩니다. 이 임시 기록은 늦어도 탭을 닫을 때 삭제됩니다. 사이트 데이터를 지우면 모두 삭제됩니다."
    ],
    [
     "방문 기록",
@@ -149,7 +149,7 @@
    ],
    [
     "문의",
-    "궁금한 점은 {mail}로 보내 주세요."
+    "궁금한 점은 {mail}로 보내 주세요. 키보드를 식별한 뒤 ‘오류 신고’나 ‘메일로 알려 주기’를 누르면 메일 초안에 키보드의 이름과 ID 번호가 들어갑니다. 보내기 전에 지울 수 있습니다."
    ]
   ],
   "updated": "2027년 1월 2일 업데이트",

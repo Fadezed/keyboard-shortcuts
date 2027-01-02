@@ -28,8 +28,8 @@
   {"k":["PrintScreen"],"fn":true,"hold":0,"g":"sys","t":"滚动锁定","tEn":"Scroll Lock","modes":["win"],"danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.cherry.de/en-gb/product/k37id","kind":"official","note":"官方产品正面图：键帽上的图标；正文写了 Fn 层有附加功能"},
-  {"url":"https://pim.cherry-world.net/datasheet/22900?locale=en_GB","kind":"official","note":"官方规格书：美式版产品图、型号"}
+  {"url":"https://www.cherry.de/en-gb/product/k37id","kind":"official-page","note":"官方产品正面图：键帽上的图标；正文写了 Fn 层有附加功能"},
+  {"url":"https://pim.cherry-world.net/datasheet/22900?locale=en_GB","kind":"official-page","note":"官方规格书：美式版产品图、型号"}
  ],
  "conflicts": [],
  "unknown": ["USB 厂商号和 PID 没找到公开出处，留空","F10、F11 的功能官方没有文字说明"]

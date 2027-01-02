@@ -314,5 +314,33 @@
  "Ads": [
   "広告",
   "광고"
+ ],
+ "Report a mistake": [
+  "間違いを報告",
+  "오류 신고"
+ ],
+ "Tell me about it": [
+  "メールで知らせる",
+  "메일로 알려 주기"
+ ],
+ "This page does not exist": [
+  "このページはありません",
+  "없는 페이지입니다"
+ ],
+ "All keyboards": [
+  "すべてのキーボード",
+  "전체 키보드"
+ ],
+ "{name} Shortcuts": [
+  "{name} のショートカット",
+  "{name} 단축키"
+ ],
+ "Shortcuts of the {name}, on a picture of the keyboard.": [
+  "{name} のショートカットをキーボードの図で表示。",
+  "{name}의 단축키를 키보드 그림 위에 표시."
+ ],
+ "Keyboards found: {name}": [
+  "{name} 件見つかりました",
+  "키보드 {name}개"
  ]
 }

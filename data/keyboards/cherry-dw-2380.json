@@ -37,9 +37,9 @@
   {"k":["AudioVolumeUp"],"fn":false,"hold":0,"g":"media","t":"音量加","tEn":"Volume up","modes":["win"],"danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.cherry.cn/desktop_wireless-6387.html","kind":"official","note":"DW2380 产品页图：快捷键表、键位"},
-  {"url":"https://www.cherry.cn/desktop_wireless-6389.html","kind":"official","note":"DW2380 宝可梦联名款产品页图"},
-  {"url":"https://www.cherry.cn/desktop_wireless-6398.html","kind":"official","note":"BW2680 产品页图：快捷键表、键位"}
+  {"url":"https://www.cherry.cn/desktop_wireless-6387.html","kind":"official-page","note":"DW2380 产品页图：快捷键表、键位"},
+  {"url":"https://www.cherry.cn/desktop_wireless-6389.html","kind":"official-page","note":"DW2380 宝可梦联名款产品页图"},
+  {"url":"https://www.cherry.cn/desktop_wireless-6398.html","kind":"official-page","note":"BW2680 产品页图：快捷键表、键位"}
  ],
  "conflicts": [],
  "unknown": ["USB 厂商号和 PID 没找到公开出处，留空","F4 的功能官方没有文字说明","没找到说明书 PDF，配对按法没核对"]

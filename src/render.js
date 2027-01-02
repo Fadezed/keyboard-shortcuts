@@ -28,10 +28,10 @@ const SOLID = { github:'M12 .8a11.4 11.4 0 0 0-3.6 22.2c.6.1.8-.2.8-.6v-2c-3.2.7
 export const solid = id => `<svg class="solid" viewBox="0 0 24 24" aria-hidden="true"><path d="${SOLID[id]}"/></svg>`;
 export const icon = id => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ICONS[id]}"/></svg>`;
 export const T = {
-  zh: { fnHint:'按单键，查 Fn 组合', all:'全部', none:'没有快捷功能', hold:'长按', pair:'长按配对', sec:' 秒', space:'空格', check:'待核实', own:'键盘', danger:'' },
-  en: { fnHint:'Press one key to see its Fn combo', all:'All', none:'has no shortcut', hold:'hold', pair:'hold: pair', sec:' s', space:'Space', check:'unconfirmed', own:'Keyboard', danger:'' },
-  ja: { fnHint:'キーを押すと Fn の組み合わせを表示', all:'すべて', none:'ショートカットなし', hold:'長押', press:'長押し', pair:'長押 ペア設定', sec:' 秒', space:'スペース', check:'未確認', own:'キーボード', danger:'' },
-  ko: { fnHint:'키를 누르면 Fn 조합이 표시됩니다', all:'전체', none:'단축키 없음', hold:'길게', pair:'길게 페어링', sec:'초', space:'스페이스', check:'미확인', own:'키보드', danger:'' },
+  zh: { reset:'恢复出厂设置', fnHint:'按单键，查 Fn 组合', all:'全部', none:'没有快捷功能', hold:'长按', pair:'长按配对', sec:' 秒', space:'空格', check:'待核实', own:'键盘', danger:'' },
+  en: { reset:'Factory reset', fnHint:'Press one key to see its Fn combo', all:'All', none:'has no shortcut', hold:'hold', pair:'hold: pair', sec:' s', space:'Space', check:'unconfirmed', own:'Keyboard', danger:'' },
+  ja: { reset:'工場出荷時に戻す', fnHint:'キーを押すと Fn の組み合わせを表示', all:'すべて', none:'ショートカットなし', hold:'長押', press:'長押し', pair:'長押 ペア設定', sec:' 秒', space:'スペース', check:'未確認', own:'キーボード', danger:'' },
+  ko: { reset:'공장 초기화', fnHint:'키를 누르면 Fn 조합이 표시됩니다', all:'전체', none:'단축키 없음', hold:'길게', pair:'길게 페어링', sec:'초', space:'스페이스', check:'미확인', own:'키보드', danger:'' },
 };
 /* tEn holds the words of whatever language the page is in, unless that is Chinese. */
 export const tx = (o, lang) => lang === 'zh' ? o.t : o.tEn || o.t;
@@ -148,22 +148,24 @@ export function kbMarks(combos, lang, cols = 0, os = 'win') {
 }
 /* What people look for first comes first: on/off, brighter, dimmer, then the looks. */
 const order = c => c.g !== 'light' && c.g !== 'side' ? 0 : [/速度|快|慢/, /开关|开\/关|关闭/, /调亮|亮度/, /调暗/, /灯效|模式/, /色/].reduce((r, re, i) => r ?? (re.test(c.t) ? [5, 0, 1, 2, 3, 4][i] : null), null) ?? 6;
-export const kbGroups = combos => Object.keys(GROUPS).filter(g => combos.some(c => c.g === g));
-export const kbFilter = (combos, now, lang) => { const gs = kbGroups(combos); return gs.length < 2 ? '' : [`<button type="button" data-g="" aria-pressed="${!now}">${T[lang].all}</button>`, ...gs.map(g => `<button type="button" data-g="${g}" aria-pressed="${g === now}">${icon(g)}${shortName(GROUPS[g], lang)}</button>`)].join(''); };
+export const kbGroups = (combos, reset) => Object.keys(GROUPS).filter(g => g === 'sys' && reset || combos.some(c => c.g === g));
+export const kbFilter = (combos, now, lang, reset) => { const gs = kbGroups(combos, reset); return gs.length < 2 ? '' : [`<button type="button" data-g="" aria-pressed="${!now}">${T[lang].all}</button>`, ...gs.map(g => `<button type="button" data-g="${g}" aria-pressed="${g === now}">${icon(g)}${shortName(GROUPS[g], lang)}</button>`)].join(''); };
 /* Keys on the left, words on the right; when the keys take more than that, the words go above them. */
 const row = (i, keys, words, cls = '') => {
   const width = keys.split('</kbd>').slice(0, -1).reduce((n, k) => n + 20 + [...k.replace(/<[^>]*>/g, '')].reduce((w, c) => w + (/[\u2e80-\uffff]/.test(c) ? 13 : 7.6), 0), 0);
   return `<button type="button" class="row${width > 170 ? ' many' : ''}${cls}" data-i="${i}"><span class="k">${keys}</span><span class="t">${words}</span></button>`;
 };
 const holdText = (c, lang) => c.hold ? (T[lang].press || T[lang].hold) + (c.hold === true ? '' : ' ' + c.hold + T[lang].sec) : '';
-export function kbList(combos, layout, lang, os) {
+/* reset: how to go back to the factory settings where that is not one combination of keys. Nothing on the picture to point at, so it is no button. */
+export function kbList(combos, layout, lang, os, reset) {
   return Object.entries(GROUPS).map(([g, info]) => {
     const rows = combos.map((c, i) => [c, i]).filter(([c]) => c.g === g).sort((a, b) => order(a[0]) - order(b[0]));
-    if (!rows.length) return '';
+    const last = g === 'sys' && reset ? `<p class="reset"><b class="t">${icon('danger')}${T[lang].reset}</b>${esc(reset)}</p>` : '';
+    if (!rows.length && !last) return '';
     return `<section class="g" data-g="${g}"><h2>${icon(g)}${info[lang]}</h2>${rows.map(([c, i]) => {
-      const em = [holdText(c, lang), c.sure === 'one' ? T[lang].check : ''].filter(Boolean).map(e => `<em>${esc(e)}</em>`).join('');
+      const em = [holdText(c, lang), c.sure === 'one' ? T[lang].check : ''].filter(Boolean).map(e => ` <em>${esc(e)}</em>`).join('');
       return row(i, chips(c, layout, lang, os), `${c.danger ? icon('danger') : ''}${esc(tx(c, lang))}${em}`, c.danger ? ' danger' : '');
-    }).join('')}</section>`;
+    }).join('')}${last}</section>`;
   }).join('');
 }
 export function kbSay(c, layout, lang, os, code) {

@@ -43,6 +43,7 @@
   {"k":["MetaLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定/解锁Win键","tEn":"Lock/unlock Win key","modes":["win"],"danger":false,"src":[0,1],"sure":"manual"},
   {"k":["Digit1","Digit2","Digit3","Digit4"],"fn":true,"hold":0,"g":"other","t":"切换配置档1-4","tEn":"Switch profile 1–4","modes":["win"],"danger":false,"src":[0],"sure":"manual","each":true}
  ],
+ "reset": {"how": "拔线，按住 Pause 和 → 再插回去，过几秒松开；然后在 Wootility 的 Help → Troubleshoot 里选键位布局，点 Restore", "howEn": "Unplug it, hold Pause and → while you plug it back in and a few seconds longer. Then in Wootility: Help → Troubleshoot, pick your layout, Restore", "src": [2]},
  "sources": [
   {"url":"https://wooting.io/quickstart/keyboard/wooting-80he/prebuilt","kind":"official-page","note":"官方快速上手：配置档、媒体键、亮度、锁 Win 键和 Fn 总图"},
   {"url":"https://wooting-website.ams3.cdn.digitaloceanspaces.com/products/keyboards/80HE/quickstart/modes-and-shortcuts/all.webp","kind":"official-page","note":"同一页里的 Fn 层总图"},
@@ -51,5 +52,5 @@
   {"url":"https://wooting.io/quickstart/keyboard/wooting-80he/tenz-takeover","kind":"official-page","note":"TenZ Takeover 版的官方快速上手：Fn 总图和 80HE 相同"}
  ],
  "conflicts": [],
- "unknown": ["Mode 键单独按的作用官方页没写","恢复出厂不是组合键：拔线后按住 Pause 和 → 再插线进入恢复模式，然后在 Wootility 里点恢复","没有可靠出处的 VID/PID"]
+ "unknown": ["Mode 键单独按的作用官方页没写","没有可靠出处的 VID/PID"]
 }

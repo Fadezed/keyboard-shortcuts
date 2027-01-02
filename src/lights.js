@@ -26,9 +26,12 @@ function vialLamp(send) {
     effects:async () => { const ids = []; for (let from = 0; ids.length < 200;) { const b = await send(GET, 0x42, from & 255, from >> 8); if (!b) break; let end = false; for (let i = 2; i + 1 < b.length; i += 2) { const id = b[i] | b[i + 1] << 8; if (id === 0xFFFF || id <= from) { end = true; break; } ids.push(id); from = id; } if (end) break; } return ids.filter(i => i > 1); } };   // 1: lit by a program, dark without one
 }
 
+// What a light was before it was turned off: the keyboard only answers that it is off. Kept for the tab, so a reload does not lose it.
+const was = {}, recall = k => { try { return +sessionStorage.getItem(k) || was[k]; } catch { return was[k]; } }, keep = (k, v) => { was[k] = v; try { sessionStorage.setItem(k, v); } catch {} };
+
 /* Which lights the keyboard answers for. null: none that a page can reach. */
 export async function lights(d, proto) {
-  const found = {}, was = {}; let top = 255, queue = Promise.resolve();
+  const found = {}, note = `light:${d.vendorId}:${d.productId}:`; let top = 255, queue = Promise.resolve();
   const talk = f => queue = queue.catch(() => {}).then(async () => { if (!d.opened) await d.open(); try { return await f(link(d, ALLOWED, 3000)); } finally { await d.close(); } });
   const lampsOf = send => proto > 10 ? { keys:lamp(send, RGB, 3), strip:lamp(send, RGB, 2), white:lamp(send, { v:1, e:2, s:3 }, 5), back:lamp(send, { v:1 }, 1) } : { strip:lamp(send, { v:0x80, e:0x81, s:0x82, c:0x83 }), back:lamp(send, { v:0x09 }), vial:vialLamp(send) };
   await talk(async send => { const all = lampsOf(send); if (all.vial) { const b = await send(GET, 0x40); if (!b || b[2] !== 1 || b[3] || !b[4]) delete all.vial; else top = b[4]; } for (const [n, l] of Object.entries(all)) if (await l.there()) found[n] = 1; });
@@ -37,10 +40,10 @@ export async function lights(d, proto) {
     const now = async n => await l.get(n), dark = name === 'back' ? 'v' : 'e';
     // A board that does not know a value sends the question back, so what counts is whether the value moved.
     const move = async (n, to) => { const from = await now(n); if (!from) return false; if (from.join() === to(from).join()) return false; await l.set(n, to(from)); return (await now(n))?.join() !== from.join(); };
-    const on = async () => { const to = was[name] || (dark === 'v' ? 255 : l.effects ? (await l.effects())[0] : 1); return !!to && move(dark, () => [to]); };
+    const on = async () => { const to = recall(note + name) || (dark === 'v' ? 255 : l.effects ? (await l.effects())[0] : 1); return !!to && move(dark, () => [to]); };
     if (act === 'toggle' || act === 'on' || act === 'off') {
       const cur = (await now(dark))?.[0]; if (cur == null) return false;
-      if (cur && act !== 'on') { was[name] = cur; return move(dark, () => [0]); }
+      if (cur && act !== 'on') { keep(note + name, cur); return move(dark, () => [0]); }
       return !cur && act !== 'off' ? on() : !!cur === (act === 'on');
     }
     if (act === 'next' || act === 'prev') {

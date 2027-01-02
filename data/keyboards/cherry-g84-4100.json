@@ -36,7 +36,7 @@
   {"k":["Enter"],"fn":true,"hold":0,"g":"other","t":"小键盘回车","tEn":"Keypad Enter","modes":["win"],"danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.cherry.de/en-gb/product/g84-4100","kind":"official","note":"官方产品正面图（资料 PDF 封面同图）：带框的 Fn 键和键帽上带框的字"}
+  {"url":"https://www.cherry.de/en-gb/product/g84-4100","kind":"official-page","note":"官方产品正面图（资料 PDF 封面同图）：带框的 Fn 键和键帽上带框的字"}
  ],
  "conflicts": [],
  "unknown": ["USB 厂商号和 PID 没找到公开出处，留空","说明书没写 Fn 的用法，按键帽上的方框字记；数字键要不要先开 Num Lock 没写"]

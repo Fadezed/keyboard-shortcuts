@@ -36,9 +36,10 @@
   {"k":["F1","F2","F3","F4","F5","F6","F7","F8","F9","F10","F11","F12"],"fn":true,"hold":0,"g":"sys","t":"当普通 F 键用","tEn":"Standard function key","modes":["mac"],"danger":false,"src":[0],"sure":"manual","each":true},
   {"k":["ControlLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定 F1–F12 直按","tEn":"Lock F1–F12","modes":["mac"],"danger":false,"src":[0],"sure":"manual"}
  ],
+ "reset": {"how": "用笔尖或回形针短按一下底部的小孔 R，再重新连接", "howEn": "Press the small hole R underneath once with a pen tip or paper clip, then connect again", "src": [0]},
  "sources": [
   {"url":"https://pim.cherry-world.net/downloads/downloads/63716/64410205-00-17spr-7100minibtmac-web-dub.pdf","kind":"official-manual","note":"说明书：按键图、编号说明、配对、Fn 锁、缩放功能"}
  ],
  "conflicts": ["说明书文字写 F5 调亮、F6 调暗，图上的图标看着是反的，这里只写调屏幕亮度"],
- "unknown": ["USB 厂商号和 PID 没找到公开出处，留空","恢复出厂不是组合键：用笔尖按底部的小孔"]
+ "unknown": ["USB 厂商号和 PID 没找到公开出处，留空"]
 }

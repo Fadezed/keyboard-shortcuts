@@ -1,4 +1,4 @@
-// What a search finds. Needs a build.
+// What a search finds. Needs a build. PART=2/6 does one sixth of the models, for all.sh to run next to each other; the lists above them are in every part.
 import { readFileSync } from 'node:fs';
 import { search } from '../src/search.js';
 const M = JSON.parse(readFileSync('dist' + /data-rest="([^"]+)/.exec(readFileSync('dist/index.html', 'utf8'))[1], 'utf8')).models;
@@ -38,10 +38,19 @@ for (const [q, want, not = []] of [
   ['Ｋ３８０', ['logitech-k380', 'logitech-k380s', 'logitech-k380-mac']], ['Keychron　Ｋ２', [...K2, 'jzao-k2']], ['ＭＸ　３．０Ｓ', ['cherry-mx-3-0s']], ['罗技Ｋ３８０键盘', K380, ['logitech-k380s']], ['ｋｅｙｃｈｒｏｎ　ｋ２　ｖ２　キーボード', ['keychron-k2'], ['keychron-k2-v3']],
   // What people ask.
   ...['fn键', ' Fn 键', 'fn键怎么用', '怎么用', '怎么连接', '怎么连接电脑', '如何连接电脑', '使用说明', ' connect', ' connect to computer', ' how to use', ' user guide', ' user manual', ' fnキー', ' 使い方', 'をパソコンに接続', ' ユーザーガイド', ' fn키', ' 사용법', ' 사용 설명서', ' 컴퓨터에 연결'].map(s => [`罗技k380${s}`, K380, ['logitech-k380s']]), ['how to connect logitech k380 to computer', K380], ['罗技k380 fn键盘', K380], ['怎么连接电脑', []], ['how to connect keyboard to computer', []],
+  ...['怎么切换设备', ' switch device', ' switch between devices', ' 切换模式', ' 驱动', ' 恢复出厂设置', ' factory reset', ' software'].map(s => [`罗技k380${s}`, K380, ['logitech-k380s']]), ...['turn off light', 'how do i turn off the backlight', 'pairing mode', 'change color'].map(s => [`keychron k2 ${s}`, K2, ['lenovo-xiaoxin-k2-82-tri-mode']]), ...['Win键锁了', ' win键锁定', ' 静音', '驱动下载'].map(s => [`狼蛛F87${s}`, ['aula-f87']]),
+  ...['切换mac', '切换系统', ' 锁win键', '解锁win键', '出厂设置', '静音'].map(s => [`狼蛛F87${s}`, ['aula-f87']]), ['怎么锁win键 狼蛛f87', ['aula-f87']], ...['win lock', 'mac mode', 'how to change light color', 'change light mode', 'switch to mac'].map(s => [`keychron k2 ${s}`, K2, ['jzao-k2']]),
+  ...['how do i pair my logitech k380', 'logitech k380 connect to ipad', 'logitech k380 fn lock', '罗技k380连接ipad', 'ロジクール k380 切り替え', '로지텍 k380 초기화'].map(q => [q, K380, ['logitech-k380s']]), ['magic keyboard with lock key', ['apple-magic-keyboard-lock-key'], ['apple-magic-keyboard-2015']],
+  // "静音" is left out only when no name has it.
+  ...['静音', '静音键盘', '无线静音键盘', '静音机械键盘'].map(q => [q, ['eweadn-gx330-v1', 'jzao-j104-knob'], ['aula-f75']]), ['静音静音', []],
+  // Brands in Japanese and Korean, and a maker in front of its brand.
+  ...['ロジクール k380', 'ロジクールK380 ペアリング', '로지텍 k380', '로지텍 K380 키보드'].map(q => [q, K380, ['logitech-k380s']]), ['키크론 k2 키보드', K2, ['jzao-k2']], ['logicool k380', K380, ['logitech-k380s']], ['チェリー mx 3.0s', ['cherry-mx-3-0s']], ...['애플 매직 키보드', 'アップル マジックキーボード'].map(q => [q, ['apple-magic-keyboard-lock-key', 'apple-magic-keyboard-2015'], ['redragon-k655']]), ...['극도미지 alloy', '极度未知 alloy'].map(q => [q, ['hyperx-alloy-origins']]), ['八位堂键盘', ['8bitdo-retro-87']], ['マイクロソフト surface', ['microsoft-surface-keyboard']], ...['リアルフォース', '리얼포스'].map(q => [q, ['realforce-rgb-tkl']]), ['바밀로', ['varmilo-minilo75-pro']], ['덕키 one 3', ['ducky-one-3']], ['스틸시리즈 apex pro tkl', ['steelseries-apex-pro-tkl']], ['asus rog azoth', ['rog-azoth']], ['华硕rog夜魔键盘', ['rog-azoth']],
   // A version right behind the number.
   ...['v2', 'v 2', 'ver 2', 'ver.2', 'version 2', 'version2'].flatMap(v => [[`迈从X75${v}键盘`, ['mchose-x75-v2'], ['mchose-x75']], [`mchose x75 ${v} keyboard`, ['mchose-x75-v2'], ['mchose-x75']]]),
   // A whole page pasted: nothing, and no error.
   ...['k', '键', 'k380 键盘 ', '罗技', '|'].map(s => [s.repeat(10000 / s.length), []]),
+  // Two or three letters start a word of the name; they are in the middle of many more.
+  ['lg', []], ['hp', []], ['rk', ['rk-r75', 'rk-rk84'], ['corsair-k65-plus', 'logitech-g910']], ['k2', ['keychron-k2', 'keychron-k2-he'], ['corsair-k70-rgb-mk2', 'a4tech-fk25']], ['he', ['wooting-60he', 'keychron-k2-he'], ['cherry-mx-3-0s']], ['r75', ['rk-r75'], ['nuphy-air75']],
   ['keyboard backlight', []], ['键盘 背光', []], ['?!', []],
   // As it stands in a name: no word is left out and nothing is added.
   ['keychron k2', [...K2, 'jzao-k2']], ['apple keyboard', ['apple-keyboard-numeric-wired'], ['apple-magic-keyboard-2015']], ['magic keyboard', ['apple-magic-keyboard-touch-id'], ['logitech-k380']], ['k27', ['logitech-k270']], ['pro 2', ['anne-pro-2', 'hhkb-pro2'], ['logitech-pro-x2-rapid']],
@@ -51,7 +60,9 @@ for (const [q, want, not = []] of [
 }
 // Every model is still found with a word behind its full name, the brand in Chinese or in English. What is found has that brand, or a name that starts with it.
 const starts = (s, b) => s.toLowerCase().startsWith(b.toLowerCase() + (/[^ -~]/.test(b) ? '' : ' ')), all = new Map(M.map(m => [m.id, m])), asked = new Set();
-for (const { id, brand } of M) {
+const [part, parts] = (process.env.PART || '1/1').split('/').map(Number);
+for (const [n, { id, brand }] of M.entries()) {
+  if (n % parts !== part - 1) continue;
   const { name, nameEn } = JSON.parse(readFileSync(`data/keyboards/${id}.json`, 'utf8')), both = brand.split('|');
   for (const n of [name, nameEn]) for (const b of both) {
     const full = `${b} ${both.reduce((s, x) => starts(s, x) ? s.slice(x.length).trim() : s, n)}`;
@@ -64,7 +75,8 @@ for (const { id, brand } of M) {
 }
 // A name that says wired or wireless, with a word behind it: first is one that says the same, and none that is named the other.
 const LINK = [/\bwireless\b|无线/i, /\bwired\b|有线/i];
-for (const w of new Set(M.flatMap(m => m.words))) {
+for (const [n, w] of [...new Set(M.flatMap(m => m.words))].entries()) {
+  if (n % parts !== part - 1) continue;
   const [air, wire] = LINK.map(r => r.test(w)); if (air === wire) continue; const says = (m, i, n) => m.words.slice(0, n).some(x => LINK[i].test(x));
   for (const q of [`${w} manual`, `${w}背光`]) { const got = search(q, M).map(id => all.get(id)), other = got.filter(m => !says(m, +wire) && says(m, +air, 2)); check(q, got.length && says(got[0], +wire) && !other.length, `finds ${got[0]?.id}, ${other.map(m => m.id).join()}`); }
 }

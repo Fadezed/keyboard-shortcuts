@@ -1,4 +1,4 @@
-import { T, WORDS, word, tx, esc, icon, boardFor, flow, board, kbCombos, kbMarks, fnKeys, kbList, kbSay, kbFilter, modKeys, appItems, appMarks, appList, bestHeld, itemChips, isMod, plainMod, keyName, same } from './render.js';
+import { T, WORDS, word, tx, esc, icon, boardFor, flow, board, kbCombos, kbMarks, fnKeys, kbList, kbSay, kbFilter, kbGroups, modKeys, appItems, appMarks, appList, bestHeld, itemChips, isMod, plainMod, keyName, same } from './render.js';
 import { VIA, isVia, protoOf, readVia, FULL_ROWS } from './hid.js';
 import { lights } from './lights.js';
 import { match, text } from './match.js';
@@ -38,12 +38,14 @@ const edges = box => [['--l', box.scrollLeft], ['--r', box.scrollWidth - box.cli
 const appear = el => still.matches || el.animate([{ opacity:0, transform:'translateY(5px)' }, {}], { duration:200, easing:'cubic-bezier(.2,.8,.3,1)' });
 
 /* ---------- The board ---------- */
-let kb = null, src = 'kb', os = isMac ? 'mac' : 'win', combos = [], layout = null, group = '', pin = null;
+// What was picked last; else this computer's own. An iPhone says nothing about the computer: like any phone it gets the keys most keyboards are sold with.
+const chosen = store.get('os'), SYSTEM = ['mac', 'win'].includes(chosen) ? chosen : isMac && !/iPhone|iPod/.test(navigator.platform) ? 'mac' : 'win';
+let kb = null, src = 'kb', os = SYSTEM, combos = [], layout = null, group = '', pin = null;
 let kbOs = '', appOsNow = os;                    // the keyboard's own switch and the apps' system are two choices
 let held = [], phys = null, peek = null;         // modifiers: picked on the page, really held down, previewed by hovering
 const app = () => APPS.find(a => a.id === src);
-// This computer's own system first, the other one last.
-const OTHER = isMac ? 'windows' : 'macos', TABS = [...APPS.filter(a => a.id === (isMac ? 'macos' : 'windows')), ...APPS.filter(a => !['macos', 'windows'].includes(a.id)), ...APPS.filter(a => a.id === OTHER)];
+// The system at hand first, the other one last. In between what few outside China use goes behind the rest, except on a Chinese page.
+const OTHER = SYSTEM === 'mac' ? 'windows' : 'macos', place = a => a.id === OTHER ? 3 : ['macos', 'windows'].includes(a.id) ? 0 : lang !== 'zh' && ['wechat', 'dingtalk', 'feishu'].includes(a.id) ? 2 : 1, TABS = [...APPS].sort((a, b) => place(a) - place(b));
 const appOs = a => ['mac', 'win'].filter(o => appItems(a, o).length);
 
 const KB_ID = document.body.dataset.id, skin = json('kb')?.skin || PLAIN;
@@ -55,7 +57,7 @@ function open(next) {
   if ($('view').hidden) appear($('view'));
   $('view').hidden = false; if ($('start')) $('start').hidden = true;
   const want = location.hash.slice(1);
-  if (APPS.some(a => a.id === want) || !kb.combos.length) return setSource(APPS.some(a => a.id === want) ? want : isMac ? 'macos' : 'windows');
+  if (APPS.some(a => a.id === want) || !kb.combos.length) return setSource(APPS.some(a => a.id === want) ? want : SYSTEM === 'mac' ? 'macos' : 'windows');
   draw();
 }
 function setSource(id) {
@@ -64,7 +66,7 @@ function setSource(id) {
   const a = app();
   if (a) { const can = appOs(a); os = can.includes(appOsNow) ? appOsNow : can[0]; held = bestHeld(appItems(a, os)); }
   else os = kbOs;
-  history.replaceState(null, '', a ? '#' + id : location.pathname + location.search);
+  history.replaceState(null, '', a ? '#' + id : location.pathname + location.search + (kb.proto ? '#mine' : ''));
   draw();
 }
 function draw() {
@@ -77,9 +79,9 @@ function draw() {
   const tab = $('tabs').querySelector('[aria-pressed=true]'); if (tab) $('tabs').scrollTo({ left:tab.offsetLeft - ($('tabs').clientWidth - tab.offsetWidth) / 2, behavior:still.matches || !layout ? 'auto' : 'smooth' }); edges($('tabs'));
   layout = boardFor(kb, os);
   combos = a ? appItems(a, os) : kbCombos(kb, os, layout);
-  $('groups').innerHTML = a ? appList(a, combos, layout, lang, os) : kbList(combos, layout, lang, os);
+  $('groups').innerHTML = a ? appList(a, combos, layout, lang, os) : kbList(combos, layout, lang, os, kb.reset);
   if ($('source')) $('source').hidden = !!a;
-  pin = null; if (!combos.some(c => c.g === group)) group = '';
+  pin = null; if (!kbGroups(combos, kb.reset).includes(group)) group = '';
   paint(); idle();
 }
 const now = () => peek || phys || held;
@@ -101,7 +103,7 @@ function paint() {
   put(board(a
     ? { skin, layout, marks:appMarks(combos, on, lang), mods:true, held:new Set(on.flatMap(m => [m, m.replace('Left', 'Right')])) }
     : { skin, layout, held:fnKeys(shown), marks:caught = kbMarks(shown, lang, layout.cols, os), can }));
-  fill($('filter'), a ? modKeys(combos, os).map(m => `<button type="button" class="mod" data-m="${m}" aria-pressed="${on.includes(m)}">${esc(keyName(m, layout, lang, os))}</button>`).join('') : kbFilter(combos, group, lang));
+  fill($('filter'), a ? modKeys(combos, os).map(m => `<button type="button" class="mod" data-m="${m}" aria-pressed="${on.includes(m)}">${esc(keyName(m, layout, lang, os))}</button>`).join('') : kbFilter(combos, group, lang, kb.reset));
   if (!a) $('groups').querySelectorAll('[data-i]').forEach(r => { const on = can(combos[r.dataset.i].act); r.classList.toggle('act', on); on ? r.setAttribute('aria-description', L('点了键盘跟着变', 'Your keyboard does it')) : r.removeAttribute('aria-description'); });
   $('groups').classList.toggle('one-group', !!group);
   $('groups').querySelectorAll('[data-g]').forEach(g => { g.hidden = !!group && g.dataset.g !== group; });
@@ -186,7 +188,7 @@ const toggle = code => { const m = plainMod(code), was = now(); phys = peek = pi
 
 if ($('view')) {
   $('tabs').onclick = e => { const b = e.target.closest('[data-src]'); if (b) { const at = b.dataset.src; if (at === src) return; setSource(at); appear($('groups')); $('tabs').querySelector(`[data-src="${at}"]`).focus({ preventScroll:true }); } };
-  $('seg').onclick = e => { const b = e.target.closest('[data-os]'); if (b) { os = b.dataset.os; phys = peek = pin = null; if (app()) { appOsNow = os; held = bestHeld(appItems(app(), os)); } else { kbOs = os; if (KB_ID && ownModes()) store.set('mode:' + KB_ID, os); } draw(); appear($('groups')); $('seg').querySelector('[aria-pressed=true]').focus({ preventScroll:true }); } };
+  $('seg').onclick = e => { const b = e.target.closest('[data-os]'); if (b) { os = b.dataset.os; if (['mac', 'win'].includes(os)) store.set('os', os); phys = peek = pin = null; if (app()) { appOsNow = os; held = bestHeld(appItems(app(), os)); } else { kbOs = os; if (KB_ID && ownModes()) store.set('mode:' + KB_ID, os); } draw(); appear($('groups')); $('seg').querySelector('[aria-pressed=true]').focus({ preventScroll:true }); } };
   $('filter').onclick = e => {
     const b = e.target.closest('button'); if (!b) return;
     if (b.dataset.m) { toggle(b.dataset.m); $('filter').querySelector(`[data-m="${b.dataset.m}"]`).focus({ preventScroll:true }); return; }
@@ -259,7 +261,7 @@ let dark = 0;
 function sweep() { clearTimeout(dark); $('board').classList.add('found'); dark = setTimeout(() => $('board').classList.remove('found'), 1600); }
 function ask(title, { list = true, go = true, all = false, lost = false, picks = false } = {}) {
   $('picks').hidden = !picks;
-  $('start').classList.toggle('lost', lost); $('find').parentNode[lost ? 'after' : 'before']($('go')); $('go').querySelector('b').textContent = lost ? L('重新识别', 'Try again') : L('识别键盘', 'Identify my keyboard'); $('find').value = '';
+  $('start').classList.toggle('lost', lost); $('find').parentNode[lost ? 'after' : 'before']($('go')); $('go').querySelector('b').textContent = lost ? L('重新识别', 'Try again') : L('识别键盘', 'Identify my keyboard'); $('find').value = $('count').textContent = '';
   $('start').hidden = false; $('view').hidden = true; kb = null; allUp(); $('mine').removeAttribute('aria-current'); if (list && location.hash === '#mine') history.replaceState(null, '', base);
   $('ask').textContent = title; $('go').hidden = !go || !navigator.hid; $('all').hidden = !all || !navigator.hid;
   $('find').parentNode.hidden = !list; $('models-list').hidden = !list; if (!list) $('sift').hidden = true;
@@ -281,10 +283,14 @@ function show() {
   left.forEach(c => { c.el.style.order = among ? among.indexOf(c.model) : ''; });
   // A choice that would leave nothing is not offered.
   const few = hot && !among && !Object.values(sift).some(Boolean); $('models-list').classList.toggle('few', few); $('hot').setAttribute('aria-pressed', few); $('hot').hidden = !!among;
-  $('sift').querySelectorAll('[data-by]').forEach(b => { const { by, id } = b.dataset, others = Object.keys(sift).filter(o => o !== by); b.setAttribute('aria-pressed', by ? sift[by] === id : !few && !among && others.every(o => !sift[o])); b.hidden = by === 'lit' && !navigator.hid || whole && !!by && sift[by] !== id && !left.some(c => c[by] === id && others.every(o => fits(c, o))); });
+  $('sift').querySelectorAll('[data-by]').forEach(b => { const { by, id } = b.dataset, others = Object.keys(sift).filter(o => o !== by); b.setAttribute('aria-pressed', by ? sift[by] === id : !few && !among && others.every(o => !sift[o])); const none = whole && !!by && sift[by] !== id && !left.some(c => c[by] === id && others.every(o => fits(c, o)));
+    // The kinds keep their place, or the one just clicked would move away from under the pointer.
+    b.disabled = none; b.hidden = by === 'lit' && !navigator.hid || none && by === 'brand'; });
   // Only the brands with the most models at first; a type or a search leaves few enough to see them all.
   $('brands').classList.toggle('open', wide || !!sift.type || !!sift.lit || !!among);
-  $('nobody').hidden = !whole && !failed || cards.some(c => !c.el.hidden); $('nobody').textContent = whole ? L('还没有这个型号', 'We do not have this model yet') : L('型号没加载出来，检查网络再试', 'The models did not load. Check your connection and try again');
+  // On a phone the keyboard on the screen covers half of it: what is found moves up to the search, unless a picked brand or type still has a say in it.
+  $('start').classList.toggle('found', !!among && !!text($('find').value) && !Object.values(sift).some(Boolean));
+  $('nobody').hidden = !whole && !failed || cards.some(c => !c.el.hidden); $('ask-for').hidden = !whole; $('nobody').firstElementChild.textContent = whole ? L('还没有这个型号', 'We do not have this model yet') : L('型号没加载出来，检查网络再试', 'The models did not load. Check your connection and try again');
 }
 /* Every keyboard reports the keyboard usage, so asking for that keeps most mice and headsets out of the browser's window. */
 async function choose(every) {
@@ -300,6 +306,8 @@ async function choose(every) {
 const keyOf = d => `kb:${d.vendorId}:${d.productId}:${d.productName}`;
 const isMine = (key, id) => { try { localStorage.removeItem(key); } catch {} store.set('kb:last', { key, id }); };   // the entry under the bare key is an old one, see the header in build.mjs
 const picked = key => 'pick:' + key;   // which model the user searched out for a device we could not place
+// How that device names itself. It is put into a letter the user may send us: for most models nobody has told us yet.
+const names = key => { const [, v, p, ...name] = key.split(':'), hex = n => (+n).toString(16).padStart(4, '0'); return ` (${name.join(':').trim()} ${hex(v)}:${hex(p)})`; };
 /* What we take a device for: what the user picked for it before, or what its name and numbers say. */
 function known(d, fresh) {
   const m = match(d, MODELS), saved = !fresh && store.get(picked(keyOf(d))), id = MODELS.some(x => x.id === saved) ? saved : m.id;
@@ -336,22 +344,31 @@ async function identify(list, mine) {
 if (page === 'hub') {
   load();
   if (!navigator.hid) $('ask').textContent = L('选你的键盘', 'Pick your keyboard');
+  const hello = $('ask').textContent;
   $('go').hidden = $('diy').hidden = !navigator.hid;
   if (!isMac) document.querySelector('[data-only=mac]').hidden = true;
   // After a wrong pick the sheet stays, until the next thing done on the page.
   for (const on of ['pointerdown', 'focusin', 'keydown']) document.addEventListener(on, e => { if (!$('start').classList.contains('picking') && (on === 'keydown' ? e.key === 'Escape' : !e.target.closest('#picks,#go,#diy,#all'))) $('picks').hidden = true; });
   const lost = e => { console.warn(e); only(null); ask(L('没认出来，搜一下型号', 'Not one we recognise. Search for the model'), { lost:true }); };
   $('go').onclick = $('diy').onclick = () => choose(false).catch(lost); $('all').onclick = () => choose(true).catch(lost);
-  $('find').oninput = async () => { await load(); if ($('find').parentNode.hidden) return; const q = $('find').value; only(text(q) ? search(q, MODELS) : null, true); };
+  $('find').oninput = async () => { await load(); if ($('find').parentNode.hidden) return; const q = $('find').value; only(text(q) ? search(q, MODELS) : null, true); tell(); };
+  // Said once the typing stops, for who cannot see the cards.
+  let telling = 0; const tell = () => { clearTimeout(telling); telling = setTimeout(() => { const n = document.querySelectorAll('[data-model]:not([hidden])').length; $('count').textContent = !text($('find').value) ? '' : n ? L('{name} 款键盘', 'Keyboards found: {name}', n) : $('nobody').firstElementChild.textContent; }, 600); };
+  // The letter says what was looked for.
+  const letter = $('ask-for').href; $('ask-for').onclick = e => { e.target.href = letter + encodeURIComponent(' ' + $('find').value.trim().slice(0, 80) + (pickFor ? names(pickFor) : '')); };
   $('more').onclick = () => { wide = true; show(); document.querySelector('#brands .rest:not([hidden])').focus(); };
-  $('sift').onclick = e => { const b = e.target.closest('[data-by]'); if (!b) return; if (failed) failed = false; const { by, id } = b.dataset; if (by) sift[by] = sift[by] === id ? '' : id; else { unsift(); hot = false; $('find').value = ''; among = null; } show(); };
+  $('sift').onclick = e => { const b = e.target.closest('[data-by]'); if (!b) return; if (failed) failed = false; const { by, id } = b.dataset; if (by) sift[by] = sift[by] === id ? '' : id; else { unsift(); hot = false; $('find').value = $('count').textContent = ''; among = null; } show(); tell(); };
   $('hot').onclick = () => { unsift(); hot = true; wide = false; show(); };
-  $('find').onkeydown = e => { const hits = [...document.querySelectorAll('[data-model]:not([hidden])')]; if (e.key === 'Enter' && whole && hits.length === 1) hits[0].click(); };
+  $('find').onkeydown = e => { if (e.isComposing || e.keyCode === 229) return; const hits = [...document.querySelectorAll('[data-model]:not([hidden])')]; if (e.key !== 'Enter' || !whole || !hits.length || !text($('find').value)) return; e.preventDefault(); if (hits.length === 1) hits[0].click(); else if (matchMedia('(pointer:coarse)').matches) $('find').blur(); else hits.sort((a, b) => a.style.order - b.style.order)[0].focus(); };
   // Only a keyboard searched for is the user's own: one opened from the list may be just to have a look.
   $('models-list').onclick = e => { const m = e.target.closest('[data-model]'); if (m && pickFor && text($('find').value)) { store.set(picked(pickFor), m.dataset.model); isMine(pickFor, m.dataset.model); } };
-  const title = document.title, home = () => { pickFor = null; only(null); ask(L('看看你的键盘有哪些快捷键', 'See every shortcut your keyboard has')); document.title = title; };
+  const title = document.title, home = () => { pickFor = null; only(null); ask(hello); document.title = title; };
   $('swap').onclick = e => { e.preventDefault(); home(); history.replaceState(null, '', '#pick'); };
-  $('generic').onclick = () => { open({ name:L('软件快捷键', 'App shortcuts'), layout:flow(FULL_ROWS), combos:[], modes:[{ id:'mac' }, { id:'win' }] }); $('name').textContent = L('软件快捷键', 'App shortcuts'); };
+  const shortcuts = () => { $('mine').removeAttribute('aria-current'); open({ name:L('软件快捷键', 'App shortcuts'), layout:flow(FULL_ROWS), combos:[], modes:[{ id:'mac' }, { id:'win' }] }); $('name').textContent = document.title = L('软件快捷键', 'App shortcuts'); };
+  // A step of its own, so that back leads to the keyboards.
+  $('generic').onclick = () => { history.pushState(null, '', base); shortcuts(); };
+  let device = null;       // shows the keyboard that is plugged in, where a page can
+  addEventListener('popstate', () => { turn++; if (APPS.some(a => '#' + a.id === location.hash)) shortcuts(); else if (device && location.hash === '#mine') device(true).catch(lost); else home(); });
   if (navigator.hid) {
     const granted = async () => { await load(); const g = new Map(); (await navigator.hid.getDevices()).forEach(d => g.set(keyOf(d), [...(g.get(keyOf(d)) || []), d])); return [...g.values()].filter(l => l.some(isVia) || known(l[0]).id); };
     const start = async () => {
@@ -372,13 +389,14 @@ if (page === 'hub') {
       if (last?.id) return go(last.id);
       only(null); ask(L('{name} 没有回应，插上数据线再试', '{name} did not answer. Plug in the cable and try again', last?.key.split(':').slice(3).join(':') || L('这个设备', 'This device')));
     };
-    addEventListener('popstate', () => { turn++; location.hash === '#mine' ? mine(true).catch(lost) : home(); });
+    device = mine;
     $('mine').onclick = e => { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); mine().catch(lost); };
     start().catch(console.warn);
     navigator.hid.addEventListener('connect', () => offer().catch(console.warn));
   }
-  if (APPS.some(a => '#' + a.id === location.hash)) $('generic').onclick();
-} else { open(json('kb')); if (tab('kb:found') === KB_ID) { tab('kb:found', ''); sweep(); } if (navigator.hid) { const back = () => again().catch(console.warn); back(); navigator.hid.addEventListener('connect', back); } }
+  if (APPS.some(a => '#' + a.id === location.hash)) shortcuts();
+} else { open(json('kb')); const last = store.get('kb:last'); if (last && last.id === KB_ID && store.get(picked(last.key)) === KB_ID) document.querySelector('#source [href^=mailto]').href += encodeURIComponent(names(last.key).trim());
+  if (tab('kb:found') === KB_ID) { tab('kb:found', ''); sweep(); } if (navigator.hid) { const back = () => again().catch(console.warn); back(); navigator.hid.addEventListener('connect', back); } }
 
 /* ---------- From a picture on the start page to the board, and back ---------- */
 /* The browser moves one into the other where it can (see @view-transition in style.css); it only has to know which picture. */

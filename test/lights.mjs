@@ -52,5 +52,10 @@ for (const kind of ['keys', 'old', 'vial']) { const d = new Board(kind), l = awa
   check('backlight: on when on', await l.press(0x7800) && d.l.level === 3, d.l); check('backlight: off when off', await l.press(0x7801) && await l.press(0x7801) && d.l.level === 0, d.l); }
 { const d = new Board('echo'); check('echoes everything: none claimed, nothing written', await lights(d, 9) === null && d.sent.every(r => r[0] === 8)); }
 { const d = new Board('old'), l = await lights(d, 9); check('old: no backlight, its keys only look up', !l.can(0x7802) && l.can(0x7820)); }
+// The module's own memory goes with the page; what stays is the tab's.
+{ const kept = new Map(); globalThis.sessionStorage = { getItem:k => kept.get(k) ?? null, setItem:(k, v) => kept.set(k, String(v)) };
+  const d = new Board('keys'); d.vendorId = 1; d.productId = 2; d.l.e = 4; await (await lights(d, 12)).press('toggle'); const again = await (await import('../src/lights.js?reloaded')).lights(d, 12); check('off, reloaded, on: the same effect', !d.l.on && await again.press('toggle') && d.l.on && d.l.e === 4, d.l);
+  const o = new Board('keys'); o.vendorId = 1; o.productId = 3; o.l.on = 0; o.l.e = 5; check('another keyboard does not get it', await (await lights(o, 12)).press('toggle') && o.l.e === 1, o.l);
+  globalThis.sessionStorage = { getItem() { throw new Error('no storage'); }, setItem() { throw new Error('no storage'); } }; const n = new Board('keys'); n.l.e = 3; const l = await lights(n, 12); check('no storage: still the same effect', await l.press('toggle') && await l.press('toggle') && n.l.e === 3, n.l); delete globalThis.sessionStorage; }
 check('no lights: none claimed', await lights(new Board('none'), 12) === null);
 console.log(bad ? `${bad} failed` : 'all passed'); process.exit(bad ? 1 : 0);

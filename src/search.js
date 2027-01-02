@@ -1,7 +1,9 @@
 // Which models a search finds. What was typed, as it stands, comes first. Only when no name has it: word by word, and a word has to be right, since one letter off is another keyboard.
 import { text } from './match.js';
 // What people add that is true of any keyboard. A few names have such words in them, so they are left out on both sides.
-const EXTRA = /\bfn (?:键(?!盘)|キー(?!ボ)|키(?!보))|\b(?:bluetooth|wire(?:less|d)(?: version)?|(?:back)?lights?|backlit|(?:user )?(?:manual|guide)|(?:shortcuts?|fn|function)(?: keys?)?|pair(?:ing)?|connect(?: to)?|how to(?: use)?|(?:to )?computer)\b|蓝牙|[无無有][线線]版?|背光|灯光?|(?:快捷|组合|功能)键|(?:使用)?说明书?|(?:怎么|如何)(?:使?用)?|连接?|电脑|配对|[调开关的]|ブルートゥース|ワイヤレス|(?:バック)?ライト|ショートカット(?:キー)?|(?:取扱)?説明書|(?:ユーザー)?(?:マニュアル|ガイド)|ペアリング|接続|使い方|パソコン[にと]?|方法|[のを]|블루투스|무선|유선|백라이트|조명|단축키|설명서|매뉴얼|가이드|페어링|연결|사용(?:법|자)?|컴퓨터에?|방법/g;
+const EXTRA = /\b(?:(?:switch|chang|pair)(?:e|ing)? (?:between |to )?(?:the )?(?:(?:(?:back)?lights?|rgb|led) )?(?:devices?|modes?|colou?rs?|(?:mac|win(?:dows)?)(?: mode)?)|(?:mac|win(?:dows)?) mode|(?:win(?:dows)?|fn)(?: keys?)? lock|turn (?:on|off)(?: the)?|(?:factory )?reset|drivers?|software|how (?:do i|can i))\b|(?:切换|更?换)(?:到|成)? ?(?:设备|模式|颜色|灯效|灯光|系统|蓝牙|mac|win(?:dows)?)|(?:恢复)?出厂(?:设置)?|重置|驱动(?:程序|下载)?|win ?键?(?:被?锁(?:定|住|了)*)|[解被]?锁(?:定|住|上|了)* ?win(?:dows)? ?键?|\bfn (?:键(?!盘)|キー(?!ボ)|키(?!보))|\b(?:bluetooth|wire(?:less|d)(?: version)?|(?:back)?lights?|backlit|(?:user )?(?:manual|guide)|(?:shortcuts?|fn|function)(?: keys?)?|pair(?:ing)?|connect(?: to)?(?: (?:my |an? |the )?(?:ipad|iphone|phone|tablet|pc|laptop|mac|tv))?|how to(?: use)?|(?:to )?computer|my)\b|蓝牙|[无無有][线線]版?|背光|灯光?|(?:快捷|组合|功能)键|(?:使用)?说明书?|(?:怎么|如何)(?:使?用)?|连接? ?(?:ipad|手机|平板|笔记本)?|电脑|配对|[调开关的]|ブルートゥース|ワイヤレス|(?:バック)?ライト|ショートカット(?:キー)?|(?:取扱)?説明書|(?:ユーザー)?(?:マニュアル|ガイド)|ペアリング|接続|切り?替え?|初期化|リセット|使い方|パソコン[にと]?|方法|[のを]|블루투스|무선|유선|백라이트|조명|단축키|설명서|매뉴얼|가이드|페어링|연결|전환|초기화|사용(?:법|자)?|컴퓨터에?|방법/g;
+// Brands as Japanese and Korean write them, and ROG with the name of its maker in front.
+const ALSO = [[/\blogicool\b|ロジクール|ロジテック|로지텍/gi, ' logitech '], [/キークロン|키크론/g, ' keychron '], [/レイザー|레이저/g, ' razer '], [/コルセア|커세어/g, ' corsair '], [/チェリー|체리/g, ' cherry '], [/アップル|애플/g, ' apple '], [/マジック|매직/g, ' magic '], [/マイクロソフト|마이크로소프트/g, ' microsoft '], [/リアルフォース|리얼포스/g, ' realforce '], [/アコ(?!ー)|아코/g, ' akko '], [/ヌフィー|누피/g, ' nuphy '], [/バーミロ|바밀로/g, ' varmilo '], [/ダッキー|덕키/g, ' ducky '], [/スティールシリーズ|스틸시리즈/g, ' steelseries '], [/ハイパーエックス|하이퍼엑스|극도미지|极度未知/g, ' hyperx '], [/八位堂/g, ' 8bitdo '], [/(?:\basus|华硕) *(?=rog\b)/gi, '']];
 // Nor does this, but it can be half of a name, and then it says whose: a Magic Keyboard is Apple's, a Magic-Wand is not.
 const BOARD = /\bkeyboards?\b|键盘|キーボード|키보드/g;
 // These can tell two models apart (MX Mechanical, MX Keys), so they stay in, but most names leave them out: the G413 is a mechanical keyboard too.
@@ -31,8 +33,9 @@ function ready(models) {
 const SURE = /\bwire(?:less|d)\b|[无無有][线線]|ワイヤレス|무선|유선/i;
 export function search(typed, models, strict = SURE.test(typed)) {
   // Full width, as Chinese and Japanese input can type it.
-  typed = typed.replace(/[－-９＿Ａ-Ｚａ-ｚ]/g, c => c.normalize('NFKC'));
-  const q = text(typed), whole = models.filter(m => m.words.some(w => text(w).includes(q)));
+  typed = typed.replace(/[－-９＿Ａ-Ｚａ-ｚ]/g, c => c.normalize('NFKC')); for (const [as, is] of ALSO) typed = typed.replace(as, is);
+  // Two or three letters turn up in the middle of many names (the "hp" in Graphite): those have to start a word, or stand behind a number (60HE).
+  const q = text(typed), short = /^[a-z][a-z0-9]{0,2}$/.test(q) && new RegExp(`(?:^|[^a-z])${[...q].join('[^a-z0-9]*')}`, 'i'), whole = models.filter(m => m.words.some(w => short ? short.test(w) : text(w).includes(q)));
   if (whole.length) return whole.map(m => m.id);
   const { line, names, cut, says, made, brands } = READY.get(models) || ready(models); let said = line(typed.replace(/\|/g, ' ')); if (said.length > LONGEST) return [];
   // A brand that was typed means that brand's own: a name has to start with it, as "Epomaker x Aula F75" does and "京造 Keychron K2" does not. With the same word before it, it is part of a name: "雨林狼蛛" is a Razer.
@@ -60,5 +63,7 @@ export function search(typed, models, strict = SURE.test(typed)) {
     const own = new Set(models.filter((m, n) => made[n] && asked.includes(` ${made[n]} `))), rank = m => (air && no(m) > yes(m) ? -128 : 0) + found.just.has(m) * 64 + (bare && bare.just.has(m)) * 32 + stands(m) * 16 + found.near.has(m) * 8 + yes(m) * 2 + own.has(m);
     return models.filter(m => found.hits.has(m) || bare && bare.just.has(m)).sort((a, b) => rank(b) - rank(a)).map(m => m.id);
   }
+  // "静音" is in a few names, and with any other it is only what somebody would like.
+  const rest = typed.replace(/静音/g, ' '); if (rest !== typed && text(rest)) return search(rest, models, strict);
   return one && strict ? search(typed, models, false) : [];
 }
