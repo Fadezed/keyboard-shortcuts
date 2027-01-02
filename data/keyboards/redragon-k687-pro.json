@@ -66,7 +66,7 @@
   {"k":["Delete"],"fn":true,"hold":true,"g":"link","t":"看电量","tEn":"Battery level","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1766131970708594.pdf","kind":"official-manual","note":"K687 PRO 说明书：连接、灯效、Win/Mac F1-F12、旋钮"}
+  {"url":"https://cms.redragonzone.com/storage/downloads/penumbra-pro-k687gg-rgb-pro-manual-myxlir.pdf","kind":"official-manual","note":"K687 PRO 说明书：连接、灯效、Win/Mac F1-F12、旋钮"}
  ],
  "conflicts": [],
  "unknown": ["USB VID/PID 没找到可靠出处"]

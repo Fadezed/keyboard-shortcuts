@@ -50,9 +50,9 @@
   ],
   "sources": [
     {
-      "url": "https://driver.thunderobot.com/drivers/Peripherals/Keyboard/TRK_Manual_KG8104.pdf",
-      "kind": "official-manual",
-      "note": "雷神官网下载页的 KG8104 说明书，写了全部组合键，没有整把键盘的键位图"
+      "url": "https://www.thunderobot.com/service/download",
+      "kind": "official-page",
+      "note": "雷神官网下载页的 KG8104 说明书，写了全部组合键，没有整把键盘的键位图（在“外设驱动”一栏，文件的直链会过期）"
     },
     {
       "url": "https://post.smzdm.com/p/a25dpkpp/",

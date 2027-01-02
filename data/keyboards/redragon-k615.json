@@ -42,7 +42,7 @@
   {"k":["Backspace"],"fn":true,"hold":5,"g":"light","t":"删除全部自定义灯光","tEn":"Delete custom lights","danger":true,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1766125246935145.pdf","kind":"official-manual","note":"Elise Rainbow 说明书：FN1、FN2 组合键、录灯光"}
+  {"url":"https://cms.redragonzone.com/storage/downloads/elise-k615-manual-nehlqm.pdf","kind":"official-manual","note":"Elise Rainbow 说明书：FN1、FN2 组合键、录灯光"}
  ],
  "conflicts": ["说明书同时写了 Fn+Esc 输出 ` 和 Fn+Esc 恢复出厂（没写要不要长按），两条撞在一起，按前者录；要恢复出厂试长按 Fn+Esc"],
  "unknown": ["USB VID/PID 没找到可靠出处"]

@@ -42,7 +42,7 @@
   {"k":["KeyC"],"fn":true,"hold":0,"g":"media","t":"静音","tEn":"Mute","danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1766112620712438.pdf","kind":"official-manual","note":"Deimos 说明书：连接、灯效、组合键（方向键的箭头在 PDF 里是方框）"},
+  {"url":"https://cms.redragonzone.com/storage/downloads/deimos-k599-manual-eidgxh.pdf","kind":"official-manual","note":"Deimos 说明书：连接、灯效、组合键（方向键的箭头在 PDF 里是方框）"},
   {"url":"https://www.redragonzone.com/","kind":"official-page","note":"产品图（资料库编号 773）：↑↓ 亮度的键帽图标"}
  ],
  "conflicts": ["说明书第 9 条写恢复出厂是 Fn+ScrLk，但这把键盘没有 ScrLk 键，同一份组合键表里 ScrLk 在 Fn+O 上。没法确定按哪个，恢复出厂没有录"],

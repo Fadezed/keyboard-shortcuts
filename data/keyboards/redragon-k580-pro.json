@@ -61,7 +61,7 @@
   {"k":["F12"],"fn":false,"hold":0,"g":"media","t":"音量加","tEn":"Volume up","modes":["mac"],"danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1766382683974178.pdf","kind":"official-manual","note":"K580 PRO 说明书：连接、组合键、Win/Mac F1-F12"}
+  {"url":"https://cms.redragonzone.com/storage/downloads/k580-rgb-pro-manual-w5kmza.pdf","kind":"official-manual","note":"K580 PRO 说明书：连接、组合键、Win/Mac F1-F12"}
  ],
  "conflicts": [],
  "unknown": ["USB VID/PID 没找到可靠出处"]

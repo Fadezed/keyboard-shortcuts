@@ -57,7 +57,7 @@
   {"k":["F12"],"fn":true,"hold":0,"g":"media","t":"打开搜索","tEn":"Search","danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1766384232675355.pdf","kind":"official-manual","note":"K596 PRO 说明书：宏、灯效、组合键、F1-F12"}
+  {"url":"https://cms.redragonzone.com/storage/downloads/vishnu-k596-pro-manual-rivcrx.pdf","kind":"official-manual","note":"K596 PRO 说明书：宏、灯效、组合键、F1-F12"}
  ],
  "conflicts": [],
  "unknown": ["USB VID/PID 没找到可靠出处"]

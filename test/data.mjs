@@ -11,6 +11,7 @@ for (const [f, k] of load('data/keyboards')) {
   for (const p of ['name', 'nameEn', 'rows', 'combos', 'sources']) if (!k[p]?.length) e('no ' + p);
   if (!['mechanical', 'magnetic', 'membrane', 'scissor', 'capacitive'].includes(k.type)) e('type ' + k.type); if (!k.brand || !k.brandEn) e('no brand');
   if (!/^[a-z0-9-]+$/.test(k.id)) e('id'); k.sources.forEach(s => s.kind === 'photo' ? s.url && e('photo with a url') : /^https?:\/\//.test(s.url) || e('source url ' + s.url));
+  k.sources.forEach(s => { if (s.gone && !/^20\d\d-\d\d-\d\d$/.test(s.gone)) e('gone is not a day: ' + s.gone); });
   const L = flow(k.rows), codes = L.keys.map(x => x.code), dup = codes.filter((c, i) => codes.indexOf(c) !== i && c !== 'Fn'); // some boards have two Fn keys
   if (untold(k).length) e('no English for the key ' + untold(k));
   if (dup.length) e('key twice: ' + dup); if (!codes.includes('Fn') && k.combos.some(c => c.fn !== false)) e('no Fn key');
@@ -38,6 +39,8 @@ for (const [f, k] of load('data/keyboards')) {
   const n = s => k.combos.filter(c => c.sure === s).length;
   console.log(`${k.id.padEnd(22)} ${String(codes.length).padStart(3)} keys  ${String(k.combos.length).padStart(3)} combos  manual ${n('manual')} two ${n('two')} one ${n('one')}  conflicts ${k.conflicts?.length || 0}  usb ${k.usb?.filter(u => u.vid).length || 0}`);
 }
+// The number of models whose lights a page can change is in both introductions.
+const lit = load('data/keyboards').filter(([, k]) => k.lights).length; for (const [f, says] of [['README.md', `on the pages of ${lit} models`], ['README.zh-CN.md', `的 ${lit} 款在型号页上`]]) if (!readFileSync(f, 'utf8').includes(says)) err.push(`${f}: ${lit} models have lights a page can change, it says another number`);
 for (const [f, a] of load('data/apps')) {
   const seen = { mac:new Map(), win:new Map() }; let n = 0;
   a.groups.forEach(g => g.items.forEach(it => { n++; for (const o of ['mac', 'win']) { const s = it[o + 'Seq'] || (it[o] && [it[o]]); if (!s) continue; const id = s.map(x => [...x].sort().join('+')).join(' '); if (seen[o].has(id)) err.push(`${f}: ${o} ${id} is both ${seen[o].get(id)} and ${it.t}`); seen[o].set(id, it.t); s.flat().forEach(c => /^(Key[A-Z]|Digit\d|F\d+|Numpad\w+|Arrow(Up|Down|Left|Right)|Minus|Equal|Bracket(Left|Right)|Backslash|Semicolon|Quote|Backquote|Comma|Period|Slash|Space|Enter|Tab|Escape|Backspace|Delete|Insert|Home|End|PageUp|PageDown|PrintScreen|CapsLock|ContextMenu)$/.test(c) || isMod(c) || err.push(`${f}: ${it.t} code ${c}`)); } if (!it.mac && !it.win && !it.macSeq && !it.winSeq) err.push(`${f}: ${it.t} has no keys`); }));

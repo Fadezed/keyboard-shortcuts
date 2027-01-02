@@ -45,7 +45,7 @@
   {"k":["F12"],"fn":true,"hold":0,"g":"media","t":"打开计算器","tEn":"Calculator","danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1765010557548638.pdf","kind":"official-manual","note":"Shiva 说明书：灯效、宏、组合键"},
+  {"url":"https://cms.redragonzone.com/storage/downloads/shiva-k512-rgb-manual-run6z1.pdf","kind":"official-manual","note":"Shiva 说明书：灯效、宏、组合键"},
   {"url":"https://www.redragonzone.com/","kind":"official-page","note":"产品图（资料库编号 523）：G1–G6 和顶排按键"}
  ],
  "conflicts": [],

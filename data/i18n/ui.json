@@ -95,6 +95,10 @@
   "キーボードを判別",
   "내 키보드 찾기"
  ],
+ "Open this page in Chrome or Edge to identify your keyboard": [
+  "キーボードを判別するには、<wbr>Chrome か Edge で<wbr>このページを開いてください",
+  "내 키보드를 찾으려면 Chrome이나 Edge에서 이 페이지를 열어 주세요"
+ ],
  "Search for a model": [
   "機種名で検索",
   "모델 검색"

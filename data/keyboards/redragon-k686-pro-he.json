@@ -68,7 +68,7 @@
   {"k":["Knob"],"fn":true,"hold":3,"g":"light","t":"旋钮切到调背光","tEn":"Knob: backlight mode","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1797486908811032.pdf","kind":"official-manual","note":"Eisa Pro 磁轴版说明书：连接、灯效、Win/Mac F1-F12、旋钮"}
+  {"url":"https://cms.redragonzone.com/storage/downloads/eisa-pro-k686-pro-m-bp-manual-arlze1.pdf","kind":"official-manual","note":"Eisa Pro 磁轴版说明书：连接、灯效、Win/Mac F1-F12、旋钮"}
  ],
  "conflicts": [],
  "unknown": ["USB VID/PID 没找到可靠出处"]

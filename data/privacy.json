@@ -1,19 +1,23 @@
 {
  "zh": {
   "title": "隐私政策",
-  "description": "fnkeys 怎么处理你的信息：不用注册，键盘信息留在你的电脑里。",
+  "description": "fnkeys 怎么处理你的信息：不用注册，从键盘读到的内容不上传。",
   "parts": [
    [
     "键盘信息",
-    "点“识别键盘”后，浏览器会让你选一个设备，网页读它的名字、编号、键位和灯光设置，用来找到对应的型号。你在网页上点灯光键时，网页会把灯光设置发给键盘。这些信息都不离开你的电脑。"
+    "点“识别键盘”后，浏览器会让你选一个设备。网页读它的名字和编号，用来找到对应的型号；VIA 或 Vial 键盘还会读键位和灯光设置，直接画出来。选过的设备浏览器会记住，以后打开网页时可能不用再选就会读取，不想要可以在浏览器的网站设置里撤掉。你在网页上点灯光键时，网页会把灯光设置发给键盘。读到的内容只在你的浏览器里用，不上传。如果网页按名字或编号找到了站里的型号并打开它的页面，下面说的访问记录和访问统计里就会有这个页面的地址。"
    ],
    [
     "存在你浏览器里的东西",
-    "识别过的键盘的名字、编号、对应的型号和选过的模式，存在浏览器的本地存储里，下次能直接打开；选过的语言存在一个 Cookie 里。清除网站数据就会一起删掉。"
+    "识别过的键盘的名字、编号、对应的型号和选过的模式，存在浏览器的本地存储里，下次能直接打开；选过的语言存在一个 Cookie 里。另外，刚认出的是哪个型号、上一个看过的键盘页的地址，会在当前标签页里临时记一下，最迟关掉标签页时删除。清除网站数据就会一起删掉。"
    ],
    [
     "访问记录",
     "和多数网站一样，服务器和 Cloudflare 会记下访问时间、页面地址、IP 地址和浏览器类型，用来统计访问量和防攻击。"
+   ],
+   [
+    "访问统计",
+    "页面里有 Cloudflare 的统计脚本（Cloudflare Web Analytics）。它把页面地址、从哪个页面来、页面打开和响应点击、按键有多快，以及量的是页面上的哪个部分，发给 Cloudflare。Cloudflare 还会统计访问来自哪个国家，用的是什么浏览器、操作系统和设备类型。我们只看汇总的数字。按 Cloudflare 的说明，这个脚本不用 Cookie，也不在你的浏览器里存东西。"
    ],
    [
     "广告",
@@ -28,7 +32,7 @@
     "有问题写信到{mail}。"
    ]
   ],
-  "updated": "更新于 2026 年 12 月 30 日",
+  "updated": "更新于 2027 年 1 月 2 日",
   "links": [
    "Google 广告设置",
    "aboutads.info",
@@ -37,19 +41,23 @@
  },
  "en": {
   "title": "Privacy policy",
-  "description": "How fnkeys handles your information: no account, and what we read from your keyboard stays on your computer.",
+  "description": "How fnkeys handles your information: no account, and what the page reads from your keyboard is not uploaded.",
   "parts": [
    [
     "Your keyboard",
-    "When you press “Identify my keyboard”, the browser asks you to pick a device. The page reads its name, its ID numbers, its keys and its light settings to find the matching model. When you press a light key on the page, the page sends that light setting to the keyboard. None of this leaves your computer."
+    "When you press “Identify my keyboard”, the browser asks you to pick a device. The page reads its name and ID numbers to find the model. From a VIA or Vial keyboard it also reads the keys and the light settings, to draw that keyboard. The browser remembers the device you picked, so on a later visit the page may read it again without asking; you can take that back in the browser's site settings. When you press a light key on the page, the page sends that light setting to the keyboard. What it reads is used in your browser only and is not uploaded. If the page finds the model by name or ID number and opens that model's page, the address of that page is part of the visit logs and statistics described below."
    ],
    [
     "What is kept in your browser",
-    "The names and ID numbers of keyboards you have identified, the models they matched and the modes you chose are kept in the browser's local storage, so they open right away next time. The language you chose is kept in a cookie. Clearing the site's data removes all of it."
+    "The names and ID numbers of keyboards you have identified, the models they matched and the modes you chose are kept in the browser's local storage, so they open right away next time. The language you chose is kept in a cookie. The browser also keeps a temporary record of which model it just identified and of the last keyboard page you visited. That record is cleared when you close the tab, if not sooner. Clearing the site's data removes all of it."
    ],
    [
     "Visit logs",
     "Like most websites, our server and Cloudflare record the time, the page address, the IP address and the browser type of each visit, to count visits and to stop attacks."
+   ],
+   [
+    "Visit statistics",
+    "The pages carry Cloudflare's statistics script, Cloudflare Web Analytics. It reports to Cloudflare the address of the page, the page you came from, how fast the page loaded and responded to clicks and key presses, and which part of the page was measured. Cloudflare also counts the country, browser, operating system and type of device of the visit. We only look at the totals. Cloudflare says that this script uses no cookies and keeps nothing in your browser."
    ],
    [
     "Ads",
@@ -64,7 +72,7 @@
     "Questions? Write to {mail}."
    ]
   ],
-  "updated": "Updated December 30, 2026",
+  "updated": "Updated January 2, 2027",
   "links": [
    "Google Ads Settings",
    "aboutads.info",
@@ -73,19 +81,23 @@
  },
  "ja": {
   "title": "プライバシーポリシー",
-  "description": "fnkeys での情報の取り扱い。登録は不要で、キーボードの情報はお使いのパソコンの外に出ません。",
+  "description": "fnkeys での情報の取り扱い。登録は不要で、キーボードから読み取った内容はアップロードしません。",
   "parts": [
    [
     "キーボードの情報",
-    "「キーボードを判別」を押すと、ブラウザーがデバイスの選択を求めます。ページは型番を探すために、名前、ID 番号、キーとライトの設定を読み取ります。ページ上でライトのキーを押すと、その設定をキーボードに送ります。これらの情報がパソコンの外に出ることはありません。"
+    "「キーボードを判別」を押すと、ブラウザーがデバイスの選択を求めます。ページは名前と ID 番号を読み取り、型番を探します。VIA や Vial のキーボードでは、キーとライトの設定も読み取り、そのまま図にします。選んだデバイスはブラウザーが覚えているため、次にページを開いたときに、選び直さなくても読み取ることがあります。許可はブラウザーのサイト設定で取り消せます。ページ上でライトのキーを押すと、その設定をキーボードに送ります。読み取った内容はブラウザーの中だけで使い、アップロードしません。名前や ID 番号から該当する型番が見つかり、そのページを開いた場合は、下記のアクセス記録とアクセス統計にそのページのアドレスが含まれます。"
    ],
    [
     "ブラウザーに保存するもの",
-    "識別したキーボードの名前、ID 番号、対応する型番、選んだモードは、次回すぐに開けるようブラウザーのローカルストレージに保存します。選んだ言語は Cookie に保存します。サイトのデータを消去すると、すべて削除されます。"
+    "識別したキーボードの名前、ID 番号、対応する型番、選んだモードは、次回すぐに開けるようブラウザーのローカルストレージに保存します。選んだ言語は Cookie に保存します。このほか、判別したばかりの型番と、最後に開いたキーボードのページのアドレスを、現在のタブに一時的に記録します。この記録は、遅くともタブを閉じた時点で削除されます。サイトのデータを消去すると、すべて削除されます。"
    ],
    [
     "アクセス記録",
     "多くのサイトと同じく、サーバーと Cloudflare がアクセス日時、ページのアドレス、IP アドレス、ブラウザーの種類を記録します。アクセス数の集計と攻撃の防止に使います。"
+   ],
+   [
+    "アクセス統計",
+    "各ページには Cloudflare の統計スクリプト（Cloudflare Web Analytics）が入っています。ページのアドレス、どのページから来たか、表示の速さ、クリックやキー操作への反応の速さ、測ったのがページのどの部分かを Cloudflare に送ります。Cloudflare は、アクセス元の国、ブラウザー、OS、デバイスの種類も集計します。当サイトが見るのは集計した数字だけです。Cloudflare の説明によると、このスクリプトは Cookie を使わず、ブラウザーに何も保存しません。"
    ],
    [
     "広告",
@@ -100,7 +112,7 @@
     "ご質問は{mail}までお送りください。"
    ]
   ],
-  "updated": "2026年12月30日更新",
+  "updated": "2027年1月2日更新",
   "links": [
    "Google の広告設定",
    "aboutads.info",
@@ -109,19 +121,23 @@
  },
  "ko": {
   "title": "개인정보처리방침",
-  "description": "fnkeys의 정보 처리 방식입니다. 가입이 필요 없고, 키보드 정보는 사용자의 컴퓨터 밖으로 나가지 않습니다.",
+  "description": "fnkeys의 정보 처리 방식입니다. 가입이 필요 없고, 키보드에서 읽은 내용은 업로드하지 않습니다.",
   "parts": [
    [
     "키보드 정보",
-    "‘내 키보드 찾기’를 누르면 브라우저가 장치를 고르라고 합니다. 페이지는 모델을 찾기 위해 이름, ID 번호, 키와 조명 설정을 읽습니다. 페이지에서 조명 키를 누르면 그 설정을 키보드로 보냅니다. 이 정보는 컴퓨터 밖으로 나가지 않습니다."
+    "‘내 키보드 찾기’를 누르면 브라우저가 장치를 고르라고 합니다. 페이지는 이름과 ID 번호를 읽어 모델을 찾습니다. VIA나 Vial 키보드는 키와 조명 설정도 읽어 그대로 그림으로 보여 줍니다. 고른 장치는 브라우저가 기억하므로, 다음에 페이지를 열 때 다시 고르지 않아도 읽을 수 있습니다. 브라우저의 사이트 설정에서 기기 접근 권한을 취소할 수 있습니다. 페이지에서 조명 키를 누르면 그 설정을 키보드로 보냅니다. 읽은 내용은 브라우저 안에서만 쓰고 업로드하지 않습니다. 이름이나 ID 번호로 해당 모델을 찾아 그 모델의 페이지를 열면, 아래의 방문 기록과 방문 통계에 그 페이지의 주소가 포함됩니다."
    ],
    [
     "브라우저에 저장되는 것",
-    "식별한 키보드의 이름, ID 번호, 해당 모델, 선택한 모드는 다음에 바로 열 수 있도록 브라우저의 로컬 저장소에 저장됩니다. 선택한 언어는 쿠키에 저장됩니다. 사이트 데이터를 지우면 모두 삭제됩니다."
+    "식별한 키보드의 이름, ID 번호, 해당 모델, 선택한 모드는 다음에 바로 열 수 있도록 브라우저의 로컬 저장소에 저장됩니다. 선택한 언어는 쿠키에 저장됩니다. 방금 확인한 모델과 마지막으로 방문한 키보드 페이지의 주소도 현재 탭에 임시로 기록됩니다. 이 임시 기록은 늦어도 탭을 닫을 때 삭제됩니다. 사이트 데이터를 지우면 모두 삭제됩니다."
    ],
    [
     "방문 기록",
     "대부분의 웹사이트처럼 서버와 Cloudflare가 방문 시각, 페이지 주소, IP 주소, 브라우저 종류를 기록합니다. 방문 수 집계와 공격 방지에 사용합니다."
+   ],
+   [
+    "방문 통계",
+    "페이지에는 Cloudflare의 통계 스크립트(Cloudflare Web Analytics)가 들어 있습니다. 페이지 주소, 어느 페이지에서 왔는지, 페이지가 열린 속도, 클릭과 키 입력에 반응한 속도, 측정한 곳이 페이지의 어느 부분인지를 Cloudflare에 보냅니다. Cloudflare는 접속한 국가와 사용한 브라우저, 운영 체제, 기기 종류도 집계합니다. 저희는 합계 수치만 봅니다. Cloudflare의 설명에 따르면 이 스크립트는 쿠키를 쓰지 않고 브라우저에 아무것도 저장하지 않습니다."
    ],
    [
     "광고",
@@ -136,7 +152,7 @@
     "궁금한 점은 {mail}로 보내 주세요."
    ]
   ],
-  "updated": "2026년 12월 30일 업데이트",
+  "updated": "2027년 1월 2일 업데이트",
   "links": [
    "Google 광고 설정",
    "aboutads.info",

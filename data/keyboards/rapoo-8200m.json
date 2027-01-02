@@ -41,7 +41,7 @@
   {"k":["AudioVolumeMute"],"fn":false,"hold":0,"g":"media","t":"静音","tEn":"Mute","modes":["win"],"danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.rapoo-eu.com/wp-content/uploads/2021/02/8200M_Manual.pdf","kind":"official-manual","note":"8200M 说明书：蓝牙和 2.4G 切换"},
+  {"url":"https://www.rapoo-eu.com/wp-content/uploads/2021/02/8200M_Manual_WW_A.1.1_5613-15701-222_QX.pdf","kind":"official-manual","note":"8200M 说明书：蓝牙和 2.4G 切换"},
   {"url":"https://www.rapoo-eu.com/product/8200m/","kind":"official-page","note":"官网产品图：顶部十个按键的图标"}
  ],
  "conflicts": [],

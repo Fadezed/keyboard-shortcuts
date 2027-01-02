@@ -51,7 +51,7 @@
   {"k":["F12"],"fn":true,"hold":0,"g":"media","t":"打开计算器","tEn":"Calculator","danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1765161979452570.pdf","kind":"official-manual","note":"K515 说明书：灯效、宏、组合键"},
+  {"url":"https://cms.redragonzone.com/storage/downloads/shiva-k515-rgb-manual-sa4lyd.pdf","kind":"official-manual","note":"K515 说明书：灯效、宏、组合键"},
   {"url":"https://www.redragonzone.com/","kind":"official-page","note":"产品图（资料库编号 532）：配列和顶排按键"}
  ],
  "conflicts": [],

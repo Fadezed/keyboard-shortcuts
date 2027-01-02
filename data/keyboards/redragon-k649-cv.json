@@ -45,7 +45,7 @@
   {"k":["F12"],"fn":true,"hold":0,"g":"media","t":"打开邮件","tEn":"Email","danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1762830900572884.pdf","kind":"official-manual","note":"ELF CV 说明书：组合键、灯效"}
+  {"url":"https://cms.redragonzone.com/storage/downloads/elf-k649rgb-cv-manual-v1wsxd.pdf","kind":"official-manual","note":"ELF CV 说明书：组合键、灯效"}
  ],
  "conflicts": ["说明书里 Fn+Backspace 一处写开关背光、一处写录灯光，没有录","说明书写 Fn+PrtSc 换侧灯，但这把键盘没有单独的 PrtSc 键，没有录"],
  "unknown": ["USB VID/PID 没找到可靠出处"]

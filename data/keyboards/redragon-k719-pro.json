@@ -19,7 +19,7 @@
  ],
  "usb": [],
  "modes": [{"id":"win","label":"Windows"},{"id":"mac","label":"Mac"}],
- "variants": "本文件对应三模带小屏和旋钮的 K719 PRO（95 键）。PK、WG、WGB、GBP 各配色的说明书是单独的文件，只对了 PK 版。",
+ "variants": "本文件对应三模带小屏和旋钮的 K719 PRO（95 键）。PK、WG、WGB、GBP 各配色的说明书是单独的文件，对过 PK 和 WG 两版（现在链的是 WG 版），组合键一样。",
  "combos": [
   {"k":["Digit1","Digit2","Digit3"],"fn":true,"hold":0,"g":"link","t":"切换蓝牙设备","tEn":"Switch BT device","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual","each":true},
   {"k":["Digit1","Digit2","Digit3"],"fn":true,"hold":3,"g":"link","t":"蓝牙配对","tEn":"Pair Bluetooth","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual","each":true},
@@ -72,7 +72,7 @@
   {"k":["Knob"],"fn":false,"hold":0,"g":"screen","t":"旋钮：音量，按下出菜单","tEn":"Knob: volume, press menu","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1762820462209197.pdf","kind":"official-manual","note":"Galatin Pro 说明书：布局图、组合键、旋钮和屏幕"}
+  {"url":"https://cms.redragonzone.com/storage/downloads/galatin-pro-k719wg-rgb-pro-manual-ayqfup.pdf","kind":"official-manual","note":"Galatin Pro 说明书：布局图、组合键、旋钮和屏幕"}
  ],
  "conflicts": [],
  "unknown": ["USB VID/PID 没找到可靠出处"]

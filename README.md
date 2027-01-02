@@ -5,7 +5,7 @@
   <a href="https://fnkeys.app/"><img src="assets/og-en.png" width="760" alt="A keyboard drawn on the page, with its backlight and Bluetooth shortcuts marked on the keys"></a>
 </div>
 
-Which keys change the backlight? How do you pair a second device? Click once and the page tells you, for the keyboard in front of you. 1586 models so far, plus the shortcuts of macOS, Windows, WeChat, DingTalk, Feishu, VS Code, Photoshop and Excel. In English, Chinese, Japanese and Korean, whichever your browser asks for.
+Which keys change the backlight? How do you pair a second device? Click once and the page tells you, for the keyboard in front of you. 1586 models so far, plus the shortcuts of macOS, Windows, VS Code, Photoshop, Excel, WeChat, DingTalk and Feishu. In English, Chinese, Japanese and Korean, whichever your browser asks for.
 
 ## What it can identify
 
@@ -15,7 +15,9 @@ Which keys change the backlight? How do you pair a second device? Click once and
 
 ## What it does with your keyboard
 
-To recognise a keyboard it only reads (`src/hid.js`). When you click a light shortcut on the page, a VIA or Vial keyboard does it at once: on, off, effect, colour, brightness, speed (`src/lights.js`). That works for any VIA or Vial keyboard you identify, and on the pages of 27 models from Keychron, NuPhy, WOB and MonsGeek; every other page says it is for looking up only. That change is never saved, so unplugging the keyboard brings its old light back. No other setting can be written. Nothing about your keyboard leaves the page.
+To recognise a keyboard it only reads (`src/hid.js`). When you click a light shortcut on the page, a VIA or Vial keyboard does it at once: on, off, effect, colour, brightness, speed (`src/lights.js`). That works for any VIA or Vial keyboard you identify whose firmware supports it, and on the pages of 120 models from Keychron, NuPhy, WOB and MonsGeek; every other page says it is for looking up only. The page never sends the save command; whether the old light comes back after a power cycle has not been tested on a real keyboard. No other setting can be written.
+
+What it reads from your keyboard is not uploaded. When it opens the page of the model it found, the address of that page shows up in the visit logs, as any page does. The [privacy policy](https://fnkeys.app/privacy/) has the rest.
 
 ## Run it
 

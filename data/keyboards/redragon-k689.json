@@ -45,7 +45,7 @@
   {"k":["Escape"],"fn":true,"hold":3,"g":"sys","t":"恢复出厂设置","tEn":"Factory reset","danger":true,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1766048757662241.pdf","kind":"official-manual","note":"K689 说明书：组合键、灯效"},
+  {"url":"https://cms.redragonzone.com/storage/downloads/wyvern-k689-rgb-manual-wstmsx.pdf","kind":"official-manual","note":"K689 说明书：组合键、灯效"},
   {"url":"https://www.redragonzone.com/","kind":"official-page","note":"产品图（资料库编号 766）：右上角四个键"}
  ],
  "conflicts": [],

@@ -62,7 +62,7 @@
   {"k":["Knob"],"fn":false,"hold":0,"g":"screen","t":"旋钮：音量，按下出菜单","tEn":"Knob: volume, press menu","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1766216153976245.pdf","kind":"official-manual","note":"Wyvern LCD Pro 说明书：连接、灯效、Win/Mac F1-F12、旋钮和屏幕"}
+  {"url":"https://cms.redragonzone.com/storage/downloads/wyvern-k761wb-rgb-pro-manual-r69fjc.pdf","kind":"official-manual","note":"Wyvern LCD Pro 说明书：连接、灯效、Win/Mac F1-F12、旋钮和屏幕"}
  ],
  "conflicts": [],
  "unknown": ["USB VID/PID 没找到可靠出处"]

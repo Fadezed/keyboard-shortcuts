@@ -42,7 +42,7 @@
   {"k":["Escape"],"fn":true,"hold":0,"g":"sys","t":"恢复出厂设置","tEn":"Factory reset","danger":true,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1766193604866702.pdf","kind":"official-manual","note":"K629 说明书：组合键、灯效"},
+  {"url":"https://cms.redragonzone.com/storage/downloads/phantom-k629-rgb-manual-74gcco.pdf","kind":"official-manual","note":"K629 说明书：组合键、灯效"},
   {"url":"https://www.redragonzone.com/","kind":"official-page","note":"产品图（资料库编号 809）：键位"}
  ],
  "conflicts": [],

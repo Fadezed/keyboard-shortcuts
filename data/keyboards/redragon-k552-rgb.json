@@ -41,7 +41,7 @@
   {"k":["F12"],"fn":true,"hold":0,"g":"media","t":"打开搜索","tEn":"Search","danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1794208723090775.pdf","kind":"official-manual","note":"K552-RGB-1 说明书：灯效、组合键、F1-F12"}
+  {"url":"https://cms.redragonzone.com/storage/downloads/kumara-k552-rgb-1-2-manual-v7keca.pdf","kind":"official-manual","note":"K552-RGB-1 说明书：灯效、组合键、F1-F12"}
  ],
  "conflicts": [],
  "unknown": ["调灯效速度的两个键说明书里只印了三角图标，看不出是哪两个键，没有录","USB VID/PID 没找到可靠出处"]

@@ -43,12 +43,13 @@
   {"k":["F10"],"fn":true,"hold":0,"g":"media","t":"音量减","tEn":"Volume down","danger":false,"src":[0],"sure":"manual"},
   {"k":["F11"],"fn":true,"hold":0,"g":"media","t":"音量加","tEn":"Volume up","danger":false,"src":[0],"sure":"manual"},
   {"k":["F12"],"fn":true,"hold":0,"g":"media","t":"打开邮件","tEn":"Email","danger":false,"src":[0],"sure":"manual"},
-  {"k":["Space"],"fn":true,"hold":0,"g":"light","t":"开关背光","tEn":"Backlight on/off","danger":false,"src":[0],"sure":"manual"},
+  {"k":["Space"],"fn":true,"hold":0,"g":"light","t":"开关背光","tEn":"Backlight on/off","danger":false,"src":[1],"sure":"one"},
   {"k":["Backspace"],"fn":true,"hold":0,"g":"light","t":"自定义灯光 开始/保存","tEn":"Record custom","danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1787809865576665.pdf","kind":"official-manual","note":"K649 说明书：组合键、录灯光"}
+  {"url":"https://cms.redragonzone.com/storage/downloads/k649py-rgb-manual-ex7cg7.pdf","kind":"official-manual","note":"K649 说明书：组合键、录灯光"},
+  {"url":"https://www.redragonzone.com/fs/show/1787809865576665.pdf","kind":"official-manual","note":"原来那份说明书：开关背光是 Fn+空格","gone":"2027-01-02"}
  ],
- "conflicts": [],
+ "conflicts": ["开关背光：官网 2027 年 1 月挂的说明书写 Fn+Backspace，同一页又写它是录灯光的键；原来那份（已打不开）和 K649 PRO 的说明书都写 Fn+空格。页面按 Fn+空格，标成待确认"],
  "unknown": ["USB VID/PID 没找到可靠出处"]
 }

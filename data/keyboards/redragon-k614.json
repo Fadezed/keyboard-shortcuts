@@ -39,7 +39,7 @@
   {"k":["MetaLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定/解锁Win键","tEn":"Lock/unlock Win key","danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1766124641469888.pdf","kind":"official-manual","note":"Anivia 说明书：组合键"}
+  {"url":"https://cms.redragonzone.com/storage/downloads/anivia-k614-rgb-manual-sy3a4w.pdf","kind":"official-manual","note":"Anivia 说明书：组合键"}
  ],
  "conflicts": [],
  "unknown": ["USB VID/PID 没找到可靠出处"]

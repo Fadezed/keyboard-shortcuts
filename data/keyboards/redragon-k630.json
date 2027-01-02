@@ -39,7 +39,7 @@
   {"k":["MetaLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定/解锁Win键","tEn":"Lock/unlock Win key","danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1766197194702870.pdf","kind":"official-manual","note":"K630 说明书：组合键"},
+  {"url":"https://cms.redragonzone.com/storage/downloads/k630rgb-1-8503-manual-232xty.pdf","kind":"official-manual","note":"K630 说明书：组合键"},
   {"url":"https://www.redragonzone.com/","kind":"official-page","note":"产品图（资料库编号 813）：另一批次的键帽字样"}
  ],
  "conflicts": ["有些批次（K630RGB-1）产品图上的键帽字样和说明书不一样：P 是 PrtSc、[ ] 是 Home / End、; ' 是 PgUp / PgDn、. / 是 Insert / Delete。这里按说明书录"],

@@ -63,7 +63,7 @@
   {"k":["ContextMenu"],"fn":true,"hold":true,"g":"link","t":"看电量","tEn":"Battery level","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1762825510931456.pdf","kind":"official-manual","note":"K689 PRO 说明书：连接、组合键、Win/Mac F1-F12"},
+  {"url":"https://cms.redragonzone.com/storage/downloads/wyvern-pro-k689wbo-rgb-pro-manual-acmx6z.pdf","kind":"official-manual","note":"K689 PRO 说明书：连接、组合键、Win/Mac F1-F12"},
   {"url":"https://www.redragonzone.com/","kind":"official-page","note":"产品图（资料库编号 77）：右上角四个键"}
  ],
  "conflicts": [],

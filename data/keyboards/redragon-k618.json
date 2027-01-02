@@ -39,7 +39,7 @@
   {"k":["Digit5"],"fn":true,"hold":0,"g":"link","t":"切到有线","tEn":"Wired mode","danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1766126868046864.pdf","kind":"official-manual","note":"K618 说明书：连接、组合键、宏"},
+  {"url":"https://cms.redragonzone.com/storage/downloads/horus-k618-rgb-manual-blogei.pdf","kind":"official-manual","note":"K618 说明书：连接、组合键、宏"},
   {"url":"https://www.redragonzone.com/","kind":"official-page","note":"产品图（资料库编号 792）：顶排按键"}
  ],
  "conflicts": [],

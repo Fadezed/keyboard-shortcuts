@@ -47,7 +47,7 @@
   {"k":["MetaLeft"],"fn":true,"hold":0,"g":"sys","t":"锁定 Win 和菜单键","tEn":"Lock Win and Menu","danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://driver.thunderobot.com/drivers/Peripherals/Keyboard/TRK_Manual_K7Pro.pdf","kind":"official-manual","note":"K7 Pro 说明书，从官网下载页的链接进"},
+  {"url":"https://www.thunderobot.com/service/download","kind":"official-page","note":"K7 Pro 说明书，从官网下载页的链接进（在“外设驱动”一栏，文件的直链会过期）"},
   {"url":"https://www.thunderobot.com/service/download","kind":"official-page","note":"官网说明书下载页"}
  ],
  "conflicts": [],

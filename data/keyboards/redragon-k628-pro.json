@@ -45,7 +45,7 @@
   {"k":["CapsLock"],"fn":true,"hold":0,"g":"light","t":"灯光全部变白","tEn":"All lights white","danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1766136184872195.pdf","kind":"official-manual","note":"K628 PRO 说明书：连接、组合键、灯效"}
+  {"url":"https://cms.redragonzone.com/storage/downloads/k628-pro-manual-aifk5o.pdf","kind":"official-manual","note":"K628 PRO 说明书：连接、组合键、灯效"}
  ],
  "conflicts": ["2.4G 配对：说明书连接一节写长按 Fn+2.4G 约 3 秒，组合键表写长按 Fn+4 3 秒（同一张表里 4 是 F4、切 2.4G 在 R 上）。没法确定按哪个，配对没有录"],
  "unknown": ["USB VID/PID 没找到可靠出处"]

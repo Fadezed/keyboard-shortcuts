@@ -44,7 +44,7 @@
   {"k":["F12"],"fn":true,"hold":0,"g":"media","t":"打开邮件","tEn":"Email","danger":false,"src":[1],"sure":"one"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1766375686755132.pdf","kind":"official-manual","note":"Dharma Pro 说明书：连接、Fn 组合键、游戏灯光"},
+  {"url":"https://cms.redragonzone.com/storage/downloads/k556-pro-manual-pblrfu.pdf","kind":"official-manual","note":"Dharma Pro 说明书：连接、Fn 组合键、游戏灯光"},
   {"url":"https://www.redragonzone.com/","kind":"official-page","note":"产品图（资料库编号 659）：键帽上 F5-F12 的播放、音量、邮件图标和 ↑↓ 亮度图标"}
  ],
  "conflicts": [],

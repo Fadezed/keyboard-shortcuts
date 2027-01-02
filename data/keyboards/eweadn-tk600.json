@@ -52,7 +52,7 @@
   {"k":["AudioVolumeMute"],"fn":false,"hold":0,"g":"media","t":"静音","tEn":"Mute","danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://file.eweadn.cn/product-pdf/TK600%E8%AF%B4%E6%98%8E%E4%B9%A6%EF%BC%88128g%E5%8F%8C%E9%93%9C+%E5%8F%8C%E9%9D%A2%E5%93%91%E8%83%B6%EF%BC%8920201021.pdf","kind":"official-manual","note":"官网“TK600”说明书：组合键和按键图"}
+  {"url":"https://file.eweadn.cn/product-pdf/TK600%E8%AF%B4%E6%98%8E%E4%B9%A6%EF%BC%88128g%E5%8F%8C%E9%93%9C%2B%E5%8F%8C%E9%9D%A2%E5%93%91%E8%83%B6%EF%BC%8920201021.pdf","kind":"official-manual","note":"官网“TK600”说明书：组合键和按键图"}
  ],
  "conflicts": ["说明书写锁 Win 后左 Win 键变成左 Ctrl","说明书第一行把 Fn+F1 漏印成 Fn+F"],
  "unknown": ["USB 编号"]

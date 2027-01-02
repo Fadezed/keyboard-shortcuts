@@ -35,7 +35,7 @@
   {"k":["Fn"],"fn":false,"hold":0,"g":"sys","t":"双击：数字行和F1-F12互换","tEn":"Double-tap: F-row lock","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1762820939980340.pdf","kind":"official-manual","note":"Nova Pro 说明书：连接、灯效、Win/Mac F1-F12"}
+  {"url":"https://cms.redragonzone.com/storage/downloads/nova-k709wbp-rgb-pro-manual-yehgd4.pdf","kind":"official-manual","note":"Nova Pro 说明书：连接、灯效、Win/Mac F1-F12"}
  ],
  "conflicts": [],
  "unknown": ["说明书写长按 Fn+Ins 看电量，但这把键盘没有 Ins 键，没有录","双击 Fn 进 F 键状态后的那张 Win/Mac F1-F12 功能表没录：数字键 1、2、3 同时是蓝牙键，说明书没说清实际怎么按","USB VID/PID 没找到可靠出处"]

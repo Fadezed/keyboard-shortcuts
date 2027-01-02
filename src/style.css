@@ -35,7 +35,7 @@ main{padding-bottom:64px}[data-page=hub] main{padding-bottom:30px}
 .lang div{position:absolute;z-index:5;right:-10px;top:42px;display:grid;min-width:132px;padding:6px;border-radius:12px;background:#fff;box-shadow:0 0 0 1px #1a232b14,0 14px 34px -10px #1a232b4d}
 .lang div a{padding:0 12px;border-radius:8px}.lang [aria-current]{color:var(--link)}
 @media(hover:hover){.lang summary:hover{color:var(--link)}.lang div a:hover{background:#1a232b0d}}
-:lang(ko) .key .f,:lang(ko) .row .t,:lang(ko) h1,:lang(ja) h1{word-break:keep-all}:lang(ja) h1{overflow-wrap:anywhere}
+:lang(ko) .key .f,:lang(ko) .row .t,:lang(ko) h1,:lang(ko) #elsewhere,:lang(ja) h1{word-break:keep-all}:lang(ja) h1{overflow-wrap:anywhere}
 .top a:hover,.txt:hover{color:var(--link)}
 h1,h2{margin:0}
 
@@ -58,6 +58,8 @@ h1,h2{margin:0}
 .cap b{font-weight:inherit}.cap svg{width:23px;height:23px}
 .go{--cap:var(--accent);--print:var(--on-accent);font-size:18px}.go span{padding-inline:34px}
 @media(min-width:761px) and (max-width:1000.98px){.cap{font-size:15px}.cap span{padding-inline:16px}.go span{padding-inline:18px}.deck>.find{flex:1 1 150px;min-width:0;padding-inline:16px}.deck #find{width:100%}}
+/* In place of the button, in a browser on a computer that cannot read a keyboard. */
+#elsewhere{align-self:center;width:190px;margin:0;padding:0 6px 0 12px;font-size:14px;line-height:1.35;font-weight:650;color:#3a4247;text-wrap:balance}#elsewhere[hidden]{display:none}:lang(ja) #elsewhere{min-width:204px;word-break:keep-all;overflow-wrap:anywhere}
 .cap:focus-visible{z-index:1}
 @media(hover:hover){.cap:hover span{background:color-mix(in srgb,var(--cap) 90%,#fff)}}
 .cap:active,.picking .go{transform:translateY(2px);box-shadow:0 0 1px #0006,inset 0 0 3px #0003;transition-duration:.05s}
@@ -303,6 +305,7 @@ kbd.fn{background:var(--wash);border-color:color-mix(in srgb,var(--accent) 30%,#
 }
 @media(max-width:760.98px){
   main,.top{padding-inline:20px}.top{height:56px;gap:20px}#start>h1{padding-top:24px}.top>a:first-child{font-size:20px}
+  #elsewhere{width:100%;padding:4px 12px}
   .models{gap:22px 6%;padding-top:20px}.model{gap:10px;font-size:14px}.model>span{height:72px}.model :is(svg,img){max-height:72px}
   .sift{gap:0;padding-top:4px}.sift .filter{flex-wrap:nowrap;justify-content:flex-start;min-height:52px}
   #brands{-webkit-mask:linear-gradient(90deg,#000 calc(100% - 56px),#0000);mask:linear-gradient(90deg,#000 calc(100% - 56px),#0000)}#brands .rest:not([hidden]){display:inline-flex!important}#brands #more{display:none}

@@ -40,7 +40,7 @@
   {"k":["F1","F2","F3","F4"],"fn":true,"hold":0,"g":"other","t":"切换宏档 M1–M4","tEn":"Macro profile M1–M4","danger":false,"src":[0],"sure":"manual","each":true}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1766384956405278.pdf","kind":"official-manual","note":"K621 PRO 说明书：连接、组合键、宏"},
+  {"url":"https://cms.redragonzone.com/storage/downloads/k621rgb-pro-manual-ejdwtn.pdf","kind":"official-manual","note":"K621 PRO 说明书：连接、组合键、宏"},
   {"url":"https://www.redragonzone.com/","kind":"official-page","note":"产品图（资料库编号 796）：顶排按键和键帽"}
  ],
  "conflicts": [],

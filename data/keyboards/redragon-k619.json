@@ -36,7 +36,7 @@
   {"k":["MacroRecord"],"fn":false,"hold":0,"g":"sys","t":"开始/结束录宏","tEn":"Start/stop macro record","danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1766127387739751.pdf","kind":"official-manual","note":"K619 说明书：组合键、宏"},
+  {"url":"https://cms.redragonzone.com/storage/downloads/k619-rgb-manual-4ngqwj.pdf","kind":"official-manual","note":"K619 说明书：组合键、宏"},
   {"url":"https://www.redragonzone.com/","kind":"official-page","note":"产品图（资料库编号 794）：顶排按键"}
  ],
  "conflicts": [],

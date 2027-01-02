@@ -68,7 +68,7 @@
   {"k":["Knob"],"fn":false,"hold":3,"g":"light","t":"旋钮切到调背光","tEn":"Knob: backlight mode","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1766391062927838.pdf","kind":"official-manual","note":"Finke 说明书：连接、灯效、旋钮、Win/Mac F1-F12"}
+  {"url":"https://cms.redragonzone.com/storage/downloads/finke-k715-pro-manual-twfnhv.pdf","kind":"official-manual","note":"Finke 说明书：连接、灯效、旋钮、Win/Mac F1-F12"}
  ],
  "conflicts": [],
  "unknown": ["USB VID/PID 没找到可靠出处"]

@@ -42,7 +42,7 @@
   {"k":["Slash"],"fn":true,"hold":0,"g":"other","t":"Delete","tEn":"Delete","danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1782110555197627.pdf","kind":"official-manual","note":"K616 Fizz Pro 说明书"}
+  {"url":"https://cms.redragonzone.com/storage/downloads/fizz-pro-k616gw-rgb-manual-18hsbt.pdf","kind":"official-manual","note":"K616 Fizz Pro 说明书"}
  ],
  "conflicts": [],
  "unknown": ["说明书里要配第二个 Fn（FN2）的组合键（灯效、颜色、亮度、速度、方向键、恢复默认、录灯光）没有录：说明书没画键位，产品图上认不出哪个键是 FN2","USB VID/PID 没找到可靠出处"]

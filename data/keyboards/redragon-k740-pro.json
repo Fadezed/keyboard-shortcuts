@@ -63,7 +63,7 @@
   {"k":["Knob"],"fn":true,"hold":0,"g":"light","t":"旋钮切到调背光","tEn":"Knob: backlight mode","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1766392830897740.pdf","kind":"official-manual","note":"Dharma 98 Pro 说明书：连接、灯效、Win/Mac F1-F12、旋钮"}
+  {"url":"https://cms.redragonzone.com/storage/downloads/dharma-k740bp-rgb-pro-manual-wexfqd.pdf","kind":"official-manual","note":"Dharma 98 Pro 说明书：连接、灯效、Win/Mac F1-F12、旋钮"}
  ],
  "conflicts": [],
  "unknown": ["USB VID/PID 没找到可靠出处"]

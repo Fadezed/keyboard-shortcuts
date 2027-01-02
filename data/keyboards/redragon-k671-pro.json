@@ -49,7 +49,7 @@
   {"k":["ContextMenu"],"fn":true,"hold":true,"g":"link","t":"看电量","tEn":"Battery level","danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1767839141308236.pdf","kind":"official-manual","note":"Sindri Pro 说明书：连接、组合键"}
+  {"url":"https://cms.redragonzone.com/storage/downloads/sindri-pro-k671-ks-manual-7hv9wj.pdf","kind":"official-manual","note":"Sindri Pro 说明书：连接、组合键"}
  ],
  "conflicts": [],
  "unknown": ["USB VID/PID 没找到可靠出处"]

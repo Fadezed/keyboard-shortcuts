@@ -18,7 +18,7 @@
   [["Ctrl",1.25,"ControlLeft"],["Win",1.25,"MetaLeft"],["Alt",1.25,"AltLeft"],["Space",6.25,"Space"],["Alt",1.25,"AltRight"],["Fn",1.25,"Fn"],["Menu",1.25,"ContextMenu"],["Ctrl",1.25,"ControlRight"],["",0.25],["←",1,"ArrowLeft"],["↓",1,"ArrowDown"],["→",1,"ArrowRight"],["",0.25],["0",2,"Numpad0"],[".",1,"NumpadDecimal"],["",1]]
  ],
  "usb": [],
- "variants": "本文件对应三模、打字机圆键帽的 K710 Flare Pro（104 键）。Flare Pro 2.0（K710-WL）和 K710W-RGB 是另外的说明书，没有单独核对。",
+ "variants": "本文件对应三模、打字机圆键帽的 K710 Flare Pro（104 键）。现在链的官网说明书印的是 K710W-RGB V2，组合键对得上。Flare Pro 2.0（K710-WL）是另外的说明书，没有单独核对。",
  "combos": [
   {"k":["KeyQ","KeyW","KeyE"],"fn":true,"hold":0,"g":"link","t":"切换蓝牙设备","tEn":"Switch BT device","danger":false,"src":[0],"sure":"manual","each":true},
   {"k":["KeyQ","KeyW","KeyE"],"fn":true,"hold":3,"g":"link","t":"蓝牙配对","tEn":"Pair Bluetooth","danger":false,"src":[0],"sure":"manual","each":true},
@@ -49,7 +49,7 @@
   {"k":["ContextMenu"],"fn":true,"hold":true,"g":"link","t":"看电量","tEn":"Battery level","danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1782283364904585.pdf","kind":"official-manual","note":"Flare Pro 说明书：布局图、连接、组合键"}
+  {"url":"https://cms.redragonzone.com/storage/downloads/flare-pro-k710w-rgb-manual-jsss8t.pdf","kind":"official-manual","note":"Flare Pro 说明书：布局图、连接、组合键"}
  ],
  "conflicts": [],
  "unknown": ["USB VID/PID 没找到可靠出处"]

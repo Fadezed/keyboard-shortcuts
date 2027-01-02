@@ -38,7 +38,7 @@
   {"k":["MacroRecord"],"fn":false,"hold":0,"g":"sys","t":"开始/结束录宏","tEn":"Start/stop macro record","danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1773745326517456.pdf","kind":"official-manual","note":"Horus Mini 说明书：FN1、FN2 组合键、宏"},
+  {"url":"https://cms.redragonzone.com/storage/downloads/horus-mini-k632-rgb-manual-ydcyo7.pdf","kind":"official-manual","note":"Horus Mini 说明书：FN1、FN2 组合键、宏"},
   {"url":"https://www.redragonzone.com/","kind":"official-page","note":"产品图（资料库编号 916）：顶排按键和键帽"}
  ],
  "conflicts": ["说明书里 FN+9/0/-/= 开浏览器、搜索、计算器、邮件，FN+1–4 切 M1–M4，FN+CapsLk 长按 3 秒恢复出厂，只写了“FN”没写是 FN1 还是 FN2（FN1+数字键已经是 F1–F12），都没有录","说明书写 G1–G5 五个宏键，产品图上只有 G1–G4 和 MR，按产品图画"],

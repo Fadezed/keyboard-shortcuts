@@ -42,7 +42,7 @@
   {"k":["Fn"],"fn":false,"hold":0,"g":"sys","t":"双击：数字行和F1-F12互换","tEn":"Double-tap: F-row lock","danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1766393781118776.pdf","kind":"official-manual","note":"K522 说明书：布局图、灯效、宏、组合键"}
+  {"url":"https://cms.redragonzone.com/storage/downloads/shiva-k522-rgb-manual-srs8mg.pdf","kind":"official-manual","note":"K522 说明书：布局图、灯效、宏、组合键"}
  ],
  "conflicts": [],
  "unknown": ["官网这一页的产品图挂的是一把全尺寸键盘，配列按说明书里的图画","USB VID/PID 没找到可靠出处"]

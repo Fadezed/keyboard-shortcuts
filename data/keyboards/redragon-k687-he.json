@@ -52,7 +52,7 @@
   {"k":["Knob"],"fn":true,"hold":0,"g":"light","t":"旋钮切到调背光","tEn":"Knob: backlight mode","danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1766390510299847.pdf","kind":"official-manual","note":"K687 磁轴版说明书：灯效、旋钮、组合键"}
+  {"url":"https://cms.redragonzone.com/storage/downloads/penumbra-k687sp-rgb-m-manual-t6v3sq.pdf","kind":"official-manual","note":"K687 磁轴版说明书：灯效、旋钮、组合键"}
  ],
  "conflicts": [],
  "unknown": ["USB VID/PID 没找到可靠出处"]

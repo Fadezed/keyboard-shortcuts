@@ -47,7 +47,7 @@
   {"k":["Escape"],"fn":true,"hold":3,"g":"sys","t":"恢复出厂设置","tEn":"Factory reset","danger":true,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1779091316718127.pdf","kind":"official-manual","note":"Netherbane Elite 说明书：灯效、组合键、旋钮"},
+  {"url":"https://cms.redragonzone.com/storage/downloads/netherbane-elite-k521-e-manual-pbicbr.pdf","kind":"official-manual","note":"Netherbane Elite 说明书：灯效、组合键、旋钮"},
   {"url":"https://www.redragonzone.com/","kind":"official-page","note":"产品图（资料库编号 1007）：旋钮位置"}
  ],
  "conflicts": [],

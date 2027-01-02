@@ -22,7 +22,9 @@ const inOrder = order.map(id => all.find(k => k.id === id) || (() => { throw new
 // Brands in the order they first appear in the list, each brand's boards together.
 const models = [...new Set(inOrder.map(k => k.brandEn))].flatMap(b => inOrder.filter(k => k.brandEn === b));
 const SHORT = read('data/keycap-words-en.json');
-const APP_ORDER = ['macos', 'windows', 'wechat', 'dingtalk', 'feishu', 'vscode', 'photoshop', 'excel'];
+// The three that are mostly used in China come last in the other languages.
+const APP_ORDER = ['macos', 'windows', 'wechat', 'dingtalk', 'feishu', 'vscode', 'photoshop', 'excel'], IN_CHINA = ['wechat', 'dingtalk', 'feishu'];
+const appsFor = lang => lang === 'zh' ? apps : [...apps].sort((a, b) => IN_CHINA.includes(a.id) - IN_CHINA.includes(b.id));
 const apps = APP_ORDER.map(id => read(`data/apps/${id}.json`)).map(a => ({ id:a.id, name:a.name, nameEn:a.nameEn, groups:a.groups.map(g => ({ ...g, items:g.items.map(({ src, sure, ...it }) => SHORT[it.tEn] ? { ...it, sEn:SHORT[it.tEn] } : it) })) }));
 
 const data = o => JSON.stringify(o).replace(/</g, '\\u003c');
@@ -48,7 +50,7 @@ const hashed = (name, ext, body) => { const p = `${PATH.en}_a/${name}.${createHa
 const js = Object.fromEntries(await Promise.all(Object.keys(PATH).map(async lang => [lang, (await build({ entryPoints:['src/main.js'], bundle:true, minify:true, write:false, format:'iife', target:['chrome100','safari15','firefox100'], charset:'utf8',
   plugins:[{ name:'words', setup(b) {
     b.onResolve({ filter:/^virtual:/ }, a => ({ path:a.path, namespace:'v' }));
-    b.onLoad({ filter:/apps$/, namespace:'v' }, () => ({ contents:data(apps.map(a => ({ ...a, groups:a.groups.map(g => ({ ...only(lang, g), items:g.items.map(it => only(lang, it)) })) }))), loader:'json' }));
+    b.onLoad({ filter:/apps$/, namespace:'v' }, () => ({ contents:data(appsFor(lang).map(a => ({ ...a, groups:a.groups.map(g => ({ ...only(lang, g), items:g.items.map(it => only(lang, it)) })) }))), loader:'json' }));
     b.onLoad({ filter:/words$/, namespace:'v' }, () => ({ contents:data(OWN[lang] || {}), loader:'json' }));
   } }] })).outputFiles[0].text])));
 const FONT = hashed('manrope', 'woff2', readFileSync('src/manrope-latin.woff2'));
@@ -148,7 +150,7 @@ for (const lang of ['zh', 'en', 'ja', 'ko']) {
   const description = say(lang, '点一下，认出接在电脑上的键盘，在键盘图上看它的 Fn 组合键：背光、灯条、蓝牙配对、Mac 和 Windows 切换。收录 {n} 款键盘，也能查微信、钉钉、飞书、VS Code、Excel 的快捷键。', 'Click once to identify the keyboard you have plugged in and see its Fn shortcuts on a picture of it: backlight, Bluetooth pairing, Mac and Windows. {n} models.').replace('{n}', n);
   const body = `<main>
 <section id="start"><h1 id="ask" aria-live="polite">${h1}</h1>
-<div class="acts"><div class="deck"><button class="cap go" id="go" type="button" hidden><span>${icon('keyboard')}<b>${say(lang, '识别键盘', 'Identify my keyboard')}</b></span></button><label class="find">${icon('search')}<input id="find" type="search" autocomplete="off" spellcheck="false" placeholder="${say(lang, '搜型号', 'Search for a model')}" aria-label="${say(lang, '搜型号', 'Search for a model')}"></label><button class="cap" id="generic" type="button"><span>${say(lang, '软件快捷键', 'App shortcuts')}</span></button><button class="cap" id="all" type="button" hidden><span>${say(lang, '没看到我的键盘，列出全部设备', 'Not in the list? Show every device')}</span></button></div><script>if(navigator.hid)document.getElementById('go').hidden=false</script></div>
+<div class="acts"><div class="deck"><button class="cap go" id="go" type="button" hidden><span>${icon('keyboard')}<b>${say(lang, '识别键盘', 'Identify my keyboard')}</b></span></button><p id="elsewhere" hidden>${say(lang, '识别键盘请用 Chrome 或 Edge 打开', 'Open this page in Chrome or Edge to identify your keyboard')}</p><label class="find">${icon('search')}<input id="find" type="search" autocomplete="off" spellcheck="false" placeholder="${say(lang, '搜型号', 'Search for a model')}" aria-label="${say(lang, '搜型号', 'Search for a model')}"></label><button class="cap" id="generic" type="button"><span>${say(lang, '软件快捷键', 'App shortcuts')}</span></button><button class="cap" id="all" type="button" hidden><span>${say(lang, '没看到我的键盘，列出全部设备', 'Not in the list? Show every device')}</span></button></div><script>document.getElementById(navigator.hid?'go':'elsewhere').hidden=!navigator.hid&&!matchMedia('(hover:hover) and (pointer:fine)').matches</script></div>
 ${picks(lang)}
 <p id="nobody" hidden>${say(lang, '还没有这个型号', 'We do not have this model yet')}</p>
 ${sift}
@@ -163,7 +165,8 @@ ${view({ lang, h:'', hidden:true })}
     const name = nameOf(k, lang), { modes } = k, os = (modes.find(m => m.id === 'win' && modes[0].id !== 'hhk') || modes[0]).id;
     const layout = flow(k.rows), shown = boardFor({ ...k, layout }, os), combos = kbCombos(k, os, shown);
     const topics = Object.entries(TOPICS).filter(([g]) => k.combos.some(c => g === 'os' ? /^切.*(Mac|Win)/.test(c.t) : g === 'reset' ? c.g !== 'light' && /^恢复/.test(c.t) : c.g === g)).map(([, t]) => say(lang, ...t));
-    const official = k.sources.find(s => s.kind === 'official-manual') || k.sources.find(s => s.kind === 'official-page');
+    // No link to what no longer opens.
+    const open = k.sources.filter(s => !s.gone), official = open.find(s => s.kind === 'official-manual') || open.find(s => s.kind === 'official-page');
     const source = official ? `<p id="source"><a class="txt" href="${esc(official.url)}" rel="noopener" target="_blank">${official.kind === 'official-manual' ? say(lang, '官方说明书', 'Official manual') : say(lang, '官方说明', 'Official guide')}</a></p>` : '';
     const path = `${PATH[lang]}${k.id}/`, indexed = lang === 'zh' && index.includes(k.id);
     const page = { name:k.name, nameEn:k.nameEn, layout, modes, combos:k.combos, fixed:k.fixed, rightWin:k.rightWin, skin:SKINS[k.id], ...(k.lights && { lights:true, usb:(k.usb || []).filter(u => u.vid).map(u => u.vid + ':' + u.pid) }) };

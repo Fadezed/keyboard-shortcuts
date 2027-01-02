@@ -48,7 +48,7 @@
   {"k":["Fn"],"fn":false,"hold":0,"g":"sys","t":"双击：数字行和F1-F12互换","tEn":"Double-tap: F-row lock","danger":false,"src":[0],"sure":"manual","modes":["win","mac"]}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1769051574458724.pdf","kind":"official-manual","note":"Shiva Pro 说明书：连接、灯键、宏、Win/Mac 功能表"},
+  {"url":"https://cms.redragonzone.com/storage/downloads/shiva-pro-61-k522-rgb-pro-manual-jx505j.pdf","kind":"official-manual","note":"Shiva Pro 说明书：连接、灯键、宏、Win/Mac 功能表"},
   {"url":"https://www.redragonzone.com/","kind":"official-page","note":"产品图（资料库编号 867）：键帽"}
  ],
  "conflicts": [],

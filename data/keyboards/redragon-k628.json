@@ -51,7 +51,7 @@
   {"k":["Space"],"fn":true,"hold":0,"g":"light","t":"换背光颜色","tEn":"Backlight color","danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1766134187196362.pdf","kind":"official-manual","note":"K628 说明书：组合键、灯效"}
+  {"url":"https://cms.redragonzone.com/storage/downloads/pollux-k628-rgb-manual-8ddie9.pdf","kind":"official-manual","note":"K628 说明书：组合键、灯效"}
  ],
  "conflicts": [],
  "unknown": ["USB VID/PID 没找到可靠出处"]

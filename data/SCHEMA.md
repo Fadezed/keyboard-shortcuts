@@ -17,7 +17,7 @@ One UTF-8 JSON file per model. `t` is the Chinese text and `tEn` the English one
     {"k": ["ArrowUp"], "fn": true, "hold": 0, "g": "light", "t": "背光调亮", "tEn": "Backlight brighter",
      "modes": ["win","mac"], "danger": false, "src": [0], "sure": "manual"}
   ],
-  "sources": [{"url": "https://…", "kind": "official-manual|official-page|scan|review|third-party", "note": "what it shows"}],
+  "sources": [{"url": "https://…", "kind": "official-manual|official-page|scan|review|third-party", "note": "what it shows", "gone": "2027-01-02"}],
   "conflicts": ["where sources disagree: write down both"],
   "unknown": ["what could not be found"]
 }
@@ -32,6 +32,7 @@ One UTF-8 JSON file per model. `t` is the Chinese text and `tEn` the English one
 - `fixed: true`: a board whose Alt and Win/Cmd do not change places with the system (such as the HHKB).
 - `g`: light (backlight) | side (side lights, light bars, logo) | link (Bluetooth, 2.4 GHz, pairing, wired) | sys (Win/Mac switch, Win lock, factory reset, battery, F-row mode) | screen | media | other.
 - `lights`: only on a keyboard whose lights a page can change over VIA: a link to the maker's definition or firmware that lists the QMK light controls. `src/tidy.js` turns the words of its light keys into what is sent.
+- `gone`: the day a link was found dead. The source stays, the page no longer links to it.
 - `sure`: `manual` the official manual or page says so; `two` two independent third parties agree; `one` a single third party. What sources disagree on goes in `conflicts`, not in `combos`.
 - Factory reset and clearing a pairing get `danger: true`.
 - `t` and `tEn` are short and in your own words, not copied from the source.

@@ -41,7 +41,7 @@
   {"k":["F11"],"fn":true,"hold":0,"g":"media","t":"音量加","tEn":"Volume up","danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1795654382093096.pdf","kind":"official-manual","note":"Sindri 说明书：录灯光、灯效、多媒体键"}
+  {"url":"https://www.redragonzone.com/fs/show/1795654382093096.pdf","kind":"official-manual","note":"Sindri 说明书：录灯光、灯效、多媒体键","gone":"2027-01-02"}
  ],
  "conflicts": ["说明书里 Fn+PgUp 一处写删除录好的灯光、一处写恢复出厂，没有录"],
  "unknown": ["USB VID/PID 没找到可靠出处"]

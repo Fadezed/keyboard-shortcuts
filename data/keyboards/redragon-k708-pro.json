@@ -19,7 +19,7 @@
  ],
  "usb": [],
  "modes": [{"id":"win","label":"Windows"},{"id":"mac","label":"Mac"}],
- "variants": "本文件对应三模带小屏和旋钮的 K708 PRO（81 键）。K708 PRO 的 WLG、GG、MC、ART 配色版说明书是另一份，没有单独核对。",
+ "variants": "本文件对应三模带小屏和旋钮的 K708 PRO（81 键）。现在链的官网说明书印的是 K708MC-RGB-PRO，组合键对得上。WLG、GG、ART 配色版的说明书没有单独核对。",
  "combos": [
   {"k":["Digit1","Digit2","Digit3"],"fn":true,"hold":0,"g":"link","t":"切换蓝牙设备","tEn":"Switch BT device","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual","each":true},
   {"k":["Digit1","Digit2","Digit3"],"fn":true,"hold":3,"g":"link","t":"蓝牙配对","tEn":"Pair Bluetooth","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual","each":true},
@@ -69,7 +69,7 @@
   {"k":["Slash"],"fn":true,"hold":0,"g":"other","t":"Pause","tEn":"Pause","modes":["win","mac"],"danger":false,"src":[1],"sure":"one"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1766211135225329.pdf","kind":"official-manual","note":"Flekact Pro 说明书：连接、灯效、Win/Mac F1-F12、旋钮和屏幕"},
+  {"url":"https://cms.redragonzone.com/storage/downloads/flekact-pro-k708ak-rgb-pro-manual-1dlwnk.pdf","kind":"official-manual","note":"Flekact Pro 说明书：连接、灯效、Win/Mac F1-F12、旋钮和屏幕"},
   {"url":"https://www.redragonzone.com/","kind":"official-page","note":"产品图（资料库编号 740）：[、]、;、'、/ 上的字样"}
  ],
  "conflicts": [],

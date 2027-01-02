@@ -48,7 +48,7 @@
   {"k":["AltLeft"],"fn":true,"hold":0,"g":"link","t":"看电量","tEn":"Battery level","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1762830843284543.pdf","kind":"official-manual","note":"K649 PRO 说明书：连接、灯效、组合键"}
+  {"url":"https://cms.redragonzone.com/storage/downloads/k649rgb-pro-manual-xpssx8.pdf","kind":"official-manual","note":"K649 PRO 说明书：连接、灯效、组合键"}
  ],
  "conflicts": [],
  "unknown": ["说明书的 F1–F12 功能表标题写的是 MAC 模式，Windows 模式下按什么没写","USB VID/PID 没找到可靠出处"]

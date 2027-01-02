@@ -17,7 +17,7 @@
     {"k": ["ArrowUp"], "fn": true, "hold": 0, "g": "light", "t": "背光调亮", "tEn": "Backlight brighter",
      "modes": ["win","mac"], "danger": false, "src": [0], "sure": "manual"}
   ],
-  "sources": [{"url": "https://…", "kind": "official-manual|official-page|scan|review|third-party", "note": "看到了什么"}],
+  "sources": [{"url": "https://…", "kind": "official-manual|official-page|scan|review|third-party", "note": "看到了什么", "gone": "2027-01-02"}],
   "conflicts": ["不同来源说法不一样的地方，两边都写"],
   "unknown": ["没查到的"]
 }
@@ -31,6 +31,7 @@
 - 空格右边 Alt 和 Win/Cmd 只有一个键时，页面自动写成 Mac 是 Cmd、Windows 是 Alt；Windows 下不是 Alt 的，加 `"rightWin": "ControlRight"`。键帽印两个词的照印的写，如 `opt|ctrl`，页面按系统只显示一个。
 - `fixed: true`：换系统时 Alt 和 Win/Cmd 不对调位置的键盘（如 HHKB）。
 - `g`：light 背光｜side 侧灯、灯条、氛围灯、logo 灯｜link 蓝牙、2.4G、配对、有线｜sys Win/Mac 切换、锁 Win、恢复出厂、电量、F 键模式｜screen 屏幕｜media 声音播放｜other 其他。
+- `gone`：发现链接打不开的日期。来源保留，页面不再链过去。
 - `sure`：`manual` 官方说明书、官方页或品牌自己发布的固件源码写明；`two` 两个互相独立的第三方来源一致；`one` 只有一个第三方来源；说法冲突的不放进 combos，写进 conflicts。
 - 恢复出厂、清除配对标 `danger: true`。
 - `t` 用自己的话写成 12 字以内的大白话，不照抄来源原句。

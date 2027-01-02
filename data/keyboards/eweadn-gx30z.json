@@ -40,7 +40,7 @@
  "sources": [
   {"url":"https://file.eweadn.cn/product-pdf/GX30Z%E6%9C%89%E7%BA%BF%E7%94%B5%E5%AD%90%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf","kind":"official-manual","note":"官网“GX30Z”说明书：组合键和按键图"},
   {"url":"https://file.eweadn.cn/product-pdf/GX320Z%E6%9C%89%E7%BA%BF%E7%94%B5%E5%AD%90%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf","kind":"official-manual","note":"官网“GX320Z有线”说明书：组合键和按键图"},
-  {"url":"https://file.eweadn.cn/product-pdf/GX30Z+GX330%E5%85%AB%E5%9B%BD%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf","kind":"official-manual","note":"官网“GX30Z”说明书：组合键和按键图"},
+  {"url":"https://file.eweadn.cn/product-pdf/GX30Z%2BGX330%E5%85%AB%E5%9B%BD%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf","kind":"official-manual","note":"官网“GX30Z”说明书：组合键和按键图"},
   {"url":"https://file.eweadn.cn/product-pdf/GX320Z%E6%9C%89%E7%BA%BF%E5%8D%95%E8%89%B2%E5%85%AB%E5%9B%BD%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf","kind":"official-manual","note":"官网“GX320Z”说明书：组合键和按键图"}
  ],
  "conflicts": ["GX320Z 有两份说明书，一份写 Fn+Esc 互换 WASD 和方向键，一份写 Fn+W"],

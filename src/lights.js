@@ -1,4 +1,4 @@
-// Does on the keyboard what one of its own light keys does, when that key is clicked on the page. The change is not saved: SAVE (0x09) is never sent, so unplugging brings the old light back.
+// Does on the keyboard what one of its own light keys does, when that key is clicked on the page. SAVE (0x09) is never sent. Whether the old light comes back after a power cycle has not been tried on a real keyboard.
 import { link } from './hid.js';
 
 const SET = 0x07, GET = 0x08, ALLOWED = new Set([SET, GET]), clamp = v => Math.max(0, Math.min(255, v));

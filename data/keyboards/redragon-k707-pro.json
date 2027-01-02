@@ -63,7 +63,7 @@
   {"k":["ContextMenu"],"fn":true,"hold":true,"g":"link","t":"看电量","tEn":"Battery level","modes":["win","mac"],"danger":false,"src":[0],"sure":"manual"}
  ],
  "sources": [
-  {"url":"https://www.redragonzone.com/fs/show/1765960030879183.pdf","kind":"official-manual","note":"Star Blade Pro 说明书：布局图、连接、组合键"}
+  {"url":"https://cms.redragonzone.com/storage/downloads/star-blade-k707-pro-80-tkl-manual-ucg0t8.pdf","kind":"official-manual","note":"Star Blade Pro 说明书：布局图、连接、组合键"}
  ],
  "conflicts": [],
  "unknown": ["USB VID/PID 没找到可靠出处"]
